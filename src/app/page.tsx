@@ -5,8 +5,12 @@ import SearchBar from '@/components/SearchBar';
 import GuideCard from '@/components/GuideCard';
 import CategoryCard from '@/components/CategoryCard';
 import JourneyCard from '@/components/JourneyCard';
-import { getPopularGuides, getLatestGuides } from '@/data/guides';
-import { CATEGORIES } from '@/data/categories';
+import HookCarousel from '@/components/HookCarousel';
+import SeasonalPicks from '@/components/SeasonalPicks';
+import { GUIDES, getPopularGuides, getLatestGuides } from '@/data/guides';
+import { CATEGORIES, getCategoryBySlug } from '@/data/categories';
+import { HOOK_CARDS, SEASONS, EXAMPLE_SEARCHES, getSeasonForMonth } from '@/data/homeHighlights';
+import type { SeasonKey } from '@/data/homeHighlights';
 import { DECISION_JOURNEYS } from '@/data/journeys';
 import { ShieldCheck, Compass, Sparkles, Layers, ArrowRight, Calculator } from 'lucide-react';
 import { DECISION_HUBS } from '@/data/hubs';
@@ -15,9 +19,42 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' }
 };
 
+// Slug ile rehber bul (getGuideBySlug kategori slug'ı da ister; burada yalnız slug var).
+const findGuide = (slug: string) => GUIDES.find(g => g.slug === slug && g.status === 'published');
+const guideHref = (g: { categorySlug: string; slug: string }) => `/${g.categorySlug}/${g.slug}/`;
+
 export default function HomePage() {
   const popularGuides = getPopularGuides(6);
   const latestGuides = getLatestGuides(6);
+
+  const hookCards = HOOK_CARDS.flatMap(card => {
+    const guide = findGuide(card.guideSlug);
+    if (!guide) return [];
+    return [{
+      href: guideHref(guide),
+      headline: card.headline,
+      teaser: card.teaser,
+      categorySlug: guide.categorySlug,
+      categoryName: getCategoryBySlug(guide.categorySlug)?.name ?? guide.categorySlug
+    }];
+  });
+
+  const seasonData = (Object.keys(SEASONS) as SeasonKey[]).reduce((acc, key) => {
+    acc[key] = {
+      title: SEASONS[key].title,
+      guides: SEASONS[key].guideSlugs.flatMap(slug => {
+        const guide = findGuide(slug);
+        return guide ? [{ href: guideHref(guide), title: guide.shortTitle }] : [];
+      })
+    };
+    return acc;
+  }, {} as Record<SeasonKey, { title: string; guides: { href: string; title: string }[] }>);
+  const buildSeason = getSeasonForMonth(new Date().getMonth());
+
+  const exampleSearches = EXAMPLE_SEARCHES.flatMap(item => {
+    const guide = findGuide(item.guideSlug);
+    return guide ? [{ label: item.label, href: guideHref(guide) }] : [];
+  });
   const siteJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -73,10 +110,38 @@ export default function HomePage() {
             <SearchBar size="large" autoFocus />
           </div>
 
+          <div className="flex flex-wrap justify-center items-center gap-2 text-xs">
+            <span className="text-slate-500 dark:text-slate-400">Örnek aramalar:</span>
+            {exampleSearches.map(item => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="px-2.5 py-1 rounded-full border border-slate-300 dark:border-slate-600 bg-white/70 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors motion-reduce:transition-none"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+
         </div>
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        {/* Almadan önce bil: kırmızı bayrak kartları */}
+        <section id="almadan-once-bil" className="space-y-6 scroll-mt-24">
+          <div className="space-y-1">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+              Almadan önce bil
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Rehberlerimizdeki en sık atlanan kırmızı bayraklar.
+            </p>
+          </div>
+          <HookCarousel cards={hookCards} />
+        </section>
+
+        <SeasonalPicks seasons={seasonData} buildSeason={buildSeason} />
 
         {/* Section 0: Karar Merkezleri */}
         <section id="karar-merkezleri" className="space-y-6 scroll-mt-24">
