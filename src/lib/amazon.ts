@@ -1,4 +1,4 @@
-export const AMAZON_TR_TAG = process.env.NEXT_PUBLIC_AMAZON_TR_TAG ?? 'ekipmantavsiy-21';
+export const AMAZON_TR_TAG = process.env.NEXT_PUBLIC_AMAZON_TR_TAG?.trim() || 'ekipmantavsiy-21';
 
 export function amazonSearchUrl(query: string): string {
   return `https://www.amazon.com.tr/s?k=${encodeURIComponent(query)}&tag=${AMAZON_TR_TAG}`;
