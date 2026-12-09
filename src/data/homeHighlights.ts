@@ -46,7 +46,7 @@ export const HOOK_CARDS: HookCard[] = [
   {
     guideSlug: 'otomobil-lastigi-alirken',
     headline: 'Kampanyalı lastiğin üretim tarihine bak',
-    teaser: 'Uzun süre bekleyen lastik sertleşir. DOT kodunu okumak 5 saniye sürer.'
+    teaser: 'Kötü koşullarda bekletilen lastik sertleşebilir. DOT kodunu okumak 5 saniye sürer.'
   },
   {
     guideSlug: 'televizyon-alirken',

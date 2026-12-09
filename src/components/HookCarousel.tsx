@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import Link from 'next/link';
 import { AlertTriangle, ChevronLeft, ChevronRight, Laptop, Car, Home, Baby, Shirt, Mic, ShieldAlert } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
@@ -34,6 +34,16 @@ const ICONS: Record<string, LucideIcon> = {
 
 export default function HookCarousel({ cards }: { cards: HookCarouselCard[] }) {
   const scrollerRef = useRef<HTMLDivElement>(null);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+
+  // Kaydırma sınırlarını oklara yansıt (olay işleyicisinde güncellenir).
+  const updateEdges = () => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    setAtStart(el.scrollLeft <= 4);
+    setAtEnd(el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+  };
 
   const scrollByCard = (dir: 1 | -1) => {
     const el = scrollerRef.current;
@@ -41,7 +51,8 @@ export default function HookCarousel({ cards }: { cards: HookCarouselCard[] }) {
     const first = el.firstElementChild as HTMLElement | null;
     const gap = 16;
     const step = first ? first.getBoundingClientRect().width + gap : el.clientWidth * 0.85;
-    el.scrollBy({ left: dir * step, behavior: 'smooth' });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollBy({ left: dir * step, behavior: reduceMotion ? 'auto' : 'smooth' });
   };
 
   if (cards.length === 0) return null;
@@ -52,16 +63,18 @@ export default function HookCarousel({ cards }: { cards: HookCarouselCard[] }) {
         <button
           type="button"
           onClick={() => scrollByCard(-1)}
+          disabled={atStart}
           aria-label="Önceki kartlar"
-          className="w-9 h-9 inline-flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors motion-reduce:transition-none"
+          className="disabled:opacity-40 disabled:cursor-not-allowed w-9 h-9 inline-flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors motion-reduce:transition-none"
         >
           <ChevronLeft className="w-5 h-5" />
         </button>
         <button
           type="button"
           onClick={() => scrollByCard(1)}
+          disabled={atEnd}
           aria-label="Sonraki kartlar"
-          className="w-9 h-9 inline-flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors motion-reduce:transition-none"
+          className="disabled:opacity-40 disabled:cursor-not-allowed w-9 h-9 inline-flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors motion-reduce:transition-none"
         >
           <ChevronRight className="w-5 h-5" />
         </button>
@@ -69,6 +82,7 @@ export default function HookCarousel({ cards }: { cards: HookCarouselCard[] }) {
 
       <div
         ref={scrollerRef}
+        onScroll={updateEdges}
         className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
       >
         {cards.map(card => {
