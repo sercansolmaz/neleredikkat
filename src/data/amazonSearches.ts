@@ -64,7 +64,66 @@ export const AMAZON_SEARCHES: Record<string, AmazonSearch[]> = {
   'perde-alirken': [s('Perde', 'perde'), s('Karartma perde', 'karartma perde'), s('Perde rayı', 'perde rayı')],
   'hali-alirken': [s('Halı', 'halı'), s('Yıkanabilir halı', 'yıkanabilir halı'), s('Halı altlığı', 'kaymaz halı altlığı')],
   'avize-alirken': [s('Avize', 'avize'), s('LED avize', 'led avize'), s('Sarkıt avize', 'sarkıt avize')],
-  'bahce-mobilyasi-alirken': [s('Bahçe mobilyası', 'bahçe mobilyası'), s('Bahçe oturma takımı', 'bahçe oturma takımı'), s('Koruma kılıfı', 'bahçe mobilyası koruma kılıfı')]
+  'bahce-mobilyasi-alirken': [s('Bahçe mobilyası', 'bahçe mobilyası'), s('Bahçe oturma takımı', 'bahçe oturma takımı'), s('Koruma kılıfı', 'bahçe mobilyası koruma kılıfı')],
+
+  // Otomobil, motosiklet ve mikromobilite ürünleri
+  'otomobil-lastigi-alirken': [s('Oto lastiği', 'oto lastiği'), s('Kış lastiği', 'kış lastiği'), s('4 mevsim lastik', 'dört mevsim lastik')],
+  'arac-akusu-alirken': [s('Araç aküsü', 'araç aküsü'), s('Akü test cihazı', 'akü test cihazı')],
+  'arac-kamerasi-alirken': [s('Araç kamerası', 'araç kamerası'), s('Ön-arka araç kamerası', 'ön arka araç kamerası')],
+  'elektrikli-scooter-alirken': [s('Elektrikli scooter', 'elektrikli scooter'), s('Scooter kaskı', 'scooter kaskı')],
+  'bisiklet-alirken': [s('Bisiklet', 'bisiklet'), s('Dağ bisikleti', 'dağ bisikleti'), s('Bisiklet kaskı', 'bisiklet kaskı')],
+  'tavan-bagaji-alirken': [s('Tavan bagajı', 'araç tavan bagajı'), s('Tavan barı', 'araç tavan barı')],
+  'aku-takviye-cihazi-alirken': [s('Akü takviye cihazı', 'akü takviye cihazı'), s('Akü takviye kablosu', 'akü takviye kablosu')],
+  'arac-kompresoru-alirken': [s('Araç kompresörü', 'araç hava kompresörü'), s('Şarjlı lastik şişirme', 'şarjlı lastik şişirme pompası')],
+  'arac-brandasi-alirken': [s('Araç brandası', 'araç brandası'), s('Dolu brandası', 'dolu koruma brandası')],
+  'elektrikli-bisiklet-alirken': [s('Elektrikli bisiklet', 'elektrikli bisiklet'), s('Katlanır elektrikli bisiklet', 'katlanır elektrikli bisiklet')],
+  'motosiklet-lastigi-alirken': [s('Motosiklet lastiği', 'motosiklet lastiği'), s('Scooter lastiği', 'scooter lastiği')],
+  'motosiklet-interkomu-alirken': [s('Motosiklet interkomu', 'motosiklet interkom'), s('Kask kulaklığı', 'motosiklet kask kulaklık')],
+  'motosiklet-montu-alirken': [s('Motosiklet montu', 'motosiklet montu'), s('Korumalı mont', 'korumalı motosiklet montu')],
+  'motosiklet-eldiveni-alirken': [s('Motosiklet eldiveni', 'motosiklet eldiveni'), s('Kışlık motosiklet eldiveni', 'kışlık motosiklet eldiveni')],
+  'motosiklet-botu-alirken': [s('Motosiklet botu', 'motosiklet botu'), s('Motosiklet ayakkabısı', 'motosiklet ayakkabısı')],
+  'motosiklet-kilidi-alirken': [s('Motosiklet kilidi', 'motosiklet kilidi'), s('Disk kilidi', 'motosiklet disk kilidi'), s('Zincir kilit', 'motosiklet zincir kilit')],
+  'motosiklet-topcase-alirken': [s('Topcase', 'motosiklet topcase'), s('Motosiklet yan çanta', 'motosiklet yan çanta')],
+
+  // Teknoloji ve creator
+  'projeksiyon-cihazi-alirken': [s('Projeksiyon cihazı', 'projeksiyon cihazı'), s('Projeksiyon perdesi', 'projeksiyon perdesi')],
+  'studyo-monitoru-alirken': [s('Stüdyo monitörü', 'stüdyo monitörü hoparlör'), s('Monitör izolasyon pedi', 'stüdyo monitör izolasyon pedi')],
+  'kamera-lensi-alirken': [s('Kamera lensi', 'kamera lensi'), s('Sabit odaklı lens', 'sabit odaklı lens'), s('Lens filtresi', 'uv lens filtresi')],
+
+  // Anne-bebek
+  'bebek-besigi-alirken': [s('Bebek beşiği', 'bebek beşiği'), s('Anne yanı beşik', 'anne yanı beşik')],
+  'bebek-yatagi-alirken': [s('Bebek yatağı', 'bebek yatağı'), s('Sıvı geçirmez alez', 'bebek sıvı geçirmez alez')],
+  'mama-sandalyesi-alirken': [s('Mama sandalyesi', 'mama sandalyesi'), s('Portatif mama sandalyesi', 'portatif mama sandalyesi')],
+  'bebek-tasiyici-alirken': [s('Bebek taşıyıcı', 'ergonomik bebek taşıyıcı'), s('Bebek sling', 'bebek sling')],
+  'biberon-alirken': [s('Biberon', 'biberon'), s('Biberon emziği', 'biberon emziği'), s('Biberon sterilizatörü', 'biberon sterilizatörü')],
+  'gogus-pompasi-alirken': [s('Göğüs pompası', 'elektrikli göğüs pompası'), s('Süt saklama poşeti', 'anne sütü saklama poşeti')],
+  'bebek-telsizi-alirken': [s('Bebek telsizi', 'bebek telsizi'), s('Kameralı bebek telsizi', 'kameralı bebek telsizi')],
+  'park-yatak-alirken': [s('Park yatak', 'park yatak'), s('Park yatak şiltesi', 'park yatak şiltesi')],
+  'bebek-bakim-cantasi-alirken': [s('Bebek bakım çantası', 'bebek bakım çantası'), s('Sırt tipi bakım çantası', 'sırt tipi bebek bakım çantası')],
+  'bebek-kuveti-alirken': [s('Bebek küveti', 'bebek küveti'), s('Banyo termometresi', 'bebek banyo termometresi')],
+
+  // Giyim ve aksesuar
+  'kosu-ayakkabisi-alirken': [s('Koşu ayakkabısı', 'koşu ayakkabısı'), s('Koşu çorabı', 'koşu çorabı')],
+  'trekking-ayakkabisi-alirken': [s('Trekking ayakkabısı', 'trekking ayakkabısı'), s('Su geçirmez bot', 'su geçirmez trekking botu')],
+  'kislik-mont-alirken': [s('Kışlık mont', 'kışlık mont'), s('Kaz tüyü mont', 'kaz tüyü mont')],
+  'yagmurluk-alirken': [s('Yağmurluk', 'yağmurluk'), s('Su geçirmez ceket', 'su geçirmez ceket')],
+  'kot-pantolon-alirken': [s('Kot pantolon', 'kot pantolon'), s('Esnek kot pantolon', 'likralı kot pantolon')],
+  'gunes-gozlugu-alirken': [s('Güneş gözlüğü', 'güneş gözlüğü'), s('Polarize güneş gözlüğü', 'polarize güneş gözlüğü')],
+  'sirt-cantasi-alirken': [s('Sırt çantası', 'sırt çantası'), s('Laptop sırt çantası', 'laptop sırt çantası')],
+  'deri-canta-alirken': [s('Deri çanta', 'hakiki deri çanta'), s('Deri bakım kremi', 'deri bakım kremi')],
+  'valiz-alirken': [s('Valiz', 'valiz'), s('Kabin boy valiz', 'kabin boy valiz'), s('Valiz tartısı', 'dijital valiz tartısı')],
+
+  // Spor ve outdoor
+  'paten-alirken': [s('Paten', 'paten'), s('Paten koruyucu set', 'paten koruyucu set')],
+  'sup-board-alirken': [s('SUP board', 'sup board'), s('SUP kürek', 'sup kürek')],
+  'uyku-tulumu-alirken': [s('Uyku tulumu', 'uyku tulumu'), s('Kışlık uyku tulumu', 'kışlık uyku tulumu')],
+  'kamp-mati-alirken': [s('Kamp matı', 'kamp matı'), s('Şişme kamp matı', 'şişme kamp matı')],
+  'kamp-ocagi-alirken': [s('Kamp ocağı', 'kamp ocağı'), s('Kamp gaz kartuşu', 'kamp gaz kartuşu')],
+  'trekking-batonlari-alirken': [s('Trekking batonu', 'trekking batonu'), s('Katlanır baton', 'katlanır trekking batonu')],
+  'kafa-lambasi-alirken': [s('Kafa lambası', 'kafa lambası'), s('Şarjlı kafa lambası', 'şarjlı kafa lambası')],
+  'olta-alirken': [s('Olta takımı', 'olta takımı'), s('Olta makinesi', 'olta makinesi')],
+  'durbin-alirken': [s('Dürbün', 'dürbün'), s('Kompakt dürbün', 'kompakt dürbün')],
+  'teleskop-alirken': [s('Teleskop', 'teleskop'), s('Teleskop göz merceği', 'teleskop göz merceği')]
 };
 
 export function getAmazonSearches(slug: string): AmazonSearch[] {
