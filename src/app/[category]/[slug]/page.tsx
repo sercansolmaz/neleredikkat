@@ -10,6 +10,8 @@ import { getHubsForGuide } from '@/data/hubs';
 import InteractiveChecklist from '@/components/InteractiveChecklist';
 import RedFlags from '@/components/RedFlags';
 import SellerQuestions from '@/components/SellerQuestions';
+import AmazonSearchBox from '@/components/AmazonSearchBox';
+import { getAmazonSearches } from '@/data/amazonSearches';
 import GuideCard from '@/components/GuideCard';
 import ScenarioContainer from './ScenarioContainer';
 import { ChevronRight, Clock, CheckSquare, Calendar, ShieldCheck, Compass, Calculator } from 'lucide-react';
@@ -342,6 +344,17 @@ export default async function GuidePage({ params }: GuidePageProps) {
       <section>
         <RedFlags flags={guide.redFlags} />
       </section>
+
+      {/* Amazon arama bağlantıları (yalnız kapsamdaki ürün rehberleri) */}
+      {getAmazonSearches(guide.slug).length > 0 && (
+        <section>
+          <AmazonSearchBox
+            guideSlug={guide.slug}
+            shortTitle={guide.shortTitle}
+            searches={getAmazonSearches(guide.slug)}
+          />
+        </section>
+      )}
 
       {/* Bölüm 6: Satıcıya Sorulacak Sorular */}
       {guide.questions && guide.questions.length > 0 && (
