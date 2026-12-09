@@ -9,7 +9,7 @@ import HookCarousel from '@/components/HookCarousel';
 import SeasonalPicks from '@/components/SeasonalPicks';
 import { GUIDES, getPopularGuides, getLatestGuides } from '@/data/guides';
 import { CATEGORIES, getCategoryBySlug } from '@/data/categories';
-import { HOOK_CARDS, SEASONS, EXAMPLE_SEARCHES, getSeasonForMonth } from '@/data/homeHighlights';
+import { HOOK_CARDS, SEASONS, getSeasonForMonth } from '@/data/homeHighlights';
 import type { SeasonKey } from '@/data/homeHighlights';
 import { DECISION_JOURNEYS } from '@/data/journeys';
 import { ShieldCheck, Compass, Sparkles, Layers, ArrowRight, Calculator } from 'lucide-react';
@@ -51,10 +51,6 @@ export default function HomePage() {
   }, {} as Record<SeasonKey, { title: string; guides: { href: string; title: string }[] }>);
   const buildSeason = getSeasonForMonth(new Date().getMonth());
 
-  const exampleSearches = EXAMPLE_SEARCHES.flatMap(item => {
-    const guide = findGuide(item.guideSlug);
-    return guide ? [{ label: item.label, href: guideHref(guide) }] : [];
-  });
   const siteJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -110,18 +106,6 @@ export default function HomePage() {
             <SearchBar size="large" autoFocus />
           </div>
 
-          <div className="flex flex-wrap justify-center items-center gap-2 text-xs">
-            <span className="text-slate-500 dark:text-slate-400">Örnek aramalar:</span>
-            {exampleSearches.map(item => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="px-2.5 py-1 rounded-full border border-slate-300 dark:border-slate-600 bg-white/70 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors motion-reduce:transition-none"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
 
         </div>
       </section>

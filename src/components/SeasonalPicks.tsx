@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
 import { getSeasonForMonth } from '@/data/homeHighlights';
@@ -11,12 +11,16 @@ type Props = {
   buildSeason: SeasonKey;
 };
 
-export default function SeasonalPicks({ seasons, buildSeason }: Props) {
-  const [season, setSeason] = useState<SeasonKey>(buildSeason);
+// Ay değişimi sayfa açıkken izlenmez; abonelik gerekmiyor.
+const subscribe = () => () => {};
 
-  useEffect(() => {
-    setSeason(getSeasonForMonth(new Date().getMonth()));
-  }, []);
+export default function SeasonalPicks({ seasons, buildSeason }: Props) {
+  // Sunucu/derleme anında buildSeason, tarayıcıda güncel ay: hidrasyon uyumlu.
+  const season = useSyncExternalStore<SeasonKey>(
+    subscribe,
+    () => getSeasonForMonth(new Date().getMonth()),
+    () => buildSeason
+  );
 
   const current = seasons[season];
   if (!current || current.guides.length === 0) return null;

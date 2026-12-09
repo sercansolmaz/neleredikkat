@@ -118,17 +118,6 @@ export const SEASONS: Record<SeasonKey, { title: string; months: number[]; guide
   }
 };
 
-export const EXAMPLE_SEARCHES: { label: string; guideSlug: string }[] = [
-  { label: 'ikinci el araba', guideSlug: 'ikinci-el-araba-alirken' },
-  { label: 'klima', guideSlug: 'klima-alirken' },
-  { label: 'ev kiralama', guideSlug: 'ev-kiralarken' },
-  { label: 'laptop', guideSlug: 'laptop-alirken' },
-  { label: 'bebek arabası', guideSlug: 'bebek-arabasi-alirken' },
-  { label: 'kışlık mont', guideSlug: 'kislik-mont-alirken' },
-  { label: 'robot süpürge', guideSlug: 'robot-supurge-alirken' },
-  { label: 'nakliyat firması', guideSlug: 'nakliyat-firmasi-secerken' }
-];
-
 /** month0: 0 = Ocak */
 export function getSeasonForMonth(month0: number): SeasonKey {
   const keys = Object.keys(SEASONS) as SeasonKey[];
