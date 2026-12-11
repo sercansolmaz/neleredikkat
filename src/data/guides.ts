@@ -4129,11 +4129,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "teknoloji",
     "title": "Projeksiyon Cihazı Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Projeksiyon Cihazı Alırken",
-    "description": "Projeksiyon Cihazı alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Projeksiyon Cihazı seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "ANSI lümen ile LED lümen farkı, doğal çözünürlük, atım oranı ve perde mesafesi: projeksiyon cihazı alırken pazarlama rakamlarını ayıklayan kontrol rehberi.",
+    "intro": ["Projeksiyon cihazında kutudaki parlaklık değeri çoğu zaman ANSI ölçümü değildir; \"LED lümen\" veya \"ışık kaynağı lümeni\" ifadeleri gerçek görüntü parlaklığının birkaç katını gösterebilir. Gündüz kullanımı düşünüyorsan ANSI lümen değerini ve odanın karartılabilirliğini birlikte değerlendirmelisin.", "İkinci kritik nokta doğal çözünürlüktür: \"1080p destekli\" bir cihaz 1080p sinyali kabul eder ama paneli 720p ya da daha düşük olabilir. Atım oranı ise cihazı odada nereye koyabileceğini belirler; perde genişliğini ve cihaz-perde mesafesini ölçmeden model seçmek en sık yapılan hatadır."],
     "keywords": [
       "projeksiyon cihazı",
       "projeksiyon cihazı alırken nelere dikkat edilmeli",
@@ -4147,7 +4144,7 @@ export const GUIDES: Guide[] = [
       "projeksiyon cihazi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -4275,11 +4272,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "ses-muzik-creator",
     "title": "Stüdyo Monitörü Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Stüdyo Monitörü Alırken",
-    "description": "Stüdyo Monitörü alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Stüdyo Monitörü seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Oda boyutu ve dinleme mesafesi, frekans yanıtı, giriş tipleri ve yerleşim: stüdyo monitörü alırken büyük woofer ve tek adet fiyat tuzağına karşı kontrol rehberi.",
+    "intro": ["Stüdyo monitörünün amacı müziği güzel değil, doğru duyurmaktır. Bu yüzden seçim hoparlörün kendisinden önce odadan başlar: küçük ve işlenmemiş bir odada büyük woofer'lı monitör, oda modlarını uyararak bası olduğundan fazla ya da az duyurur ve mikslerin başka sistemlerde farklı çıkmasına yol açar.", "Frekans yanıtının düzlüğü, ses kartınla uyumlu girişler (XLR/TRS) ve arka paneldeki oda ayarları en az woofer çapı kadar önemlidir. Fiyat karşılaştırırken birçok monitörün tek adet satıldığını unutma; stereo dinleme için iki adet gerekir."],
     "keywords": [
       "stüdyo monitörü",
       "stüdyo monitörü alırken nelere dikkat edilmeli",
@@ -4293,7 +4287,7 @@ export const GUIDES: Guide[] = [
       "stüdyo monitörü"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "reviewedBy": "Sercan Solmaz",
     "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
@@ -4423,11 +4417,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "ses-muzik-creator",
     "title": "Kamera Lensi Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Kamera Lensi Alırken",
-    "description": "Kamera Lensi alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Kamera Lensi seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Bayonet ve sensör uyumu, odak uzaklığı, diyafram, netleme motoru ve sabitleme: kamera lensi alırken fotoğraf ve video için kontrol rehberi.",
+    "intro": ["Lens seçiminde ilk soru uyumdur: lensin bayonetinin gövdene uyması yetmez, tam kare (full frame) sensörü kaplayıp kaplamadığı da önemlidir. APS-C için tasarlanmış bir lens tam kare gövdede köşelerde kararma yapar ya da kırpma moduna geçirir.", "Video çekiyorsan netleme motorunun sessizliği, netleme sırasında görüntünün büyüyüp küçülmesi (soluma) ve optik sabitleme fotoğraftan daha belirleyici olur. Diyafram değerini (f) ışık geçirgenliğiyle (T) karıştırmamak da lensler arasında doğru karşılaştırma yapmanı sağlar."],
     "keywords": [
       "kamera lensi",
       "kamera lensi alırken nelere dikkat edilmeli",
@@ -4441,7 +4432,7 @@ export const GUIDES: Guide[] = [
       "kamera lensi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "reviewedBy": "Sercan Solmaz",
     "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
@@ -4571,11 +4562,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Tavan Bagajı Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Tavan Bagajı Alırken",
-    "description": "Tavan Bagajı alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Tavan Bagajı seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Aracın tavan yük sınırı, bar ve montaj uyumu, hacim, gürültü ve kilit: tavan bagajı alırken sürüş yükünü ve evrensel ayak tuzağını gözeten kontrol rehberi.",
+    "intro": ["Tavan bagajında belirleyici sınır, bagajın değil aracın tavan yük kapasitesidir. Bu değer aracın kullanım kılavuzunda yazar ve bagajın kendi ağırlığı ile taşıyıcı barlar da bu sınırın içine dahildir; park halindeki taşıma kapasitesini sürüş yükü sanmak tehlikelidir.", "İkinci olarak bar ve ayak sisteminin araca özel uyumunu kontrol etmelisin: tavan rayı, sabit nokta ya da çıplak tavan için farklı ayaklar gerekir. Hacim seçerken bagaj kapağının açılmasını engellememesine, aerodinamik yapıya ve kilit ile su sızdırmazlığına da bak."],
     "keywords": [
       "tavan bagajı",
       "tavan bagajı alırken nelere dikkat edilmeli",
@@ -4589,7 +4577,7 @@ export const GUIDES: Guide[] = [
       "tavan bagaji"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -4717,11 +4705,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Akü Takviye Cihazı Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Akü Takviye Cihazı Alırken",
-    "description": "Akü Takviye Cihazı alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Akü Takviye Cihazı seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Kutudaki peak amper marş gücünü göstermez. Motor hacmine uygun marş akımı, ters bağlantı koruması, hücre tipi ve kışın saklama: akü takviye cihazı kontrol rehberi.",
+    "intro": ["Akü takviye cihazlarında en çok öne çıkarılan değer \"peak\" (tepe) amperdir; ancak bu değer çok kısa bir anı ölçer ve aracı çalıştırma gücünü tek başına göstermez. Motor hacmine ve yakıt türüne (benzin/dizel) göre üreticinin belirttiği uyumluluk aralığına ve marş akımına bakmak daha doğrudur.", "Güvenlik tarafında ters kutup, kısa devre ve aşırı ısınma korumaları olmazsa olmazdır. Lityum hücreli cihazlar aylarca şarjsız bırakıldığında ihtiyaç anında çalışmayabilir; özellikle kışın birkaç ayda bir şarj seviyesini kontrol etmek gerekir."],
     "keywords": [
       "akü takviye cihazı",
       "akü takviye cihazı alırken nelere dikkat edilmeli",
@@ -4735,7 +4720,7 @@ export const GUIDES: Guide[] = [
       "akü takviye cihazi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -4863,11 +4848,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Araç Kompresörü Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Araç Kompresörü Alırken",
-    "description": "Araç Kompresörü alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Araç Kompresörü seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Maksimum PSI yerine debi ve çalışma süresi, manometre doğruluğu, otomatik durdurma ve güç bağlantısı: araç kompresörü alırken kontrol rehberi.",
+    "intro": ["Araç kompresörlerinde kutudaki maksimum basınç (PSI) değeri genellikle yanıltıcıdır; binek araç lastikleri bu değerin çok altında şişirilir. Asıl fark, dakikada ne kadar hava bastığı (debi) ve ısınmadan ne kadar süre çalışabildiğidir.", "Lastik basıncı güvenliği ve yakıt tüketimini doğrudan etkilediği için manometrenin doğruluğu, hedef basınçta otomatik durdurma ve hortum ucunun sağlamlığı önemlidir. Çakmaklık bağlantılı modellerde aracın sigorta sınırını, şarjlı modellerde ise kaç lastiği şişirebildiğini kontrol et."],
     "keywords": [
       "araç kompresörü",
       "araç kompresörü alırken nelere dikkat edilmeli",
@@ -4881,7 +4863,7 @@ export const GUIDES: Guide[] = [
       "araç kompresörü"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5009,11 +4991,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Araç Brandası Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Araç Brandası Alırken",
-    "description": "Araç Brandası alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Araç Brandası seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Araca özel kesim, nefes alabilen kumaş, yumuşak iç astar, UV dayanımı ve sabitleme: araç brandası alırken boyayı korumak için kontrol rehberi.",
+    "intro": ["Araç brandası boyayı korumak için alınır, ama yanlış seçildiğinde zarar da verebilir. Nefes almayan PVC naylon brandalar altında nem birikir ve boyada lekelenmeye yol açabilir; rüzgârda dalgalanan bol kesimler ise boyayı aşındırır.", "Araca özel ya da beden aralığı doğru seçilmiş bir kesim, yumuşak iç astar, UV dayanımı ve alttan geçen kemer veya lastikli etek gibi sabitleme detayları belirleyicidir. Brandayı kirli araca takmak da tozun boyayı çizmesine neden olur."],
     "keywords": [
       "araç brandası",
       "araç brandası alırken nelere dikkat edilmeli",
@@ -5027,7 +5006,7 @@ export const GUIDES: Guide[] = [
       "araç brandasi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5155,11 +5134,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Elektrikli Araç Ev Şarj İstasyonu Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Elektrikli Araç Ev Şarj İstasyonu Alırken",
-    "description": "Elektrikli Araç Ev Şarj İstasyonu alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Elektrikli Araç Ev Şarj İstasyonu seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Şarj gücü ve faz uyumu, soket tipi, kaçak akım koruması, akıllı yük yönetimi ve yetkili kurulum: elektrikli araç ev şarj istasyonu kontrol rehberi.",
+    "intro": ["Ev şarj istasyonunda daha yüksek güç her zaman daha hızlı şarj demek değildir; aracın dahili şarj cihazının (on-board charger) kabul ettiği AC gücü ve evin elektrik altyapısı (tek faz/üç faz) gerçek hızı belirler. Araçtan fazla güç sunan bir istasyona ödeme yapmak çoğu zaman gereksizdir.", "Güvenlik tarafında DC kaçak akım algılama, uygun kesitte kablo ve sigorta ile yetkili elektrikçi tarafından yapılan kurulum şarttır. Evde başka yüksek tüketimli cihazlar varsa akıllı yük yönetimi, ana sigortanın atmasını önler."],
     "keywords": [
       "elektrikli araç ev şarj i̇stasyonu",
       "elektrikli araç ev şarj i̇stasyonu alırken nelere dikkat edilmeli",
@@ -5173,7 +5149,7 @@ export const GUIDES: Guide[] = [
       "elektrikli araç ev sarj i̇stasyonu"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5301,11 +5277,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "İkinci El Elektrikli Otomobil Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "İkinci El Elektrikli Otomobil Alırken",
-    "description": "İkinci El Elektrikli Otomobil alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "İkinci El Elektrikli Otomobil seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Batarya sağlık raporu (SoH), AC/DC şarj testi, batarya garantisi ve alt gövde hasarı: ikinci el elektrikli otomobil alırken kontrol rehberi.",
+    "intro": ["İkinci el elektrikli araçta değerin en büyük kısmı bataryadadır. Gösterge panelindeki menzil tahmini sürüş alışkanlığına göre değişir ve batarya sağlığını göstermez; yetkili servisten ya da uygun teşhis cihazından alınmış bir batarya sağlık (SoH) raporu istemek gerekir.", "Aracı hem AC hem DC hızlı şarjda denemek, şarj portu ve yerleşik şarj cihazı sorunlarını ortaya çıkarır. Bataryanın garanti süresi ve kilometre sınırı, garantinin yeni sahibe devredilip devredilmediği ve alt gövdedeki batarya muhafazasında darbe izi olup olmadığı da kontrol edilmelidir."],
     "keywords": [
       "i̇kinci el elektrikli otomobil",
       "i̇kinci el elektrikli otomobil alırken nelere dikkat edilmeli",
@@ -5319,7 +5292,7 @@ export const GUIDES: Guide[] = [
       "i̇kinci el elektrikli otomobil"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5447,11 +5420,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Hibrit Otomobil Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Hibrit Otomobil Alırken",
-    "description": "Hibrit Otomobil alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Hibrit Otomobil seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Tam hibrit, hafif hibrit ve plug-in farkı, güzergâha göre tüketim, batarya garantisi ve şarj imkânı: hibrit otomobil alırken kontrol rehberi.",
+    "intro": ["\"Hibrit\" etiketi birbirinden çok farklı sistemleri kapsar: hafif hibritler yalnızca motoru destekler, tam hibritler kısa mesafede elektrikle gidebilir, plug-in hibritler ise prize takılarak şarj edilir. Hangisinin tasarruf sağlayacağı, günlük güzergâhına ve şarj imkânına bağlıdır.", "Plug-in hibrit, düzenli şarj edilmediğinde ağır bataryayı taşıyan bir benzinli araca dönüşür ve vaat edilen tüketime ulaşamaz. Batarya garantisinin süresi, yetkili servis ağı ve rejeneratif frenleme nedeniyle farklı aşınan fren sisteminin bakımı da toplam maliyeti etkiler."],
     "keywords": [
       "hibrit otomobil",
       "hibrit otomobil alırken nelere dikkat edilmeli",
@@ -5465,7 +5435,7 @@ export const GUIDES: Guide[] = [
       "hibrit otomobil"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5593,11 +5563,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Elektrikli Bisiklet Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Elektrikli Bisiklet Alırken",
-    "description": "Elektrikli Bisiklet alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Elektrikli Bisiklet seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Motor konumu ve tork, Wh cinsinden batarya kapasitesi, gerçekçi menzil, yasal hız sınıfı ve fren donanımı: elektrikli bisiklet alırken kontrol rehberi.",
+    "intro": ["Elektrikli bisikletlerde batarya kapasitesini karşılaştırmanın doğru birimi watt-saattir (Wh); yalnızca amper-saat (Ah) yazan ilanlar voltaj bilinmeden karşılaştırılamaz. Menzil ise eğime, sürücü ağırlığına ve destek seviyesine göre ilan edilen değerin oldukça altına düşebilir.", "Orta motor (merkezi) sistemler yokuşta daha verimlidir, arka göbek motorları ise daha basit ve uygundur. Aracın yasal olarak hangi hız ve güç sınıfına girdiğini, fren sisteminin ağırlığa uygun olup olmadığını ve bataryanın servis edilebilirliğini kontrol etmelisin."],
     "keywords": [
       "elektrikli bisiklet",
       "elektrikli bisiklet alırken nelere dikkat edilmeli",
@@ -5611,7 +5578,7 @@ export const GUIDES: Guide[] = [
       "elektrikli bisiklet"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5739,11 +5706,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Lastiği Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Lastiği Alırken",
-    "description": "Motosiklet Lastiği alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Lastiği seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Ebat ve yapı, yük ve hız endeksi, hamur tipi, DOT üretim tarihi ve ön-arka uyumu: motosiklet lastiği alırken güvenlik odaklı kontrol rehberi.",
+    "intro": ["Motosiklette lastik, yol ile temas eden tek noktadır ve yanlış seçim doğrudan güvenliği etkiler. Ebat, yapı (radyal/çapraz) ile yük ve hız endeksi motosiklet üreticisinin onayladığı değerlerle uyumlu olmalıdır.", "Kullanım biçimine göre hamur seçimi (şehir, touring, sportif) tutuş ile ömür arasında denge kurar. Lastiğin DOT kodundaki üretim tarihine ve saklama koşullarına bakmak, ön ve arka lastiği uyumlu bir set olarak seçmek de en az fiyat kadar önemlidir."],
     "keywords": [
       "motosiklet lastiği",
       "motosiklet lastiği alırken nelere dikkat edilmeli",
@@ -5757,7 +5721,7 @@ export const GUIDES: Guide[] = [
       "motosiklet lastigi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -5885,11 +5849,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet İnterkomu Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet İnterkomu Alırken",
-    "description": "Motosiklet İnterkomu alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet İnterkomu seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Grup bağlantı teknolojisi (mesh/Bluetooth), gerçek menzil, kask uyumu, rüzgâr gürültüsü kontrolü ve su koruması: motosiklet interkomu kontrol rehberi.",
+    "intro": ["İnterkom seçiminde ilk soru kaç kişiyle ve nasıl iletişim kuracağındır: Bluetooth zincir bağlantıları grup büyüdükçe kopmaya yatkındır, mesh ağ sistemleri ise grup sürüşlerinde daha kararlı çalışır. Kutudaki menzil açık arazi değeridir; şehir içinde ve virajlı yolda belirgin şekilde düşer.", "Kaskına uygun montaj (yapıştırma ya da kelepçe) ve hoparlör yuvası olup olmadığı ses kalitesini belirler. Montaj sırasında kask kabuğunu delmek veya iç köpüğü kesmek kaskın koruma kapasitesini azaltabileceği için kaçınılmalıdır."],
     "keywords": [
       "motosiklet i̇nterkomu",
       "motosiklet i̇nterkomu alırken nelere dikkat edilmeli",
@@ -5903,7 +5864,7 @@ export const GUIDES: Guide[] = [
       "motosiklet i̇nterkomu"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -6031,11 +5992,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Montu Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Montu Alırken",
-    "description": "Motosiklet Montu alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Montu seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "CE giysi sertifikası (EN 17092), koruma bölgeleri, aşınma direnci, mevsim uyumu ve sürüş pozisyonu: motosiklet montu alırken kontrol rehberi.",
+    "intro": ["Motosiklet montunda iki ayrı CE etiketi vardır ve sık karıştırılır: biri yalnızca içindeki koruma pedlerini (omuz, dirsek, sırt) belgeler, diğeri ise montun bütününü EN 17092 standardına göre sınıflandırır. Sadece pedlerin sertifikalı olması, kumaşın kayma sırasında dayanacağı anlamına gelmez.", "Koruma pedlerinin sürüş pozisyonunda doğru yerde kalması, aşınma bölgelerindeki kumaş ve dikiş kalitesi ile mevsime uygun havalandırma veya yalıtım belirleyicidir. Görünüşü motosiklet montuna benzeyen moda montları bu korumaların hiçbirini sunmaz."],
     "keywords": [
       "motosiklet montu",
       "motosiklet montu alırken nelere dikkat edilmeli",
@@ -6049,7 +6007,7 @@ export const GUIDES: Guide[] = [
       "motosiklet montu"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -6177,11 +6135,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Eldiveni Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Eldiveni Alırken",
-    "description": "Motosiklet Eldiveni alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Eldiveni seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "CE standardı (EN 13594), kalıp ve kumanda hissi, avuç ve eklem koruması, mevsim membranı ve bilek kapatması: motosiklet eldiveni kontrol rehberi.",
+    "intro": ["Düşmede ilk temas eden noktalardan biri ellerdir; bu nedenle motosiklet eldiveninin EN 13594 standardına göre sertifikalı olması ilk kontrol edilmesi gereken özelliktir. Avuç içindeki kaydırıcı ve parmak eklemlerindeki sert korumalar, ince ve yalnızca dokunmatik uçlu eldivenlerde bulunmaz.", "Eldivenin kalıbı fren ve debriyaj kollarını rahat hissettirmeli, bilek kayışı ise düşme anında eldivenin elden çıkmasını önlemelidir. Kış ve yağmur için membranlı modeller, yaz için havalandırmalı modeller ayrı düşünülmelidir."],
     "keywords": [
       "motosiklet eldiveni",
       "motosiklet eldiveni alırken nelere dikkat edilmeli",
@@ -6195,7 +6150,7 @@ export const GUIDES: Guide[] = [
       "motosiklet eldiveni"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -6323,11 +6278,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Botu Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Botu Alırken",
-    "description": "Motosiklet Botu alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Botu seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "CE ayakkabı standardı (EN 13634), bilek ve kaval koruması, burulma direnci, su koruması ve vites pedi: motosiklet botu alırken kontrol rehberi.",
+    "intro": ["Motosiklet botu, düşme ve devrilmede bileği ezilme ve burulmaya karşı korur; günlük bot görünümlü modeller bu korumayı sağlamaz. EN 13634 sertifikası ve hangi bölümlerden geçtiği (yükseklik, aşınma, darbe, ezilme) botun gerçek koruma düzeyini gösterir.", "Tabanın burulmaya direnci, bilek ve kaval korumaları, vites pedi ve sağlam bir kapatma sistemi belirleyici kriterlerdir. Aşırı kalın tabanlar vites ve arka fren hissini azaltabilir; su koruması ve nefes alabilirlik ise kullanım mevsimine göre seçilmelidir."],
     "keywords": [
       "motosiklet botu",
       "motosiklet botu alırken nelere dikkat edilmeli",
@@ -6341,7 +6293,7 @@ export const GUIDES: Guide[] = [
       "motosiklet botu"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -6469,11 +6421,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Kilidi Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Kilidi Alırken",
-    "description": "Motosiklet Kilidi alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Kilidi seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Kilit katmanları, bağımsız güvenlik sertifikası, sabit noktaya bağlama, ağırlık ve alarm: motosiklet kilidi alırken hırsızlığa karşı kontrol rehberi.",
+    "intro": ["Tek bir kilit motosikleti korumaz, hırsızı yavaşlatır. Disk kilidi tek başına kullanıldığında motosiklet kaldırılıp bir araca yüklenebilir; en etkili yöntem, zincir veya U kilit ile motosikleti sabit bir noktaya bağlayıp bunu disk kilidi ya da alarmla desteklemektir.", "Kalın görünen ama yumuşak metalden yapılmış kilitler kısa sürede kesilebilir; bağımsız bir test kuruluşunun güvenlik derecelendirmesi daha güvenilir bir göstergedir. Taşıma ağırlığı ve unutulmuş disk kilidine karşı hatırlatma kablosu da günlük kullanımı belirler."],
     "keywords": [
       "motosiklet kilidi",
       "motosiklet kilidi alırken nelere dikkat edilmeli",
@@ -6487,7 +6436,7 @@ export const GUIDES: Guide[] = [
       "motosiklet kilidi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
@@ -6615,11 +6564,8 @@ export const GUIDES: Guide[] = [
     "categorySlug": "otomobil-motosiklet",
     "title": "Motosiklet Topcase Alırken Nelere Dikkat Edilmeli?",
     "shortTitle": "Motosiklet Topcase Alırken",
-    "description": "Motosiklet Topcase alırken nelere dikkat edilmeli? Teknik uyumluluk, güvenlik, kullanım senaryosu ve toplam maliyet için uygulanabilir kontrol rehberi.",
-    "intro": [
-      "Motosiklet Topcase seçiminde fiyat veya tek bir katalog değeri yeterli değildir. Kullanım koşulu, uyumluluk ve bakım maliyeti birlikte değerlendirilmelidir.",
-      "Satın almadan önce teknik değerleri üretici belgesiyle doğrulamak, gereksiz özelliğe ödeme yapmayı ve yanlış ürün seçimini önler."
-    ],
+    "description": "Hacim ve yük sınırı, tabla ve şasi uyumu, ağırlık dağılımı, kilit ve su sızdırmazlığı: motosiklet topcase alırken taşıyıcı sınırını gözeten kontrol rehberi.",
+    "intro": ["Topcase seçiminde belirleyici sınır, çantanın değil motosikletin arka taşıyıcısının ve şasinin izin verdiği azami yüktür. Bu sınır aşıldığında taşıyıcı çatlayabilir ve arka ağırlık arttıkça yol tutuşu, özellikle yüksek hızda, olumsuz etkilenir.", "Motosiklete özel bir montaj tablası, evrensel tablaları zorlamaktan daha güvenlidir. Bir kaskın sığacağı hacim, tek elle takılıp çıkarılabilen kilit sistemi, su sızdırmazlık contası ve arkadan görünürlüğü artıran reflektör de kontrol edilmesi gereken noktalardır."],
     "keywords": [
       "motosiklet topcase",
       "motosiklet topcase alırken nelere dikkat edilmeli",
@@ -6633,7 +6579,7 @@ export const GUIDES: Guide[] = [
       "motosiklet topcase"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-11",
     "status": 'published',
     "importanceItems": [
       {
