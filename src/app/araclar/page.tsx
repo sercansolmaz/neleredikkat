@@ -34,6 +34,21 @@ const TOOLS = [
     href: '/araclar/arac-sahip-olma-maliyeti/',
     title: 'Araç Sahip Olma Maliyeti Hesaplama',
     description: 'Yakıt, MTV, kasko, bakım ve değer kaybını birlikte hesapla; aracın aylık gerçek sahip olma maliyetini gör.'
+  },
+  {
+    href: '/araclar/tv-ekran-boyutu-hesaplama/',
+    title: 'TV Ekran Boyutu Hesaplama',
+    description: 'Oturma mesafen, çözünürlüğün ve kullanımına göre kaç inç televizyon alman gerektiğini hesapla; standart boy aralığını gör.'
+  },
+  {
+    href: '/araclar/bulasik-makinesi-kapasite-hesaplama/',
+    title: 'Bulaşık Makinesi Kapasite Hesaplama',
+    description: 'Hane kişi sayısı, günlük yemek ve tencere-tava kullanımına göre gereken kurset sayısını ve makine genişliğini hesapla.'
+  },
+  {
+    href: '/araclar/espresso-makinesi-secici/',
+    title: 'Espresso Makinesi Seçici',
+    description: 'Günlük kahve, süt kullanımı, uğraşma isteği ve bütçene göre makine tipini 4 soruda belirle; kontrol maddelerini gör.'
   }
 ];
 

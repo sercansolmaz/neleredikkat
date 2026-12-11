@@ -42,6 +42,21 @@ const TOOLS_FOR_GUIDE: Record<string, { href: string; title: string; desc: strin
     href: '/araclar/arac-sahip-olma-maliyeti/',
     title: 'Araç Sahip Olma Maliyeti Hesaplama',
     desc: 'Yakıt + MTV + kasko + bakım + değer kaybı: aracın aylık gerçek maliyetini gör.'
+  },
+  'televizyon-alirken': {
+    href: '/araclar/tv-ekran-boyutu-hesaplama/',
+    title: 'TV Ekran Boyutu Hesaplama',
+    desc: 'Oturma mesafene göre kaç inç TV alman gerektiğini hesapla.'
+  },
+  'bulasik-makinesi-alirken': {
+    href: '/araclar/bulasik-makinesi-kapasite-hesaplama/',
+    title: 'Bulaşık Makinesi Kapasite Hesaplama',
+    desc: 'Hanene göre kaç kurset ve 45 mi 60 cm mi olduğunu gör.'
+  },
+  'espresso-makinesi-alirken': {
+    href: '/araclar/espresso-makinesi-secici/',
+    title: 'Espresso Makinesi Seçici',
+    desc: 'Alışkanlıklarına göre makine tipini 4 soruda belirle.'
   }
 };
 
