@@ -4295,6 +4295,8 @@ export const GUIDES: Guide[] = [
     "estimatedReadTimeMinutes": 4,
     "lastUpdated": "2026-09-15",
     "status": 'published',
+    "reviewedBy": "Sercan Solmaz",
+    "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
     "importanceItems": [
       {
         "id": "room",
@@ -4441,6 +4443,8 @@ export const GUIDES: Guide[] = [
     "estimatedReadTimeMinutes": 4,
     "lastUpdated": "2026-09-15",
     "status": 'published',
+    "reviewedBy": "Sercan Solmaz",
+    "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
     "importanceItems": [
       {
         "id": "mount",

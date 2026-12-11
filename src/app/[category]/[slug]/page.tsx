@@ -173,10 +173,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
     description: guide.description,
     dateModified: guide.lastUpdated,
     author: guide.reviewedBy
-      ? { '@type': 'Person', name: guide.reviewedBy }
+      ? { '@type': 'Person', name: guide.reviewedBy, url: 'https://neleredikkat.com/editorial-ekip/' }
       : { '@type': 'Organization', name: 'NelerDikkat.com' },
     ...(guide.reviewedBy && {
-      reviewedBy: { '@type': 'Person', name: guide.reviewedBy },
+      reviewedBy: { '@type': 'Person', name: guide.reviewedBy, url: 'https://neleredikkat.com/editorial-ekip/' },
       dateModified: guide.reviewedAt || guide.lastUpdated
     }),
     publisher: {
@@ -275,7 +275,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0" />
             {guide.reviewedBy && (
               <span>
-                Gözden geçiren: <strong className="text-slate-700 dark:text-slate-200">{guide.reviewedBy}</strong>
+                Gözden geçiren:{' '}
+                <Link href="/editorial-ekip/" className="font-bold text-slate-700 dark:text-slate-200 hover:text-emerald-700 dark:hover:text-emerald-400">
+                  {guide.reviewedBy}
+                </Link>
                 {guide.reviewedAt ? ` (${guide.reviewedAt})` : ''}
               </span>
             )}
@@ -418,6 +421,24 @@ export default async function GuidePage({ params }: GuidePageProps) {
             ))}
           </div>
         </section>
+      )}
+
+      {/* Yazar hakkında: yalnız doğrudan uzmanlıkla gözden geçirilen rehberlerde */}
+      {guide.reviewedBy === 'Sercan Solmaz' && (
+        <aside aria-label="Yazar hakkında" className="flex gap-4 rounded-2xl border border-emerald-200/70 dark:border-emerald-900/50 bg-emerald-50/50 dark:bg-emerald-950/20 p-5">
+          <ShieldCheck className="w-6 h-6 text-emerald-600 dark:text-emerald-400 flex-shrink-0 mt-0.5" aria-hidden="true" />
+          <div className="space-y-1.5">
+            <div className="text-sm font-extrabold text-slate-900 dark:text-white">Bu rehberi Sercan Solmaz gözden geçirdi</div>
+            <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+              20 yıldır ses ve müzik teknolojileri alanında çalışıyor: 15 yıl profesyonel ses teknolojileri yönetimi,
+              kendi prodüksiyon ve danışmanlık şirketi ve ses kaydı odaklı bir YouTube kanalı. Bu kategorideki
+              kriterler birinci elden saha deneyimine dayanır.
+            </p>
+            <Link href="/editorial-ekip/" className="inline-block text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline">
+              Editoryal ekip ve uzmanlık alanları →
+            </Link>
+          </div>
+        </aside>
       )}
 
       {/* Bölüm 7: İhtiyaç Zinciri */}
