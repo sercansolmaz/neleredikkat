@@ -105,6 +105,9 @@ export default function HomePage() {
           <div className="pt-2">
             <SearchBar size="large" autoFocus />
           </div>
+          <Link href="/ne-almaliyim/" className="inline-block text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-4 hover:text-emerald-600">
+            Ne arayacağını bilmiyor musun? 3 soruda bul →
+          </Link>
 
 
         </div>
