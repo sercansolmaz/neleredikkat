@@ -25,7 +25,12 @@ const TOOLS: Omit<DecisionSearchResult, 'score'>[] = [
   { type: 'tool', title: 'Klima BTU Hesaplama Aracı', description: 'Odanın büyüklüğüne ve koşullarına göre klima kapasitesi hesapla.', href: '/araclar/klima-btu-hesaplama/', aliases: ['btu hesaplama', 'klima kapasitesi', 'oda klima hesabı'] },
   { type: 'tool', title: 'Ev Kira Maliyeti Hesaplama Aracı', description: 'Kira, aidat, depozito ve komisyonla gerçek maliyeti hesapla.', href: '/araclar/ev-kira-maliyeti/', aliases: ['kira maliyeti', 'ev kiralama bütçesi', 'depozito komisyon hesabı'] },
   { type: 'tool', title: 'Podcast Mikrofonu Seçici', description: 'Oda ve kullanım biçimine göre mikrofon tipini belirle.', href: '/araclar/podcast-mikrofonu-secici/', aliases: ['podcast mikrofonu', 'usb xlr', 'dinamik kondenser'] },
-  { type: 'tool', title: 'Araç Sahip Olma Maliyeti Hesaplama', description: 'Yakıt, vergi, sigorta, bakım ve değer kaybıyla aylık maliyeti hesapla.', href: '/araclar/arac-sahip-olma-maliyeti/', aliases: ['araç maliyeti', 'araba aylık gider', 'otomobil sahip olma maliyeti'] }
+  { type: 'tool', title: 'Araç Sahip Olma Maliyeti Hesaplama', description: 'Yakıt, vergi, sigorta, bakım ve değer kaybıyla aylık maliyeti hesapla.', href: '/araclar/arac-sahip-olma-maliyeti/', aliases: ['araç maliyeti', 'araba aylık gider', 'otomobil sahip olma maliyeti'] },
+  { type: 'tool', title: 'TV Ekran Boyutu Hesaplama', description: 'Oturma mesafene göre kaç inç televizyon alman gerektiğini hesapla.', href: '/araclar/tv-ekran-boyutu-hesaplama/', aliases: ['kaç inç tv', 'tv ekran boyutu', 'izleme mesafesi', 'televizyon boyutu'] },
+  { type: 'tool', title: 'Bulaşık Makinesi Kapasite Hesaplama', description: 'Hane büyüklüğüne göre kaç kurset ve hangi genişlik gerektiğini bul.', href: '/araclar/bulasik-makinesi-kapasite-hesaplama/', aliases: ['kaç kurset', 'bulaşık makinesi kapasitesi', '45 cm 60 cm'] },
+  { type: 'tool', title: 'Espresso Makinesi Seçici', description: 'Kahve alışkanlığına göre tam otomatik, yarı otomatik, kapsüllü ya da manuel makine yönünü belirle.', href: '/araclar/espresso-makinesi-secici/', aliases: ['espresso makinesi', 'kahve makinesi seçimi', 'kaç bar'] },
+  { type: 'tool', title: 'Ne Almalıyım? Karar Asistanı', description: '3 soruda ihtiyacına uygun rehberi ve kontrol listesini bul.', href: '/ne-almaliyim/', aliases: ['ne almalıyım', 'hangi rehber', 'karar asistanı'] },
+  { type: 'tool', title: 'Yılbaşı Hediye Rehberi', description: 'Kime ne alınır ve hediyeyi alırken nelere dikkat edilir?', href: '/yilbasi-hediye-rehberi/', aliases: ['yılbaşı hediyesi', 'hediye fikirleri', 'yeni yıl hediyesi'] }
 ];
 
 const STOP_WORDS = new Set([
