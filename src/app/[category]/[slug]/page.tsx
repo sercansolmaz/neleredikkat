@@ -13,6 +13,7 @@ import SellerQuestions from '@/components/SellerQuestions';
 import AmazonSearchBox from '@/components/AmazonSearchBox';
 import { getAmazonSearches } from '@/data/amazonSearches';
 import { getSeoOverride } from '@/data/seoOverrides';
+import { getGuideFaqs } from '@/data/guideFaqs';
 import GuideCard from '@/components/GuideCard';
 import ScenarioContainer from './ScenarioContainer';
 import { ChevronRight, Clock, CheckSquare, Calendar, ShieldCheck, Compass, Calculator } from 'lucide-react';
@@ -173,6 +174,19 @@ export default async function GuidePage({ params }: GuidePageProps) {
     }
   };
 
+  const faqs = getGuideFaqs(guide.slug);
+  const faqJsonLd = faqs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map(f => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a }
+        }))
+      }
+    : null;
+
   return (
     <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
       
@@ -185,6 +199,12 @@ export default async function GuidePage({ params }: GuidePageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       {/* Breadcrumb Navigation */}
       <nav className="flex items-center gap-2 text-xs font-medium text-slate-500">
@@ -364,6 +384,24 @@ export default async function GuidePage({ params }: GuidePageProps) {
       {guide.questions && guide.questions.length > 0 && (
         <section>
           <SellerQuestions questions={guide.questions} />
+        </section>
+      )}
+
+      {/* Sık sorulanlar (Search Console soru aramalarından) */}
+      {faqs.length > 0 && (
+        <section id="sik-sorulanlar" className="space-y-4 scroll-mt-20">
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Sık Sorulanlar</h2>
+          <div className="divide-y divide-slate-200 dark:divide-slate-700 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80">
+            {faqs.map((faq, i) => (
+              <details key={i} className="group p-5" {...(i === 0 ? { open: true } : {})}>
+                <summary className="cursor-pointer list-none flex items-start justify-between gap-4 font-bold text-slate-900 dark:text-white">
+                  <h3 className="text-base leading-snug">{faq.q}</h3>
+                  <ChevronRight className="w-5 h-5 flex-shrink-0 text-slate-400 transition-transform group-open:rotate-90 motion-reduce:transition-none" aria-hidden="true" />
+                </summary>
+                <p className="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{faq.a}</p>
+              </details>
+            ))}
+          </div>
         </section>
       )}
 
