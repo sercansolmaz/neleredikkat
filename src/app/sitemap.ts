@@ -15,6 +15,7 @@ const baseUrl = 'https://neleredikkat.com';
  * aşağıdaki listede elle güncelle.
  */
 const STATIC_PAGES: { path: string; updated: string; changeFrequency: 'daily' | 'weekly' | 'monthly' | 'yearly'; priority: number }[] = [
+  { path: '/ne-almaliyim/', updated: '2026-12-11', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/yolculuklar/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/', updated: '2026-12-11', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/araclar/klima-btu-hesaplama/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
