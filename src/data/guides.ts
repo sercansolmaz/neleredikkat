@@ -106,33 +106,55 @@ export const GUIDES: Guide[] = [
     categorySlug: 'teknoloji',
     title: 'Televizyon Alırken Nelere Dikkat Edilmeli?',
     shortTitle: 'Televizyon Alırken',
-    description: 'Ekran boyutu, panel teknolojisi (OLED, QLED, LED), yenileme hızı, işletim sistemi ve bağlantı standartlarına göre TV seçimi.',
+    description: 'Oturma mesafesine göre ekran boyutu, panel teknolojisi (OLED, Mini-LED, QLED, LED), gerçek yenileme hızı, HDR, işletim sistemi ve bağlantılara göre TV seçimi.',
     intro: [
       'Televizyon satın alırken sadece ekran boyutuna bakmak en büyük hatalardan biridir. Odanın izleme mesafesi, ortamın ışık alma derecesi ve izleme alışkanlıklarınız (film, spor, konsol oyunu) seçeceğiniz panel tipini doğrudan belirler.',
-      'OLED paneller kusursuz siyahlar ve sonsuz kontrast sunarken; parlak salonlarda yüksek nits değerine sahip Mini-LED veya QLED paneller daha performanslı sonuç verir.'
+      'OLED paneller kusursuz siyahlar ve sonsuz kontrast sunarken; parlak salonlarda yüksek nits değerine sahip Mini-LED veya QLED paneller daha performanslı sonuç verir.',
+      'Kutudaki rakamların bir kısmı pazarlamadır: "120 Hz hareket" veya "HDR uyumlu" yazısı, panelin gerçekte ne yapabildiğini göstermez. Aşağıdaki kriterler, mağazada ve ürün sayfasında neyi doğrulaman gerektiğini sıralar. Ekran boyutu için önce TV ekran boyutu hesaplayıcısını kullanabilirsin.'
     ],
-    keywords: ['televizyon', 'tv', 'oled', 'qled', 'smart tv', '4k', 'hdmi 2.1'],
-    aliases: ['tv', 'televizyonlar', 'smart tv', 'ekran'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    keywords: ['televizyon', 'tv', 'oled', 'qled', 'mini led', 'smart tv', '4k', 'hdmi 2.1', 'kaç inç tv', 'tv ekran boyutu', 'izleme mesafesi'],
+    aliases: ['tv', 'televizyonlar', 'smart tv', 'ekran', 'tv alırken', 'televizyon özellikleri'],
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
-      { id: 'panel', title: '1. Panel Teknolojisi (OLED / Mini-LED / QLED / LED)', description: 'OLED siyah başarısında rakipsizdir; Mini-LED ise yüksek parlaklık ve sıfır yanma riski sunar.', importance: 'critical' },
-      { id: 'size', title: '2. İzleme Mesafesi ve Ekran Boyutu', description: 'İzleme mesafesine uygun inç seçilmelidir (örneğin 2.5 metre için 55-65 inç idealdir).', importance: 'critical' },
-      { id: 'refresh', title: '3. Yenileme Hızı (Hz) ve Oyun Özellikleri', description: 'Konsol oyunları ve hareketli spor yayınları için gerçek 120Hz panel ve HDMI 2.1 şarttır.', importance: 'important' },
-      { id: 'os', title: '4. İşletim Sistemi ve Akıcılık', description: 'Google TV, webOS veya Tizen işletim sistemlerinin uygulama desteği ve menü hızı kontrol edilmelidir.', importance: 'important' }
+      { id: 'size', title: '1. İzleme Mesafesi ve Ekran Boyutu', description: 'Genel kullanım için ekran, görüş alanının yaklaşık 30 derecesini kaplamalıdır (SMPTE önerisi); sinematik deneyim için 40 derece (THX). Bu, 2,5 metreden yaklaşık 60 inç, 3 metreden yaklaşık 70 inç demektir. 4K çözünürlüğün farkı ancak ekrana yeterince yakın oturulduğunda görülür.', importance: 'critical', scenarios: ['movies', 'mixed', 'gaming'] },
+      { id: 'panel', title: '2. Panel Teknolojisi (OLED / Mini-LED / QLED / LED)', description: 'OLED piksel piksel ışık kapattığı için karanlık odada kontrastta rakipsizdir. Mini-LED binlerce küçük arka ışık bölgesiyle yüksek parlaklığa ulaşır ve yanma riski taşımaz. Standart LED/QLED modellerde yerel karartma (local dimming) bölgesi sayısı siyah kalitesini belirler.', importance: 'critical', scenarios: ['movies', 'bright-room'] },
+      { id: 'brightness', title: '3. Gerçek Parlaklık ve HDR Performansı', description: 'HDR içeriğin etkisini görmek için panelin %10 pencerede yaklaşık 600 nit ve üzeri tepe parlaklığa ulaşması gerekir. 300–350 nit civarındaki "HDR uyumlu" modeller HDR sinyalini oynatır ama farkı göstermez. Dolby Vision ve HDR10+ desteği, kullandığın yayın platformuna göre önem kazanır.', importance: 'critical', scenarios: ['movies', 'bright-room'] },
+      { id: 'refresh', title: '4. Gerçek Yenileme Hızı ve Oyun Özellikleri', description: 'Konsol ve hareketli spor için panelin doğal (native) 100/120 Hz olması gerekir; "Motion Rate 120" gibi ifadeler çoğu zaman 60 Hz panelin yazılımla gösterilmesidir. PS5/Xbox Series için HDMI 2.1, 4K@120, VRR ve ALLM desteğini ayrı ayrı kontrol et.', importance: 'important', scenarios: ['gaming'] },
+      { id: 'viewing-angle', title: '5. Görüş Açısı ve Oda Yerleşimi', description: 'VA panellerde yandan bakıldığında renk ve kontrast belirgin düşer; geniş L koltuklu salonlarda IPS türevi ya da OLED panel daha tutarlı görüntü verir. Pencerenin karşısına konacak ekranlarda yansıma önleyici kaplama önemlidir.', importance: 'important', scenarios: ['mixed', 'bright-room'] },
+      { id: 'os', title: '6. İşletim Sistemi, Güncelleme ve Akıcılık', description: 'Google TV, webOS veya Tizen arasında kullandığın uygulamaların (yerli platformlar dahil) desteklendiğini kontrol et. Üreticinin kaç yıl yazılım güncellemesi verdiği, birkaç yıl sonra uygulamaların açılıp açılmayacağını belirler.', importance: 'important' },
+      { id: 'sound', title: '7. Ses ve Bağlantılar', description: 'İnce kasalı TV hoparlörleri genellikle zayıftır; soundbar düşünüyorsan HDMI eARC portu şarttır. Optik çıkış, USB ve uydu/anten girişlerinin kullanacağın cihazlarla uyumunu kontrol et.', importance: 'useful' }
+    ],
+    scenarios: [
+      { id: 'movies', title: 'Film ve dizi (karanlık oda)', description: 'Akşamları ışıkları kısıp film izleyenler için kontrast ve HDR öne çıkar.', recommendedCriteriaIds: ['panel', 'brightness', 'size'] },
+      { id: 'bright-room', title: 'Gün ışığı alan salon', description: 'Pencereli, aydınlık salonlarda parlaklık ve yansıma kontrolü belirleyicidir.', recommendedCriteriaIds: ['brightness', 'viewing-angle', 'panel'] },
+      { id: 'gaming', title: 'Konsol oyunu ve spor', description: 'Hareketli görüntüde akıcılık ve düşük gecikme için gerçek 120 Hz ve HDMI 2.1 gerekir.', recommendedCriteriaIds: ['refresh', 'size'] },
+      { id: 'mixed', title: 'Karışık aile kullanımı', description: 'Haber, dizi, çocuk kanalları ve uygulamalar: geniş görüş açısı ve akıcı arayüz önemlidir.', recommendedCriteriaIds: ['size', 'viewing-angle', 'os'] }
     ],
     checklistItems: [
-      { id: 'tv1', text: 'Salon izleme mesafesini ölçüp ideal ekran boyutunu belirledim.', importance: 'critical' },
-      { id: 'tv2', text: 'Gerçek 100Hz/120Hz panel olup olmadığını kontrol ettim (yazılımsal Hz yanıltmasın).', importance: 'critical' },
-      { id: 'tv3', text: 'HDMI 2.1 port sayısı ve VRR/ALLM desteğini inceledim.', importance: 'important' },
-      { id: 'tv4', text: 'Ses gücünü ve Dolby Atmos desteğini değerlendirdim.', importance: 'useful' }
+      { id: 'tv1', text: 'Koltuk ile TV duvarı arasındaki mesafeyi ölçüp ekran boyutu aralığını belirledim.', importance: 'critical' },
+      { id: 'tv2', text: 'Panelin doğal (native) yenileme hızını teknik özelliklerden doğruladım; "Motion Rate" gibi ifadelere güvenmedim.', importance: 'critical' },
+      { id: 'tv5', text: 'HDR için tepe parlaklık (nit) değerini veya bağımsız test ölçümünü kontrol ettim.', importance: 'critical' },
+      { id: 'tv6', text: 'Salonun ışık durumuna (gündüz güneş, akşam karanlık) göre panel tipini seçtim.', importance: 'important' },
+      { id: 'tv3', text: 'HDMI 2.1 port sayısını ve VRR/ALLM desteğini inceledim (konsol kullanıyorsam).', importance: 'important' },
+      { id: 'tv7', text: 'Kullandığım yayın uygulamalarının işletim sisteminde desteklendiğini ve güncelleme süresini kontrol ettim.', importance: 'important' },
+      { id: 'tv8', text: 'Duvar askısı için VESA ölçüsünü ve duvarın taşıma kapasitesini kontrol ettim.', importance: 'useful' },
+      { id: 'tv4', text: 'Ses gücünü, Dolby Atmos ve soundbar için eARC desteğini değerlendirdim.', importance: 'useful' }
     ],
     redFlags: [
       { id: 'rf_tv1', title: 'Yazılımsal 120Hz Kanması', explanation: 'Bazı markalar 60Hz panelleri yazılımla 120Hz gibi pazarlar, gerçek paneli kontrol edin.' },
-      { id: 'rf_tv2', title: 'OLED TV Yansıma ve Yanma (Burn-in) Riski', explanation: 'Doğrudan güneş alan pencerelerin karşısındaki OLED paneller yansıma yapar ve sabit logolarda iz kalabilir.' }
+      { id: 'rf_tv2', title: 'OLED TV Yansıma ve Yanma (Burn-in) Riski', explanation: 'Doğrudan güneş alan pencerelerin karşısındaki OLED paneller yansıma yapar ve sabit logolarda iz kalabilir.' },
+      { id: 'rf_tv3', title: 'Parlaklığı Yetersiz "HDR Uyumlu" Paneller', explanation: 'HDR sinyalini kabul eden ama 300–350 nitin üzerine çıkamayan paneller HDR içeriği soluk ve karanlık gösterir; etiket tek başına bir şey kanıtlamaz.' },
+      { id: 'rf_tv4', title: 'Mağaza Modunda Abartılı Görüntü', explanation: 'Vitrin modunda doygunluk ve keskinlik en üst seviyededir; evde aynı ayar göz yorar ve doğal görünmez. Ürün sayfasındaki ölçümlere ve bağımsız testlere bak.' }
     ],
-    relatedGuideIds: ['laptop-alirken', 'guvenlik-kamerasi-alirken'],
+    questions: [
+      { id: 'q_tv1', question: 'Panelin doğal yenileme hızı 60 Hz mi, 100/120 Hz mi?', whyItMatters: 'Kutudaki hareket teknolojisi adı, panelin gerçek hızını göstermeyebilir.', target: 'seller' },
+      { id: 'q_tv2', question: 'Bu model kaç yıl yazılım güncellemesi alacak?', whyItMatters: 'Güncelleme bittiğinde yayın uygulamaları zamanla çalışmayabilir.', target: 'seller' },
+      { id: 'q_tv3', question: 'Panel hatası ve piksel kusuru garantide nasıl değerlendiriliyor?', whyItMatters: 'Ölü piksel ve OLED yanma durumları bazı garanti şartlarında kapsam dışı bırakılır.', target: 'seller' },
+      { id: 'q_tv4', question: 'Koltuğumla duvar arasındaki mesafe kaç metre?', whyItMatters: 'Ekran boyutunu belirleyen ilk ölçüdür; ölçmeden seçilen boy genelde küçük kalır.', target: 'self' }
+    ],
+    relatedGuideIds: ['projeksiyon-cihazi-alirken', 'mesh-wifi-alirken', 'laptop-alirken'],
     journeyIds: ['home-office-kuruyorum']
   },
 
