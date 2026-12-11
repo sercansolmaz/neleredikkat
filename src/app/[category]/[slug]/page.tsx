@@ -12,7 +12,7 @@ import { getHubsForGuide } from '@/data/hubs';
 import InteractiveChecklist from '@/components/InteractiveChecklist';
 import RedFlags from '@/components/RedFlags';
 import ShareRedFlags from '@/components/ShareRedFlags';
-import SellerQuestionsfrom '@/components/SellerQuestions';
+import SellerQuestions from '@/components/SellerQuestions';
 import AmazonSearchBox from '@/components/AmazonSearchBox';
 import { getAmazonSearches } from '@/data/amazonSearches';
 import { getSeoOverride } from '@/data/seoOverrides';

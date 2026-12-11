@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useState, useSyncExternalStore } from 'react';
 import { Share2, Link2, Download, MessageCircle } from 'lucide-react';
 
 interface ShareRedFlagsProps {
@@ -20,11 +20,12 @@ function track(method: string) {
 
 export default function ShareRedFlags({ title, url, imagePath }: ShareRedFlagsProps) {
   const [copied, setCopied] = useState(false);
-  const [canShare, setCanShare] = useState(false);
-
-  useEffect(() => {
-    setCanShare(typeof navigator.share === 'function');
-  }, []);
+  // Sunucuda false, tarayıcıda Web Share desteğine göre: hidrasyon uyumlu.
+  const canShare = useSyncExternalStore(
+    () => () => {},
+    () => typeof navigator.share === 'function',
+    () => false
+  );
 
   const handleShare = async () => {
     track('native');
