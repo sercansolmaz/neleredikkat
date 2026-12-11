@@ -208,25 +208,46 @@ export const GUIDES: Guide[] = [
     description: 'Ev ve iş yeri için IP kameralar, gece görüşü, çözünürlük, bulut/SD kart kayıt ve hareket algılama özellikleri.',
     intro: [
       'Güvenlik kameraları iç mekan ve dış mekan kullanımına göre farklı IP koruma sınıfları gerektirir.',
-      'Sadece çözünürlüğe değil; gece görüş teknolojisine (IR LED mi ColorVu mu), bant genişliği kullanımına ve kayıt depolama maliyetlerine dikkat edilmelidir.'
+      'Kamera seçimi önce nereye bakacağınıza bağlıdır: kapı girişi, bahçe, otopark veya iç mekan. Dış mekanda su ve toza dayanıklılık (IP koruma sınıfı), gece görüşü ve görüş açısı; iç mekanda ise gizlilik ve Wi-Fi kapsaması öne çıkar.',
+      'Kayıt tarafı en çok atlanan kısımdır. Sürekli kayıtta veri miktarı bit hızıyla (Mbps) doğrudan büyür: 4 Mbps ile kesintisiz kayıt günde yaklaşık 43 GB eder. Hafıza kartı, NVR diski veya bulut planınızın kaç gün geriye gideceğini satın almadan hesaplayın. Ayrıca kameranın bağlı olduğu hesabın güvenliği (güçlü parola, iki adımlı doğrulama, yazılım güncellemesi) görüntünün başkasına açılmasını önler.'
     ],
     keywords: ['güvenlik kamerası', 'ip kamera', 'gece görüşü', 'wifi kamera', 'dış mekan kamera'],
     aliases: ['ip kamera', 'kamera sistemi', 'ev kamerası'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'resolution', title: '1. Çözünürlük ve Lens Açısı', description: 'En az 2K (3MP/4MP) çözünürlük ve geniş açı (100°+) plaka ve yüz tanıma için gereklidir.', importance: 'critical' },
       { id: 'night_vision', title: '2. Gece Görüş Tipi (Kızılötesi vs. Renkli Gece Görüşü)', description: 'Zifiri karanlıkta net görüntü için akıllı projektörlü renkli gece görüşü tercih edilmelidir.', importance: 'important' },
-      { id: 'storage_type', title: '3. Kayıt Seçenekleri (SD Kart / NVR / Bulut)', description: 'Aylık bulut abonelik ücretleri yerine yerel MicroSD veya NVR kayıt cihazı uyumluluğu kontrol edilmelidir.', importance: 'important' }
+      { id: 'storage_type', title: '3. Kayıt Seçenekleri (SD Kart / NVR / Bulut)', description: 'Aylık bulut abonelik ücretleri yerine yerel MicroSD veya NVR kayıt cihazı uyumluluğu kontrol edilmelidir.', importance: 'important' },
+      { id: 'weatherproof', title: '4. Dış Mekan Dayanıklılığı (IP Sınıfı ve Çalışma Sıcaklığı)', description: 'IP66 toza tam, güçlü su jetine karşı dayanıklıdır; IP67 geçici suya daldırmaya da dayanır. Veri sayfasındaki çalışma sıcaklık aralığını kendi bölgenizin kış ve yaz koşullarıyla karşılaştırın.', importance: 'important' },
+      { id: 'connectivity', title: '5. Bağlantı Türü (Wi-Fi, PoE veya Kablolu)', description: 'Birçok ucuz Wi-Fi kamera yalnızca 2,4 GHz destekler; sinyal zayıfsa görüntü kopar. PoE (IEEE 802.3af/at) tek ağ kablosuyla hem veri hem güç taşır ve en kararlı seçenektir; kablo çekilebiliyorsa tercih edin.', importance: 'important' },
+      { id: 'privacy_security', title: '6. Hesap ve Veri Güvenliği', description: 'Kameranın iki adımlı doğrulama, parola zorunluluğu ve düzenli yazılım güncellemesi sunup sunmadığını kontrol edin. Varsayılan parolayla çalışan veya güncelleme almayan kameralar internetten erişilebilir hale gelirse kolayca ele geçirilebilir.', importance: 'critical' }
     ],
     checklistItems: [
       { id: 'gk1', text: 'Dış mekan için IP66 veya IP67 su/toz geçirmezlik sertifikasını kontrol ettim.', importance: 'critical' },
       { id: 'gk2', text: 'Yapay zeka destekli insan/araç hareket algılama uyarısı var mı inceledim.', importance: 'important' },
-      { id: 'gk3', text: 'Çift taraflı ses iletimi (konuşma ve dinleme) özelliğini onayladım.', importance: 'useful' }
+      { id: 'gk3', text: 'Çift taraflı ses iletimi (konuşma ve dinleme) özelliğini onayladım.', importance: 'useful' },
+      { id: 'gk4', text: 'Kameranın kurulacağı noktada Wi-Fi sinyal gücünü telefonumla ölçtüm veya PoE kablo çekimini planladım.', importance: 'important' },
+      { id: 'gk5', text: 'Kayıt süresini (bit hızı x gün) hesaplayıp SD kart, NVR diski veya bulut kapasitesinin kaç gün yettiğini öğrendim.', importance: 'important' },
+      { id: 'gk6', text: 'İlk kurulumda varsayılan parolayı değiştirebildiğimi ve iki adımlı doğrulama seçeneğini doğruladım.', importance: 'critical' },
+      { id: 'gk7', text: 'Kameranın bakış alanının komşu mülkünü veya ortak alanı gereksiz yere kaydetmediğini kontrol ettim.', importance: 'important' },
+      { id: 'gk8', text: 'Üreticinin güvenlik yazılımı güncellemesi verdiğini ve garanti süresini kontrol ettim.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_gk1', title: 'Zorunlu Ücretli Bulut Aboneliği', explanation: 'SD kart takılmasına izin vermeyip aylık dolar bazlı aboneliğe zorlayan markalardan uzak durun.' }
+      { id: 'rf_gk1', title: 'Zorunlu Ücretli Bulut Aboneliği', explanation: 'SD kart takılmasına izin vermeyip aylık dolar bazlı aboneliğe zorlayan markalardan uzak durun.' },
+      { id: 'rf_gk2', title: 'Parola Değiştirmeye İzin Vermeyen veya Güncelleme Almayan Cihazlar', explanation: 'Sabit parola ve güncellenmeyen yazılım, kameranın internetten yabancılarca izlenmesine yol açabilir.' },
+      { id: 'rf_gk3', title: 'Çözünürlüğü Yalnızca Dijital Zoom ile Şişirilmiş Kameralar', explanation: 'Sensör çözünürlüğü ve lens bilgisi verilmeden yalnızca yüksek megapiksel veya zoom iddiası, plaka ve yüz ayrıntısının gerçekte okunamayacağı anlamına gelebilir.' }
+    ],
+    questions: [
+      { id: 'q_gk1', question: 'Kayıtlar yerelde (SD kart/NVR) saklanabiliyor mu, bulut zorunlu mu ve aylık ücret ne kadar?', whyItMatters: 'Bulut zorunluluğu uzun vadede toplam maliyeti ve görüntülerin nerede saklandığını belirler.', target: 'seller' },
+      { id: 'q_gk2', question: 'Cihaz hangi sıklıkla yazılım güncellemesi alıyor ve ne kadar süre destek verilecek?', whyItMatters: 'Güvenlik açıkları ancak güncellemeyle kapanır; destek biterse cihaz risk haline gelir.', target: 'seller' },
+      { id: 'q_gk3', question: 'Kamera tam olarak neyi izleyecek: yalnızca kapı önü mü, plaka okunacak mı, geniş alan mı?', whyItMatters: 'İhtiyaç; gereken çözünürlüğü, lens açısını ve montaj yüksekliğini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_gk1', title: 'Daire Kapısı ve İç Mekan Takibi', description: 'Kısa mesafe, kurulum kolaylığı ve gizlilik ön planda; Wi-Fi kameralar yeterli olabilir.', recommendedCriteriaIds: ['resolution', 'connectivity', 'privacy_security'] },
+      { id: 'sc_gk2', title: 'Müstakil Ev Bahçesi ve Garaj', description: 'Dış mekan koşulları, gece görüşü ve kayıt süresi belirleyicidir.', recommendedCriteriaIds: ['weatherproof', 'night_vision', 'storage_type'] },
+      { id: 'sc_gk3', title: 'İş Yeri ve Çok Kameralı Sistem', description: 'Kararlı bağlantı, merkezi kayıt ve güvenli erişim gerekir; PoE ve NVR öne çıkar.', recommendedCriteriaIds: ['connectivity', 'storage_type', 'privacy_security', 'resolution'] }
     ],
     relatedGuideIds: ['televizyon-alirken', 'klima-alirken']
   },
@@ -241,25 +262,46 @@ export const GUIDES: Guide[] = [
     description: 'Batarya kapasitesi (mAh), gerçek verim, şarj protokolleri (PD / QC), Çıkış Gücü (Watt) ve havayolu kuralları.',
     intro: [
       'Powerbank alırken üzerindeki mAh değerinin tamamının telefona aktarılamayacağını bilmek önemlidir. Voltaj dönüşümündeki kayıplar nedeniyle gerçek verimlilik %65-75 civarındadır.',
-      'Laptop şarj etmek istiyorsanız en az 45W-65W Power Delivery (PD) çıkış gücüne sahip modeller seçilmelidir.'
+      'Kapasite etiketi (mAh) hücre voltajında (genelde 3,7 V) verilir; enerji ise Wh = V x Ah formülüyle bulunur. Bu yüzden 20.000 mAh yaklaşık 74 Wh eder. Havayolu limitleri Wh üzerinden belirlenir, bu yüzden mAh ile kıyas yanıltıcı olabilir.',
+      'Hız tarafında önemli olan, hem powerbankin hem cihazın aynı protokolü konuşmasıdır: USB Power Delivery (PD), bazı telefonlarda PPS veya markaya özel hızlı şarj. Birden fazla portu aynı anda kullanınca toplam güç paylaşılır; etiketteki en yüksek watt değeri yalnızca tek port için geçerli olabilir. Uçuşta powerbank kabin bagajında taşınmalıdır; kapasitesi 100 Wh üstüyse havayolu onayı gerekir. Kendi havayolunuzun kuralını mutlaka kontrol edin.'
     ],
     keywords: ['powerbank', 'taşınabilir şarj cihazı', 'magsafe', 'pd şarj', '20000 mah'],
     aliases: ['taşınabilir şarj', 'harici batarya', 'yedek pil'],
-    estimatedReadTimeMinutes: 3,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'wattage', title: '1. Çıkış Gücü (Watt) ve PD Desteği', description: 'Hızlı şarj için telefonlarda en az 20W, laptoplarda 45W-65W+ Type-C PD şarttır.', importance: 'critical' },
       { id: 'capacity', title: '2. Gerçek Hücre Kapasitesi (Wh ve mAh)', description: '20.000 mAh bir powerbank ortalama 13.000-14.000 mAh kullanılabilir net enerji verir.', importance: 'critical' },
-      { id: 'safety', title: '3. Güvenlik Devreleri (Overcharge & Thermal Protection)', description: 'CE sertifikalı, aşırı ısınma ve kısa devre korumalı lityum-polimer modeller tercih edilmelidir.', importance: 'important' }
+      { id: 'safety', title: '3. Güvenlik Devreleri (Overcharge & Thermal Protection)', description: 'CE sertifikalı, aşırı ısınma ve kısa devre korumalı lityum-polimer modeller tercih edilmelidir.', importance: 'important' },
+      { id: 'ports', title: '4. Port Sayısı ve Güç Paylaşımı', description: 'Birden fazla çıkış aynı anda kullanılınca toplam watt değeri bölüşülür. Ürün sayfasında veya etiketinde tek port ve çoklu port güçlerini ayrı ayrı arayın.', importance: 'important' },
+      { id: 'input_charge', title: '5. Powerbankin Kendi Şarj Hızı (Giriş Gücü)', description: 'Giriş gücü düşükse büyük kapasiteli bir powerbank dolmak için çok uzun sürer. Örneğin 74 Wh bir ürün 18 W girişle teorik olarak 4 saatten uzun, kayıplarla daha da fazla sürer.', importance: 'important' },
+      { id: 'travel_rules', title: '6. Uçak Seyahati ve Taşıma Kuralları', description: 'Genel havacılık kuralında 100 Wh ve altı powerbankler kabinde serbesttir; 100-160 Wh arası havayolu onayı gerektirir; 160 Wh üstü taşınamaz. Powerbank ruhsatlı (check-in) bagajda taşınmaz, kabin bagajında olmalıdır; havayolu kurallarını uçuştan önce doğrulayın.', importance: 'critical' }
     ],
     checklistItems: [
       { id: 'pb1', text: 'Cihazımın desteklediği maksimum şarj protokolünü (PD 3.0 / QC 4.0) kontrol ettim.', importance: 'critical' },
       { id: 'pb2', text: 'Havayolu kabin taşıma sınırı olan 100Wh (yaklaşık 27.000 mAh) altında olduğunu doğruladım.', importance: 'important' },
-      { id: 'pb3', text: 'Powerbank’in kendisinin kaç saatte şarj olduğunu (giriş watt değeri) inceledim.', importance: 'important' }
+      { id: 'pb3', text: 'Powerbank’in kendisinin kaç saatte şarj olduğunu (giriş watt değeri) inceledim.', importance: 'important' },
+      { id: 'pb4', text: 'Etikette Wh değerini gördüm veya V x Ah ile hesapladım ve teknik verilerle tutarlı olduğunu kontrol ettim.', importance: 'important' },
+      { id: 'pb5', text: 'Aynı anda kaç cihaz şarj edeceksem toplam güç paylaşımını inceledim.', importance: 'important' },
+      { id: 'pb6', text: 'Yüksek watt için gerekli olan PD destekli USB-C kabloyu da temin ettim.', importance: 'useful' },
+      { id: 'pb7', text: 'Garanti belgeli alım yaptığımı ve şişme, koku gibi hasar belirtisi olmadığını kontrol ettim.', importance: 'important' },
+      { id: 'pb8', text: 'Uçuş planım varsa havayolunun powerbank kuralını önceden okudum.', importance: 'important' }
     ],
     redFlags: [
-      { id: 'rf_pb1', title: 'Markasız Ucuza 50.000 mAh İddialı Taşınabilir Şarjlar', explanation: 'İçinde kum doldurulmuş pil hücreleri barındırabilen yangın riski taşıyan sahte ürünlerdir.' }
+      { id: 'rf_pb1', title: 'Markasız Ucuza 50.000 mAh İddialı Taşınabilir Şarjlar', explanation: 'İçinde kum doldurulmuş pil hücreleri barındırabilen yangın riski taşıyan sahte ürünlerdir.' },
+      { id: 'rf_pb2', title: 'Etiketinde Wh Değeri, Sertifika ve Üretici Bilgisi Olmayan Ürünler', explanation: 'Güvenlik testleri ve izlenebilirlik olmadan satılan lityum bataryalar ısınma ve yangın riski taşıyabilir.' },
+      { id: 'rf_pb3', title: 'Şişmiş, Isınan veya Koku Yapan Powerbank', explanation: 'Bu belirtiler hücre hasarına işaret eder; kullanmayı bırakın, şarj etmeyin ve atık pil toplama noktasına teslim edin.' }
+    ],
+    questions: [
+      { id: 'q_pb1', question: 'Hangi USB-C PD güç profillerini (örn. 9 V, 15 V, 20 V) ve kaç watt destekliyor?', whyItMatters: 'Laptop ve yeni nesil telefonlar belirli voltaj profillerini ister; desteklenmiyorsa hızlı şarj çalışmaz.', target: 'seller' },
+      { id: 'q_pb2', question: 'Powerbankin garanti süresi ne kadar ve servis desteği var mı?', whyItMatters: 'Batarya ömrü sınırlıdır; garanti ve servis desteği sorun anında belirleyicidir.', target: 'seller' },
+      { id: 'q_pb3', question: 'Esas olarak neyi şarj edeceğim: yalnızca telefon mu, tablet ve laptop da mı?', whyItMatters: 'Hedef cihaz; gereken watt, kapasite ve ürün boyutunu belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_pb1', title: 'Günlük Telefon Şarjı', description: 'Hafif ve cebe sığan, 20W PD destekli orta kapasiteli bir model çoğu kullanıcı için yeterlidir.', recommendedCriteriaIds: ['wattage', 'capacity', 'input_charge'] },
+      { id: 'sc_pb2', title: 'Laptop ve Tablet Şarjı', description: 'Laptop güç profiline uygun yüksek watt PD çıkış, yeterli Wh ve doğru kablo gerekir.', recommendedCriteriaIds: ['wattage', 'ports', 'safety'] },
+      { id: 'sc_pb3', title: 'Uçak ve Seyahat', description: 'Wh sınırları ve havayolu kuralları belirleyicidir; taşınması serbest olan kapasiteyi seçin.', recommendedCriteriaIds: ['travel_rules', 'capacity', 'safety'] }
     ],
     relatedGuideIds: ['laptop-alirken', 'ikinci-el-iphone-alirken']
   },
@@ -491,25 +533,46 @@ export const GUIDES: Guide[] = [
     description: 'Ergonomi, bel desteği (lumbar support), file kumas havalandırması, 3D/4D kolçak ayarı ve mekanizma kalitesi.',
     intro: [
       'Günde 6-10 saat masa başında çalışan biri için yanlış sandalye seçimi zamanla bel fıtığı ve boyun düzleşmesine yol açabilir.',
-      'Sünger dolgulu suni deri koltuklar terletme yaparken; ayarlanabilir bel destekli tam file (mesh) koltuklar en iyi omurga desteğini sunar.'
+      'Her gövdeye uyan tek bir koltuk yoktur; boy, kilo ve çalışma süresi değiştikçe uygun ayarlar da değişir. Oturma yüksekliği, oturma derinliği, bel desteği ve kolçak yüksekliği birlikte ayarlanabiliyorsa koltuk vücuda uyar; aksi halde vücut koltuğa uymak zorunda kalır. Ofis koltukları için EN 1335 gibi standartlara uygunluk bilgisini üreticiden isteyin.',
+      'Mağazada kısa süreli oturmak yetmez; mümkünse en az 10-15 dakika oturun, ayakların yere tam basıp basmadığına, dizlerin kalçayla yaklaşık aynı hizada olup olmadığına ve sırtın desteklenip desteklenmediğine bakın. Mekanizma ve gaz pistonu aşınan parçalardır; garanti süresi ve yedek parça bulunabilirliği ilk günkü konfor kadar önemlidir. Uzun süre oturmak koltuktan bağımsız olarak düzenli molayla dengelenmelidir.'
     ],
     keywords: ['çalışma koltuğu', 'ergonomik sandalye', 'ofis koltuğu', 'bel desteği', 'file koltuk'],
     aliases: ['ofis sandalyesi', 'oyuncu koltuğu', 'ergonomik koltuk'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'lumbar', title: '1. Ayarlanabilir Yükseklik ve Derinlikli Bel Desteği', description: 'Omurganın doğal S kavisini destekleyerek bel boşluğunu tam doldurmalıdır.', importance: 'critical' },
       { id: 'mesh', title: '2. Nefes Alabilir File (Mesh) Kumaş', description: 'Yaz aylarında terlemeyi önler ve vücut ağırlığını eşit dağıtır.', importance: 'important' },
-      { id: 'armrest', title: '3. 3D / 4D Ayarlanabilir Kolçaklar', description: 'Omuz kaslarının zorlanmaması için kolçakların masa seviyesine tam hizalanması gerekir.', importance: 'important' }
+      { id: 'armrest', title: '3. 3D / 4D Ayarlanabilir Kolçaklar', description: 'Omuz kaslarının zorlanmaması için kolçakların masa seviyesine tam hizalanması gerekir.', importance: 'important' },
+      { id: 'seat_depth', title: '4. Oturma Derinliği ve Yükseklik Aralığı', description: 'Oturma derinliği ayarı, sırtınız dayanaktayken diz arkasıyla koltuk ucu arasında yaklaşık 2-3 parmak boşluk kalmasını sağlar. Yükseklik aralığı, ayaklarınız yere tam basarken dirseklerin masayla yaklaşık 90° yapacağı şekilde boyunuza yetmelidir.', importance: 'critical' },
+      { id: 'tilt', title: '5. Geriye Yaslanma (Tilt) Mekanizması', description: 'Senkron mekanizma sırt dayanağı ve oturma yüzeyini birlikte hareket ettirir. Kilitleme ve gerginlik ayarı olan modeller farklı kiloya ve çalışma biçimine uyum sağlar.', importance: 'important' },
+      { id: 'build_quality', title: '6. Gaz Pistonu, Taban ve Tekerlek Kalitesi', description: 'Gaz pistonu sınıfı ve taşıma kapasitesi etiket veya kılavuzdan doğrulanmalıdır. Parke gibi sert zeminlerde yumuşak kaplamalı tekerlekler daha uygundur; denemede gıcırdama veya çökme olmamalıdır.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'ck1', text: 'Bel desteğinin yüksekliğinin ayarlanabilir olduğunu kontrol ettim.', importance: 'critical' },
       { id: 'ck2', text: 'Oturma derinliği ayarı var mı inceledim.', importance: 'important' },
-      { id: 'ck3', text: 'Amortisörün Class-4 sertifikalı (yüksek kilo taşıma kapasiteli) olduğunu doğruladım.', importance: 'important' }
+      { id: 'ck3', text: 'Amortisörün Class-4 sertifikalı (yüksek kilo taşıma kapasiteli) olduğunu doğruladım.', importance: 'important' },
+      { id: 'ck4', text: 'Ayaklarım yere tam basarken dirseklerimin masayla yaklaşık 90 derece yaptığını denemede kontrol ettim.', importance: 'critical' },
+      { id: 'ck5', text: 'Koltuğun boy ve kilo kapasitesinin bana uygun olduğunu üreticinin teknik bilgisinden doğruladım.', importance: 'important' },
+      { id: 'ck6', text: 'Geriye yaslanma mekanizmasının kilitlenebildiğini ve gerginlik ayarının olduğunu denedim.', importance: 'important' },
+      { id: 'ck7', text: 'Garanti süresini ve mekanizma, gaz pistonu ve tekerlek için yedek parça temin edilip edilemediğini sordum.', importance: 'important' },
+      { id: 'ck8', text: 'Mümkünse koltukta en az 10-15 dakika oturarak denedim veya iade/deneme koşullarını öğrendim.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_ck1', title: 'Ergonomik Olmayan Gösterişli Ucuz Oyuncu Koltukları', explanation: 'Düz sırt yapısı ve terleten suni derisiyle omurga sağlığına zarar verir.' }
+      { id: 'rf_ck1', title: 'Ergonomik Olmayan Gösterişli Ucuz Oyuncu Koltukları', explanation: 'Düz sırt yapısı ve terleten suni derisiyle omurga sağlığına zarar verir.' },
+      { id: 'rf_ck2', title: 'Hiç Ayarı Olmayan veya Yalnızca Yükseklik Ayarlı Koltuklar', explanation: 'Bel desteği, oturma derinliği ve kolçak ayarı olmayan koltuk, saatlerce çalışan biri için tek tip bir oturuşa zorlar.' },
+      { id: 'rf_ck3', title: 'Garanti ve Yedek Parça Güvencesi Olmayan Satıcılar', explanation: 'Mekanizma veya gaz pistonu arızalandığında parça bulunamazsa koltuğun tamamı kullanılamaz hale gelir.' }
+    ],
+    questions: [
+      { id: 'q_ck1', question: 'Hangi boy ve kilo aralığı için tasarlandı ve gaz pistonu sınıfı nedir?', whyItMatters: 'Aralık dışındaki kullanıcılar için koltuk yanlış oturuşa veya erken aşınmaya yol açabilir.', target: 'seller' },
+      { id: 'q_ck2', question: 'Garanti süresi nedir ve garanti mekanizma, gaz pistonu ve file kumaşı kapsıyor mu?', whyItMatters: 'Aşınan parçaların hangisinin ne kadar süre güvence altında olduğu toplam maliyeti etkiler.', target: 'seller' },
+      { id: 'q_ck3', question: 'Günde kaç saat oturuyorum ve belim, boynum veya omzumda şikayet var mı?', whyItMatters: 'Şikayet varsa koltuğa ek olarak masa yüksekliği, monitör konumu ve gerekirse bir uzman görüşü gerekir.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_ck1', title: 'Günde 8 Saat ve Üzeri Ev/Ofis Çalışması', description: 'Tam ayarlanabilir ergonomi, kaliteli mekanizma ve havalandırma öncelik taşır.', recommendedCriteriaIds: ['lumbar', 'seat_depth', 'armrest', 'tilt'] },
+      { id: 'sc_ck2', title: 'Sıcak İklim veya Terleme Sorunu', description: 'Nefes alan file sırt ve oturma yüzeyi konforu doğrudan etkiler.', recommendedCriteriaIds: ['mesh', 'lumbar', 'build_quality'] },
+      { id: 'sc_ck3', title: 'Birden Fazla Kişinin Kullandığı Koltuk', description: 'Hızlı ayarlanabilir yükseklik, derinlik ve gerginlik gerekir; farklı kullanıcı boylarına uyum önemlidir.', recommendedCriteriaIds: ['seat_depth', 'tilt', 'build_quality'] }
     ],
     relatedGuideIds: ['laptop-alirken', 'klima-alirken', 'mikrofon-alirken'],
     journeyIds: ['home-office-kuruyorum']
@@ -566,25 +629,46 @@ export const GUIDES: Guide[] = [
     description: 'Travel sistem vs. Baston puset, ağırlık, katlanma mekanizması, süspansiyon kalitesi ve bagaj kaplama hacmi.',
     intro: [
       'Bebek arabasında ebeveynlerin en çok zorlandığı konu, arabanın ağırlığı ve tek elle katlanabilme pratikliğidir.',
-      'Asansörsüz bir evde yaşıyorsanız veya araba bagajınız küçükse ağır travel sistemler kısa sürede eziyete dönüşebilir.'
+      'Güvenlik temeldir: tekerlekli bebek arabaları için Avrupa standardı EN 1888 serisidir (EN 1888-1, doğumdan yaklaşık 15 kg a kadar olanlar için). Ürünün standarda uygunluğunu ve kullanım kılavuzundaki yaş, kilo sınırlarını üreticiden doğrulayın.',
+      'Yenidoğan için sırtı düz yatacak bir yatak (portbebe veya tam yatırılabilen oturak) tercih edilir; oturma pozisyonunun hangi aydan itibaren uygun olduğu üretici talimatına ve çocuk doktorunun önerisine göre belirlenmelidir. Fren sisteminin, katlanma kilidinin ve kemerin sağlamlığı mağazada elle denenmelidir. Sapa ağır çanta asmak arabayı devirebilir; üreticinin bu konudaki sınırı kılavuzda yer alır.'
     ],
     keywords: ['bebek arabası', 'travel sistem', 'puset', 'baston bebek arabası', 'katlanır puset'],
     aliases: ['puset alırken', 'bebek arabalari'],
-    estimatedReadTimeMinutes: 5,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'fold_weight', title: '1. Ağırlık ve Tek Elle Katlanma', description: 'Arabanın boş ağırlığı (ideal 6-9 kg) ve kucakta bebek varken tek elle katlanabilmesi şarttır.', importance: 'critical' },
       { id: 'suspension', title: '2. Tekerlek Süspansiyonu ve Bilye Yapısı', description: 'Bozuk kaldırımlarda bebeğin sarsılmaması için kaliteli rulmanlı tekerlekler gereklidir.', importance: 'important' },
-      { id: 'trunk_space', title: '3. Bagaj Kaplama Hacmi', description: 'Katlandığında aracınızın bagajına sığıp sığmadığı bizzat denenmelidir.', importance: 'important' }
+      { id: 'trunk_space', title: '3. Bagaj Kaplama Hacmi', description: 'Katlandığında aracınızın bagajına sığıp sığmadığı bizzat denenmelidir.', importance: 'important' },
+      { id: 'newborn_position', title: '4. Yenidoğan Yatış Pozisyonu', description: 'Yenidoğan için sırtın düz yattığı (yatırılabilen veya portbebe) bir yapı gerekir. Hangi aya kadar bu pozisyonun kullanılacağını üreticiden ve çocuk doktorundan öğrenin.', importance: 'critical' },
+      { id: 'brake_lock', title: '5. Fren ve Katlanma Kilidi Güvenliği', description: 'Park freninin iki tekerleği birden kilitlediğini ve katlanma kilidinin kazara açılmadığını elle test edin. Eğimli zeminde fren denemesi yapmak faydalıdır.', importance: 'critical' },
+      { id: 'handle_fit', title: '6. Sap Yüksekliği ve Kullanıcıya Uyum', description: 'Sap yüksekliği ayarlanabiliyorsa farklı boydaki iki kişi de rahat sürer. Yürürken ayağın tekerleğe veya sepete takılmadığını kontrol edin.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'ba1', text: 'Bebek arabasını tek elle katlayıp açmayı bizzat mağazada denedim.', importance: 'critical' },
       { id: 'ba2', text: 'Aracımın bagajına sığıp sığmadığını ölçtüm.', importance: 'critical' },
-      { id: 'ba3', text: 'Emniyet kemerinin 5 nokta bağlantılı olduğunu doğruladım.', importance: 'critical' }
+      { id: 'ba3', text: 'Emniyet kemerinin 5 nokta bağlantılı olduğunu doğruladım.', importance: 'critical' },
+      { id: 'ba4', text: 'Park frenini iki tekerlekte birden kilitleyip eğimli veya düz zeminde denedim.', importance: 'critical' },
+      { id: 'ba5', text: 'Üreticinin yaş ve kilo sınırlarını ve yenidoğan için uygun yatış seçeneğini kılavuzdan okudum.', importance: 'critical' },
+      { id: 'ba6', text: 'EN 1888 uygunluğunu veya ürün etiketindeki standart bilgisini kontrol ettim.', importance: 'important' },
+      { id: 'ba7', text: 'Sap yüksekliğinin benim ve eşimin boyuna uygun olduğunu mağazada denedim.', importance: 'important' },
+      { id: 'ba8', text: 'Güneşlik, yağmurluk ve alt sepetin kullanım ve temizlik koşullarına baktım.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_ba1', title: '12 kg Üzeri Aşırı Ağır Arabalar', explanation: 'Kısa süre sonra günlük kullanımda taşıması imkansız hale gelir ve yeni kabin boy araba aldırmak zorunda bırakır.' }
+      { id: 'rf_ba1', title: '12 kg Üzeri Aşırı Ağır Arabalar', explanation: 'Kısa süre sonra günlük kullanımda taşıması imkansız hale gelir ve yeni kabin boy araba aldırmak zorunda bırakır.' },
+      { id: 'rf_ba2', title: 'Yaş, Kilo Sınırı veya Standart Bilgisi Bulunmayan Ürünler', explanation: 'Kullanım sınırları ve standart etiketi olmayan ürünlerde güvenlik testlerinin yapıldığı doğrulanamaz.' },
+      { id: 'rf_ba3', title: 'Zayıf Çalışan Fren veya Kendiliğinden Açılan Katlanma Kilidi', explanation: 'Fren tutmuyorsa araba eğimde kayabilir; kilit gevşekse araba katlanabilir. Mağazada bu kusur görülürse ürünü almayın.' }
+    ],
+    questions: [
+      { id: 'q_ba1', question: 'Hangi yaş ve kilo aralığı için tasarlandı ve yenidoğandan itibaren kullanılabiliyor mu?', whyItMatters: 'Yanlış yaşta oturma pozisyonu bebek için uygun olmayabilir; üretici sınırı güvenlik için esastır.', target: 'seller' },
+      { id: 'q_ba2', question: 'Yedek tekerlek, kemer ve kumaş parçaları ayrı temin edilebiliyor mu ve garanti süresi nedir?', whyItMatters: 'Günlük kullanımda tekerlek ve kemer aşınır; yedek parça bulunamazsa araba kullanılamaz hale gelir.', target: 'seller' },
+      { id: 'q_ba3', question: 'Asansörsüz mü yaşıyorum, aracımın bagajı küçük mü, şehir içinde mi yoksa bozuk zeminde mi kullanacağım?', whyItMatters: 'Kullanım yeri; ağırlık, tekerlek tipi ve katlanma boyutu önceliğini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_ba1', title: 'Asansörsüz Ev ve Sık Merdiven Kullanımı', description: 'Hafiflik ve tek elle katlanma öne çıkar; ağır sistemler günlük kullanımda zorlayıcıdır.', recommendedCriteriaIds: ['fold_weight', 'trunk_space', 'handle_fit'] },
+      { id: 'sc_ba2', title: 'Yenidoğan Dönemi', description: 'Düz yatış ve güvenlik donanımı belirleyicidir; üretici ve doktor talimatına uyulmalıdır.', recommendedCriteriaIds: ['newborn_position', 'brake_lock', 'suspension'] },
+      { id: 'sc_ba3', title: 'Seyahat ve Araçla Sık Taşıma', description: 'Katlanmış boyut, ağırlık ve bagaj uyumu önemlidir.', recommendedCriteriaIds: ['fold_weight', 'trunk_space', 'brake_lock'] }
     ],
     relatedGuideIds: ['oto-koltugu-alirken', 'bebek-bezi-alirken'],
     journeyIds: ['bebek-geliyor']
@@ -634,23 +718,45 @@ export const GUIDES: Guide[] = [
     description: 'Cilt dostu malzemeler (paraben/klorsuz), sıvı emicilik, elastik yan bantlar ve sızdırmazlık bariyerleri.',
     intro: [
       'Bebek bezi seçiminde bebeğin kilosuna tam uyum ve ciltte pişik yapmayan hipoalerjenik içerik esastır.',
-      'Sıvıyı jel taneciklerinde hızla hapsederek bebeğin cildine geri vermeyen yüksek emicilikli bezler gece uykusunu kesintisiz kılar.'
+      'Bez bedenleri markadan markaya değişir; ambalajdaki kilo aralığı (örneğin yenidoğan bedeni yaklaşık 2-5 kg, orta bedenler 4-9 kg ve 7-14 kg gibi; markaya göre farklıdır) yalnızca kılavuzdur. Asıl ölçüt, bacak ve belde iz bırakmayan, sızdırmayan uyumdur.',
+      'Yenidoğanda göbek bağı düşene kadar göbek oyuğu olan veya göbeği kapatmayan bezler tercih edilir. Etiketteki dermatolojik test ve içerik (parfüm, losyon, klor ağartması) bilgisi önemlidir, ancak her bebek farklı tepki verebilir; kızarıklık veya tahriş görürseniz kullanımı bırakıp çocuk doktoruna danışın. Yeni markayı önce küçük pakette deneyin.'
     ],
     keywords: ['bebek bezi', 'pişik önleyici bez', 'sızdırmaz bez', 'bebek bakımı'],
     aliases: ['bezi', 'bebek bezi alırken'],
-    estimatedReadTimeMinutes: 3,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 5,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'skin', title: '1. Paraben, Parfüm ve Klor İçermeyen Dokuma', description: 'Hassas yenidoğan cildini korumak için doğal pamuk lifli bezler tercih edilmelidir.', importance: 'critical' },
-      { id: 'absorb', title: '2. Hızlı Sıvı Emicilik ve Kuruluş Hissi', description: 'Sıvının alt tabakaya geçmesini sağlayan kanal teknolojisi pişikleri önler.', importance: 'critical' }
+      { id: 'absorb', title: '2. Hızlı Sıvı Emicilik ve Kuruluş Hissi', description: 'Sıvının alt tabakaya geçmesini sağlayan kanal teknolojisi pişikleri önler.', importance: 'critical' },
+      { id: 'size_fit', title: '3. Doğru Beden ve Bel/Bacak Uyumu', description: 'Ambalaj kilo aralığı yalnızca başlangıçtır: bel bandı sıkmadan sabit durmalı, bacak kenarları bebeğin etinde iz bırakmamalıdır. Sürekli sızıntı çoğunlukla bedenin küçük veya büyük olduğunu gösterir.', importance: 'critical' },
+      { id: 'leak_guard', title: '4. Sızdırmazlık Bariyerleri ve Elastik Bacak Kenarı', description: 'Bacak çevresindeki çift bariyer ve elastik bant gece sızıntısını azaltır. Emiciliği ve sızdırmazlığı inceleme yerine kendi bebeğinizle küçük pakette deneyerek doğrulayın.', importance: 'important' },
+      { id: 'wetness_indicator', title: '5. Islaklık Göstergesi ve Göbek Oyuğu', description: 'Islaklık çizgisi, bezin ne zaman değişeceğini göstermeye yardım eder. Yenidoğanda göbek bağı düşene kadar göbek oyuğu bulunan modeller tahrişi azaltır.', importance: 'useful' },
+      { id: 'certificates', title: '6. Dermatolojik Test ve İçerik Bilgisi', description: 'Üretici bilgisinde dermatolojik test, parfümsüz ve losyonsuz seçenekler aranmalıdır. Test iddiası hassasiyet riskini azaltır ama her bebek için garanti vermez.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'bb1', text: 'Bebeğimin güncel kilo aralığına uygun beden numarasını seçtim.', importance: 'critical' },
-      { id: 'bb2', text: 'Esnek cırt cırtlı yan bant yapısını kontrol ettim.', importance: 'important' }
+      { id: 'bb2', text: 'Esnek cırt cırtlı yan bant yapısını kontrol ettim.', importance: 'important' },
+      { id: 'bb3', text: 'Ambalaj üzerindeki üretici, üretim/son kullanma tarihi ve içerik bilgisini okudum.', importance: 'important' },
+      { id: 'bb4', text: 'Yenidoğan ise göbek bağı düşene kadar göbek oyuğu olan veya göbeği kapatmayan bir model seçtim.', importance: 'important' },
+      { id: 'bb5', text: 'Yeni bir markayı önce küçük pakette deneyip bel ve bacakta iz veya kızarıklık olup olmadığına baktım.', importance: 'important' },
+      { id: 'bb6', text: 'Islaklık göstergesinin çalıştığını ve gece sızıntı olup olmadığını denedim.', importance: 'useful' },
+      { id: 'bb7', text: 'Sızıntı ve iz belirtilerine göre bir üst bedene geçiş zamanını belirledim.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_bb1', title: 'Aşırı Parfümlü Ağartılmış Bezler', explanation: 'Bebeğin cildinde alerjik reaksiyonlara ve pişiğe neden olur.' }
+      { id: 'rf_bb1', title: 'Aşırı Parfümlü Ağartılmış Bezler', explanation: 'Bebeğin cildinde alerjik reaksiyonlara ve pişiğe neden olur.' },
+      { id: 'rf_bb2', title: 'Ambalaj Açık, Nemli veya Koku Yapan Paketler', explanation: 'Depolama ya da ambalaj hasarı hijyen riski doğurur; böyle paketleri kullanmayın.' },
+      { id: 'rf_bb3', title: 'Üretici ve İçerik Bilgisi Olmayan Ürünler', explanation: 'Üretici, parti ve içerik bilgisi bulunmayan bezlerde cilt tahrişi riski izlenemez.' }
+    ],
+    questions: [
+      { id: 'q_bb1', question: 'Bu model hangi kilo aralığı için tasarlandı ve parfüm, losyon veya klor içeriyor mu?', whyItMatters: 'Bez beden ve içerik uyumu, pişik ve sızıntı riskini doğrudan etkiler.', target: 'seller' },
+      { id: 'q_bb2', question: 'Üretim ve son kullanma tarihi nedir ve açılmamış paketin iade/değişim koşulu var mı?', whyItMatters: 'Uygun gelmeyen bezde deneme yapılamıyorsa toplu alım riskli olur.', target: 'seller' },
+      { id: 'q_bb3', question: 'Bebeğimde daha önce kızarıklık veya alerji belirtisi oldu mu ve doktora danıştım mı?', whyItMatters: 'Cilt hassasiyeti varsa marka seçimi ve deneme sırası doktor önerisiyle belirlenmelidir.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_bb1', title: 'Yenidoğan Dönemi', description: 'Hassas cilt, göbek bağı ve sık değişim öne çıkar.', recommendedCriteriaIds: ['skin', 'size_fit', 'wetness_indicator'] },
+      { id: 'sc_bb2', title: 'Gece Uykusu ve Sızıntı Sorunu', description: 'Doğru beden, bariyer ve emicilik belirleyicidir.', recommendedCriteriaIds: ['size_fit', 'absorb', 'leak_guard'] },
+      { id: 'sc_bb3', title: 'Hassas Cilt veya Pişik Eğilimi', description: 'İçerik, test bilgisi ve ilk kullanımda küçük paket denemesi önemlidir.', recommendedCriteriaIds: ['skin', 'certificates', 'absorb'] }
     ],
     relatedGuideIds: ['bebek-arabasi-alirken', 'oto-koltugu-alirken'],
     journeyIds: ['bebek-geliyor']
@@ -732,12 +838,13 @@ export const GUIDES: Guide[] = [
     description: 'USB vs. XLR bağlantısı, Kondenser ve Dinamik kapsül farkları, Kutup deseni (Cardioid) ve dip gürültüsü.',
     intro: [
       'Yayıncılık, podcast veya müzik kaydı için mikrofon seçerken oda akustiği en belirleyici etkendir.',
-      'Yalıtımsız ve yankılı bir odada Kondenser mikrofonlar tüm ortam gürültüsünü toplarken; Dinamik mikrofonlar sadece ağzınıza yakın sesleri alarak tertemiz kayıt sağlar.'
+      'Dinamik mikrofonlar genellikle daha az hassastır ve yakın mesafeden konuşmaya uygundur; bu yüzden yankılı odada ortam sesini daha az toplar. Kondenser mikrofonlar daha hassastır ve ince ayrıntıyı yakalar; iyi yalıtılmış bir odada avantaj sağlar, kötü bir odada yankıyı da kaydeder. XLR kondenser mikrofonlar çalışmak için ses kartından +48V phantom power ister; USB kondenserler ise gücünü USB bağlantısından alır.',
+      'Bağlantı seçimi ileride neyi büyütebileceğinizi belirler. USB mikrofonlar dahili analog-dijital çeviriciyle doğrudan bilgisayara bağlanır ve çoğu zaman kulaklık çıkışı ve doğrudan izleme sunar; ancak mikrofon ve çevirici ayrı ayrı yükseltilemez. XLR mikrofonlar ses kartı ister, fakat mikrofonu ve kartı bağımsız değiştirebilirsiniz. Düşük çıkışlı bazı dinamik mikrofonlar yüksek ve temiz bir ön amfi kazancına ihtiyaç duyar; üreticinin önerdiği kazancı veri sayfasından kontrol edin.'
     ],
     keywords: ['mikrofon', 'usb mikrofon', 'xlr mikrofon', 'dinamik mikrofon', 'kondenser mikrofon', 'shure', 'rode'],
     aliases: ['yayıncı mikrofonu', 'podcast mikrofonu', 'stüdyo mikrofonu'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     reviewedBy: 'Sercan Solmaz',
     reviewedAt: '2026-09-28',
@@ -745,18 +852,36 @@ export const GUIDES: Guide[] = [
     importanceItems: [
       { id: 'type', title: '1. Kapsül Tipi (Dinamik vs. Kondenser)', description: 'Yankılı/gürültülü odalar için Dinamik; akustiği düzenlenmiş stüdyolar için Kondenser mikrofon seçilmelidir.', importance: 'critical' },
       { id: 'connection', title: '2. Bağlantı Türü (USB vs. XLR)', description: 'Tak-çalıştır pratiklik için USB; ses kartı ile profesyonel kontrol için XLR bağlantı tercih edilir.', importance: 'critical' },
-      { id: 'polar', title: '3. Kutup Deseni (Kardioid / Cardioid)', description: 'Arka ve yan sesleri engelleyip sadece ön taraftan gelen sesi alan kardioid kapsül şarttır.', importance: 'important' }
+      { id: 'polar', title: '3. Kutup Deseni (Kardioid / Cardioid)', description: 'Arka ve yan sesleri engelleyip sadece ön taraftan gelen sesi alan kardioid kapsül şarttır.', importance: 'important' },
+      { id: 'phantom_need', title: '4. Phantom Power (+48V) İhtiyacı', description: 'Kondenser XLR mikrofonlar ses kartından +48V phantom power ister; dinamik mikrofonlar genellikle istemez. Şerit (ribbon) mikrofonlarda üreticinin talimatı olmadan phantom power açmayın, bazı modeller zarar görebilir.', importance: 'critical' },
+      { id: 'gain_preamp', title: '5. Ön Amfi Kazancı ve Dip Gürültüsü', description: 'Düşük çıkışlı dinamik mikrofonlar yüksek kazanç ister; zayıf bir ön amfi bu kazançta tıslama (dip gürültüsü) üretir. Mikrofonun hassasiyetini ve kartın ön amfi kazancını veri sayfalarından karşılaştırın.', importance: 'critical' },
+      { id: 'technique', title: '6. Mesafe, Yakınlık Etkisi ve Aksesuarlar', description: 'Kardioid mikrofonlarda kaynağa yaklaştıkça bas frekanslar artar (yakınlık etkisi). Konuşma için kısa mesafe, pop filtre, şok emici ve mikrofon kolu kayıt kalitesini donanım kadar etkiler.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'mi1', text: 'Odamın ses yalıtım durumuna göre Dinamik veya Kondenser seçimimi yaptım.', importance: 'critical' },
       { id: 'mi2', text: 'XLR seçeceksem harici ses kartı bütçesini hesaba kattım.', importance: 'critical' },
-      { id: 'mi3', text: 'Pop filtre ve şok emici (shock mount) desteği var mı kontrol ettim.', importance: 'important' }
+      { id: 'mi3', text: 'Pop filtre ve şok emici (shock mount) desteği var mı kontrol ettim.', importance: 'important' },
+      { id: 'mi4', text: 'Kondenser XLR seçtiysem ses kartımın +48V phantom power sağladığını doğruladım.', importance: 'critical' },
+      { id: 'mi5', text: 'Mikrofonun hassasiyetini ve kartın ön amfi kazancının yeterli ve temiz olduğunu veri sayfalarından kontrol ettim.', importance: 'important' },
+      { id: 'mi6', text: 'Mikrofon kolu, XLR kablo ve pop filtre gibi gerekli aksesuarları bütçeye ekledim.', importance: 'important' },
+      { id: 'mi7', text: 'USB seçtiysem kulaklık çıkışı ve doğrudan izleme (gecikmesiz kendi sesimi duyma) özelliğinin olduğunu kontrol ettim.', importance: 'important' },
+      { id: 'mi8', text: 'Kullanım amacıma göre kutup desenine (kardioid, çok yönlü, sekiz şekli gibi) baktım.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_mi1', title: 'Yalıtımsız Odada Hassas Kondenser Mikrofon Kullanmak', explanation: 'Klavye sesleri, sokaktaki araçlar ve oda ortam yankısı kayda biner.' }
+      { id: 'rf_mi1', title: 'Yalıtımsız Odada Hassas Kondenser Mikrofon Kullanmak', explanation: 'Klavye sesleri, sokaktaki araçlar ve oda ortam yankısı kayda biner.' },
+      { id: 'rf_mi2', title: 'XLR Mikrofonu Ses Kartı Olmadan Planlamak', explanation: 'XLR çıkışlı mikrofon doğrudan bilgisayara takılmaz; ses kartı ve kablo maliyeti baştan hesaba katılmalıdır.' },
+      { id: 'rf_mi3', title: 'Teknik Veri Olmadan Yalnızca Stüdyo Kalitesi İddiası', explanation: 'Kutup deseni, frekans cevabı, hassasiyet ve gürültü gibi bilgi sunmayan ürünlerde gerçek performans doğrulanamaz.' },
+      { id: 'rf_mi4', title: 'Şerit Mikrofonla Phantom Power Açmak', explanation: 'Şerit mikrofonlarda yanlışlıkla açılan phantom power bazı modellerde zarara yol açabilir; üretici talimatı esastır.' }
     ],
     questions: [
-      { id: 'q_mi1', question: 'Gain Boost / Cloudlifter gibi ek ön amfiye ihtiyaç duyuyor mu?', whyItMatters: 'Shure SM7B gibi dinamik mikrofonların ekstra güç harcamasını önceden bilmek için.', target: 'seller' }
+      { id: 'q_mi1', question: 'Gain Boost / Cloudlifter gibi ek ön amfiye ihtiyaç duyuyor mu?', whyItMatters: 'Shure SM7B gibi dinamik mikrofonların ekstra güç harcamasını önceden bilmek için.', target: 'seller' },
+      { id: 'q_mi2', question: 'Mikrofon phantom power gerektiriyor mu ve kutup deseni değiştirilebilir mi?', whyItMatters: 'Ses kartı uyumu ve kayıt senaryosu bu iki bilgiye bağlıdır.', target: 'seller' },
+      { id: 'q_mi3', question: 'Hangi sesi kaydedeceğim (konuşma, vokal, enstrüman) ve odam yankılı mı, gürültülü mü?', whyItMatters: 'Kaynak ve oda; dinamik veya kondenser ve kutup deseni seçimini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_mi1', title: 'Evde Yayın veya Podcast, Yalıtımsız Oda', description: 'Yakın mesafe, dinamik kapsül ve kardioid desen oda sesini azaltır.', recommendedCriteriaIds: ['type', 'polar', 'technique'] },
+      { id: 'sc_mi2', title: 'Hızlı Kurulum, Tak-Çalıştır Kayıt', description: 'USB mikrofon ek donanım gerektirmeden hemen kullanım sağlar.', recommendedCriteriaIds: ['connection', 'polar', 'technique'] },
+      { id: 'sc_mi3', title: 'Müzik Kaydı ve Büyüyebilen Stüdyo', description: 'XLR mikrofon, ses kartı, phantom power ve kazanç planı birlikte ele alınmalıdır.', recommendedCriteriaIds: ['connection', 'phantom_need', 'gain_preamp', 'type'] }
     ],
     relatedGuideIds: ['ses-karti-alirken', 'laptop-alirken', 'calisma-koltugu-alirken'],
     journeyIds: ['home-office-kuruyorum']
@@ -772,12 +897,13 @@ export const GUIDES: Guide[] = [
     description: 'Preamp kalitesi, dBRms dip gürültüsü, Örnekleme Hızı (24-bit / 192kHz), Phantom Power (+48V) ve doğrudan izleme (Direct Monitor).',
     intro: [
       'Ses kartı, enstrüman ve XLR mikrofonlardan gelen analojik sinyalleri sıfır kayıpla dijitale çeviren stüdyo beynidir.',
-      'Düşük kaliteli preamplatörler dip ses tıslaması (noise floor) oluşturur. Temiz kayıt için yüksek EIN (-128 dBu) ve +48V Phantom Power desteği şarttır.'
+      'Ses kartı seçerken ilk soru kaç girişe ve çıkışa ihtiyacınız olduğudur: tek mikrofon için 2 giriş yeterken, bir mikrofon ve bir enstrümanı (gitar gibi Hi-Z giriş) aynı anda kaydetmek için iki kombo giriş gerekir. Çıkışta ise monitör hoparlör ve kulaklık için dengeli TRS veya XLR çıkışlar aranmalıdır.',
+      'Örnekleme hızı ve bit derinliği genellikle abartılır: çoğu müzik ve yayın işi için 24-bit/48 kHz yeterlidir; 96 kHz ve üzeri dosya boyutunu ve işlemci yükünü artırır. Asıl fark ön amfi kalitesinde ve sürücüdedir. Gecikme (latency) tampon (buffer) boyutuna bağlıdır; 128 örneklik tampon 48 kHz de yaklaşık 2,7 ms tek yönlü gecikme verir. Windows için ASIO, macOS için Core Audio uyumlu sürücü gerekir; bazı kartlar sürücüsüz (class-compliant) çalışır ama tüm özellikleri sunmayabilir.'
     ],
     keywords: ['ses kartı', 'audio interface', 'focusrite', 'preamp', '48v phantom power', 'xlr ses kartı'],
     aliases: ['audio interface', 'harici ses kartı', 'stüdyo ses kartı'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     reviewedBy: 'Sercan Solmaz',
     reviewedAt: '2026-09-28',
@@ -785,15 +911,36 @@ export const GUIDES: Guide[] = [
     importanceItems: [
       { id: 'preamp', title: '1. Preamp Kalitesi ve Düşük Dip Gürültüsü (EIN)', description: 'Mikrofon sinyalini yükseltirken tıslama yapmayan temiz preamp katı kritik önem taşır.', importance: 'critical' },
       { id: 'phantom', title: '2. +48V Phantom Power Desteği', description: 'Kondenser mikrofonları beslemek için bağımsız +48V güç anahtarı bulunmalıdır.', importance: 'critical' },
-      { id: 'direct_monitor', title: '3. Donanımsal Sıfır Gecikmeli İzleme (Direct Monitoring)', description: 'Kendi sesinizi bilgisayar yazılımı gecikmesi olmadan kulaklıktan anında duymanızı sağlar.', importance: 'important' }
+      { id: 'direct_monitor', title: '3. Donanımsal Sıfır Gecikmeli İzleme (Direct Monitoring)', description: 'Kendi sesinizi bilgisayar yazılımı gecikmesi olmadan kulaklıktan anında duymanızı sağlar.', importance: 'important' },
+      { id: 'latency_driver', title: '4. Sürücü ve Düşük Gecikme (ASIO / Core Audio)', description: 'Windows için ASIO, macOS için Core Audio uyumlu kararlı sürücü gerekir. Tampon boyutu küçüldükçe gecikme azalır ancak işlemci yükü artar; sürücünün sizin işletim sisteminizin güncel sürümünü desteklediğini doğrulayın.', importance: 'critical' },
+      { id: 'io_inputs', title: '5. Giriş/Çıkış Sayısı ve Hi-Z Enstrüman Girişi', description: 'Aynı anda kaç kaynak kaydedeceğinizi belirleyin. Elektro gitar ve bas için Hi-Z (enstrüman) giriş, hoparlörler için dengeli TRS çıkış, gerekirse MIDI ve ek dijital girişler arayın.', importance: 'important' },
+      { id: 'format_rate', title: '6. Örnekleme Hızı ve Bit Derinliği', description: '24-bit/48 kHz çoğu iş için yeterlidir; 96 kHz müzik ve ses tasarımında kullanılabilir. Daha yüksek değerler dosya boyutunu, işlemci yükünü ve gecikmeyi artırır; kartın desteklediği en yüksek değer kalite garantisi değildir.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'sk1', text: 'Kullanacağım enstrüman ve mikrofon sayısına göre giriş/çıkış (2 in / 2 out) sayısını belirledim.', importance: 'critical' },
       { id: 'sk2', text: '+48V Phantom Power anahtarı olduğunu teyit ettim.', importance: 'critical' },
-      { id: 'sk3', text: 'İşletim sistemimle (macOS / Windows ASIO) sürücü uyumluluğunu kontrol ettim.', importance: 'important' }
+      { id: 'sk3', text: 'İşletim sistemimle (macOS / Windows ASIO) sürücü uyumluluğunu kontrol ettim.', importance: 'important' },
+      { id: 'sk4', text: 'Gitar veya bas kaydedeceksem Hi-Z enstrüman girişi olduğunu kontrol ettim.', importance: 'important' },
+      { id: 'sk5', text: 'Kartın veri sayfasında EIN (dBu) ve dinamik aralık değerlerini ve hangi kazançta ölçüldüklerini inceledim.', importance: 'important' },
+      { id: 'sk6', text: 'Mikrofonum yüksek kazanç gerektiriyorsa kartın temiz kazanç miktarını veri sayfasından kontrol ettim.', importance: 'important' },
+      { id: 'sk7', text: 'Kartın USB tipinin (USB-C/USB-A) bilgisayarımın portuyla uyumunu ve güç ihtiyacını kontrol ettim.', importance: 'useful' },
+      { id: 'sk8', text: 'Kulaklık ve monitör çıkışlarının ayrı ses seviyesi ayarı olduğunu kontrol ettim.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_sk1', title: 'ASIO Sürücü Desteği Olmayan Ucuz Ses Kartları', explanation: 'Windows sistemlerde yüksek gecikmeye (latency) neden olur ve müzik kaydını imkansızlaştırır.' }
+      { id: 'rf_sk1', title: 'ASIO Sürücü Desteği Olmayan Ucuz Ses Kartları', explanation: 'Windows sistemlerde yüksek gecikmeye (latency) neden olur ve müzik kaydını imkansızlaştırır.' },
+      { id: 'rf_sk2', title: 'Veri Sayfasında EIN ve Dinamik Aralık Olmadan Yalnızca 192 kHz Vurgusu', explanation: 'Yüksek örnekleme hızı tek başına ses kalitesini göstermez; ön amfi gürültüsü ve çevirici kalitesi daha belirleyicidir.' },
+      { id: 'rf_sk3', title: 'Güncel İşletim Sistemini Desteklemeyen Sürücü', explanation: 'Sürücü güncellenmediyse yeni Windows veya macOS sürümlerinde kayıt kararsızlığı ve kesintiler yaşanabilir.' },
+      { id: 'rf_sk4', title: 'Phantom Power Anahtarı Tüm Kanalları Birlikte Açan Kartlar ve Şerit Mikrofon Riski', explanation: 'Şerit mikrofon bağlıyken phantom power açmak bazı modellerde zarar verebilir; kanal bazlı anahtar veya net uyarı bu riski azaltır.' }
+    ],
+    questions: [
+      { id: 'q_sk1', question: 'Kartın EIN ve maksimum temiz kazanç değeri nedir ve phantom power kanal bazında mı açılıyor?', whyItMatters: 'Düşük çıkışlı dinamik mikrofonlar ve hassas şerit mikrofonlar için bu değerler belirleyicidir.', target: 'seller' },
+      { id: 'q_sk2', question: 'Sürücü güncel işletim sistemimde (Windows ASIO / macOS) destekleniyor mu?', whyItMatters: 'Sürücü yoksa veya eskiyse gecikme ve kararsızlık yaşanır.', target: 'seller' },
+      { id: 'q_sk3', question: 'Aynı anda kaç mikrofon ve enstrüman kaydedeceğim ve kulaklıkta kendimi gecikmesiz duymak istiyor muyum?', whyItMatters: 'Giriş sayısı ve doğrudan izleme ihtiyacı doğru model sınıfını belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_sk1', title: 'Yayıncı ve Podcast, Tek Mikrofon', description: '2 girişli kart, temiz ön amfi ve doğrudan izleme çoğu zaman yeterlidir.', recommendedCriteriaIds: ['preamp', 'phantom', 'direct_monitor'] },
+      { id: 'sc_sk2', title: 'Vokal ve Gitar Kaydı', description: 'Hi-Z giriş, düşük gecikme ve kararlı sürücü gerekir.', recommendedCriteriaIds: ['io_inputs', 'latency_driver', 'direct_monitor'] },
+      { id: 'sc_sk3', title: 'Büyüyen Ev Stüdyosu', description: 'Daha fazla giriş, yüksek kazançlı temiz ön amfi ve uygun örnekleme ayarı planlanmalıdır.', recommendedCriteriaIds: ['preamp', 'io_inputs', 'format_rate', 'phantom'] }
     ],
     relatedGuideIds: ['mikrofon-alirken', 'laptop-alirken'],
     journeyIds: ['home-office-kuruyorum']
