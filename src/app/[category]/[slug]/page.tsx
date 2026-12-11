@@ -12,6 +12,7 @@ import RedFlags from '@/components/RedFlags';
 import SellerQuestions from '@/components/SellerQuestions';
 import AmazonSearchBox from '@/components/AmazonSearchBox';
 import { getAmazonSearches } from '@/data/amazonSearches';
+import { getSeoOverride } from '@/data/seoOverrides';
 import GuideCard from '@/components/GuideCard';
 import ScenarioContainer from './ScenarioContainer';
 import { ChevronRight, Clock, CheckSquare, Calendar, ShieldCheck, Compass, Calculator } from 'lucide-react';
@@ -65,17 +66,20 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
 
   const url = `https://neleredikkat.com/${guide.categorySlug}/${guide.slug}`;
   const ogImage = `/og/${guide.categorySlug}/${guide.slug}.png`;
+  const seo = getSeoOverride(guide.slug);
+  const seoTitle = seo?.title ?? guide.title;
+  const seoDescription = seo?.description ?? guide.description;
 
   return {
-    title: `${guide.title}`,
-    description: guide.description,
+    title: seoTitle,
+    description: seoDescription,
     keywords: guide.keywords,
     alternates: {
       canonical: url
     },
     openGraph: {
-      title: `${guide.title}`,
-      description: guide.description,
+      title: seoTitle,
+      description: seoDescription,
       url,
       type: 'article',
       publishedTime: guide.lastUpdated,
@@ -83,8 +87,8 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${guide.title}`,
-      description: guide.description,
+      title: seoTitle,
+      description: seoDescription,
       images: [ogImage]
     }
   };
