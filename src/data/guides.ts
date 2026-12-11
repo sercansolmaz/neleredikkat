@@ -315,25 +315,47 @@ export const GUIDES: Guide[] = [
     description: 'Sürücü tecrübesine uygun motor hacmi (cc), fren sistemi (ABS), kullanım amacı (Scooter / Commuter / Naked / Enduro) seçimi.',
     intro: [
       'İlk kez motosiklet alacak kişilerin en sık yaptığı hata, yüksek motor hacmine (cc) sahip ve ağır bir motosikletle başlamaktır.',
-      'Sürüş güvenliği için çift kanal ABS fren sistemine sahip ve yedek parça erişimi kolay modeller tercih edilmelidir.'
+      'Sürüş güvenliği için çift kanal ABS fren sistemine sahip ve yedek parça erişimi kolay modeller tercih edilmelidir.',
+      'Motosiklet seçimi ehliyet sınıfıyla başlar: AB düzenlemesindeki A1 (125 cc’ye kadar, 11 kW sınırı), A2 (35 kW’a kadar) ve A (sınırsız) sınıfları hangi motorları kullanabileceğinizi belirler. Güncel sınırları ve ehliyet geçiş koşullarını resmi kaynaktan doğrulayın.',
+      'Satın alma maliyeti toplamın yalnızca bir kısmıdır. Zorunlu trafik sigortası, yıllık vergi, periyodik bakım, lastik ve koruyucu ekipman gibi yıllık giderleri satın almadan önce kalem kalem çıkarın; modelin servis ağında bakım ve parça fiyatlarını sorun.'
     ],
     keywords: ['motosiklet', 'motor alırken', 'abs fren', 'scooter', '250cc motor'],
     aliases: ['motor', 'moped', 'scooter alırken'],
-    estimatedReadTimeMinutes: 5,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
-      { id: 'abs', title: '1. Çift Kanal ABS Fren Sistemi', description: 'Islak ve kaygan zeminlerde tekerleklerin kilitlenmesini önleyen ABS hayati önem taşır.', importance: 'critical' },
-      { id: 'cc', title: '2. Sürücü Tecrübesine Uygun cc ve Beygir Gücü', description: 'Başlangıç seviyesindeki sürücüler için 125cc - 250cc hafif modeller önerilir.', importance: 'critical' },
-      { id: 'parts_network', title: '3. Servis Ağı ve Yedek Parça Fiyatları', description: 'Düşme/devrilme durumlarında plastik grenaj ve yedek parça temin süreleri incelenmelidir.', importance: 'important' }
+      { id: 'abs', title: '1. Çift Kanal ABS Fren Sistemi', description: 'Islak ve kaygan zeminlerde tekerleklerin kilitlenmesini önleyen ABS hayati önem taşır. AB’de 125 cc üzeri yeni motosikletlerde ABS zorunludur; ikinci kanal (hem ön hem arka tekerde ABS) olup olmadığını teknik özellik sayfasından doğrulayın.', importance: 'critical' },
+      { id: 'cc', title: '2. Sürücü Tecrübesine Uygun cc ve Beygir Gücü', description: 'Başlangıç seviyesindeki sürücüler için 125cc - 250cc hafif modeller önerilir. Motor hacminin yanında kW cinsinden güce ve kuru/ıslak ağırlığa bakın; güç-ağırlık oranı yükseldikçe gaz tepkisi sertleşir.', importance: 'critical' },
+      { id: 'parts_network', title: '3. Servis Ağı ve Yedek Parça Fiyatları', description: 'Düşme/devrilme durumlarında plastik grenaj ve yedek parça temin süreleri incelenmelidir.', importance: 'important' },
+      { id: 'license', title: '4. Ehliyet Sınıfı Uyumu (A1 / A2 / A)', description: 'Motosikletin gücü (kW) ve güç-ağırlık oranı ehliyet sınıfınızın sınırlarına uymalıdır. Sınır dışı bir model kullanmak sigorta teminatını da tartışmalı hale getirebilir; satıcıdan değil resmi kaynaktan doğrulayın.', importance: 'critical' },
+      { id: 'ergonomics', title: '5. Sele Yüksekliği, Ağırlık ve Ergonomi', description: 'Dururken iki ayağınızın en azından parmak ucuyla yere basması ve motoru park yerinde rahat dik tutabilmeniz gerekir. Sele yüksekliği genellikle milimetre cinsinden üretici sayfasında yazar; gidon ve ayak mesafesini oturarak deneyin.', importance: 'important' },
+      { id: 'running_costs', title: '6. Yıllık İşletme Maliyeti', description: 'Zorunlu trafik sigortası, yıllık vergi, periyodik bakım (yağ, filtre, zincir/kayış), lastik ve yakıt tüketimi (L/100 km) birlikte hesaplanmalıdır. Rakamlar için güncel sigorta teklifi ve yetkili servis fiyat listesi isteyin.', importance: 'useful' }
     ],
     checklistItems: [
       { id: 'mo1', text: 'Motosikletin sele yüksekliğini ve kendi boyuma uygunluğunu durarak denedim.', importance: 'critical' },
       { id: 'mo2', text: 'Çift kanal ABS fren sistemi standart olarak var mı kontrol ettim.', importance: 'critical' },
-      { id: 'mo3', text: 'Ekipman (Kask, Mont, Eldiven) için bütçe ayırdığımdan emin oldum.', importance: 'critical' }
+      { id: 'mo3', text: 'Ekipman (Kask, Mont, Eldiven) için bütçe ayırdığımdan emin oldum.', importance: 'critical' },
+      { id: 'mo4', text: 'Motosikletin gücünün (kW) ehliyet sınıfıma uygun olduğunu resmi kaynaktan doğruladım.', importance: 'critical' },
+      { id: 'mo5', text: 'Motoru yerinden iterek ve park pozisyonunda kaldırarak ağırlığını kontrol ettim.', importance: 'important' },
+      { id: 'mo6', text: 'Yetkili servisin yakınlığını ve periyodik bakım ücretlerini sordum.', importance: 'important' },
+      { id: 'mo7', text: 'Zorunlu trafik sigortası teklifini satın almadan önce aldım.', importance: 'important' }
     ],
     redFlags: [
-      { id: 'rf_mo1', title: 'ABS Bulunmayan Yüksek Güçlü Motorlar', explanation: 'Panik fren anında ön tekerin kilitlenerek sürücünün düşmesine yol açar.' }
+      { id: 'rf_mo1', title: 'ABS Bulunmayan Yüksek Güçlü Motorlar', explanation: 'Panik fren anında ön tekerin kilitlenerek sürücünün düşmesine yol açar.' },
+      { id: 'rf_mo2', title: 'Ehliyet Sınıfınızın Üstünde Güçlü Motor Almak', explanation: 'Sınıfınız dışındaki bir motosikleti kullanmak hem yasal sorun hem de sigorta ve hasar süreçlerinde risk yaratır.' },
+      { id: 'rf_mo3', title: 'Ekipman Bütçesi Bırakmadan Motor Almak', explanation: 'Kask, mont, eldiven ve bot olmadan sürüş düşmede yaralanma riskini ciddi biçimde artırır; ekipman bütçeden sonra düşünülmemelidir.' }
+    ],
+    questions: [
+      { id: 'q_mo1', question: 'Bu modelin ehliyet sınıfı A1 / A2 / A uyumu nedir, güç sınırlayıcı kiti var mı?', whyItMatters: 'Ehliyetinizle kullanabileceğiniz modeli baştan netleştirmek için.', target: 'seller' },
+      { id: 'q_mo2', question: 'Periyodik bakım aralıkları ve ücretleri nedir, yetkili servis nerede?', whyItMatters: 'Yıllık gerçek maliyeti ve garanti koşullarını anlamak için.', target: 'service' },
+      { id: 'q_mo3', question: 'Sele yüksekliğinde ve gidon konumunda ayar yapılabiliyor mu?', whyItMatters: 'Boyunuza uygun olmayan motor güvenli manevra yapmayı zorlaştırır.', target: 'seller' },
+      { id: 'q_mo4', question: 'Motosikleti kullanma amacım şehir içi mi, uzun yol mu, ilk deneyim mi?', whyItMatters: 'Kullanım amacı scooter, naked, enduro gibi tipler arasındaki seçimi belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_mo1', title: 'İlk motosikletim olacak', description: 'Hafif, ABS’li, düşük güçlü bir model ve tam koruyucu ekipman öncelik olmalı; güç ve hacim sonraki adımdır.', recommendedCriteriaIds: ['abs', 'cc', 'license', 'ergonomics'] },
+      { id: 'sc_mo2', title: 'Günlük şehir içi ulaşım', description: 'Servis ağına erişim, yıllık maliyet ve ağırlık günlük kullanımda hacimden daha belirleyicidir.', recommendedCriteriaIds: ['parts_network', 'running_costs', 'ergonomics'] },
+      { id: 'sc_mo3', title: 'Hafta sonu ve uzun yol', description: 'Fren güvenliği ve ehliyet uyumu yanında konforlu oturuş ve parça erişimi önemlidir.', recommendedCriteriaIds: ['abs', 'license', 'parts_network', 'running_costs'] }
     ],
     relatedGuideIds: ['ikinci-el-motosiklet-alirken', 'motosiklet-kaski-alirken', 'ikinci-el-araba-alirken'],
     journeyIds: ['ilk-motosikletimi-aliyorum']
@@ -349,29 +371,48 @@ export const GUIDES: Guide[] = [
     description: 'Şasi eğikliği, blok yağ kaçakları, zincir/dişli durumu, ekspertiz kontrolü ve devrilme izleri.',
     intro: [
       'İkinci el motosikletlerde küçük devrilmeler dahi şaside gizli çatlaklara ve gidon eğikliğine yol açabilir.',
-      'Motor bloğundan gelen garip sesler, egzoz duman rengi ve vites geçişleri bizzat usta veya ekspertiz tarafından incelenmelidir.'
+      'Motor bloğundan gelen garip sesler, egzoz duman rengi ve vites geçişleri bizzat usta veya ekspertiz tarafından incelenmelidir.',
+      'Evrak tarafı da teknik kontrol kadar önemlidir: ruhsattaki şasi ve motor numarası motosiklet üzerindeki kazınmış numaralarla birebir aynı olmalı, noter satış işlemi ve satıcının gerçek sahip olduğu doğrulanmalıdır. Gidon uçları, kol uçları ve ayak dayama noktalarındaki aşınma ve boya farkları da düşme geçmişi hakkında ipucu verir.',
+      'Test sürüşünde motor sıcakken de soğukken de davranışı gözlemleyin: düz yolda gidonun kendiliğinden bir tarafa çekmesi, fren yaparken titreme, vites geçişinde zorlanma veya kavramanın kayması, ilerideki masrafın habercisi olabilir. Aşınan parçaların (zincir-dişli, balata, lastik) değişim maliyetini fiyat pazarlığında kullanın.'
     ],
     keywords: ['ikinci el motosiklet', 'motor ekspertiz', 'şasi kontrolü', 'hasar kaydı'],
     aliases: ['ikinci el motor', 'kullanılmış motosiklet'],
-    estimatedReadTimeMinutes: 5,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'frame', title: '1. Şasi ve Maşa Doğruluğu (Çatlak ve Kaynak İzleri)', description: 'Gidon bilyası ve ön maşada kaza sonrası düzeltme veya şasi kaynağı bulunmamalıdır.', importance: 'critical' },
       { id: 'engine_sound', title: '2. Motor Bloğu Sesleri ve Yağ Kaçakları', description: 'Soğuk çalıştırmada eksantrik zinciri ve supap sesleri dinlenmelidir.', importance: 'critical' },
-      { id: 'tires_brakes', title: '3. Lastik Tarihi ve Fren Disk Kalınlığı', description: '4 yılı geçmiş lastikler sertleşir ve yol tutuşunu kaybeder, değişim bütçesi hesaplanmalıdır.', importance: 'important' }
+      { id: 'tires_brakes', title: '3. Lastik Tarihi ve Fren Disk Kalınlığı', description: '4 yılı geçmiş lastikler sertleşir ve yol tutuşunu kaybeder, değişim bütçesi hesaplanmalıdır.', importance: 'important' },
+      { id: 'documents', title: '4. Evrak ve Şasi/Motor Numarası Uyumu', description: 'Ruhsattaki şasi ve motor numaraları motosiklet üzerindeki numaralarla aynı olmalı, silinti veya sonradan basılmış rakam bulunmamalıdır. Satış noterde yapılmalı, satıcının ruhsat sahibi olduğu doğrulanmalıdır.', importance: 'critical' },
+      { id: 'drivetrain', title: '5. Zincir, Dişli ve Kavrama Durumu', description: 'Zincirde aşırı gevşeklik, paslanma veya dişlilerde sivrilmiş diş profili aşınma belirtisidir. Vites geçişlerinde sertlik ve kavramanın kayması pahalı masrafa işaret edebilir.', importance: 'important' },
+      { id: 'maintenance', title: '6. Bakım Geçmişi ve Kilometre Tutarlılığı', description: 'Yetkili servis bakım kayıtları, fatura ve sele, gidon, pedal aşınması kilometre göstergesiyle tutarlı olmalıdır. Kayıt yoksa bunu fiyat pazarlığında ve riskte hesaba katın.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'imo1', text: 'Motosikleti usta veya motor ekspertizine gösterdim.', importance: 'critical' },
       { id: 'imo2', text: 'Gidon stoperlerinde devrilme/darbe izi var mı inceledim.', importance: 'critical' },
-      { id: 'imo3', text: 'Egzozdan mavi veya yoğun beyaz duman gelmediğini soğuk motorda doğruladım.', importance: 'critical' }
+      { id: 'imo3', text: 'Egzozdan mavi veya yoğun beyaz duman gelmediğini soğuk motorda doğruladım.', importance: 'critical' },
+      { id: 'imo4', text: 'Ruhsattaki şasi ve motor numaralarını motosiklet üzerindekilerle karşılaştırdım.', importance: 'critical' },
+      { id: 'imo5', text: 'Lastiklerin üretim haftasını (DOT kodu) ve diş derinliğini kontrol ettim.', importance: 'important' },
+      { id: 'imo6', text: 'Zincir gerginliğini, dişli aşınmasını ve balata/disk durumunu inceledim.', importance: 'important' },
+      { id: 'imo7', text: 'Test sürüşünde fren, vites ve düz yolda gidonun çekmediğini denedim.', importance: 'important' },
+      { id: 'imo8', text: 'Bakım kayıtlarını ve kilometre tutarlılığını sorguladım.', importance: 'important' }
     ],
     redFlags: [
-      { id: 'rf_imo1', title: 'Şasisinde Kaynak veya Boya Olan Motosiklet', explanation: 'Kaza sonrası doğrultulmuş şasi yüksek süratlerde yalpalama yapar ve hayati tehlike saçar.' }
+      { id: 'rf_imo1', title: 'Şasisinde Kaynak veya Boya Olan Motosiklet', explanation: 'Kaza sonrası doğrultulmuş şasi yüksek süratlerde yalpalama yapar ve hayati tehlike saçar.' },
+      { id: 'rf_imo2', title: 'Şasi veya Motor Numarası Silinmiş / Ruhsatla Uyumsuz', explanation: 'Çalıntı veya kaçak araç riski taşır; satın almadan önce işlemi durdurup resmi kontrol yaptırın.' },
+      { id: 'rf_imo3', title: 'Muayene ve Kaza Evrakını Göstermek İstemeyen Satıcı', explanation: 'Evrak ve kaza geçmişini paylaşmayan satıcı, gizlediği bir hasar veya borç olabileceğine işaret eder.' }
     ],
     questions: [
       { id: 'q_imo1', question: 'Motosiklet hiç yan yattı mı veya piste çıktı mı?', whyItMatters: 'Grenaj altındaki gizli kırıkları öğrenmek için.', target: 'seller' },
-      { id: 'q_imo2', question: 'Son yağ ve filtre bakımı ne zaman yapıldı?', whyItMatters: 'Motor ömrünü ve düzenli bakımı anlamak için.', target: 'seller' }
+      { id: 'q_imo2', question: 'Son yağ ve filtre bakımı ne zaman yapıldı?', whyItMatters: 'Motor ömrünü ve düzenli bakımı anlamak için.', target: 'seller' },
+      { id: 'q_imo3', question: 'Servis kayıtları ve faturalar var mı, kilometre gerçek mi?', whyItMatters: 'Kilometre göstergesi ve gerçek aşınma arasındaki tutarsızlığı yakalamak için.', target: 'seller' },
+      { id: 'q_imo4', question: 'Bütçemde alım bedelinin yanında lastik, zincir-dişli ve bakım için ne kadar pay ayırdım?', whyItMatters: 'İkinci el motorun ilk aylardaki ek masraflarını önceden planlamak için.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_imo1', title: 'Düşük bütçeyle ilk motosiklet', description: 'Şasi, evrak ve bakım geçmişi bütçenin önceliği olmalı; sonradan değişecek parçalar için pay bırakılmalı.', recommendedCriteriaIds: ['frame', 'documents', 'maintenance', 'tires_brakes'] },
+      { id: 'sc_imo2', title: 'Kilometresi yüksek model', description: 'Motor sesleri, zincir-dişli ve bakım kayıtları kilometrenin gerçekten karşılığı olup olmadığını gösterir.', recommendedCriteriaIds: ['engine_sound', 'drivetrain', 'maintenance'] },
+      { id: 'sc_imo3', title: 'Bireysel satıcıdan alım', description: 'Evrak doğruluğu ve ekspertiz öncelik olur; noter satış öncesi numaralar ve ruhsat sahibi kontrol edilmelidir.', recommendedCriteriaIds: ['documents', 'frame', 'engine_sound'] }
     ],
     relatedGuideIds: ['motosiklet-alirken', 'motosiklet-kaski-alirken'],
     journeyIds: ['ilk-motosikletimi-aliyorum']
@@ -387,28 +428,49 @@ export const GUIDES: Guide[] = [
     description: 'Güvenlik sertifikaları (ECE 22.06 / SHARP / DOT), kafa yapısına uygun beden seçimi, kabuk malzemesi ve Pinlock.',
     intro: [
       'Kask, motosiklet sürücüsünün en hayati koruyucu ekipmanıdır. İkinci el kask kesinlikle alınmamalıdır çünkü darbe almış bir kaskın dış kabuğu sağlam görünse de iç köpüğü koruyuculuğunu yitirir.',
-      '2026 yılı itibarıyla en güncel güvenlik standardı ECE 22.06 sertifikasıdır.'
+      '2026 yılı itibarıyla en güncel güvenlik standardı ECE 22.06 sertifikasıdır.',
+      'Doğru beden için kafa çevrenizi kaşın üstünden ve kulakların üzerinden geçecek şekilde mezura ile santimetre olarak ölçün, üretici beden tablosuyla karşılaştırın ve kaskı en az 10-15 dakika takılı tutarak baskı noktası olup olmadığına bakın. Kafa şekli (yuvarlak, oval) markalar arasında uyum farkı yaratır; mümkünse mağazada deneyin.',
+      'Kaskın üretici tarafından önerilen kullanım ömrü vardır (çoğu üretici yaklaşık 5 yıl önerir; kesin süre için üreticinin kılavuzuna bakın). Kask düşürüldüyse görünür hasar olmasa bile değiştirilmelidir; iç strafor darbeyi emdiği için bir sonraki darbede aynı korumayı sağlamayabilir.'
     ],
     keywords: ['motosiklet kaskı', 'kask alırken', 'ece 22.06', 'full face kask', 'shoei', 'agv'],
     aliases: ['kask', 'motor kaskı'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
-      { id: 'cert', title: '1. ECE 22.06 Güvenlik Sertifikası', description: 'Eski ECE 22.05 yerine çok açılı darbe testlerinden geçen ECE 22.06 sertifikalı kasklar seçilmelidir.', importance: 'critical' },
+      { id: 'cert', title: '1. ECE 22.06 Güvenlik Sertifikası', description: 'Eski ECE 22.05 yerine çok açılı darbe testlerinden geçen ECE 22.06 sertifikalı kasklar seçilmelidir. Onay etiketi genellikle çene kayışında dikili durur; etiketteki "E" harfi ve ülke numarası onay ülkesini gösterir.', importance: 'critical' },
       { id: 'type', title: '2. Kask Tipi (Full-Face Kapalı Kask)', description: 'Çene açılır veya yarım kasklar çene bölgesini korumaz. En yüksek koruma Full-Face modellerdedir.', importance: 'critical' },
       { id: 'fit', title: '3. Doğru Beden ve Yanak Yastıkları Uyanlığı', description: 'Kask kafayı sıkmalı ancak ağrı yapmamalıdır. Kafayı salladığınızda kask oynamamalıdır.', importance: 'critical' },
-      { id: 'pinlock', title: '4. Pinlock (Buğu Önleyici Cam) Desteği', description: 'Soğuk ve yağmurlu havalarda visörün buğulanmasını önleyen Pinlock yuvası şarttır.', importance: 'important' }
+      { id: 'pinlock', title: '4. Pinlock (Buğu Önleyici Cam) Desteği', description: 'Soğuk ve yağmurlu havalarda visörün buğulanmasını önleyen Pinlock yuvası şarttır.', importance: 'important' },
+      { id: 'strap', title: '5. Çene Kayışı ve Kapanma Sistemi', description: 'Çift D-Halkalı (Double D-Ring) veya mikro-metrik klips sürüş sırasında kaskın çıkmasını engelleyen bağlantıdır. Kayış takılıyken kaskı arkadan öne doğru çekmeyi deneyin; yerinden çıkmamalıdır.', importance: 'important' },
+      { id: 'visor_vent', title: '6. Visör Kalitesi, Havalandırma ve Ağırlık', description: 'Visörün çizilmez ve optik bozulmasız olduğunu, açıp kapatma mekanizmasının net kilitlendiğini kontrol edin. Havalandırma kanalları ve kask ağırlığı uzun yolda yorgunluğu belirler.', importance: 'useful' }
     ],
     checklistItems: [
       { id: 'ka1', text: 'Kaskın üzerinde ECE 22.06 onay etiketini gördüm.', importance: 'critical' },
       { id: 'ka2', text: 'Kafama tam oturduğunu, kafamı salladığımda kaymadığını test ettim.', importance: 'critical' },
       { id: 'ka3', text: 'İkinci el kask almaktan kaçındım, sıfır ürün seçtim.', importance: 'critical' },
-      { id: 'ka4', text: 'Çift D-Halkalı (Double D-Ring) veya kaliteli mikro-metrik çene bağlantısını kontrol ettim.', importance: 'important' }
+      { id: 'ka4', text: 'Çift D-Halkalı (Double D-Ring) veya kaliteli mikro-metrik çene bağlantısını kontrol ettim.', importance: 'important' },
+      { id: 'ka5', text: 'Kafa çevremi mezurayla ölçüp üretici beden tablosuyla karşılaştırdım.', importance: 'critical' },
+      { id: 'ka6', text: 'Kaskı takılı halde en az 10-15 dakika tutarak baskı noktası olup olmadığını kontrol ettim.', importance: 'important' },
+      { id: 'ka7', text: 'Visörün kilitlenme mekanizmasını ve optik netliğini kontrol ettim.', importance: 'important' },
+      { id: 'ka8', text: 'Kaskın üretim tarihini ve üreticinin önerdiği kullanım ömrünü öğrendim.', importance: 'useful' }
     ],
     redFlags: [
       { id: 'rf_ka1', title: 'İkinci El Kask Kullanmak', explanation: 'Daha önce düşürülmüş bir kaskın strafor yapısı deforme olmuş olabilir ve bir sonraki darbeyi ememez.' },
-      { id: 'rf_ka2', title: 'Sahte Sertifikalı Plastik Kasklar', explanation: 'Pazarda satılan oyuncak standartlı ince kasklar kaza anında kafa tasını korumak yerine parçalanır.' }
+      { id: 'rf_ka2', title: 'Sahte Sertifikalı Plastik Kasklar', explanation: 'Pazarda satılan oyuncak standartlı ince kasklar kaza anında kafa tasını korumak yerine parçalanır.' },
+      { id: 'rf_ka3', title: 'Onay Etiketi Olmayan veya Okunamayan Kask', explanation: 'Çene kayışında standart onay etiketi bulunmayan bir kaskın hangi testlerden geçtiği doğrulanamaz; güvenli olduğuna güvenmeyin.' },
+      { id: 'rf_ka4', title: 'Düşürülmüş Kaskı Kullanmaya Devam Etmek', explanation: 'Dışarıdan hasarsız görünse de iç strafor darbeyi emmiş olabilir; kaskın düşme geçmişi belirsizse veya kullanım ömrü dolduysa değiştirmek daha güvenlidir.' }
+    ],
+    questions: [
+      { id: 'q_ka1', question: 'Bu kask ECE 22.06 onaylı mı, etiket nerede?', whyItMatters: 'Onay etiketinin gerçekten mevcut ve güncel standartta olduğunu doğrulamak için.', target: 'seller' },
+      { id: 'q_ka2', question: 'Kafa çevrem ve kafa şeklim bu markanın hangi bedenine ve iç yapısına uyuyor?', whyItMatters: 'Yanlış beden veya uyumsuz iç şekil darbede kaskın kaymasına ve koruma kaybına yol açar.', target: 'self' },
+      { id: 'q_ka3', question: 'Pinlock visörü kutudan çıkıyor mu, yedek visör ve yastık bulunabilir mi?', whyItMatters: 'Buğu önleme ve yedek parça erişimi uzun vadeli kullanımı etkiler.', target: 'seller' },
+      { id: 'q_ka4', question: 'Hangi kullanım için kask arıyorum: şehir içi, uzun yol veya hızlı sürüş?', whyItMatters: 'Kullanım amacı havalandırma, aerodinami ve gürültü gereksinimini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_ka1', title: 'Şehir içi günlük kullanım', description: 'Doğru beden, sertifika ve konfor öncelik olmalı; hafif ve iyi havalandırmalı model kullanımı kolaylaştırır.', recommendedCriteriaIds: ['cert', 'fit', 'visor_vent'] },
+      { id: 'sc_ka2', title: 'Uzun yol ve yağmurlu hava', description: 'Pinlock ve visör kalitesi görüşü korur, ağırlık ve ses yalıtımı yorgunluğu azaltır.', recommendedCriteriaIds: ['pinlock', 'visor_vent', 'fit', 'type'] },
+      { id: 'sc_ka3', title: 'İkinci el veya düşük bütçe tereddüdü', description: 'Kask güvenlik ekipmanıdır; ikinci el almak yerine ECE 22.06 onaylı sıfır ve daha sade bir model seçin.', recommendedCriteriaIds: ['cert', 'type', 'strap'] }
     ],
     relatedGuideIds: ['motosiklet-alirken', 'ikinci-el-motosiklet-alirken'],
     journeyIds: ['ilk-motosikletimi-aliyorum']
@@ -424,25 +486,48 @@ export const GUIDES: Guide[] = [
     description: 'BTU hesaplaması, Inverter motor teknolojisi, enerji verimliliği sınıfı (A+++), filtre sistemleri ve gaz tipi.',
     intro: [
       'Klima seçiminde en önemli adım, oda metrekaresi ve cephesine uygun BTU kapasitesini hesaplamaktır.',
-      'Yetersiz BTU’lu bir klima sürekli maksimumda çalışarak çok elektrik yakar; fazla BTU’lu bir klima ise ortamı aşırı hızlı soğutup rutubet yapar.'
+      'Yetersiz BTU’lu bir klima sürekli maksimumda çalışarak çok elektrik yakar; fazla BTU’lu bir klima ise ortamı aşırı hızlı soğutup rutubet yapar.',
+      'Enerji tüketimini karşılaştırırken etiketteki sınıfın yanında SEER (soğutma verimi) ve ısıtma için SCOP değerlerine bakın; değerler ne kadar yüksekse mevsimsel verim o kadar iyidir. Gürültüyü iç ve dış ünite için dB(A) cinsinden belirtilen ses basıncı değerinden kontrol edin; yatak odası için iç ünite değeri düşük olmalıdır.',
+      'Klimanın performansı montaj kalitesine de bağlıdır: iç ve dış ünite arasındaki bakır boru uzunluğu, tahliye (drenaj) eğimi, dış ünitenin havalanabileceği bir konuma yerleşmesi ve elektrik hattının uygunluğu keşifte netleşmelidir. Üretici garantisi çoğu zaman yetkili servis montajına bağlıdır; bunu satın almadan önce yazılı olarak sorun.'
     ],
     keywords: ['klima', 'inverter klima', 'btu hesabı', '12000 btu', 'enerji tasarrufu'],
     aliases: ['klima alırken', 'inverter klima', 'ev kliması'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
-      { id: 'btu', title: '1. Oda Metrekaresine Uygun BTU Hesabı', description: 'Yaklaşık 20 m² salon için 12.000 BTU, 30 m² üstü için 18.000-24.000 BTU gereklidir.', importance: 'critical' },
+      { id: 'btu', title: '1. Oda Metrekaresine Uygun BTU Hesabı', description: 'Yaklaşık 20 m² salon için 12.000 BTU, 30 m² üstü için 18.000-24.000 BTU gereklidir. Güneş gören cepheler, yüksek tavan, batı cephesi ve çok sayıda cihaz ihtiyacı artırır; sınırda kalıyorsanız bir üst kapasiteyi değerlendirin.', importance: 'critical' },
       { id: 'inverter', title: '2. True Inverter Kompresör', description: 'Sabit hızlı eski klimalar yerine dur-kalk yapmayan inverter motorlar %40’a varan elektrik tasarrufu sağlar.', importance: 'critical' },
-      { id: 'refrigerant', title: '3. R32 Çevre Dostu Gaz Teknolojisi', description: 'Eski R410A gazı yerine daha yüksek ısı transfer verimi sunan R32 gazlı modeller tercih edilmelidir.', importance: 'important' }
+      { id: 'refrigerant', title: '3. R32 Çevre Dostu Gaz Teknolojisi', description: 'Eski R410A gazı yerine daha yüksek ısı transfer verimi sunan R32 gazlı modeller tercih edilmelidir.', importance: 'important' },
+      { id: 'efficiency', title: '4. Enerji Sınıfı, SEER ve SCOP Değerleri', description: 'SEER soğutma, SCOP ısıtma mevsimsel verimini gösterir; yüksek değer daha az elektrik demektir. Karşılaştırmayı aynı kapasitedeki modeller arasında etiket verisiyle yapın.', importance: 'important' },
+      { id: 'noise', title: '5. İç ve Dış Ünite Gürültüsü (dB(A))', description: 'Ürün sayfasındaki iç ünite ses basıncı değeri, özellikle yatak odasında uyku kalitesini etkiler. Değerin hangi hızda ölçüldüğüne (en düşük/yüksek fan) dikkat edin.', importance: 'useful' },
+      { id: 'installation', title: '6. Montaj Kalitesi ve Yetkili Servis', description: 'Bakır boru uzunluğu, tahliye eğimi, dış ünite yeri ve elektrik tesisatı keşifte netleşmeli; montaj ücreti ve garanti koşulları yazılı olmalıdır.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'kl1', text: 'Odamın m²’sini, tavan yüksekliğini ve güneş alma durumunu hesapladım.', importance: 'critical' },
       { id: 'kl2', text: 'Klimanın Inverter motorlu ve A++ / A+++ enerji sınıfında olduğunu gördüm.', importance: 'critical' },
-      { id: 'kl3', text: 'Ücretsiz keşif ve montaj hizmeti dahil mi teyit ettim.', importance: 'important' }
+      { id: 'kl3', text: 'Ücretsiz keşif ve montaj hizmeti dahil mi teyit ettim.', importance: 'important' },
+      { id: 'kl4', text: 'SEER ve SCOP değerlerini ürün etiketinden karşılaştırdım.', importance: 'important' },
+      { id: 'kl5', text: 'İç ünitenin dB(A) gürültü değerini kontrol ettim.', importance: 'important' },
+      { id: 'kl6', text: 'Dış ünitenin yerini, boru mesafesini ve drenaj çıkışını keşifte netleştirdim.', importance: 'important' },
+      { id: 'kl7', text: 'Elektrik hattı ve sigorta kapasitesinin klimaya uygun olduğunu usta ile doğruladım.', importance: 'important' },
+      { id: 'kl8', text: 'Garanti kapsamını ve yetkili servis kaydı şartını yazılı olarak sordum.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_kl1', title: 'On-Off (Non-Inverter) Klima Almak', explanation: 'Kompresörü sürekli durup tekrar yüksek akımla çalıştığı için elektrik faturasını kabartır.' }
+      { id: 'rf_kl1', title: 'On-Off (Non-Inverter) Klima Almak', explanation: 'Kompresörü sürekli durup tekrar yüksek akımla çalıştığı için elektrik faturasını kabartır.' },
+      { id: 'rf_kl2', title: 'Keşif Yapmadan Kapasite Önermek', explanation: 'Odayı görmeden sadece metrekareye bakarak verilen öneri yanlış kapasiteye yol açabilir.' },
+      { id: 'rf_kl3', title: 'Belirsiz Montaj Maliyeti ve Garanti Şartı', explanation: 'Boru, kablo ve konsol ücretleri belli değilse nihai maliyet beklenenden yüksek çıkar; montajı yetkisiz kişi yaparsa garanti de risk altında kalabilir.' }
+    ],
+    questions: [
+      { id: 'q_kl1', question: 'Odam için hangi BTU uygun, keşifte güneş ve tavan yüksekliğini hesaba katıyor musunuz?', whyItMatters: 'Kapasite seçimi odanın gerçek ısı yüküne göre yapılmalı.', target: 'service' },
+      { id: 'q_kl2', question: 'Montaj ücretine hangi malzemeler (boru, kablo, konsol) dahil, ek maliyet çıkma ihtimali var mı?', whyItMatters: 'Sürpriz fatura riskini azaltmak için.', target: 'service' },
+      { id: 'q_kl3', question: 'Garanti süresi nedir ve yetkili servis dışı montaj garantiyi etkiler mi?', whyItMatters: 'Garanti koşulları satın alma sonrası çıkacak sorunların kimin sorumluluğunda olduğunu belirler.', target: 'seller' },
+      { id: 'q_kl4', question: 'Klimayı yalnızca soğutma için mi, ısıtma için de mi kullanacağım?', whyItMatters: 'Isıtma da kullanılacaksa SCOP değeri önem kazanır.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_kl1', title: 'Yatak odası', description: 'Düşük iç ünite gürültüsü ve doğru kapasite uyku kalitesi için öncelik olmalı.', recommendedCriteriaIds: ['btu', 'noise', 'inverter'] },
+      { id: 'sc_kl2', title: 'Güneş gören salon veya oturma odası', description: 'Isı yükü yüksek olduğundan BTU hesabı ve verimlilik değerleri belirleyici olur.', recommendedCriteriaIds: ['btu', 'efficiency', 'inverter', 'installation'] },
+      { id: 'sc_kl3', title: 'Isıtma amaçlı da kullanılacak', description: 'Kış kullanımında SCOP ve gaz tipi verimi önem kazanır; dış ünitenin yerleşimi de performansı etkiler.', recommendedCriteriaIds: ['efficiency', 'refrigerant', 'installation'] }
     ],
     relatedGuideIds: ['robot-supurge-alirken', 'ev-kiralarken', 'calisma-koltugu-alirken'],
     journeyIds: ['home-office-kuruyorum']
@@ -600,25 +685,48 @@ export const GUIDES: Guide[] = [
     description: 'i-Size (ECE R129) güvenlik standardı, Isofix bağlantı, ADAC çarpışma testi puanları ve yatış açısı.',
     intro: [
       'Oto koltuğu konfor eşyası değil, bir araç güvenlik ekipmanıdır. Eski R44 standartlı koltuklar yerine i-Size (R129) sertifikalı koltuklar tercih edilmelidir.',
-      'Almanya bağımsız otomobil kulübü ADAC’ın çarpışma ve toksik madde testlerinden yüksek puan almış modeller seçilmelidir.'
+      'Almanya bağımsız otomobil kulübü ADAC’ın çarpışma ve toksik madde testlerinden yüksek puan almış modeller seçilmelidir.',
+      'Koltuğun kendisi kadar doğru takılması da güvenliği belirler. R129’da koltuk bebeğin kilosu yerine boyuna (cm) göre seçilir; Isofix koltuklarda ayrıca üst bağlantı (top tether) veya destek ayağı (support leg) aracın zeminine uygun olmalıdır. Koltuğun aracınızla uyumunu üreticinin araç uyumluluk listesinden kontrol edin ve kurulumu satın alma sırasında denemeyi isteyin.',
+      'Arkaya dönük bir koltuk, ön yolcu hava yastığı aktifken ön koltuğa takılmamalıdır; araç kullanım kılavuzundaki hava yastığı uyarısını okuyun ve emin değilseniz arka koltuğu tercih edin. Güvenlik konusunda kuşku duyduğunuzda üreticinin kılavuzuna veya yetkili bir uzmana danışın.'
     ],
     keywords: ['oto koltuğu', 'isofix', 'i-size r129', 'adac testi', 'bebek oto koltuğu'],
     aliases: ['bebek oto koltuğu', 'araç koltuğu'],
-    estimatedReadTimeMinutes: 5,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'r129', title: '1. i-Size (ECE R129) Standardı ve Isofix', description: 'Yan darbe testlerini zorunlu kılan i-Size standardı ve araca sabitlenen Isofix ayakları hayati önem taşır.', importance: 'critical' },
       { id: 'adac', title: '2. ADAC Çarpışma Test Puanı', description: 'ADAC test puanı ne kadar düşükse (örneğin 1.6 - 2.0 arası) koltuk o kadar güvenlidir.', importance: 'critical' },
-      { id: 'rear_facing', title: '3. Arkaya Dönük Kullanım Süresi', description: 'Bebeğin en az 15 aylık olana kadar arkaya dönük seyahat etmesi boyun omurga sağlığı için şarttır.', importance: 'critical' }
+      { id: 'rear_facing', title: '3. Arkaya Dönük Kullanım Süresi', description: 'Bebeğin en az 15 aylık olana kadar arkaya dönük seyahat etmesi boyun omurga sağlığı için şarttır.', importance: 'critical' },
+      { id: 'car_fit', title: '4. Araç Uyumluluğu', description: 'Üreticinin araç uyumluluk listesinde aracınızın model ve yılı bulunmalıdır. Isofix noktaları, top tether veya destek ayağı için zemin uygunluğu araç kılavuzundan doğrulanmalıdır.', importance: 'critical' },
+      { id: 'harness', title: '5. Kayış Ayarı ve Başlık Yüksekliği', description: 'Omuz kayışları çocuğun omuz hizasında sıkıca oturmalı, kayışı kıstıramamalısınız. Başlık ve kayış yüksekliği çocuğun boyuyla birlikte ayarlanabilir olmalıdır.', importance: 'important' },
+      { id: 'lifespan', title: '6. Üretim Tarihi ve Kullanım Ömrü', description: 'Koltuk etiketinde üretim tarihi ve üreticinin belirttiği kullanım ömrü yazar; plastikler zamanla yıpranabilir. Süreyi ve garanti koşullarını üreticiden öğrenin.', importance: 'useful' }
     ],
     checklistItems: [
       { id: 'ok1', text: 'i-Size ECE R129 sertifikasını koltuk etiketi üzerinde gördüm.', importance: 'critical' },
       { id: 'ok2', text: 'ADAC test raporundaki güvenlik puanını inceledim.', importance: 'critical' },
-      { id: 'ok3', text: 'Aracımda Isofix bağlantı noktaları var mı kontrol ettim.', importance: 'critical' }
+      { id: 'ok3', text: 'Aracımda Isofix bağlantı noktaları var mı kontrol ettim.', importance: 'critical' },
+      { id: 'ok4', text: 'Koltuğun aracımla uyumlu olduğunu üreticinin uyumluluk listesinden doğruladım.', importance: 'critical' },
+      { id: 'ok5', text: 'Koltuğu aracıma satın almadan önce takıp sağlam sabitlendiğini ve oynamadığını denedim.', importance: 'critical' },
+      { id: 'ok6', text: 'Çocuğumun boyunu (cm) ölçüp koltuğun boy aralığıyla karşılaştırdım.', importance: 'important' },
+      { id: 'ok7', text: 'Kayışların omuz hizasında sıkı olduğunu ve başlık yüksekliğinin ayarlanabildiğini kontrol ettim.', importance: 'important' },
+      { id: 'ok8', text: 'Arkaya dönük kullanacaksam araçtaki hava yastığı uyarılarını okudum.', importance: 'important' }
     ],
     redFlags: [
-      { id: 'rf_ok1', title: 'İkinci El Oto Koltuğu Almak', explanation: 'Kaza geçirmiş bir oto koltuğunun iç plastik yapısında gözle görülmeyen mikro çatlaklar oluşur ve bir sonraki kazada korumaz.' }
+      { id: 'rf_ok1', title: 'İkinci El Oto Koltuğu Almak', explanation: 'Kaza geçirmiş bir oto koltuğunun iç plastik yapısında gözle görülmeyen mikro çatlaklar oluşur ve bir sonraki kazada korumaz.' },
+      { id: 'rf_ok2', title: 'Onay Etiketi (R129 veya R44) Olmayan Koltuk', explanation: 'Etiketsiz veya doğrulanamayan koltukların hangi testlerden geçtiği bilinmez; çarpışmada koruma sağlamayabilir.' },
+      { id: 'rf_ok3', title: 'Araca Gevşek veya Yanlış Takılmış Koltuk', explanation: 'Koltuk yerinden oynuyorsa veya kemer yanlış geçirilmişse çarpışmada koruma ciddi biçimde azalır; kurulumu kılavuza göre yeniden yapın.' }
+    ],
+    questions: [
+      { id: 'q_ok1', question: 'Bu koltuk aracımın marka, model ve yılı için uyumluluk listesinde var mı?', whyItMatters: 'Araca uygun olmayan koltuk sağlam sabitlenmeyebilir.', target: 'seller' },
+      { id: 'q_ok2', question: 'Koltuğu satın almadan önce aracımda deneyebilir miyim?', whyItMatters: 'Gerçek kurulumda kemer geçişi, Isofix ve destek ayağı uyumu denenebilir.', target: 'seller' },
+      { id: 'q_ok3', question: 'Koltuğun ADAC test raporunda hangi puanı almış, rapor güncel mi?', whyItMatters: 'Eski test sonuçları güncel model için geçerli olmayabilir.', target: 'seller' },
+      { id: 'q_ok4', question: 'Çocuğumun şu anki boyu ve gelişimi hangi koltuk grubuna uyuyor?', whyItMatters: 'R129’da boy esastır; erken yön değiştirme güvenliği düşürür.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_ok1', title: 'Yenidoğan veya 15 aydan küçük bebek', description: 'Arkaya dönük kullanım ve doğru kurulum en önemli noktadır; çocuğun boyuna uygun R129 koltuk seçilmelidir.', recommendedCriteriaIds: ['r129', 'rear_facing', 'car_fit'] },
+      { id: 'sc_ok2', title: 'Aracımda Isofix yok', description: 'Isofix’siz araçta koltuğun kemerle sabitlenme yöntemi ve araç uyumu kritik olur; üreticiyle doğrulayın.', recommendedCriteriaIds: ['car_fit', 'r129', 'harness'] },
+      { id: 'sc_ok3', title: 'Birden fazla araç veya sık yolculuk', description: 'Koltuğun farklı araçlara takılabilirliği ve kurulum kolaylığı doğru kurulumu garanti altına almaya yardımcı olur.', recommendedCriteriaIds: ['car_fit', 'harness', 'adac'] }
     ],
     relatedGuideIds: ['bebek-arabasi-alirken', 'ikinci-el-araba-alirken', 'bebek-bezi-alirken'],
     journeyIds: ['bebek-geliyor']
@@ -666,25 +774,48 @@ export const GUIDES: Guide[] = [
     description: 'Kaykay türleri (Custom / Complete), tahta (deck) genişliği, truck sertliği, tekerlek sertliği (Durometre A) ve rulmanlar (ABEC).',
     intro: [
       'Kaykay alırken hazır satılan kalitesiz plastik/oyuncak kaykaylar yerine gerçek akçaağaç (Canadian Maple) katmanlı tahtalar tercih edilmelidir.',
-      'Sokak hareketleri için sert ve küçük tekerlekler; ulaşım ve sürüş konforu için yumuşak Cruiser tekerlekleri seçilmelidir.'
+      'Sokak hareketleri için sert ve küçük tekerlekler; ulaşım ve sürüş konforu için yumuşak Cruiser tekerlekleri seçilmelidir.',
+      'Hazır set (complete) başlangıç için pratiktir; ancak bileşenleri ayrı ayrı (tahta, truck, tekerlek, rulman) değiştirebileceğiniz kaliteli bir set ilerideki gelişimde ek masrafı azaltır. Kendi parçalarını seçmek isteyenler için custom kaykay daha esnektir, ama uyumluluğu bilmek gerekir.',
+      'Kaykayda ilk haftalar düşme ve devrilme dönemidir. Kask, dizlik, dirseklik ve bilek koruyucu bütçeye en baştan dahil edilmeli; kaykay veya bisiklet kasklarında CE işaretli ve EN 1078 standardına uygun olan modeller aranmalıdır. Alışmadan önce düz ve temiz bir zeminde başlayın.'
     ],
     keywords: ['kaykay', 'skate', 'kaykay alırken', 'truck', 'abec rulman', 'deck genişliği'],
     aliases: ['skate', 'skateboard', 'kaykaylar'],
-    estimatedReadTimeMinutes: 4,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 6,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'deck', title: '1. Tahta Genişliği ve Katman Kalitesi (7 Kat Akçaağaç)', description: 'Ayak numaranıza ve sürüş tarzınıza göre 7.75" ile 8.25" arası deck genişliği seçilmelidir.', importance: 'critical' },
-      { id: 'wheels', title: '2. Tekerlek Sertliği (Durometre A) ve Çapı (mm)', description: 'Park/Sokak için 99A-101A sertlik; bozuk asfalt ve gezinti için 78A-85A yumuşak tekerlekler şarttır.', importance: 'critical' },
-      { id: 'trucks', title: '3. Truck (Aks) Genişliği ve Dayanıklılığı', description: 'Truck genişliği tahtanın genişliği ile birebir aynı hizada olmalıdır.', importance: 'important' }
+      { id: 'wheels', title: '2. Tekerlek Sertliği (Durometre A) ve Çapı (mm)', description: 'Park/Sokak için 99A-101A sertlik; bozuk asfalt ve gezinti için 78A-85A yumuşak tekerlekler şarttır. Sokak/park için küçük çaplı (yaklaşık 50-54 mm), gezinti için daha büyük çaplı tekerlekler yaygındır.', importance: 'critical' },
+      { id: 'trucks', title: '3. Truck (Aks) Genişliği ve Dayanıklılığı', description: 'Truck genişliği tahtanın genişliği ile birebir aynı hizada olmalıdır.', importance: 'important' },
+      { id: 'bearings', title: '4. Rulman Kalitesi (ABEC) ve Bakımı', description: 'ABEC derecesi (1, 3, 5, 7) rulmanın üretim toleransını gösterir ama tek başına gerçek dayanıklılığı belirlemez. Rulmanın serbestçe dönmesi, sağlam contası ve düzenli temizlik performansı belirler.', importance: 'useful' },
+      { id: 'protection', title: '5. Koruyucu Ekipman (Kask, Dizlik, Bilek)', description: 'Kask CE ve EN 1078 gibi bir standarda uygun olmalıdır; bilek koruyucu, dizlik ve dirseklik başlangıçta düşme yaralanmalarını azaltır.', importance: 'critical' },
+      { id: 'riding_style', title: '6. Kullanım Amacı: Sokak, Park mı Ulaşım mı?', description: 'Trick için dar ve sert tekerlekli standart bir skate; ulaşım için daha yumuşak, büyük tekerlekli ve uzun bir cruiser daha uygun olabilir. Amacı netleştirmeden parça seçmeyin.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'ky1', text: 'Ayak numarama uygun deck genişliğini belirledim.', importance: 'critical' },
       { id: 'ky2', text: 'Kullanacağım zemine uygun tekerlek durometre sertliğini seçtim.', importance: 'critical' },
-      { id: 'ky3', text: 'Kask ve dizlik koruma ekipmanlarını bütçeme ekledim.', importance: 'important' }
+      { id: 'ky3', text: 'Kask ve dizlik koruma ekipmanlarını bütçeme ekledim.', importance: 'important' },
+      { id: 'ky4', text: 'Deck’in akçaağaç katmanlı olduğunu ve kenarlarında ayrışma olmadığını kontrol ettim.', importance: 'critical' },
+      { id: 'ky5', text: 'Truck genişliğinin deck genişliğine uyumunu kontrol ettim.', importance: 'important' },
+      { id: 'ky6', text: 'Tekerlekleri elle çevirip rulmanların serbest ve gürültüsüz döndüğünü denedim.', importance: 'important' },
+      { id: 'ky7', text: 'Kaskın CE işaretli ve EN 1078 gibi bir standarda uygun olduğunu kontrol ettim.', importance: 'critical' },
+      { id: 'ky8', text: 'Kullanım amacıma (sokak, park, ulaşım) uygun tip seçtiğimi doğruladım.', importance: 'important' }
     ],
     redFlags: [
-      { id: 'rf_ky1', title: 'Marketlerde Satılan Plastik / Sunta Oyuncak Kaykaylar', explanation: 'Rulmanları dönmez, truckları dönemeçlerde bükülmez ve tehlikeli düşüşlere yol açar.' }
+      { id: 'rf_ky1', title: 'Marketlerde Satılan Plastik / Sunta Oyuncak Kaykaylar', explanation: 'Rulmanları dönmez, truckları dönemeçlerde bükülmez ve tehlikeli düşüşlere yol açar.' },
+      { id: 'rf_ky2', title: 'Katman Ayrışması veya Çatlak Olan Deck', explanation: 'Deck’in kenarında ayrışma veya çatlak olması darbede kırılma riskini artırır, düşmeye yol açabilir.' },
+      { id: 'rf_ky3', title: 'Koruyucu Ekipman Olmadan Satın Alma', explanation: 'Kask ve bilek koruyucu olmadan başlamak, özellikle ilk haftalarda ciddi kafa ve bilek yaralanma riskini artırır.' }
+    ],
+    questions: [
+      { id: 'q_ky1', question: 'Bu setin deck’i kaç katlı ve hangi malzemeden yapılmış (akçaağaç/diğer)?', whyItMatters: 'Katman sayısı ve malzeme dayanıklılığı doğrudan etkiler.', target: 'seller' },
+      { id: 'q_ky2', question: 'Tekerlek çapı (mm) ve sertliği (A) nedir, hangi zemin için uygun?', whyItMatters: 'Yanlış tekerlek sertliği veya çapı sürüş konforunu ve kontrolü düşürür.', target: 'seller' },
+      { id: 'q_ky3', question: 'Parçaları (truck, tekerlek, rulman) ayrı ayrı değiştirebilir miyim?', whyItMatters: 'Gelişim sürecinde yükseltme maliyetini azaltmak için.', target: 'seller' },
+      { id: 'q_ky4', question: 'Kaykayı sokak/park/ulaşım amacıyla mı kullanacağım?', whyItMatters: 'Kullanım amacı tekerlek, truck ve deck tipini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_ky1', title: 'Tamamen yeni başlayan', description: 'Standart genişlikte, kaliteli deck ve orta sertlikte tekerlek yeterlidir; koruyucu ekipman bütçeye dahil edilmelidir.', recommendedCriteriaIds: ['deck', 'protection', 'riding_style'] },
+      { id: 'sc_ky2', title: 'Sokak ve park hareketleri (trick)', description: 'Sert ve küçük tekerlekler, doğru truck uyumu ve sağlam deck önceliklidir.', recommendedCriteriaIds: ['deck', 'wheels', 'trucks', 'bearings'] },
+      { id: 'sc_ky3', title: 'Şehir içi ulaşım ve gezinti', description: 'Yumuşak ve büyük tekerlekler bozuk zeminde konfor sağlar; rulman kalitesi ve koruyucu ekipman unutulmamalı.', recommendedCriteriaIds: ['wheels', 'bearings', 'riding_style', 'protection'] }
     ],
     relatedGuideIds: ['kamp-cadiri-alirken', 'motosiklet-kaski-alirken']
   },
@@ -699,25 +830,48 @@ export const GUIDES: Guide[] = [
     description: 'Mevsim derecesi (3 Mevsim / 4 Mevsim / 5 Mevsim), su sütunu direnci (mm), bagaj alanı (bagajlı tente) ve pol malzemesi.',
     intro: [
       'Kamp çadırında en kritik husus, yağmurda su geçirmeyen kumaş kaplaması (mm su sütunu) ve rüzgara dayanıklı alüminyum pol yapısıdır.',
-      'Yaz ve bahar kampları için nefes alabilir 3 mevsim çadırlar yeterliyken; kar ve şiddetli fırtınada 4 veya 5 mevsim çadırlar hayati önem taşır.'
+      'Yaz ve bahar kampları için nefes alabilir 3 mevsim çadırlar yeterliyken; kar ve şiddetli fırtınada 4 veya 5 mevsim çadırlar hayati önem taşır.',
+      'Çadırın ağırlığı ve paket boyutu, nasıl taşıyacağınıza göre belirleyicidir: araçla gittiğiniz kamp alanında bu ikinci planda kalırken, sırtta taşınan yürüyüş kampında her yüz gram önemlidir. Üreticilerin "minimum ağırlık" (yalnız iç çadır, dış tente ve pollar) ile "paketli ağırlık" değerleri farklı olabilir; hangisinin verildiğini kontrol edin.',
+      'Kurulum ve zemin hazırlığı da dayanıklılığı etkiler: çadır kurulumunu satın almadan önce ya da ilk kullanımdan önce bahçede deneyin, rüzgar halatlarının (guy-line) ve çivilerin eksiksiz olduğundan emin olun. Çadır içinde ocak, mangal veya benzeri ısıtıcı yakmak karbonmonoksit zehirlenmesi ve yangın riski taşır; asla yapmayın.'
     ],
     keywords: ['kamp çadırı', 'çadır alırken', 'su geçirmez çadır', '4 mevsim çadır', 'alüminyum pol'],
     aliases: ['çadır', 'kamp cadiri'],
-    estimatedReadTimeMinutes: 5,
-    lastUpdated: '2026-09-14',
+    estimatedReadTimeMinutes: 7,
+    lastUpdated: '2026-12-11',
     status: 'published',
     importanceItems: [
       { id: 'seasons', title: '1. Mevsim Derecelendirmesi ve Kullanım Amacı', description: 'Yaz/İlkbahar için 3 mevsim; fırtınalı ve karlı yüksek irtifa için 4-5 mevsim çadır seçilmelidir.', importance: 'critical' },
       { id: 'waterproof', title: '2. Su Sütunu Direnci (mm H2O)', description: 'Taban kumaşında en az 3000 mm, dış tente kumaşında en az 2000 mm su geçirmezlik aranmalıdır.', importance: 'critical' },
-      { id: 'poles', title: '3. Pol Malzemesi (Alüminyum vs. Fiberglas)', description: 'Rüzgarda kırılmayan hafif ve esnek 7001 alüminyum poller tercih edilmelidir.', importance: 'important' }
+      { id: 'poles', title: '3. Pol Malzemesi (Alüminyum vs. Fiberglas)', description: 'Rüzgarda kırılmayan hafif ve esnek 7001 alüminyum poller tercih edilmelidir.', importance: 'important' },
+      { id: 'double_wall', title: '4. Çift Katman ve Havalandırma', description: 'İç çadır ile dış tentenin ayrı olduğu çift katmanlı yapı, nefesten oluşan nemi dışarı atar. Dış tentenin altında hava akışı sağlayan havalandırma ağızları ve fileli pencereler gerekir.', importance: 'critical' },
+      { id: 'weight_packsize', title: '5. Ağırlık ve Paket Boyutu', description: 'Taşıma şekline göre ağırlık (kg) ve paket boyutu (cm) önemlidir. Üreticinin belirttiği ağırlığın minimum mu yoksa paketli mi olduğuna dikkat edin.', importance: 'important' },
+      { id: 'seams_zip', title: '6. Dikiş Bantlama, Fermuar ve Zemin Kumaşı', description: 'Tape sealed dikişler su sızmasını azaltır; kaliteli, çift yönlü ve metal ya da güçlü fermuarlar uzun ömür sağlar. Taban kumaşının yırtılmaya karşı kalınlığı (denye) kontrol edilmelidir.', importance: 'important' }
     ],
     checklistItems: [
       { id: 'kc1', text: 'Kişi sayısına +1 ekleyerek çadır kapasitesini seçtim (2 kişi için 3 kişilik çadır).', importance: 'critical' },
       { id: 'kc2', text: 'Dış tentede dikiş bantlama (tape sealed) su koruması var mı inceledim.', importance: 'critical' },
-      { id: 'kc3', text: 'Çift kapılı ve havalandırma pencereli olduğunu kontrol ettim.', importance: 'important' }
+      { id: 'kc3', text: 'Çift kapılı ve havalandırma pencereli olduğunu kontrol ettim.', importance: 'important' },
+      { id: 'kc4', text: 'Dış tente ve taban su sütunu değerlerini (mm) üretici etiketinden kontrol ettim.', importance: 'critical' },
+      { id: 'kc5', text: 'Çadırın çift katmanlı olduğunu ve dış tentenin ayrı geldiğini doğruladım.', importance: 'critical' },
+      { id: 'kc6', text: 'Çadır pol malzemesini (alüminyum/fiberglas) ve pol sayısını kontrol ettim.', importance: 'important' },
+      { id: 'kc7', text: 'Rüzgar halatları, çiviler ve tamir parçasının pakette olduğunu kontrol ettim.', importance: 'important' },
+      { id: 'kc8', text: 'Çadırı kullanmadan önce kurup kurulum kolaylığını ve kumaş durumunu denedim.', importance: 'useful' }
     ],
     redFlags: [
-      { id: 'rf_kc1', title: 'Tek Tente (Dış Tentesi Olmayan) Çadırlar', explanation: 'İçeride nefes alıp verdikçe terleme (kondensasyon) yapar ve sabah ıslak uyanmanıza neden olur.' }
+      { id: 'rf_kc1', title: 'Tek Tente (Dış Tentesi Olmayan) Çadırlar', explanation: 'İçeride nefes alıp verdikçe terleme (kondensasyon) yapar ve sabah ıslak uyanmanıza neden olur.' },
+      { id: 'rf_kc2', title: 'Su Sütunu Değeri Belirtilmeyen Çadır', explanation: 'Su geçirmezlik değeri (mm) yazılı olmayan bir çadırın yağmurda ne kadar dayanacağı bilinemez.' },
+      { id: 'rf_kc3', title: 'Çadır İçinde Isıtıcı veya Ocak Kullanmayı Planlamak', explanation: 'Kapalı çadır içinde yakıt yakmak karbonmonoksit zehirlenmesi ve yangın riski taşır; ısınma ihtiyacını uygun uyku tulumu ve mat ile çözün.' }
+    ],
+    questions: [
+      { id: 'q_kc1', question: 'Çadırın dış tente ve taban su sütunu değerleri kaç mm, dikişler bantlanmış mı?', whyItMatters: 'Yağmurlu kamplarda içeri su sızmasını önceden değerlendirmek için.', target: 'seller' },
+      { id: 'q_kc2', question: 'Hangi mevsim ve hava koşulları için tasarlandı, rüzgar dayanımı hakkında veri var mı?', whyItMatters: 'Mevsim sınıflandırması üreticiye göre değişebilir; kullanım amacı uyumlu olmalıdır.', target: 'seller' },
+      { id: 'q_kc3', question: 'Yedek pol, tamir parçası ve çivi paketi çadırla birlikte geliyor mu?', whyItMatters: 'Sahada pol kırılması veya çivi kaybı durumunda hazırlıklı olmak için.', target: 'seller' },
+      { id: 'q_kc4', question: 'Çadırı araçla mı yoksa sırtta mı taşıyacağım, kaç kişi kullanacağız?', whyItMatters: 'Taşıma şekli ve kişi sayısı ağırlık, paket boyutu ve kapasite tercihini belirler.', target: 'self' }
+    ],
+    scenarios: [
+      { id: 'sc_kc1', title: 'Yaz, araç yanında kamp', description: 'Ağırlık ikinci planda; havalandırma ve geniş alan konforu belirler, su geçirmezlik değeri yine de kontrol edilmeli.', recommendedCriteriaIds: ['seasons', 'double_wall', 'waterproof'] },
+      { id: 'sc_kc2', title: 'Yağmurlu ve rüzgarlı bölgeler', description: 'Su sütunu, dikiş bantlama ve sağlam pol yapısı en önemli kriterler olur.', recommendedCriteriaIds: ['waterproof', 'seams_zip', 'poles', 'double_wall'] },
+      { id: 'sc_kc3', title: 'Sırtta taşıyarak kamp', description: 'Ağırlık ve paket boyutu ön plana çıkar; hafif ama su geçirmez ve dayanıklı bir çadır aranmalı.', recommendedCriteriaIds: ['weight_packsize', 'poles', 'waterproof'] }
     ],
     relatedGuideIds: ['kaykay-alirken', 'powerbank-alirken']
   },
