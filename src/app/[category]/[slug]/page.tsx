@@ -1,4 +1,6 @@
 import React from 'react';
+import fs from 'node:fs';
+import path from 'node:path';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -9,7 +11,8 @@ import { getNeedChain } from '@/data/needChains';
 import { getHubsForGuide } from '@/data/hubs';
 import InteractiveChecklist from '@/components/InteractiveChecklist';
 import RedFlags from '@/components/RedFlags';
-import SellerQuestions from '@/components/SellerQuestions';
+import ShareRedFlags from '@/components/ShareRedFlags';
+import SellerQuestionsfrom '@/components/SellerQuestions';
 import AmazonSearchBox from '@/components/AmazonSearchBox';
 import { getAmazonSearches } from '@/data/amazonSearches';
 import { getSeoOverride } from '@/data/seoOverrides';
@@ -386,6 +389,17 @@ export default async function GuidePage({ params }: GuidePageProps) {
       <section>
         <RedFlags flags={guide.redFlags} />
       </section>
+
+      {/* Paylaşım: kırmızı bayrak görseli + bağlantı butonları */}
+      <ShareRedFlags
+        title={guide.title}
+        url={`https://neleredikkat.com/${guide.categorySlug}/${guide.slug}/`}
+        imagePath={
+          fs.existsSync(path.join(process.cwd(), 'public', 'paylas', guide.categorySlug, `${guide.slug}.png`))
+            ? `/paylas/${guide.categorySlug}/${guide.slug}.png`
+            : null
+        }
+      />
 
       {/* Amazon arama bağlantıları (yalnız kapsamdaki ürün rehberleri) */}
       {getAmazonSearches(guide.slug).length > 0 && (
