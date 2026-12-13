@@ -57,7 +57,7 @@ export default async function HubPage({ params }: HubPageProps) {
     name: hub.title,
     description: hub.description,
     url: hubUrl,
-    isPartOf: { '@type': 'WebSite', name: 'NelerDikkat.com', url: `${baseUrl}/` }
+    isPartOf: { '@type': 'WebSite', name: 'Nelere Dikkat', url: `${baseUrl}/` }
   };
   const faqJsonLd = {
     '@context': 'https://schema.org',

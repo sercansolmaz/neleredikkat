@@ -68,7 +68,7 @@ GitHub'a push etmek siteyi **yayınlamaz**; yayın yalnız `wrangler deploy` ile
 - **`guides.ts`:** ~9.500 satır; ilk ~57 rehber tek tırnaklı TS nesnesi, kalanlar çift tırnaklı JSON biçiminde. Düzenlerken biçimi koru. Yeni içerik için mümkünse ayrı veri dosyası kullan (`seoOverrides.ts`, `guideFaqs.ts` gibi).
 - **Site haritası:** yeni statik sayfa eklenince `STATIC_PAGES`'e gerçek tarihle ekle; `new Date()` kullanma.
 - **Paylaşım görselleri:** rehber kırmızı bayrakları değişince `npm run share-cards` (Pillow kurulu `/usr/bin/python3` gerekir).
-- **Ölçüm:** Search Console, Workexe'de `sc-domain:neleredikkat.com` olarak bağlı (proje "Nelere Dİkkat"). Analitik: Simple Analytics; olaylar `affiliate_click`, `assistant_result`, `share_click`.
+- **Ölçüm:** Search Console, Workexe'de `sc-domain:neleredikkat.com` olarak bağlı (proje "Nelere Dikkat"). Analitik: Simple Analytics; olaylar `affiliate_click`, `assistant_result`, `share_click`.
 
 ## Search Console'dan öne çıkanlar (9 Eyl – 7 Ara 2026)
 

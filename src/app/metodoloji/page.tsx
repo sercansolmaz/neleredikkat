@@ -4,13 +4,13 @@ import { ChevronRight, Search, Filter, CalendarClock, Ban, PencilRuler } from 'l
 
 export const metadata: Metadata = {
   title: 'Metodoloji — Rehberler Nasıl Yazılır ve Güncellenir?',
-  description: 'NelerDikkat rehberlerinin yazım süreci: kriter seçim mantığı, kontrol listesi tasarımı, kaynak hiyerarşisi ve güncelleme politikası.',
+  description: 'Nelere Dikkat rehberlerinin yazım süreci: kriter seçim mantığı, kontrol listesi tasarımı, kaynak hiyerarşisi ve güncelleme politikası.',
   alternates: { canonical: '/metodoloji/' },
   openGraph: {
     title: 'Metodoloji — Rehberler Nasıl Yazılır?',
     description: 'Kriter seçim mantığı, kaynak hiyerarşisi ve güncelleme politikası.',
     url: 'https://neleredikkat.com/metodoloji/',
-    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'NelerDikkat Metodoloji' }]
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'Nelere Dikkat Metodoloji' }]
   }
 };
 
@@ -18,7 +18,7 @@ export default function MetodolojiPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'NelerDikkat Metodoloji',
+    name: 'Nelere Dikkat Metodoloji',
     url: 'https://neleredikkat.com/metodoloji/'
   };
 
@@ -57,7 +57,7 @@ export default function MetodolojiPage() {
 
       <header className="space-y-4">
         <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-          Bir NelerDikkat Rehberi Nasıl Yazılır?
+          Bir Nelere Dikkat Rehberi Nasıl Yazılır?
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Şeffaflık, güvenin ön koşuludur. Bu sayfa rehberlerimizin nasıl üretildiğini, kriterlerin

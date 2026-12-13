@@ -5,19 +5,19 @@ import { AMAZON_DISCLOSURE } from '@/lib/amazon';
 
 export const metadata: Metadata = {
   title: 'Bağlantı Açıklaması — Amazon Affiliate Bağlantıları',
-  description: 'NelerDikkat rehberlerindeki Amazon.com.tr bağlantılarının affiliate bağlantısı olduğu, okuyucuya ek maliyeti olmadığı ve içeriği etkilemediği açıklanır.',
+  description: 'Nelere Dikkat rehberlerindeki Amazon.com.tr bağlantılarının affiliate bağlantısı olduğu, okuyucuya ek maliyeti olmadığı ve içeriği etkilemediği açıklanır.',
   alternates: { canonical: '/baglanti-aciklamasi/' },
   openGraph: {
     title: 'Bağlantı Açıklaması',
     description: 'Amazon.com.tr bağlantıları ve komisyon politikamız.',
     url: 'https://neleredikkat.com/baglanti-aciklamasi/',
-    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'NelerDikkat Bağlantı Açıklaması' }]
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'Nelere Dikkat Bağlantı Açıklaması' }]
   }
 };
 
 const ITEMS = [
   "Bazı rehberlerde Amazon.com.tr'ye giden bağlantılar affiliate (iş ortaklığı) bağlantısıdır.",
-  'Bu bağlantılardan yapılan uygun satın alımlarda NelerDikkat komisyon kazanabilir. Size ek bir maliyeti yoktur; fiyat aynı kalır.',
+  'Bu bağlantılardan yapılan uygun satın alımlarda Nelere Dikkat komisyon kazanabilir. Size ek bir maliyeti yoktur; fiyat aynı kalır.',
   'Bağlantılar bir arama sonucuna gider; belirli bir ürün, marka veya model önerisi değildir.',
   'Rehber içeriği ve kriterler komisyondan bağımsız yazılır. Bir ürün için bağlantı olup olmaması rehberin kararını değiştirmez.',
   'Komisyon geliri sitenin işletme masraflarının karşılanması için kullanılır.'

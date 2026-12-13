@@ -219,7 +219,7 @@ export default function QuickSearchOverlay({ open, onClose }: QuickSearchOverlay
 
         {/* Alt bilgi çubuğu */}
         <div className="flex items-center justify-between px-4 py-2 border-t border-slate-100 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/40 text-[10px] text-slate-400 dark:text-slate-500">
-          <span>NelerDikkat canlı rehber araması</span>
+          <span>Nelere Dikkat canlı rehber araması</span>
           <span className="hidden sm:inline">Esc kapat • ⌘K aç/kapat</span>
         </div>
       </div>

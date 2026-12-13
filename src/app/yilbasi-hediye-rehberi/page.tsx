@@ -45,7 +45,7 @@ export default function GiftGuidePage() {
         description: DESCRIPTION,
         url: PAGE_URL,
         dateModified: GIFT_GUIDE_UPDATED,
-        publisher: { '@type': 'Organization', name: 'NelerDikkat.com', url: 'https://neleredikkat.com/' }
+        publisher: { '@type': 'Organization', name: 'Nelere Dikkat', url: 'https://neleredikkat.com/' }
       },
       {
         '@type': 'BreadcrumbList',

@@ -45,14 +45,17 @@ function calcCapacity(p: Params): Result {
     title = 'Kompakt / 6 kurset tezgah üstü';
     detail = 'Küçük ihtiyaç için tezgah üstü ya da dar 6 kurset model yeterli; mutfakta yer sorunu varsa en mantıklı seçenek.';
   } else if (need <= 10) {
-    title = '45 cm, 9–10 kurset';
+    title = needText === 10 ? '45 cm, 10 kurset' : '45 cm, 9–10 kurset';
     detail = 'Dar (45 cm) bir model ihtiyacını karşılar ve mutfakta daha az yer kaplar.';
   } else if (need <= 14) {
-    title = '60 cm, 12–14 kurset';
+    title = needText > 12 ? `60 cm, en az ${needText} kurset` : '60 cm, 12–14 kurset';
     detail = 'Standart genişlikte (60 cm) bir model ihtiyacını rahat karşılar.';
   } else {
-    title = '60 cm 14–16 kurset ve günde bir çalıştırma';
-    detail = 'İhtiyaç tek makine kapasitesini zorluyor: en geniş iç hacimli 60 cm modeli seç ve makineyi günde bir kez çalıştırmayı planla.';
+    const cycles = Math.ceil(needText / 16);
+    title = cycles === 1 ? '60 cm, en az ' + needText + ' kurset' : '60 cm, 16 kurset';
+    detail = cycles === 1
+      ? 'Tek seferde yıkamak için modelin kapasitesini ve sepet düzenini kontrol et.'
+      : `16 kursetlik bir makinede ${p.everyOtherDay ? 'iki günde' : 'günde'} en az ${cycles} yıkama planla. Büyük tencereler ek yer kaplayabilir.`;
   }
 
   return { need, needText, title, detail };
@@ -155,7 +158,7 @@ export default function DishwasherCapacityCalculator() {
       <div className="rounded-2xl border-2 border-emerald-500/60 bg-emerald-50/70 dark:bg-emerald-950/30 p-5 sm:p-6 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-end gap-4 sm:gap-8">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">Yük başına ihtiyaç</div>
+            <div className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">Seçilen dönemde ihtiyaç</div>
             <div className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tabular-nums">
               ≈ {r.needText} <span className="text-base font-bold text-slate-500">kurset</span>
             </div>

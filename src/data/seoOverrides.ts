@@ -3,7 +3,7 @@
  * Kaynak: Search Console, 9 Eyl – 7 Ara 2026. İlk sayfada görünüp tıklanmayan
  * ya da yüksek gösterimli rehberler. Sayfadaki H1 değişmez; yalnız <title>,
  * meta description ve OG/Twitter metinleri bu değerleri kullanır.
- * Başlıklar şablonla " | NelerDikkat.com" alır: ~55 karakteri geçmesin.
+ * Başlıklar şablonla " | Nelere Dikkat" alır: ~55 karakteri geçmesin.
  */
 export const SEO_OVERRIDES: Record<string, { title: string; description: string }> = {
   'buzdolabi-alirken': {

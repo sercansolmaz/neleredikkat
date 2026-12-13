@@ -15,14 +15,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://neleredikkat.com'),
   title: {
-    default: 'NelerDikkat.com - Karar Vermeden Önce Kontrol Et',
-    template: '%s | NelerDikkat.com'
+    default: 'Nelere Dikkat - Karar Vermeden Önce Kontrol Et',
+    template: '%s | Nelere Dikkat'
   },
   description: 'Bir ürün alırken, hizmet seçerken veya önemli bir karar verirken nelere dikkat etmen gerektiğini kısa rehberler ve uygulanabilir kontrol listeleriyle öğren.',
   keywords: ['nelere dikkat edilmeli', 'kontrol listesi', 'alışveriş rehberi', 'laptop alırken', 'ikinci el araba', 'klima alırken', 'ev kiralarken'],
-  authors: [{ name: 'NelerDikkat Editorial' }],
-  creator: 'NelerDikkat',
-  publisher: 'NelerDikkat.com',
+  authors: [{ name: 'Nelere Dikkat Editörleri' }],
+  creator: 'Nelere Dikkat',
+  publisher: 'Nelere Dikkat',
   robots: {
     index: true,
     follow: true
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'tr_TR',
     url: 'https://neleredikkat.com',
-    siteName: 'NelerDikkat.com',
-    title: 'NelerDikkat.com - Karar Vermeden Önce Kontrol Et',
+    siteName: 'Nelere Dikkat',
+    title: 'Nelere Dikkat - Karar Vermeden Önce Kontrol Et',
     description: 'Tüketici kararları için kısa rehberler, uygulanabilir interaktif kontrol listeleri ve kırmızı bayraklar.',
-    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'NelerDikkat.com' }]
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'Nelere Dikkat' }]
   }
 };
 

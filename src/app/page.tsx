@@ -58,7 +58,7 @@ export default function HomePage() {
         '@type': 'WebSite',
         '@id': 'https://neleredikkat.com/#website',
         url: 'https://neleredikkat.com/',
-        name: 'NelerDikkat.com',
+        name: 'Nelere Dikkat',
         description: 'Karar vermeden önce kontrol listeleri, riskler ve doğru sorular.',
         potentialAction: {
           '@type': 'SearchAction',
@@ -69,7 +69,7 @@ export default function HomePage() {
       {
         '@type': 'Organization',
         '@id': 'https://neleredikkat.com/#organization',
-        name: 'NelerDikkat.com',
+        name: 'Nelere Dikkat',
         url: 'https://neleredikkat.com/'
       }
     ]

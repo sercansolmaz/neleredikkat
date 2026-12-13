@@ -4,13 +4,13 @@ import { ChevronRight, Mic, Car, Baby, Home, ShieldQuestion } from 'lucide-react
 
 export const metadata: Metadata = {
   title: 'Editoryal Ekip ve Uzmanlık Alanları',
-  description: 'NelerDikkat rehberlerini kim yazıyor, hangi alan hangi uzmanlık ve kaynakla destekleniyor — güven kaynakları şeffaf listesi.',
+  description: 'Nelere Dikkat rehberlerini kim yazıyor, hangi alan hangi uzmanlık ve kaynakla destekleniyor — güven kaynakları şeffaf listesi.',
   alternates: { canonical: '/editorial-ekip/' },
   openGraph: {
     title: 'Editoryal Ekip ve Uzmanlık Alanları',
     description: 'Rehberleri kim yazıyor, hangi alan hangi uzmanlıkla.',
     url: 'https://neleredikkat.com/editorial-ekip/',
-    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'NelerDikkat Editoryal Ekip' }]
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'Nelere Dikkat Editoryal Ekip' }]
   }
 };
 
@@ -18,7 +18,7 @@ export default function EkipPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'AboutPage', name: 'NelerDikkat Editoryal Ekip', url: 'https://neleredikkat.com/editorial-ekip/' },
+      { '@type': 'AboutPage', name: 'Nelere Dikkat Editoryal Ekip', url: 'https://neleredikkat.com/editorial-ekip/' },
       {
         '@type': 'Person',
         name: 'Sercan Solmaz',
@@ -97,7 +97,7 @@ export default function EkipPage() {
           Yaklaşık 20 yıldır ses, müzik teknolojileri ve prodüksiyon alanında çalışıyor; 15 yıl Zuhal Müzik'te
           profesyonel ses teknolojileri bölümlerini yönetti. Kendi eğitim, danışmanlık ve prodüksiyon şirketini
           yürütüyor; ses kayıt ve müzik teknolojileri odaklı YouTube kanalında ~25.000 aboneye eğitim içerikleri
-          üretiyor. NelerDikkat'te ses/müzik/creator rehberlerinin yazarı, diğer kategorilerin editoryal süpervizörü.
+          üretiyor. Nelere Dikkat’te ses/müzik/creator rehberlerinin yazarı, diğer kategorilerin editoryal süpervizörü.
         </p>
       </section>
 

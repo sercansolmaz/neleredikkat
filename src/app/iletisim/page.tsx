@@ -6,10 +6,10 @@ import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
   title: 'İletişim',
-  description: 'Öneri, şikayet, soru, sponsorluk ve rehber talepleriniz için NelerDikkat iletişim formu ve e-posta adresi.',
+  description: 'Öneri, şikayet, soru, sponsorluk ve rehber talepleriniz için Nelere Dikkat iletişim formu ve e-posta adresi.',
   alternates: { canonical: 'https://neleredikkat.com/iletisim' },
   openGraph: {
-    title: 'İletişim | NelerDikkat.com',
+    title: 'İletişim | Nelere Dikkat',
     description: 'Öneri, şikayet, soru, sponsorluk ve rehber talepleriniz için bize ulaşın.',
     url: 'https://neleredikkat.com/iletisim',
     type: 'website'
@@ -82,7 +82,7 @@ export default function ContactPage() {
           </li>
         </ul>
         <p className="text-xs text-slate-400 dark:text-slate-500 border-t border-slate-100 dark:border-slate-700/60 pt-4">
-          NelerDikkat bir rehber ve kontrol listesi sitesidir; ürün satışı, sipariş veya ödeme işlemi yapmaz.
+          Nelere Dikkat bir rehber ve kontrol listesi sitesidir; ürün satışı, sipariş veya ödeme işlemi yapmaz.
         </p>
       </section>
     </div>

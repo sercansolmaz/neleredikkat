@@ -16,7 +16,7 @@ export default function Footer() {
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <span className="text-lg font-bold text-white tracking-tight">
-                Neler<span className="text-emerald-400">Dikkat</span>
+                Nelere <span className="text-emerald-400">Dikkat</span>
               </span>
             </Link>
             <p className="text-xs text-slate-400 leading-relaxed">
@@ -31,7 +31,7 @@ export default function Footer() {
             <div className="flex items-start gap-2 bg-slate-800/80 p-3 rounded-xl border border-slate-700/60">
               <Info className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
               <p className="text-[11px] text-slate-400 leading-relaxed">
-                NelerDikkat.com marka ve model tavsiyesi üretmez; karar vermeden önce sorulması gereken doğru soruları ve dikkat edilecek teknik kriterleri öğretir.
+                Nelere Dikkat marka ve model tavsiyesi üretmez; karar vermeden önce sorulması gereken doğru soruları ve dikkat edilecek teknik kriterleri öğretir.
               </p>
             </div>
           </div>
@@ -106,7 +106,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} NelerDikkat.com. Tüm hakları saklıdır.</p>
+          <p>© {new Date().getFullYear()} Nelere Dikkat. Tüm hakları saklıdır.</p>
           <div className="flex items-center gap-6">
             <Link href="/sitemap.xml" className="hover:text-slate-400 transition-colors">
               Sitemap

@@ -26,7 +26,13 @@ export async function generateMetadata({ params }: JourneyPageProps): Promise<Me
   return {
     title: `${journey.title} - Karar Yolculuğu`,
     description: journey.description,
-    alternates: { canonical: `/yolculuklar/${slug}/` }
+    alternates: { canonical: `/yolculuklar/${slug}/` },
+    openGraph: {
+      title: `${journey.title} - Karar Yolculuğu`,
+      description: journey.description,
+      url: `/yolculuklar/${slug}/`,
+      images: ['/og/teknoloji/default.png']
+    }
   };
 }
 

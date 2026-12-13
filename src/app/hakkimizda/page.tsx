@@ -3,14 +3,14 @@ import Link from 'next/link';
 import { ChevronRight, ShieldCheck, FileSearch, ClipboardList, RefreshCw, Users } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Hakkımızda — NelerDikkat Neden Var?',
-  description: 'NelerDikkat.com bir ürün tavsiye sitesi değildir: satın almadan önce neyi kontrol etmen gerektiğini söyleyen bağımsız bir karar platformudur.',
+  title: 'Hakkımızda',
+  description: 'Nelere Dikkat bir ürün tavsiye sitesi değildir: satın almadan önce neyi kontrol etmen gerektiğini söyleyen bağımsız bir karar platformudur.',
   alternates: { canonical: '/hakkimizda/' },
   openGraph: {
-    title: 'Hakkımızda — NelerDikkat Neden Var?',
+    title: 'Hakkımızda',
     description: 'Ürün tavsiye etmiyoruz; yanlış kararı önleyen kontrol listeleri üretiyoruz.',
     url: 'https://neleredikkat.com/hakkimizda/',
-    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'NelerDikkat Hakkımızda' }]
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: 'Nelere Dikkat Hakkımızda' }]
   }
 };
 
@@ -18,11 +18,11 @@ export default function HakkimizdaPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'NelerDikkat.com Hakkında',
+    name: 'Nelere Dikkat Hakkında',
     url: 'https://neleredikkat.com/hakkimizda/',
     mainEntity: {
       '@type': 'Organization',
-      name: 'NelerDikkat.com',
+      name: 'Nelere Dikkat',
       url: 'https://neleredikkat.com/',
       logo: { '@type': 'ImageObject', url: 'https://neleredikkat.com/logo.png' }
     }
@@ -40,7 +40,7 @@ export default function HakkimizdaPage() {
 
       <header className="space-y-4">
         <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-          NelerDikkat Neden Var?
+          Nelere Dikkat Neden Var?
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Çünkü internet "en iyi 10 X" listeleriyle dolu; oysa bir karar verirken ihtiyacın olan şey

@@ -8,7 +8,13 @@ import { Compass, ChevronRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Karar Yolculukları - Adım Adım Rehber Rotaları',
   description: 'İlk motosikletinizi alırken, ev ofisinizi kurarken veya bebeğiniz doğarken yapmanız gereken tüm seçimleri adım adım tamamlayın.',
-  alternates: { canonical: '/yolculuklar/' }
+  alternates: { canonical: '/yolculuklar/' },
+  openGraph: {
+    title: 'Karar Yolculukları - Adım Adım Rehber Rotaları',
+    description: 'İlk motosikletinizi alırken, ev ofisinizi kurarken veya bebeğiniz doğarken yapmanız gereken tüm seçimleri adım adım tamamlayın.',
+    url: '/yolculuklar/',
+    images: ['/og/teknoloji/default.png']
+  }
 };
 
 export default function JourneysIndexPage() {

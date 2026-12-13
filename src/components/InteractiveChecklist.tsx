@@ -205,14 +205,16 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
   };
 
   // --- PDF: tarayıcı yazdırması ile karar dosyası ---
-  const printDecisionFile = () => {
-    const d = new Date();
-    const el = document.getElementById('nd-print-date');
-    if (el) el.textContent = d.toLocaleDateString('tr-TR');
-    window.print();
-  };
+  useEffect(() => {
+    const setPrintDate = () => {
+      const el = document.getElementById('nd-print-date');
+      if (el) el.textContent = new Date().toLocaleDateString('tr-TR');
+    };
+    window.addEventListener('beforeprint', setPrintDate);
+    return () => window.removeEventListener('beforeprint', setPrintDate);
+  }, []);
 
-  const today = typeof document === 'undefined' ? '' : new Date().toLocaleDateString('tr-TR');
+  const printDecisionFile = () => window.print();
 
   return (
     <div id="checklist" className="bg-white dark:bg-slate-800/90 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 sm:p-7 shadow-sm">
@@ -430,11 +432,11 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
       `}</style>
       <div id="nd-print-only" className="space-y-4">
         <div className="border-b-2 border-slate-900 pb-3">
-          <div className="text-[10px] uppercase tracking-widest text-slate-500 font-bold">NelerDikkat.com — Karar Dosyası</div>
+          <div className="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Nelere Dikkat — Karar Dosyası</div>
           <div className="text-xl font-black text-slate-900 mt-1">{guideTitle}</div>
           <div className="flex items-center gap-1.5 text-xs text-slate-600 mt-1">
             <Calendar className="w-3.5 h-3.5" />
-            Tarih: <span id="nd-print-date">{today}</span> · Karar skoru: <strong>{score}/100</strong> ({band.label})
+            Tarih: <span id="nd-print-date" /> · Karar skoru: <strong>{score}/100</strong> ({band.label})
           </div>
         </div>
         <table className="w-full text-sm border-collapse">

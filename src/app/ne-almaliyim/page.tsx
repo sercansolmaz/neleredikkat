@@ -7,10 +7,18 @@ import { GUIDES } from '@/data/guides';
 import { CATEGORIES } from '@/data/categories';
 import { getAmazonSearches } from '@/data/amazonSearches';
 
+const title = 'Ne Almalıyım? 3 Soruda Doğru Rehberi Bul';
+const description = 'Kategori, ürün ve durumunu seç; 3 soruda ihtiyacına uygun satın alma rehberini ve kontrol listesini bul. Kritik kriterleri öğren, kararını kolaylaştır.';
+const url = 'https://neleredikkat.com/ne-almaliyim/';
+
 export const metadata: Metadata = {
-  title: 'Ne Almalıyım? 3 Soruda Doğru Rehberi Bul',
-  description: 'Kategori, ürün ve durumunu seç; 3 soruda ihtiyacına uygun satın alma rehberini ve kontrol listesini bul. Kritik kriterleri öğren, kararını kolaylaştır.',
-  alternates: { canonical: 'https://neleredikkat.com/ne-almaliyim/' }
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: {
+    title, description, url, type: 'website', locale: 'tr_TR',
+    images: [{ url: '/og/teknoloji/default.png', width: 1200, height: 630, alt: title }]
+  }
 };
 
 export default function PurchaseAssistantPage() {

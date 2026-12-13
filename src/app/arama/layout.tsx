@@ -7,7 +7,7 @@ import type { Metadata } from "next";
  * Ref: https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag
  */
 export const metadata: Metadata = {
-  title: "Arama | NelerDikkat",
+  title: "Arama",
   robots: { index: false, follow: true },
 };
 

@@ -65,7 +65,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     name: `${category.name} Rehberleri ve Kontrol Listeleri`,
     description: category.description,
     url: categoryUrl,
-    isPartOf: { '@type': 'WebSite', name: 'NelerDikkat.com', url: `${baseUrl}/` },
+    isPartOf: { '@type': 'WebSite', name: 'Nelere Dikkat', url: `${baseUrl}/` },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: guides.length,

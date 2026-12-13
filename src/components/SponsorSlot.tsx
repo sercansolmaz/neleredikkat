@@ -44,7 +44,7 @@ export default function SponsorSlot({ categorySlug, categoryName }: SponsorSlotP
         {/* İletişim */}
         <div className="flex-shrink-0">
           <a
-            href="mailto:info@neleredikkat.com?subject=Sponsorluk%20Talebi%20-%20NelerDikkat"
+            href="mailto:info@neleredikkat.com?subject=Sponsorluk%20Talebi%20-%20Nelere%20Dikkat"
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold shadow-sm hover:shadow-md transition-all"
           >
             <Mail className="w-4 h-4" />

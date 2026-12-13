@@ -36,16 +36,16 @@ export default function Navbar() {
             </div>
             <div>
               <span className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-1">
-                Neler<span className="text-emerald-600 dark:text-emerald-400">Dikkat</span>
+                Nelere <span className="text-emerald-600 dark:text-emerald-400">Dikkat</span>
               </span>
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-slate-500 dark:text-slate-400 block -mt-1">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-slate-500 dark:text-slate-400 hidden sm:block -mt-1">
                 Karar vermeden önce kontrol et
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+          <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
             <div className="relative">
               <button
                 onClick={() => setCatDropdownOpen(!catDropdownOpen)}
@@ -119,7 +119,7 @@ export default function Navbar() {
           </nav>
 
           {/* Mobile Search & Hamburger */}
-          <div className="flex md:hidden items-center gap-2">
+          <div className="flex xl:hidden items-center gap-2">
             <button
               onClick={() => setQuickSearchOpen(true)}
               className="p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
@@ -142,7 +142,7 @@ export default function Navbar() {
 
       {/* Mobile Menu Overlay */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 space-y-3">
+        <div className="xl:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 space-y-3">
           <button
             onClick={() => { setMobileMenuOpen(false); setQuickSearchOpen(true); }}
             className="w-full flex items-center gap-3 p-3 bg-slate-100 dark:bg-slate-800 rounded-xl text-slate-800 dark:text-slate-200 font-medium"

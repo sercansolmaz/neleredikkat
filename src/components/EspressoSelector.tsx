@@ -71,7 +71,7 @@ function recommend(s: State): Recommendation {
   if (s.effort === 'none') {
     if (s.budget === 'low' || (s.cups === 'low' && s.milk === 'rare')) {
       type = 'pod';
-      reasons.push('Tek tuşla çalışsın istiyorsun; bütçen sınırlıysa ya da az kahve içiyorsan kapsüllü sistem en düşük giriş maliyetiyle bunu sağlar.');
+      reasons.push('Tek tuşla çalışsın istiyorsun; bütçen sınırlıysa ya da az kahve içiyorsan kapsüllü sistem pratik bir seçenek olabilir. Kapsül başına maliyeti de karşılaştır.');
     } else {
       type = 'auto';
       reasons.push('Tek tuş istiyorsun ve bütçen uygun: tam otomatik makine öğütme, tamplama ve demlemeyi kendisi yapar.');
@@ -79,7 +79,7 @@ function recommend(s: State): Recommendation {
   } else if (s.effort === 'some') {
     if (s.budget === 'low') {
       type = 'manual';
-      reasons.push('Biraz uğraşmaya hazırsın ama bütçen düşük: giriş seviyesi manuel/kol tipi makine en ucuz yoldur.');
+      reasons.push('Biraz uğraşmaya hazırsın ama bütçen düşük: giriş seviyesi manuel modelleri karşılaştır. Öğütücü masrafını da hesaba kat.');
     } else if (s.cups === 'high') {
       type = 'auto';
       reasons.push('Günde 6+ kahvede her seferinde elle öğütüp tamplamak yorar; tam otomatik makine hız ve tutarlılık sağlar.');
@@ -90,7 +90,7 @@ function recommend(s: State): Recommendation {
   } else {
     if (s.budget === 'low') {
       type = 'manual';
-      reasons.push('Tam kontrol istiyorsun ama bütçen düşük: manuel/kol tipi giriş seviyesi, öğrenme meraklısı için en ucuz kapıdır.');
+      reasons.push('Tam kontrol istiyorsun ama bütçen düşük: manuel makinelerde öğütücü dahil toplam maliyeti karşılaştır.');
     } else {
       type = 'semi';
       reasons.push('Tam kontrol istiyorsun: yarı otomatik makine + ayrı öğütücü, öğütme inceliğini, dozu ve süreyi senin belirlemene izin verir.');

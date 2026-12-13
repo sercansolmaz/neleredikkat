@@ -263,12 +263,12 @@ export const GUIDES: Guide[] = [
     intro: [
       'Powerbank alırken üzerindeki mAh değerinin tamamının telefona aktarılamayacağını bilmek önemlidir. Voltaj dönüşümündeki kayıplar nedeniyle gerçek verimlilik %65-75 civarındadır.',
       'Kapasite etiketi (mAh) hücre voltajında (genelde 3,7 V) verilir; enerji ise Wh = V x Ah formülüyle bulunur. Bu yüzden 20.000 mAh yaklaşık 74 Wh eder. Havayolu limitleri Wh üzerinden belirlenir, bu yüzden mAh ile kıyas yanıltıcı olabilir.',
-      'Hız tarafında önemli olan, hem powerbankin hem cihazın aynı protokolü konuşmasıdır: USB Power Delivery (PD), bazı telefonlarda PPS veya markaya özel hızlı şarj. Birden fazla portu aynı anda kullanınca toplam güç paylaşılır; etiketteki en yüksek watt değeri yalnızca tek port için geçerli olabilir. Uçuşta powerbank kabin bagajında taşınmalıdır; kapasitesi 100 Wh üstüyse havayolu onayı gerekir. Kendi havayolunuzun kuralını mutlaka kontrol edin.'
+      'Hız tarafında önemli olan, hem powerbankin hem cihazın aynı protokolü konuşmasıdır: USB Power Delivery (PD), bazı telefonlarda PPS veya markaya özel hızlı şarj. Birden fazla portu aynı anda kullanınca toplam güç paylaşılır; etiketteki en yüksek watt değeri yalnızca tek port için geçerli olabilir. Uçuşta powerbank kabin bagajında taşınmalıdır; etiketteki Wh değerini bilet almadan önce kontrol edin. Kendi havayolunuzun kuralını mutlaka kontrol edin.'
     ],
     keywords: ['powerbank', 'taşınabilir şarj cihazı', 'magsafe', 'pd şarj', '20000 mah'],
     aliases: ['taşınabilir şarj', 'harici batarya', 'yedek pil'],
     estimatedReadTimeMinutes: 6,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
     importanceItems: [
       { id: 'wattage', title: '1. Çıkış Gücü (Watt) ve PD Desteği', description: 'Hızlı şarj için telefonlarda en az 20W, laptoplarda 45W-65W+ Type-C PD şarttır.', importance: 'critical' },
@@ -276,7 +276,7 @@ export const GUIDES: Guide[] = [
       { id: 'safety', title: '3. Güvenlik Devreleri (Overcharge & Thermal Protection)', description: 'CE sertifikalı, aşırı ısınma ve kısa devre korumalı lityum-polimer modeller tercih edilmelidir.', importance: 'important' },
       { id: 'ports', title: '4. Port Sayısı ve Güç Paylaşımı', description: 'Birden fazla çıkış aynı anda kullanılınca toplam watt değeri bölüşülür. Ürün sayfasında veya etiketinde tek port ve çoklu port güçlerini ayrı ayrı arayın.', importance: 'important' },
       { id: 'input_charge', title: '5. Powerbankin Kendi Şarj Hızı (Giriş Gücü)', description: 'Giriş gücü düşükse büyük kapasiteli bir powerbank dolmak için çok uzun sürer. Örneğin 74 Wh bir ürün 18 W girişle teorik olarak 4 saatten uzun, kayıplarla daha da fazla sürer.', importance: 'important' },
-      { id: 'travel_rules', title: '6. Uçak Seyahati ve Taşıma Kuralları', description: 'Genel havacılık kuralında 100 Wh ve altı powerbankler kabinde serbesttir; 100-160 Wh arası havayolu onayı gerektirir; 160 Wh üstü taşınamaz. Powerbank ruhsatlı (check-in) bagajda taşınmaz, kabin bagajında olmalıdır; havayolu kurallarını uçuştan önce doğrulayın.', importance: 'critical' }
+      { id: 'travel_rules', title: '6. Uçak Seyahati ve Taşıma Kuralları', description: 'IATA’nın 2026 yolcu kılavuzuna göre kişi başına en fazla iki lityum iyon powerbank taşınabilir. Her biri en çok 100 Wh olmalı ve yalnızca kabinde taşınmalıdır. Uçakta powerbank’i şarj etmeyin. Uçuş öncesi havayolunun ek sınırlamalarını kontrol edin.', importance: 'critical' }
     ],
     checklistItems: [
       { id: 'pb1', text: 'Cihazımın desteklediği maksimum şarj protokolünü (PD 3.0 / QC 4.0) kontrol ettim.', importance: 'critical' },
@@ -358,16 +358,16 @@ export const GUIDES: Guide[] = [
     intro: [
       'İlk kez motosiklet alacak kişilerin en sık yaptığı hata, yüksek motor hacmine (cc) sahip ve ağır bir motosikletle başlamaktır.',
       'Sürüş güvenliği için çift kanal ABS fren sistemine sahip ve yedek parça erişimi kolay modeller tercih edilmelidir.',
-      'Motosiklet seçimi ehliyet sınıfıyla başlar: AB düzenlemesindeki A1 (125 cc’ye kadar, 11 kW sınırı), A2 (35 kW’a kadar) ve A (sınırsız) sınıfları hangi motorları kullanabileceğinizi belirler. Güncel sınırları ve ehliyet geçiş koşullarını resmi kaynaktan doğrulayın.',
+      'Türkiye’de Karayolları Trafik Yönetmeliği’nin 75. maddesine göre iki tekerlekli motosikletlerde A1 için üst sınırlar 125 cm³, 11 kW ve 0,1 kW/kg, A2 için 35 kW ve 0,2 kW/kg’dır. Sınıfınıza ait tüm sınırları modelin teknik belgesiyle karşılaştırın.',
       'Satın alma maliyeti toplamın yalnızca bir kısmıdır. Zorunlu trafik sigortası, yıllık vergi, periyodik bakım, lastik ve koruyucu ekipman gibi yıllık giderleri satın almadan önce kalem kalem çıkarın; modelin servis ağında bakım ve parça fiyatlarını sorun.'
     ],
     keywords: ['motosiklet', 'motor alırken', 'abs fren', 'scooter', '250cc motor'],
     aliases: ['motor', 'moped', 'scooter alırken'],
     estimatedReadTimeMinutes: 7,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
     importanceItems: [
-      { id: 'abs', title: '1. Çift Kanal ABS Fren Sistemi', description: 'Islak ve kaygan zeminlerde tekerleklerin kilitlenmesini önleyen ABS hayati önem taşır. AB’de 125 cc üzeri yeni motosikletlerde ABS zorunludur; ikinci kanal (hem ön hem arka tekerde ABS) olup olmadığını teknik özellik sayfasından doğrulayın.', importance: 'critical' },
+      { id: 'abs', title: '1. Çift Kanal ABS Fren Sistemi', description: 'ABS, frenleme sırasında tekerleğin kilitlenme riskini azaltır. Aynı modelin donanım paketleri farklı olabilir. Türkiye’de satılan versiyonun teknik belgesinde ABS’nin hem ön hem arka tekerlekte bulunduğunu kontrol edin.', importance: 'critical' },
       { id: 'cc', title: '2. Sürücü Tecrübesine Uygun cc ve Beygir Gücü', description: 'Başlangıç seviyesindeki sürücüler için 125cc - 250cc hafif modeller önerilir. Motor hacminin yanında kW cinsinden güce ve kuru/ıslak ağırlığa bakın; güç-ağırlık oranı yükseldikçe gaz tepkisi sertleşir.', importance: 'critical' },
       { id: 'parts_network', title: '3. Servis Ağı ve Yedek Parça Fiyatları', description: 'Düşme/devrilme durumlarında plastik grenaj ve yedek parça temin süreleri incelenmelidir.', importance: 'important' },
       { id: 'license', title: '4. Ehliyet Sınıfı Uyumu (A1 / A2 / A)', description: 'Motosikletin gücü (kW) ve güç-ağırlık oranı ehliyet sınıfınızın sınırlarına uymalıdır. Sınır dışı bir model kullanmak sigorta teminatını da tartışmalı hale getirebilir; satıcıdan değil resmi kaynaktan doğrulayın.', importance: 'critical' },
@@ -472,17 +472,17 @@ export const GUIDES: Guide[] = [
       'Kask, motosiklet sürücüsünün en hayati koruyucu ekipmanıdır. İkinci el kask kesinlikle alınmamalıdır çünkü darbe almış bir kaskın dış kabuğu sağlam görünse de iç köpüğü koruyuculuğunu yitirir.',
       '2026 yılı itibarıyla en güncel güvenlik standardı ECE 22.06 sertifikasıdır.',
       'Doğru beden için kafa çevrenizi kaşın üstünden ve kulakların üzerinden geçecek şekilde mezura ile santimetre olarak ölçün, üretici beden tablosuyla karşılaştırın ve kaskı en az 10-15 dakika takılı tutarak baskı noktası olup olmadığına bakın. Kafa şekli (yuvarlak, oval) markalar arasında uyum farkı yaratır; mümkünse mağazada deneyin.',
-      'Kaskın üretici tarafından önerilen kullanım ömrü vardır (çoğu üretici yaklaşık 5 yıl önerir; kesin süre için üreticinin kılavuzuna bakın). Kask düşürüldüyse görünür hasar olmasa bile değiştirilmelidir; iç strafor darbeyi emdiği için bir sonraki darbede aynı korumayı sağlamayabilir.'
+      'Kaskın yenileme süresini modelin kılavuzundan kontrol edin. Kaza sırasında başınızdayken darbe alan kaskı dışı sağlam görünse bile değiştirin. Boş kask düştüyse darbenin şiddetine ve üreticinin talimatına göre değerlendirin. Hasardan şüpheleniyorsanız kullanmadan önce üreticiye danışın.'
     ],
     keywords: ['motosiklet kaskı', 'kask alırken', 'ece 22.06', 'full face kask', 'shoei', 'agv'],
     aliases: ['kask', 'motor kaskı'],
     estimatedReadTimeMinutes: 6,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
     importanceItems: [
       { id: 'cert', title: '1. ECE 22.06 Güvenlik Sertifikası', description: 'Eski ECE 22.05 yerine çok açılı darbe testlerinden geçen ECE 22.06 sertifikalı kasklar seçilmelidir. Onay etiketi genellikle çene kayışında dikili durur; etiketteki "E" harfi ve ülke numarası onay ülkesini gösterir.', importance: 'critical' },
-      { id: 'type', title: '2. Kask Tipi (Full-Face Kapalı Kask)', description: 'Çene açılır veya yarım kasklar çene bölgesini korumaz. En yüksek koruma Full-Face modellerdedir.', importance: 'critical' },
-      { id: 'fit', title: '3. Doğru Beden ve Yanak Yastıkları Uyanlığı', description: 'Kask kafayı sıkmalı ancak ağrı yapmamalıdır. Kafayı salladığınızda kask oynamamalıdır.', importance: 'critical' },
+      { id: 'type', title: '2. Kask Tipi (Full-Face Kapalı Kask)', description: 'Çene koruması için onay etiketinde P veya P/J işaretini arayın. Açılır çeneli modelde çene koruması için parçanın kapalı ve kilitli olması gerekir.', importance: 'critical' },
+      { id: 'fit', title: '3. Doğru Beden ve Yanak Yastıkları Uyumu', description: 'Kask kafayı sıkmalı ancak ağrı yapmamalıdır. Kafayı salladığınızda kask oynamamalıdır.', importance: 'critical' },
       { id: 'pinlock', title: '4. Pinlock (Buğu Önleyici Cam) Desteği', description: 'Soğuk ve yağmurlu havalarda visörün buğulanmasını önleyen Pinlock yuvası şarttır.', importance: 'important' },
       { id: 'strap', title: '5. Çene Kayışı ve Kapanma Sistemi', description: 'Çift D-Halkalı (Double D-Ring) veya mikro-metrik klips sürüş sırasında kaskın çıkmasını engelleyen bağlantıdır. Kayış takılıyken kaskı arkadan öne doğru çekmeyi deneyin; yerinden çıkmamalıdır.', importance: 'important' },
       { id: 'visor_vent', title: '6. Visör Kalitesi, Havalandırma ve Ağırlık', description: 'Visörün çizilmez ve optik bozulmasız olduğunu, açıp kapatma mekanizmasının net kilitlendiğini kontrol edin. Havalandırma kanalları ve kask ağırlığı uzun yolda yorgunluğu belirler.', importance: 'useful' }
@@ -714,13 +714,13 @@ export const GUIDES: Guide[] = [
     description: 'Travel sistem vs. Baston puset, ağırlık, katlanma mekanizması, süspansiyon kalitesi ve bagaj kaplama hacmi.',
     intro: [
       'Bebek arabasında ebeveynlerin en çok zorlandığı konu, arabanın ağırlığı ve tek elle katlanabilme pratikliğidir.',
-      'Güvenlik temeldir: tekerlekli bebek arabaları için Avrupa standardı EN 1888 serisidir (EN 1888-1, doğumdan yaklaşık 15 kg a kadar olanlar için). Ürünün standarda uygunluğunu ve kullanım kılavuzundaki yaş, kilo sınırlarını üreticiden doğrulayın.',
+      'Bebek arabasında EN 1888 serisinin hangi bölümüne uygunluk beyan edildiğini kontrol edin. Yenidoğan kullanımına uygunluğu, her oturma ünitesinin yaş ve ağırlık sınırlarını modelin kılavuzundan ayrıca doğrulayın.',
       'Yenidoğan için sırtı düz yatacak bir yatak (portbebe veya tam yatırılabilen oturak) tercih edilir; oturma pozisyonunun hangi aydan itibaren uygun olduğu üretici talimatına ve çocuk doktorunun önerisine göre belirlenmelidir. Fren sisteminin, katlanma kilidinin ve kemerin sağlamlığı mağazada elle denenmelidir. Sapa ağır çanta asmak arabayı devirebilir; üreticinin bu konudaki sınırı kılavuzda yer alır.'
     ],
     keywords: ['bebek arabası', 'travel sistem', 'puset', 'baston bebek arabası', 'katlanır puset'],
     aliases: ['puset alırken', 'bebek arabalari'],
     estimatedReadTimeMinutes: 7,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
     importanceItems: [
       { id: 'fold_weight', title: '1. Ağırlık ve Tek Elle Katlanma', description: 'Arabanın boş ağırlığı (ideal 6-9 kg) ve kucakta bebek varken tek elle katlanabilmesi şarttır.', importance: 'critical' },
@@ -768,26 +768,26 @@ export const GUIDES: Guide[] = [
     shortTitle: 'Oto Koltuğu',
     description: 'i-Size (ECE R129) güvenlik standardı, Isofix bağlantı, ADAC çarpışma testi puanları ve yatış açısı.',
     intro: [
-      'Oto koltuğu konfor eşyası değil, bir araç güvenlik ekipmanıdır. Eski R44 standartlı koltuklar yerine i-Size (R129) sertifikalı koltuklar tercih edilmelidir.',
-      'Almanya bağımsız otomobil kulübü ADAC’ın çarpışma ve toksik madde testlerinden yüksek puan almış modeller seçilmelidir.',
-      'Koltuğun kendisi kadar doğru takılması da güvenliği belirler. R129’da koltuk bebeğin kilosu yerine boyuna (cm) göre seçilir; Isofix koltuklarda ayrıca üst bağlantı (top tether) veya destek ayağı (support leg) aracın zeminine uygun olmalıdır. Koltuğun aracınızla uyumunu üreticinin araç uyumluluk listesinden kontrol edin ve kurulumu satın alma sırasında denemeyi isteyin.',
+      'Koltuğun etiketinde UN R129 onayını ve çocuğunuzun boyuna uygun kullanım aralığını arayın. i-Size, R129 kapsamındaki kategorilerden biridir.',
+      'ADAC testlerinde düşük not daha iyi sonucu gösterir. Aynı test dönemindeki modellerin genel notlarını ve güvenlik alt puanlarını ayrı ayrı karşılaştırın.',
+      'Çocuğun boyunu ve koltuğun varsa azami ağırlık sınırını kontrol edin. ISOFIX kullanıyorsanız modelin gerektirdiği üst bağlantı noktasını veya destek ayağını araç kılavuzundan doğrulayın. Satın almadan önce kurulumu aracınızda deneyin.',
       'Arkaya dönük bir koltuk, ön yolcu hava yastığı aktifken ön koltuğa takılmamalıdır; araç kullanım kılavuzundaki hava yastığı uyarısını okuyun ve emin değilseniz arka koltuğu tercih edin. Güvenlik konusunda kuşku duyduğunuzda üreticinin kılavuzuna veya yetkili bir uzmana danışın.'
     ],
     keywords: ['oto koltuğu', 'isofix', 'i-size r129', 'adac testi', 'bebek oto koltuğu'],
     aliases: ['bebek oto koltuğu', 'araç koltuğu'],
     estimatedReadTimeMinutes: 7,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
     importanceItems: [
-      { id: 'r129', title: '1. i-Size (ECE R129) Standardı ve Isofix', description: 'Yan darbe testlerini zorunlu kılan i-Size standardı ve araca sabitlenen Isofix ayakları hayati önem taşır.', importance: 'critical' },
-      { id: 'adac', title: '2. ADAC Çarpışma Test Puanı', description: 'ADAC test puanı ne kadar düşükse (örneğin 1.6 - 2.0 arası) koltuk o kadar güvenlidir.', importance: 'critical' },
-      { id: 'rear_facing', title: '3. Arkaya Dönük Kullanım Süresi', description: 'Bebeğin en az 15 aylık olana kadar arkaya dönük seyahat etmesi boyun omurga sağlığı için şarttır.', importance: 'critical' },
+      { id: 'r129', title: '1. i-Size (ECE R129) Standardı ve Isofix', description: 'Koltuk ve araç kılavuzlarında belirtilen montaj yöntemini karşılaştırın. ISOFIX bağlantıları ile destek ayağının görevleri farklıdır.', importance: 'critical' },
+      { id: 'adac', title: '2. ADAC Çarpışma Test Puanı', description: 'Güvenlik alt notu düşük olan modeller testte daha iyi performans göstermiştir. Genel not kullanım kolaylığı gibi başka ölçütleri de içerir.', importance: 'critical' },
+      { id: 'rear_facing', title: '3. Arkaya Dönük Kullanım Süresi', description: 'R129 kapsamında 15 aydan küçük çocukları öne dönük oturtmayın. Arkaya dönük kullanım için koltuğun boy ve ağırlık sınırlarını izleyin.', importance: 'critical' },
       { id: 'car_fit', title: '4. Araç Uyumluluğu', description: 'Üreticinin araç uyumluluk listesinde aracınızın model ve yılı bulunmalıdır. Isofix noktaları, top tether veya destek ayağı için zemin uygunluğu araç kılavuzundan doğrulanmalıdır.', importance: 'critical' },
       { id: 'harness', title: '5. Kayış Ayarı ve Başlık Yüksekliği', description: 'Omuz kayışları çocuğun omuz hizasında sıkıca oturmalı, kayışı kıstıramamalısınız. Başlık ve kayış yüksekliği çocuğun boyuyla birlikte ayarlanabilir olmalıdır.', importance: 'important' },
       { id: 'lifespan', title: '6. Üretim Tarihi ve Kullanım Ömrü', description: 'Koltuk etiketinde üretim tarihi ve üreticinin belirttiği kullanım ömrü yazar; plastikler zamanla yıpranabilir. Süreyi ve garanti koşullarını üreticiden öğrenin.', importance: 'useful' }
     ],
     checklistItems: [
-      { id: 'ok1', text: 'i-Size ECE R129 sertifikasını koltuk etiketi üzerinde gördüm.', importance: 'critical' },
+      { id: 'ok1', text: 'UN R129 onayını koltuk etiketi üzerinde gördüm.', importance: 'critical' },
       { id: 'ok2', text: 'ADAC test raporundaki güvenlik puanını inceledim.', importance: 'critical' },
       { id: 'ok3', text: 'Aracımda Isofix bağlantı noktaları var mı kontrol ettim.', importance: 'critical' },
       { id: 'ok4', text: 'Koltuğun aracımla uyumlu olduğunu üreticinin uyumluluk listesinden doğruladım.', importance: 'critical' },
@@ -992,22 +992,19 @@ export const GUIDES: Guide[] = [
     description: 'USB vs. XLR bağlantısı, Kondenser ve Dinamik kapsül farkları, Kutup deseni (Cardioid) ve dip gürültüsü.',
     intro: [
       'Yayıncılık, podcast veya müzik kaydı için mikrofon seçerken oda akustiği en belirleyici etkendir.',
-      'Dinamik mikrofonlar genellikle daha az hassastır ve yakın mesafeden konuşmaya uygundur; bu yüzden yankılı odada ortam sesini daha az toplar. Kondenser mikrofonlar daha hassastır ve ince ayrıntıyı yakalar; iyi yalıtılmış bir odada avantaj sağlar, kötü bir odada yankıyı da kaydeder. XLR kondenser mikrofonlar çalışmak için ses kartından +48V phantom power ister; USB kondenserler ise gücünü USB bağlantısından alır.',
+      'Ses ile oda yankısı arasındaki dengeyi mikrofonun yön deseni, konuşma mesafesi ve oda akustiği belirler. Yakın konuşmaya uygun bir mikrofonu kendi odanızda deneyin. XLR kondenser modellerin çoğu phantom besleme ister. Gereken voltajı kılavuzdan kontrol edin.',
       'Bağlantı seçimi ileride neyi büyütebileceğinizi belirler. USB mikrofonlar dahili analog-dijital çeviriciyle doğrudan bilgisayara bağlanır ve çoğu zaman kulaklık çıkışı ve doğrudan izleme sunar; ancak mikrofon ve çevirici ayrı ayrı yükseltilemez. XLR mikrofonlar ses kartı ister, fakat mikrofonu ve kartı bağımsız değiştirebilirsiniz. Düşük çıkışlı bazı dinamik mikrofonlar yüksek ve temiz bir ön amfi kazancına ihtiyaç duyar; üreticinin önerdiği kazancı veri sayfasından kontrol edin.'
     ],
     keywords: ['mikrofon', 'usb mikrofon', 'xlr mikrofon', 'dinamik mikrofon', 'kondenser mikrofon', 'shure', 'rode'],
     aliases: ['yayıncı mikrofonu', 'podcast mikrofonu', 'stüdyo mikrofonu'],
     estimatedReadTimeMinutes: 7,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
-    reviewedBy: 'Sercan Solmaz',
-    reviewedAt: '2026-09-28',
-    expertiseArea: 'Ses kayıt teknolojileri — 20 yıl saha deneyimi',
     importanceItems: [
       { id: 'type', title: '1. Kapsül Tipi (Dinamik vs. Kondenser)', description: 'Yankılı/gürültülü odalar için Dinamik; akustiği düzenlenmiş stüdyolar için Kondenser mikrofon seçilmelidir.', importance: 'critical' },
       { id: 'connection', title: '2. Bağlantı Türü (USB vs. XLR)', description: 'Tak-çalıştır pratiklik için USB; ses kartı ile profesyonel kontrol için XLR bağlantı tercih edilir.', importance: 'critical' },
       { id: 'polar', title: '3. Kutup Deseni (Kardioid / Cardioid)', description: 'Arka ve yan sesleri engelleyip sadece ön taraftan gelen sesi alan kardioid kapsül şarttır.', importance: 'important' },
-      { id: 'phantom_need', title: '4. Phantom Power (+48V) İhtiyacı', description: 'Kondenser XLR mikrofonlar ses kartından +48V phantom power ister; dinamik mikrofonlar genellikle istemez. Şerit (ribbon) mikrofonlarda üreticinin talimatı olmadan phantom power açmayın, bazı modeller zarar görebilir.', importance: 'critical' },
+      { id: 'phantom_need', title: '4. Phantom Power (+48V) İhtiyacı', description: 'Bazı aktif şerit mikrofonlar +48 V gerektirir. Bazı eski pasif modeller ise zarar görebilir. Beslemeyi açmadan önce mikrofonun kılavuzunu ve kablo bağlantısını kontrol edin.', importance: 'critical' },
       { id: 'gain_preamp', title: '5. Ön Amfi Kazancı ve Dip Gürültüsü', description: 'Düşük çıkışlı dinamik mikrofonlar yüksek kazanç ister; zayıf bir ön amfi bu kazançta tıslama (dip gürültüsü) üretir. Mikrofonun hassasiyetini ve kartın ön amfi kazancını veri sayfalarından karşılaştırın.', importance: 'critical' },
       { id: 'technique', title: '6. Mesafe, Yakınlık Etkisi ve Aksesuarlar', description: 'Kardioid mikrofonlarda kaynağa yaklaştıkça bas frekanslar artar (yakınlık etkisi). Konuşma için kısa mesafe, pop filtre, şok emici ve mikrofon kolu kayıt kalitesini donanım kadar etkiler.', importance: 'important' }
     ],
@@ -1015,7 +1012,7 @@ export const GUIDES: Guide[] = [
       { id: 'mi1', text: 'Odamın ses yalıtım durumuna göre Dinamik veya Kondenser seçimimi yaptım.', importance: 'critical' },
       { id: 'mi2', text: 'XLR seçeceksem harici ses kartı bütçesini hesaba kattım.', importance: 'critical' },
       { id: 'mi3', text: 'Pop filtre ve şok emici (shock mount) desteği var mı kontrol ettim.', importance: 'important' },
-      { id: 'mi4', text: 'Kondenser XLR seçtiysem ses kartımın +48V phantom power sağladığını doğruladım.', importance: 'critical' },
+      { id: 'mi4', text: 'Mikrofonumun istediği beslemeyi ses kartımın sağladığını doğruladım.', importance: 'critical' },
       { id: 'mi5', text: 'Mikrofonun hassasiyetini ve kartın ön amfi kazancının yeterli ve temiz olduğunu veri sayfalarından kontrol ettim.', importance: 'important' },
       { id: 'mi6', text: 'Mikrofon kolu, XLR kablo ve pop filtre gibi gerekli aksesuarları bütçeye ekledim.', importance: 'important' },
       { id: 'mi7', text: 'USB seçtiysem kulaklık çıkışı ve doğrudan izleme (gecikmesiz kendi sesimi duyma) özelliğinin olduğunu kontrol ettim.', importance: 'important' },
@@ -1025,7 +1022,7 @@ export const GUIDES: Guide[] = [
       { id: 'rf_mi1', title: 'Yalıtımsız Odada Hassas Kondenser Mikrofon Kullanmak', explanation: 'Klavye sesleri, sokaktaki araçlar ve oda ortam yankısı kayda biner.' },
       { id: 'rf_mi2', title: 'XLR Mikrofonu Ses Kartı Olmadan Planlamak', explanation: 'XLR çıkışlı mikrofon doğrudan bilgisayara takılmaz; ses kartı ve kablo maliyeti baştan hesaba katılmalıdır.' },
       { id: 'rf_mi3', title: 'Teknik Veri Olmadan Yalnızca Stüdyo Kalitesi İddiası', explanation: 'Kutup deseni, frekans cevabı, hassasiyet ve gürültü gibi bilgi sunmayan ürünlerde gerçek performans doğrulanamaz.' },
-      { id: 'rf_mi4', title: 'Şerit Mikrofonla Phantom Power Açmak', explanation: 'Şerit mikrofonlarda yanlışlıkla açılan phantom power bazı modellerde zarara yol açabilir; üretici talimatı esastır.' }
+      { id: 'rf_mi4', title: 'Besleme Gereksinimini Kontrol Etmeden +48 V Açmak', explanation: 'Şerit mikrofonlarda yanlışlıkla açılan phantom power bazı modellerde zarara yol açabilir; üretici talimatı esastır.' }
     ],
     questions: [
       { id: 'q_mi1', question: 'Gain Boost / Cloudlifter gibi ek ön amfiye ihtiyaç duyuyor mu?', whyItMatters: 'Shure SM7B gibi dinamik mikrofonların ekstra güç harcamasını önceden bilmek için.', target: 'seller' },
@@ -1052,19 +1049,16 @@ export const GUIDES: Guide[] = [
     intro: [
       'Ses kartı, enstrüman ve XLR mikrofonlardan gelen analojik sinyalleri sıfır kayıpla dijitale çeviren stüdyo beynidir.',
       'Ses kartı seçerken ilk soru kaç girişe ve çıkışa ihtiyacınız olduğudur: tek mikrofon için 2 giriş yeterken, bir mikrofon ve bir enstrümanı (gitar gibi Hi-Z giriş) aynı anda kaydetmek için iki kombo giriş gerekir. Çıkışta ise monitör hoparlör ve kulaklık için dengeli TRS veya XLR çıkışlar aranmalıdır.',
-      'Örnekleme hızı ve bit derinliği genellikle abartılır: çoğu müzik ve yayın işi için 24-bit/48 kHz yeterlidir; 96 kHz ve üzeri dosya boyutunu ve işlemci yükünü artırır. Asıl fark ön amfi kalitesinde ve sürücüdedir. Gecikme (latency) tampon (buffer) boyutuna bağlıdır; 128 örneklik tampon 48 kHz de yaklaşık 2,7 ms tek yönlü gecikme verir. Windows için ASIO, macOS için Core Audio uyumlu sürücü gerekir; bazı kartlar sürücüsüz (class-compliant) çalışır ama tüm özellikleri sunmayabilir.'
+      'Örnekleme hızı ve bit derinliği genellikle abartılır: çoğu müzik ve yayın işi için 24-bit/48 kHz yeterlidir; 96 kHz ve üzeri dosya boyutunu ve işlemci yükünü artırır. Asıl fark ön amfi kalitesinde ve sürücüdedir. Gecikme (latency) tampon (buffer) boyutuna bağlıdır; 48 kHz’de 128 örneklik tek tamponun süresi yaklaşık 2,7 ms’dir. Gerçek gidiş-dönüş gecikmesine giriş ve çıkış tamponları, sürücü ve dönüştürücüler de katkıda bulunur. Windows için ASIO, macOS için Core Audio uyumlu sürücü gerekir; bazı kartlar sürücüsüz (class-compliant) çalışır ama tüm özellikleri sunmayabilir.'
     ],
     keywords: ['ses kartı', 'audio interface', 'focusrite', 'preamp', '48v phantom power', 'xlr ses kartı'],
     aliases: ['audio interface', 'harici ses kartı', 'stüdyo ses kartı'],
     estimatedReadTimeMinutes: 7,
-    lastUpdated: '2026-12-11',
+    lastUpdated: '2026-12-13',
     status: 'published',
-    reviewedBy: 'Sercan Solmaz',
-    reviewedAt: '2026-09-28',
-    expertiseArea: 'Ses kayıt teknolojileri — 20 yıl saha deneyimi',
     importanceItems: [
       { id: 'preamp', title: '1. Preamp Kalitesi ve Düşük Dip Gürültüsü (EIN)', description: 'Mikrofon sinyalini yükseltirken tıslama yapmayan temiz preamp katı kritik önem taşır.', importance: 'critical' },
-      { id: 'phantom', title: '2. +48V Phantom Power Desteği', description: 'Kondenser mikrofonları beslemek için bağımsız +48V güç anahtarı bulunmalıdır.', importance: 'critical' },
+      { id: 'phantom', title: '2. +48V Phantom Power Desteği', description: 'Farklı besleme gereksinimleri olan mikrofonları birlikte kullanacaksanız +48 V anahtarının hangi girişleri kontrol ettiğini doğrulayın.', importance: 'critical' },
       { id: 'direct_monitor', title: '3. Donanımsal Sıfır Gecikmeli İzleme (Direct Monitoring)', description: 'Kendi sesinizi bilgisayar yazılımı gecikmesi olmadan kulaklıktan anında duymanızı sağlar.', importance: 'important' },
       { id: 'latency_driver', title: '4. Sürücü ve Düşük Gecikme (ASIO / Core Audio)', description: 'Windows için ASIO, macOS için Core Audio uyumlu kararlı sürücü gerekir. Tampon boyutu küçüldükçe gecikme azalır ancak işlemci yükü artar; sürücünün sizin işletim sisteminizin güncel sürümünü desteklediğini doğrulayın.', importance: 'critical' },
       { id: 'io_inputs', title: '5. Giriş/Çıkış Sayısı ve Hi-Z Enstrüman Girişi', description: 'Aynı anda kaç kaynak kaydedeceğinizi belirleyin. Elektro gitar ve bas için Hi-Z (enstrüman) giriş, hoparlörler için dengeli TRS çıkış, gerekirse MIDI ve ek dijital girişler arayın.', importance: 'important' },
@@ -1084,7 +1078,7 @@ export const GUIDES: Guide[] = [
       { id: 'rf_sk1', title: 'ASIO Sürücü Desteği Olmayan Ucuz Ses Kartları', explanation: 'Windows sistemlerde yüksek gecikmeye (latency) neden olur ve müzik kaydını imkansızlaştırır.' },
       { id: 'rf_sk2', title: 'Veri Sayfasında EIN ve Dinamik Aralık Olmadan Yalnızca 192 kHz Vurgusu', explanation: 'Yüksek örnekleme hızı tek başına ses kalitesini göstermez; ön amfi gürültüsü ve çevirici kalitesi daha belirleyicidir.' },
       { id: 'rf_sk3', title: 'Güncel İşletim Sistemini Desteklemeyen Sürücü', explanation: 'Sürücü güncellenmediyse yeni Windows veya macOS sürümlerinde kayıt kararsızlığı ve kesintiler yaşanabilir.' },
-      { id: 'rf_sk4', title: 'Phantom Power Anahtarı Tüm Kanalları Birlikte Açan Kartlar ve Şerit Mikrofon Riski', explanation: 'Şerit mikrofon bağlıyken phantom power açmak bazı modellerde zarar verebilir; kanal bazlı anahtar veya net uyarı bu riski azaltır.' }
+      { id: 'rf_sk4', title: 'Ortak +48 V Anahtarını Kontrol Etmeden Mikrofon Bağlamak', explanation: 'Ortak anahtar birden fazla girişe besleme verir. Bağlı mikrofonlardan biri +48 V ile uyumsuzsa ayrı kontrol edilen girişler seçin.' }
     ],
     questions: [
       { id: 'q_sk1', question: 'Kartın EIN ve maksimum temiz kazanç değeri nedir ve phantom power kanal bazında mı açılıyor?', whyItMatters: 'Düşük çıkışlı dinamik mikrofonlar ve hassas şerit mikrofonlar için bu değerler belirleyicidir.', target: 'seller' },
@@ -4588,10 +4582,8 @@ export const GUIDES: Guide[] = [
       "stüdyo monitörü"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-13",
     "status": 'published',
-    "reviewedBy": "Sercan Solmaz",
-    "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
     "importanceItems": [
       {
         "id": "room",
@@ -4733,10 +4725,8 @@ export const GUIDES: Guide[] = [
       "kamera lensi"
     ],
     "estimatedReadTimeMinutes": 4,
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-13",
     "status": 'published',
-    "reviewedBy": "Sercan Solmaz",
-    "expertiseArea": "Ses kayıt teknolojileri — 20 yıl saha deneyimi",
     "importanceItems": [
       {
         "id": "mount",

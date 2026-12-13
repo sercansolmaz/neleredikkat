@@ -75,6 +75,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
 
         <input
           type="text"
+          aria-label="Rehber ara"
           value={query}
           onChange={e => {
             const value = e.target.value;
@@ -89,7 +90,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
           }
           className={`w-full bg-white dark:bg-slate-800 text-slate-900 dark:text-white rounded-2xl border-2 transition-all outline-none shadow-lg shadow-slate-200/50 dark:shadow-none ${
             isLarge
-              ? 'pl-13 pr-32 py-4 text-base sm:text-lg border-slate-200 dark:border-slate-700 focus:border-emerald-500 dark:focus:border-emerald-500'
+              ? 'pl-13 pr-16 sm:pr-32 py-4 text-base sm:text-lg border-slate-200 dark:border-slate-700 focus:border-emerald-500 dark:focus:border-emerald-500'
               : 'pl-11 pr-24 py-2.5 text-sm border-slate-200 dark:border-slate-700 focus:border-emerald-500'
           }`}
         />
@@ -97,10 +98,10 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
         <button
           type="submit"
           className={`absolute right-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-medium rounded-xl transition-colors flex items-center gap-1.5 shadow-md shadow-emerald-600/20 ${
-            isLarge ? 'px-5 py-2.5 text-sm' : 'px-3.5 py-1.5 text-xs'
+            isLarge ? 'px-3 sm:px-5 py-2.5 text-sm' : 'px-3.5 py-1.5 text-xs'
           }`}
         >
-          <span>Kontrol Et</span>
+          <span className={isLarge ? "sr-only sm:not-sr-only" : undefined}>Kontrol Et</span>
           <ArrowRight className="w-4 h-4" />
         </button>
       </form>

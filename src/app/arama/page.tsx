@@ -41,7 +41,7 @@ function SearchContent() {
       <div className="bg-white dark:bg-slate-800 rounded-3xl border border-slate-200/80 dark:border-slate-700/80 p-6 sm:p-10 space-y-6 text-center max-w-4xl mx-auto">
         <div className="space-y-2">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-            NelerDikkat Arama Motoru
+            Nelere Dikkat Arama Motoru
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             Aradığınız ürün veya kararla ilgili tüm kıstasları ve kontrol maddelerini bulun.

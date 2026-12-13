@@ -105,7 +105,7 @@ export default function DishwasherCapacityPage() {
             <li><strong>İki günde bir çalıştırılacaksa:</strong> bulaşık iki günlük birikir, ihtiyaç ×2</li>
           </ul>
           <p>
-            Sonuç ≤6 kurset ise kompakt, ≤10 ise 45 cm, ≤14 ise 60 cm model uygun görülür; bunun üzerinde en geniş 60 cm modeli seçip makineyi günde bir kez çalıştırmak gerekir.
+            Sonuç ≤6 kurset ise kompakt, ≤10 ise 45 cm, ≤14 ise 60 cm model uygun görülür; 15–16 kurset için kapasitesi yeterli geniş bir model, 16 kurset üzerinde ise birden fazla yıkama önerilir.
           </p>
         </div>
       </section>

@@ -67,7 +67,7 @@ export const GUIDE_FAQS: Record<string, GuideFaq[]> = {
     },
     {
       q: 'Bebek arkaya dönük ne zamana kadar taşınmalı?',
-      a: 'i-Size (ECE R129) standardı en az 15 aylığa kadar arkaya dönük taşımayı zorunlu tutar. Güvenlik açısından, koltuğun boy ve kilo sınırı izin verdiği sürece arkaya dönük kullanmaya devam etmek önerilir.'
+      a: 'R129 kapsamında 15 aydan küçük çocuklar öne dönük taşınmamalıdır. Güvenlik açısından, koltuğun boy ve kilo sınırı izin verdiği sürece arkaya dönük kullanmaya devam etmek önerilir.'
     },
     {
       q: 'İkinci el oto koltuğu alınır mı?',

@@ -177,14 +177,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
     dateModified: guide.lastUpdated,
     author: guide.reviewedBy
       ? { '@type': 'Person', name: guide.reviewedBy, url: 'https://neleredikkat.com/editorial-ekip/' }
-      : { '@type': 'Organization', name: 'NelerDikkat.com' },
+      : { '@type': 'Organization', name: 'Nelere Dikkat' },
     ...(guide.reviewedBy && {
       reviewedBy: { '@type': 'Person', name: guide.reviewedBy, url: 'https://neleredikkat.com/editorial-ekip/' },
       dateModified: guide.reviewedAt || guide.lastUpdated
     }),
     publisher: {
       '@type': 'Organization',
-      name: 'NelerDikkat.com',
+      name: 'Nelere Dikkat',
       logo: {
         '@type': 'ImageObject',
         url: 'https://neleredikkat.com/logo.png'
