@@ -499,7 +499,7 @@ export const GUIDES: Guide[] = [
     ],
     redFlags: [
       { id: 'rf_ka1', title: 'İkinci El Kask Kullanmak', explanation: 'Daha önce düşürülmüş bir kaskın strafor yapısı deforme olmuş olabilir ve bir sonraki darbeyi ememez.' },
-      { id: 'rf_ka2', title: 'Sahte Sertifikalı Plastik Kasklar', explanation: 'Pazarda satılan oyuncak standartlı ince kasklar kaza anında kafa tasını korumak yerine parçalanır.' },
+      { id: 'rf_ka2', title: 'Sahte Sertifikalı Plastik Kasklar', explanation: 'Pazarda satılan oyuncak standartlı ince kasklar kaza anında kafatasını korumak yerine parçalanır.' },
       { id: 'rf_ka3', title: 'Onay Etiketi Olmayan veya Okunamayan Kask', explanation: 'Çene kayışında standart onay etiketi bulunmayan bir kaskın hangi testlerden geçtiği doğrulanamaz; güvenli olduğuna güvenmeyin.' },
       { id: 'rf_ka4', title: 'Düşürülmüş Kaskı Kullanmaya Devam Etmek', explanation: 'Dışarıdan hasarsız görünse de iç strafor darbeyi emmiş olabilir; kaskın düşme geçmişi belirsizse veya kullanım ömrü dolduysa değiştirmek daha güvenlidir.' }
     ],
