@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const ITEMS = [
-  "Bazı rehberlerde Amazon.com.tr'ye giden bağlantılar affiliate (iş ortaklığı) bağlantısıdır.",
+  "Ürün rehberlerinde, hediye önerilerinde, karar asistanında ve bazı hesaplama araçlarında Amazon.com.tr'ye giden bağlantılar affiliate (iş ortaklığı) bağlantısıdır.",
   'Bu bağlantılardan yapılan uygun satın alımlarda Nelere Dikkat komisyon kazanabilir. Size ek bir maliyeti yoktur; fiyat aynı kalır.',
   'Bağlantılar bir arama sonucuna gider; belirli bir ürün, marka veya model önerisi değildir.',
   'Rehber içeriği ve kriterler komisyondan bağımsız yazılır. Bir ürün için bağlantı olup olmaması rehberin kararını değiştirmez.',

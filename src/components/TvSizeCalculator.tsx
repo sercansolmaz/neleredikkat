@@ -1,5 +1,7 @@
 'use client';
 
+import ToolSearch from '@/components/ToolSearch';
+
 import React, { useMemo, useState } from 'react';
 import { Calculator, RotateCcw, AlertTriangle, CheckCircle2, Info } from 'lucide-react';
 
@@ -100,7 +102,7 @@ function Choice<T extends string>({ value, onChange, options }: { value: T; onCh
   );
 }
 
-export default function TvSizeCalculator() {
+export default function TvSizeCalculator({ affiliateEnabled = false }: { affiliateEnabled?: boolean }) {
   const [p, setP] = useState<Params>(DEFAULTS);
   const r = useMemo(() => calcTv(p), [p]);
 
@@ -224,6 +226,9 @@ export default function TvSizeCalculator() {
           <Info className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
           Hesap THX (40°) ve SMPTE (30°) görüş açısı önerilerine dayanır. Oda ışığı, duvar yerleşimi ve kişisel tercih sonucu değiştirebilir; bu çıktı tavsiye niteliğindedir.
         </div>
+        {affiliateEnabled && r.upper !== null && r.inch >= 32 && (
+          <ToolSearch guide="televizyon-alirken" option={r.inch - r.lower <= r.upper - r.inch ? r.lower : r.upper} />
+        )}
       </div>
     </div>
   );

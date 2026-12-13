@@ -1,5 +1,7 @@
 'use client';
 
+import ToolSearch from '@/components/ToolSearch';
+
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Calculator, RotateCcw, CheckCircle2, AlertTriangle, ShieldCheck, FileText } from 'lucide-react';
@@ -142,7 +144,7 @@ function ChipGroup<T extends string>({ label, value, onChange, options }: {
   );
 }
 
-export default function EspressoSelector() {
+export default function EspressoSelector({ affiliateEnabled = false }: { affiliateEnabled?: boolean }) {
   const [s, setS] = useState<State>(DEFAULTS);
   const r = useMemo(() => recommend(s), [s]);
 
@@ -245,6 +247,9 @@ export default function EspressoSelector() {
         <p className="text-[11px] text-slate-500 dark:text-slate-400">
           Bu yönlendirme makine <strong>tipi</strong> kararındır; belirli marka ya da model önerisi değildir. Kural tabanlıdır ve ortalama kullanım için tavsiye üretir.
         </p>
+        {affiliateEnabled && (
+          <ToolSearch guide="espresso-makinesi-alirken" option={r.type} />
+        )}
       </div>
     </div>
   );

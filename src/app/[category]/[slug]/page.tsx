@@ -122,6 +122,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     notFound();
   }
 
+  const amazonSearches = getAmazonSearches(guide.slug);
   const product = PRODUCTS.find(item => item.slug === guide.slug);
   const category = getCategoryBySlug(guide.categorySlug);
   const guideHubs = getHubsForGuide(guide.id);
@@ -405,6 +406,17 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <div id="riskler"><RedFlags flags={guide.redFlags} /></div>
       </section>
 
+      {/* Amazon arama bağlantıları (yalnız kapsamdaki ürün rehberleri) */}
+      {amazonSearches.length > 0 && (
+        <section>
+          <AmazonSearchBox
+            guideSlug={guide.slug}
+            shortTitle={guide.shortTitle}
+            searches={amazonSearches}
+          />
+        </section>
+      )}
+
       {/* Paylaşım: kırmızı bayrak görseli + bağlantı butonları */}
       <ShareRedFlags
         title={guide.title}
@@ -415,17 +427,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
             : null
         }
       />
-
-      {/* Amazon arama bağlantıları (yalnız kapsamdaki ürün rehberleri) */}
-      {getAmazonSearches(guide.slug).length > 0 && (
-        <section>
-          <AmazonSearchBox
-            guideSlug={guide.slug}
-            shortTitle={guide.shortTitle}
-            searches={getAmazonSearches(guide.slug)}
-          />
-        </section>
-      )}
 
       {/* Bölüm 6: Satıcıya Sorulacak Sorular */}
       {guide.questions && guide.questions.length > 0 && (

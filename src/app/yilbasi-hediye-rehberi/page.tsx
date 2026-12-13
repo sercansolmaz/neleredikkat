@@ -3,7 +3,9 @@ import Link from 'next/link';
 import { ChevronRight, Gift, AlertTriangle, ArrowRight, ExternalLink } from 'lucide-react';
 import { GIFT_GROUPS, GIFT_GUIDE_UPDATED } from '@/data/giftGuide';
 import { GUIDES } from '@/data/guides';
-import { amazonSearchUrl, AMAZON_DISCLOSURE } from '@/lib/amazon';
+import AffiliateLink from '@/components/AffiliateLink';
+import { getGiftSearch } from '@/data/amazonSearches';
+import { AMAZON_DISCLOSURE } from '@/lib/amazon';
 
 const PAGE_URL = 'https://neleredikkat.com/yilbasi-hediye-rehberi/';
 const TITLE = 'Yılbaşı Hediye Rehberi 2027: Kime Ne Alınır, Nelere Dikkat?';
@@ -32,7 +34,7 @@ export default function GiftGuidePage() {
   const groups = GIFT_GROUPS.map(group => ({
     ...group,
     ideas: group.ideas
-      .map(idea => ({ ...idea, href: guideHref(idea.guideSlug) }))
+      .map(idea => ({ ...idea, search: getGiftSearch(idea.guideSlug, idea.amazonQuery), href: guideHref(idea.guideSlug) }))
       .filter((idea): idea is typeof idea & { href: string } => idea.href !== null)
   })).filter(group => group.ideas.length > 0);
 
@@ -120,15 +122,12 @@ export default function GiftGuidePage() {
                   >
                     Rehberi oku <ArrowRight className="w-4 h-4" />
                   </Link>
-                  {idea.amazonQuery && (
-                    <a
-                      href={amazonSearchUrl(idea.amazonQuery)}
-                      target="_blank"
-                      rel="sponsored nofollow noopener"
+                  {idea.search && (
+                    <AffiliateLink guide={idea.guideSlug} item={idea.search} placement="gift"
                       className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
                     >
-                      Amazon&apos;da bak <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
+                      Amazon’da ara (iş ortaklığı) <ExternalLink className="w-3.5 h-3.5" />
+                    </AffiliateLink>
                   )}
                 </div>
               </article>

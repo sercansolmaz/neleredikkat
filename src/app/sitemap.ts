@@ -18,11 +18,11 @@ const STATIC_PAGES: { path: string; updated: string; changeFrequency: 'daily' | 
   { path: '/ne-almaliyim/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/yolculuklar/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/', updated: '2026-12-11', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/araclar/klima-btu-hesaplama/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/araclar/klima-btu-hesaplama/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/ev-kira-maliyeti/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/araclar/podcast-mikrofonu-secici/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/araclar/podcast-mikrofonu-secici/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/arac-sahip-olma-maliyeti/', updated: '2026-09-28', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/araclar/tv-ekran-boyutu-hesaplama/', updated: '2026-12-11', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/araclar/tv-ekran-boyutu-hesaplama/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/bulasik-makinesi-kapasite-hesaplama/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/araclar/espresso-makinesi-secici/', updated: '2026-12-13', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/hakkimizda/', updated: '2026-09-28', changeFrequency: 'yearly', priority: 0.5 },
@@ -30,8 +30,8 @@ const STATIC_PAGES: { path: string; updated: string; changeFrequency: 'daily' | 
   { path: '/editorial-ekip/', updated: '2026-09-28', changeFrequency: 'yearly', priority: 0.5 },
   // /arama/ dahili arama sayfası: noindex,follow — sitemap'e girmez.
   { path: '/iletisim/', updated: '2026-09-28', changeFrequency: 'yearly', priority: 0.5 },
-  { path: '/baglanti-aciklamasi/', updated: '2026-12-09', changeFrequency: 'yearly', priority: 0.3 },
-  { path: '/yilbasi-hediye-rehberi/', updated: '2026-12-11', changeFrequency: 'weekly', priority: 0.8 }
+  { path: '/baglanti-aciklamasi/', updated: '2026-12-13', changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/yilbasi-hediye-rehberi/', updated: '2026-12-13', changeFrequency: 'weekly', priority: 0.8 }
 ];
 
 /** Verilen tarihlerin en yenisi (ISO yyyy-mm-dd). */

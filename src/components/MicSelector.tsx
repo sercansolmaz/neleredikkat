@@ -1,5 +1,7 @@
 'use client';
 
+import ToolSearch from '@/components/ToolSearch';
+
 import React, { useMemo, useState } from 'react';
 import { Mic, RotateCcw, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
 
@@ -24,6 +26,7 @@ const DEFAULTS: State = {
 };
 
 interface Recommendation {
+  searchKey: string;
   type: string;
   headline: string;
   reasons: string[];
@@ -89,7 +92,8 @@ function recommend(s: State): Recommendation {
     ? (condenserOk ? 'USB Kondenser Mikrofon' : 'USB Dinamik Mikrofon')
     : `XLR ${condenserOk ? 'Kondenser' : 'Dinamik'} Mikrofon + Ses Kartı/Arayüz`;
 
-  return { type, headline, reasons, warnings, avoid };
+  const searchKey = (usb ? 'usb' : 'xlr') + (condenserOk ? 'Condenser' : 'Dynamic');
+  return { type, headline, reasons, warnings, avoid, searchKey };
 }
 
 function ChipGroup<T extends string>({ label, value, onChange, options }: {
@@ -116,7 +120,7 @@ function ChipGroup<T extends string>({ label, value, onChange, options }: {
   );
 }
 
-export default function MicSelector() {
+export default function MicSelector({ affiliateEnabled = false }: { affiliateEnabled?: boolean }) {
   const [s, setS] = useState<State>(DEFAULTS);
   const r = useMemo(() => recommend(s), [s]);
 
@@ -226,6 +230,9 @@ export default function MicSelector() {
         <p className="text-[11px] text-slate-500 dark:text-slate-400">
           Bu yönlendirme mikrofon <strong>tipi</strong> kararındır; belirli model önerisi değildir. Kriterlere uyan modelleri karşılaştırmak için rehber bağlantılarını kullan.
         </p>
+        {affiliateEnabled && (s.acceptsInterface || s.speakers !== '3+') && (
+          <ToolSearch guide="mikrofon-alirken" option={r.searchKey} />
+        )}
       </div>
     </div>
   );

@@ -1,5 +1,7 @@
 'use client';
 
+import ToolSearch from '@/components/ToolSearch';
+
 import React, { useMemo, useState } from 'react';
 import { Calculator, RotateCcw, AlertTriangle, CheckCircle2, Info } from 'lucide-react';
 
@@ -79,7 +81,7 @@ function Choice<T extends string>({ value, onChange, options }: { value: T; onCh
   );
 }
 
-export default function BtuCalculator() {
+export default function BtuCalculator({ affiliateEnabled = false }: { affiliateEnabled?: boolean }) {
   const [p, setP] = useState<Params>(DEFAULTS);
   const r = useMemo(() => calcBtu(p), [p]);
   const undersized = r.recommended < r.adjusted;
@@ -221,6 +223,9 @@ export default function BtuCalculator() {
           <Info className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
           Taban formül: {p.area} m² × 600 BTU = {r.base.toLocaleString('tr-TR')} BTU. Bu hesaplama tavsiye niteliğindedir; cihaz seçimi ve montaj için yetkili servis keşfi esas alınmalıdır.
         </div>
+        {affiliateEnabled && !undersized && (
+          <ToolSearch guide="klima-alirken" option={r.recommended} />
+        )}
       </div>
     </div>
   );

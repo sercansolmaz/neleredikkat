@@ -56,6 +56,12 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <Script id="affiliate-events" strategy="beforeInteractive">
+          {`window.sa_event = window.sa_event || function (...args) {
+            const queue = window.sa_event.q ||= [];
+            if (queue.length < 100) queue.push(args);
+          };`}
+        </Script>
         {/* Simple Analytics — privacy-first analytics */}
         <Script
           src="https://scripts.simpleanalyticscdn.com/latest.js"

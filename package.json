@@ -4,7 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run affiliate:check",
+    "affiliate:check": "node --experimental-strip-types scripts/audit-affiliate.mjs",
+    "affiliate:report": "npm run affiliate:check -- --report",
     "build": "next build",
+    "postbuild": "node --experimental-strip-types scripts/check-affiliate-output.mjs",
     "start": "next start",
     "lint": "eslint",
     "share-cards": "python3 scripts/gen-share-cards.py"

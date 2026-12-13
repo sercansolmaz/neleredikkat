@@ -1,3 +1,4 @@
+import { getAmazonSearches } from '@/data/amazonSearches';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import MicSelector from '@/components/MicSelector';
@@ -63,7 +64,7 @@ export default function MicPage() {
         </p>
       </header>
 
-      <MicSelector />
+      <MicSelector affiliateEnabled={getAmazonSearches('mikrofon-alirken').length > 0} />
 
       {/* Temel kavramlar */}
       <section className="bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-6 sm:p-8 space-y-5">

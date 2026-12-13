@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react';
-import { AMAZON_DISCLOSURE, amazonSearchUrl } from '@/lib/amazon';
+import AffiliateLink from '@/components/AffiliateLink';
+import { AMAZON_DISCLOSURE } from '@/lib/amazon';
 
 export interface PurchaseGuideIndexItem {
   slug: string;
@@ -173,9 +174,9 @@ export default function PurchaseAssistant({ guides, categories }: PurchaseAssist
             <div className="space-y-2">
               <div className="flex flex-wrap gap-x-4 gap-y-2">
                 {guide.amazonQueries.map(search => (
-                  <a key={search.query} href={amazonSearchUrl(search.query)} target="_blank" rel="sponsored nofollow noopener" className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-4">
-                    Seçeneklere bak: {search.label}
-                  </a>
+                  <AffiliateLink key={search.query} guide={guide.slug} item={search} placement="assistant" className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-4">
+                    Amazon’da {search.label} ara
+                  </AffiliateLink>
                 ))}
               </div>
               <p className="text-[11px] text-slate-500 dark:text-slate-400">{AMAZON_DISCLOSURE}</p>

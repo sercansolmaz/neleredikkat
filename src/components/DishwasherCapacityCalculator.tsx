@@ -1,5 +1,7 @@
 'use client';
 
+import ToolSearch from '@/components/ToolSearch';
+
 import React, { useMemo, useState } from 'react';
 import { Calculator, RotateCcw, CheckCircle2, Info } from 'lucide-react';
 
@@ -86,7 +88,7 @@ function Choice<T extends string>({ value, onChange, options }: { value: T; onCh
   );
 }
 
-export default function DishwasherCapacityCalculator() {
+export default function DishwasherCapacityCalculator({ affiliateEnabled = false }: { affiliateEnabled?: boolean }) {
   const [p, setP] = useState<Params>(DEFAULTS);
   const r = useMemo(() => calcCapacity(p), [p]);
 
@@ -184,6 +186,9 @@ export default function DishwasherCapacityCalculator() {
           <Info className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
           Formül: {p.people} kişi × {p.meals} öğün{p.pots ? ' × 1,3 (tencere-tava)' : ''}{p.everyOtherDay ? ' × 2 (iki günde 1)' : ''} = {r.need.toLocaleString('tr-TR', { maximumFractionDigits: 1 })} kurset. 1 kurset, bir kişinin bir öğünlük tabak-bardak-çatal takımıdır; sonuç tavsiye niteliğindedir.
         </div>
+        {affiliateEnabled && (
+          <ToolSearch guide="bulasik-makinesi-alirken" option={r.needText <= 6 ? 'compact' : r.needText <= 10 ? 'slim' : r.needText <= 14 ? 'standard' : 'large'} />
+        )}
       </div>
     </div>
   );

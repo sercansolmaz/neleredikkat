@@ -20,7 +20,7 @@ export type GiftGroup = {
   ideas: GiftIdea[];
 };
 
-export const GIFT_GUIDE_UPDATED = '2026-12-11';
+export const GIFT_GUIDE_UPDATED = '2026-12-13';
 
 export const GIFT_GROUPS: GiftGroup[] = [
   {
@@ -173,7 +173,7 @@ export const GIFT_GROUPS: GiftGroup[] = [
         why: 'Kurgu, miks ve günlük dinleme için.',
         checkTip: 'Kayıt ve kurgu için kapalı kulak üstü, miks için açık arkalı model düşün; bluetooth gecikmesi kayıtta sorun çıkarır.',
         guideSlug: 'kulaklik-alirken',
-        amazonQuery: 'stüdyo kulaklık'
+        amazonQuery: 'kulaklık'
       },
       {
         name: 'Video ışığı',

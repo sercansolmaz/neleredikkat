@@ -6,7 +6,7 @@
  *   ucak-bileti-alirken, tur-paketi-alirken, ev-sarj-istasyonu-alirken,
  *   pvc-pencere-alirken, takim-elbise-alirken.
  * - Sorgular doğal Türkçe ürün adıdır; marka/model, fiyat veya indirim ifadesi içermez.
- * - Anahtar: src/data/guides.ts ve new-guides.ts'teki rehber slug'ı.
+ * - Anahtar: src/data/guides.ts ve essentials.ts'teki rehber slug'ı.
  */
 export type AmazonSearch = { label: string; query: string };
 
@@ -131,5 +131,27 @@ export const AMAZON_SEARCHES: Record<string, AmazonSearch[]> = {
 };
 
 export function getAmazonSearches(slug: string): AmazonSearch[] {
-  return AMAZON_SEARCHES[slug] ?? [];
+  if (exclusionReason(slug) || !Object.hasOwn(AMAZON_SEARCHES, slug)) return [];
+  return AMAZON_SEARCHES[slug];
+}
+
+// Kural sırası önemlidir. Kapsam dışı rehbere yanlışlıkla sorgu eklense bile yayımlanmaz.
+const excluded = new Set([
+  'motosiklet-alirken', 'hibrit-otomobil-alirken', 'ucak-bileti-alirken',
+  'tur-paketi-alirken', 'ev-sarj-istasyonu-alirken', 'pvc-pencere-alirken',
+  'takim-elbise-alirken'
+]);
+
+export function exclusionReason(slug: string): string | null {
+  if (slug.startsWith('ikinci-el-') || slug.startsWith('2-el-')) return 'İkinci el';
+  if (!slug.endsWith('-alirken')) return 'Hizmet, kiralama veya seçim';
+  if (excluded.has(slug) || /^(?:.*-)?(?:otomobil|araba|motosiklet|minibus|kamyonet|karavan|pikap|panelvan)-alirken$/.test(slug)) {
+    return 'Taşıt veya editoryal istisna';
+  }
+  return null;
+}
+
+export function getGiftSearch(slug: string, query?: string): AmazonSearch | undefined {
+  if (!query) return;
+  return getAmazonSearches(slug).find(item => item.query === query);
 }

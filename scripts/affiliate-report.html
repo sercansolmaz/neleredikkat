@@ -1,0 +1,42 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nelere Dikkat · Amazon TR</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8f7;color:#183933;margin:0 auto;max-width:1200px;padding:4%;font:15px/1.55 system-ui}h1{line-height:1.15;letter-spacing:-1px;margin:12px 0}small{font-size:13px;color:#45635d}strong{color:#066849}header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}section{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}article,details,button,input,select{background:white;border:1px solid #d6e3df;border-radius:12px;padding:12px}article b{display:block;font-size:25px}button,input,select{font:inherit;color:inherit;min-width:0}button,select,summary{cursor:pointer}button:hover,details[open]{border-color:#047958}button:disabled{opacity:.4}nav{display:flex;gap:8px;flex-wrap:wrap}input{flex:1;min-width:150px}details{margin-bottom:7px}summary{display:grid;grid-template-columns:2fr 1fr 1.2fr;gap:10px;align-items:center}summary b:before{content:'+ ';color:#078269}details[open] summary b:before{content:'− '}summary span{color:#106c56;font-size:13px;font-weight:600}footer{display:flex;justify-content:center;align-items:center;gap:14px;margin:18px}p{margin:10px 0} @media(max-width:700px){section{grid-template-columns:1fr 1fr}summary{display:block}summary>*{display:block}nav>*{width:100%}}
+</style><header><strong>NELERE DİKKAT &nbsp; / &nbsp; AMAZON TR</strong><small id="tag"></small></header>
+<h1>Satış ortaklığı envanteri</h1><small>Geliştirme dalındaki bağlantı planı. Tıklama ve satış verisi içermez. Ayrıntılar için satırı açın.</small>
+<section id="stats"></section>
+<nav><input id="q" type="search" placeholder="Ürün veya sorgu ara" aria-label="Ürün veya sorgu ara"><select id="stage" aria-label="Aşama"><option value="">Tüm aşamalar</option><option value="0">Mevcut rehberler</option><option value="1">İlk 356 aday</option><option value="2">2. aşama</option><option value="3">3. aşama</option><option value="4">4. aşama</option></select><select id="scope" aria-label="Durum"><option value="">Tüm durumlar</option></select><button id="reset">Sıfırla</button></nav>
+<p id="count" aria-live="polite"></p><div id="list"></div><footer><button id="prev">Geri</button><span id="pages"></span><button id="next">İleri</button></footer>
+<script type="application/json" id="payload">REPORT_DATA</script>
+<script>
+const el=id=>document.getElementById(id), data=JSON.parse(el('payload').textContent), rows=data.records
+const norm=s=>s.toLocaleLowerCase('tr').replaceAll('ı','i').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const text=(parent,tag,value)=>{const c=document.createElement(tag);c.textContent=value;parent.append(c);return c}
+const names=new Map(rows.map(r=>[r.id,r.konu]))
+el('tag').textContent='Takip kimliği · '+data.tag
+for(const [k,v] of [['Etkin rehber',data.stats.etkin],['Rehber sorgusu',data.stats.sorgu],['Hediye bağlantısı',data.stats.hediye],['Ürün aracı',data.stats.arac]]){
+ const a=text(el('stats'),'article',k);text(a,'b',v)
+}
+for(const label of new Set(rows.map(r=>r.durum)))el('scope').add(new Option(label,label))
+let page=0
+function render(n=0){
+ page=n
+ const q=norm(el('q').value.trim()),s=el('scope').value,a=el('stage').value
+ const matches=rows.filter(r=>(!s||s===r.durum)&&(!a||a===String(r.asama))&&(!q||norm([r.konu,r.kategori,...r.sorgular.map(i=>i.query),...r.arac].join(' ')).includes(q)))
+ el('list').replaceChildren()
+ el('count').textContent=matches.length.toLocaleString('tr')+' kayıt'
+ for(const r of matches.slice(n*30,n*30+30)){
+  const d=text(el('list'),'details',''),h=text(d,'summary','')
+  text(h,'b',r.konu);text(h,'small',r.rehber+' · '+r.kategori);text(h,'span',r.durum)
+  text(d,'p',r.adres||'Bu aday için henüz sayfa açılmadı.')
+  if(r.neden)text(d,'p','Kapsam dışı · '+r.neden)
+  if(r.yakin)text(d,'p','Karşılaştır · '+names.get(r.yakin))
+  for(const [name,items] of [['Rehber',r.sorgular.map(i=>i.query)],['Asistan',r.asistan],['Hediye',r.hediye],['Araç seçenekleri',r.arac]])if(items.length)text(d,'p',name+' · '+items.join(' / '))
+  text(d,'small','Kontrol · '+r.kontrol+' · '+r.id)
+ }
+ el('prev').disabled=n===0;el('next').disabled=(n+1)*30>=matches.length;el('pages').textContent=(matches.length?n+1:0)+' / '+Math.ceil(matches.length/30)
+}
+el('q').oninput=el('stage').onchange=el('scope').onchange=()=>render()
+el('reset').onclick=()=>{el('q').value=el('stage').value=el('scope').value='';render()}
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{render(page+step);el('count').scrollIntoView()}
+render()
+</script></html>
