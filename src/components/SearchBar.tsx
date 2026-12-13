@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { getCategoryBySlug } from '@/data/categories';
 import { useRouter } from 'next/navigation';
 import { Search, ArrowRight, ShieldAlert, Sparkles, ChevronRight } from 'lucide-react';
 import { searchDecisionContent, DecisionSearchResult } from '@/lib/search';
@@ -83,6 +84,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
             setIsOpen(value.trim().length >= 2);
           }}
           onFocus={() => query.trim().length >= 2 && setIsOpen(true)}
+          onKeyDown={e => { if (e.key === 'Escape') setIsOpen(false); }}
           autoFocus={autoFocus}
           placeholder={
             placeholder ||
@@ -90,7 +92,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
           }
           className={`w-full bg-white dark:bg-slate-800 text-slate-900 dark:text-white rounded-2xl border-2 transition-all outline-none shadow-lg shadow-slate-200/50 dark:shadow-none ${
             isLarge
-              ? 'pl-13 pr-16 sm:pr-32 py-4 text-base sm:text-lg border-slate-200 dark:border-slate-700 focus:border-emerald-500 dark:focus:border-emerald-500'
+              ? 'pl-13 pr-16 sm:pr-36 py-4 text-base sm:text-lg border-slate-200 dark:border-slate-700 focus:border-emerald-500 dark:focus:border-emerald-500'
               : 'pl-11 pr-24 py-2.5 text-sm border-slate-200 dark:border-slate-700 focus:border-emerald-500'
           }`}
         />
@@ -101,13 +103,13 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
             isLarge ? 'px-3 sm:px-5 py-2.5 text-sm' : 'px-3.5 py-1.5 text-xs'
           }`}
         >
-          <span className={isLarge ? "sr-only sm:not-sr-only" : undefined}>Kontrol Et</span>
+          <span className={isLarge ? "sr-only sm:not-sr-only" : undefined}>{placeholder && isLarge ? 'Rehber bul' : 'Kontrol Et'}</span>
           <ArrowRight className="w-4 h-4" />
         </button>
       </form>
 
       {/* Rotating Sample Chips under hero bar */}
-      {isLarge && !query && (
+      {isLarge && !placeholder && !query && (
         <div className="flex flex-wrap items-center justify-center gap-2 mt-3.5">
           <span className="text-xs font-medium text-slate-400 flex items-center gap-1">
             <Sparkles className="w-3.5 h-3.5 text-amber-500" />
@@ -131,7 +133,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
           {results.length > 0 ? (
             <div className="p-2 space-y-1">
               <div className="px-3 py-1.5 text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
-                Eşleşen Karar İçerikleri ({results.length})
+                Arama sonuçları ({results.length})
               </div>
               {results.map(result => (
                 <button
@@ -150,7 +152,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
                       <span className="font-medium text-emerald-600 dark:text-emerald-400">
                         {result.type === 'hub' ? 'Karar Merkezi' : result.type === 'tool' ? 'Araç' : result.type === 'journey' ? 'Yolculuk' : 'Rehber'}
                       </span>
-                      {result.category && <><span>•</span><span className="capitalize">{result.category.replaceAll('-', ' ')}</span></>}
+                      {result.category && <><span>•</span><span>{getCategoryBySlug(result.category)?.name ?? result.category}</span></>}
                     </div>
                   </div>
                   <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-all" />

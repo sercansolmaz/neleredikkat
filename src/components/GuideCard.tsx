@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { getCategoryBySlug } from '@/data/categories';
 import { Guide } from '@/types/guide';
 import { CheckSquare, Clock, ArrowUpRight, Flag } from 'lucide-react';
 
@@ -19,7 +20,7 @@ export default function GuideCard({ guide }: GuideCardProps) {
         {/* Category & Time Badge */}
         <div className="flex items-center justify-between gap-2 text-xs">
           <span className="font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-md">
-            {guide.categorySlug.replace('-', ' ')}
+            {getCategoryBySlug(guide.categorySlug)?.name ?? guide.categorySlug}
           </span>
           <div className="flex items-center gap-1 text-slate-400 font-medium">
             <Clock className="w-3.5 h-3.5" />

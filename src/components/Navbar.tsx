@@ -74,11 +74,11 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="/#karar-merkezleri"
+              href="/#urunler"
               className="flex items-center gap-1.5 text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 py-2 transition-colors"
             >
               <Compass className="w-4 h-4 text-blue-500" />
-              <span>Merkezler</span>
+              <span>Ürünler</span>
             </Link>
 
             <Link
@@ -152,12 +152,12 @@ export default function Navbar() {
           </button>
 
           <Link
-            href="/#karar-merkezleri"
+            href="/#urunler"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 p-3 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl font-medium"
           >
             <Compass className="w-5 h-5 text-blue-500" />
-            <span>Karar Merkezleri</span>
+            <span>Ürün rehberleri</span>
           </Link>
 
           <Link

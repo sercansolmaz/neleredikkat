@@ -1,6 +1,9 @@
 import { Guide } from '@/types/guide';
 
+import { ESSENTIALS } from './essentials';
+
 export const GUIDES: Guide[] = [
+  ...ESSENTIALS,
   // 1. Laptop Alırken
   {
     id: 'laptop-alirken',

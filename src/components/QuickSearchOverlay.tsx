@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { getCategoryBySlug } from '@/data/categories';
 import { useRouter } from 'next/navigation';
 import { Search, ArrowRight, ShieldAlert, ChevronRight, X } from 'lucide-react';
 import { searchDecisionContent, DecisionSearchResult } from '@/lib/search';
@@ -160,7 +161,7 @@ export default function QuickSearchOverlay({ open, onClose }: QuickSearchOverlay
                         <span className="font-medium text-emerald-600 dark:text-emerald-400">
                           {result.type === 'hub' ? 'Karar Merkezi' : result.type === 'tool' ? 'Araç' : result.type === 'journey' ? 'Yolculuk' : 'Rehber'}
                         </span>
-                        {result.category && <><span>•</span><span className="capitalize">{result.category.replaceAll('-', ' ')}</span></>}
+                        {result.category && <><span>•</span><span>{getCategoryBySlug(result.category)?.name ?? result.category}</span></>}
                       </div>
                     </div>
                     <ChevronRight className={`w-4 h-4 flex-shrink-0 transition-colors ${

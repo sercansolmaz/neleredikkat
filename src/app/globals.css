@@ -8,7 +8,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter), Arial, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -22,5 +22,31 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+.shop-hero {
+  background: radial-gradient(ellipse at 82% 60%, #cbf4de, transparent 52%), linear-gradient(105deg,#f7fbf8,#e2f6ed);
+  border-bottom: 1px solid #d9ebe5;
+}
+.product-photo {
+  display: block;
+  aspect-ratio: 1;
+  background: url('/urunler.webp') no-repeat;
+  background-size: 400% 300%;
+  mix-blend-mode: multiply;
+}
+.product-stage { height: clamp(116px, 32vw, 178px); background:#eaf5ef }
+.product-stage[data-tone="1"] { background:#ebeff7 }
+.product-stage[data-tone="2"] { background:#f7f1e9 }
+.product-stage[data-tone="3"] { background:#eeedf8 }
+.product-stage .product-photo { height: 87%; max-width: 98%; }
+.hero-display {position:relative; isolation:isolate; aspect-ratio:1.42; background:radial-gradient(ellipse,#f4fffa 25%,transparent 69%);}
+.hero-products {position:absolute;inset:-4%;background:url('/alisveris.webp') center / contain no-repeat}
+.orbit {position:absolute;inset:2% 12%;border:1px solid #79c6a571;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 0 35px #fafffc40,0 0 0 36px #79c6a548}
+.hero-mark {position:absolute;top:1%;right:10%;border-radius:50%;background:#007e5a;color:white;padding:12px;transform:rotate(12deg);border:5px solid #f2fff9;box-shadow:0 10px 25px #007e5a30}
+#checklist, #riskler {scroll-margin-top:6rem}
+@media (prefers-color-scheme: dark) {
+  .shop-hero {background:linear-gradient(110deg,#0f172a,#093632);border-color:#284950}
+  .hero-display {background:radial-gradient(ellipse,#336760 32%,#245550 55%,transparent 72%)}
 }

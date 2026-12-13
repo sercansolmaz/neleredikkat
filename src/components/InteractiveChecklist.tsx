@@ -279,24 +279,24 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
           const isChecked = Boolean(checkedIds[item.id]);
 
           return (
-            <div
+            <label
               key={item.id}
-              onClick={() => toggleItem(item.id)}
-              className={`flex items-start gap-3.5 p-3.5 sm:p-4 rounded-xl cursor-pointer transition-all border ${
+              className={`flex items-start focus-within:ring-2 focus-within:ring-emerald-600 gap-3.5 p-3.5 sm:p-4 rounded-xl cursor-pointer transition-all border ${
                 isChecked
                   ? 'bg-emerald-50/60 dark:bg-emerald-950/20 border-emerald-200/80 dark:border-emerald-800/50'
                   : 'bg-slate-50/70 dark:bg-slate-900/40 border-slate-200/60 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
               }`}
             >
-              <div className="mt-0.5 flex-shrink-0">
+              <input type="checkbox" className="sr-only" checked={isChecked} onChange={() => toggleItem(item.id)} />
+              <span className="mt-0.5 flex-shrink-0">
                 {isChecked ? (
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 fill-emerald-100 dark:fill-emerald-950" />
                 ) : (
                   <Circle className="w-5 h-5 text-slate-300 dark:text-slate-600" />
                 )}
-              </div>
+              </span>
 
-              <div className="flex-1 space-y-1">
+              <span className="flex-1 space-y-1">
                 <span
                   className={`text-sm font-medium transition-colors ${
                     isChecked
@@ -312,12 +312,12 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
                     Kritik
                   </span>
                 )}
-              </div>
+              </span>
 
               <span className="text-xs font-semibold text-slate-300 dark:text-slate-600">
                 #{index + 1}
               </span>
-            </div>
+            </label>
           );
         })}
       </div>

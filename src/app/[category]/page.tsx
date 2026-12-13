@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { getCategoryBySlug, CATEGORIES } from '@/data/categories';
 import { getGuidesByCategory } from '@/data/guides';
 import GuideCard from '@/components/GuideCard';
-import SearchBar from '@/components/SearchBar';
+import CategoryResults from '@/components/CategoryResults';
+import { normalizeTurkish } from '@/lib/search';
 import SponsorSlot from '@/components/SponsorSlot';
 import { ChevronRight, Layers } from 'lucide-react';
 
@@ -15,7 +16,7 @@ interface CategoryPageProps {
   }>;
 }
 
-// Generate static params for all 11 categories
+// Generate static params for all categories
 export async function generateStaticParams() {
   return CATEGORIES.map(c => ({
     category: c.slug
@@ -98,7 +99,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <SponsorSlot categorySlug={category.slug} categoryName={category.name} />
 
       {/* Category Header */}
-      <div className="bg-white dark:bg-slate-800 rounded-3xl border border-slate-200/80 dark:border-slate-700/80 p-6 sm:p-10 space-y-6">
+      <div className="shop-hero rounded-3xl border border-slate-200/80 dark:border-slate-700/80 p-6 sm:p-10 space-y-6">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold">
@@ -113,46 +114,13 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             </p>
           </div>
 
-          <div className="bg-slate-50 dark:bg-slate-900/60 p-4 rounded-2xl border border-slate-100 dark:border-slate-800 text-center flex-shrink-0">
-            <span className="text-3xl font-black text-emerald-600 dark:text-emerald-400 block">
-              {guides.length}
-            </span>
-            <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
-              Yayınlanmış Rehber
-            </span>
-          </div>
-        </div>
-
-        {/* Quick Search within Category */}
-        <div className="pt-4 border-t border-slate-100 dark:border-slate-700/60">
-          <SearchBar placeholder={`${category.name} kategorisinde ara...`} size="normal" />
         </div>
       </div>
-
-      {/* Guides Grid */}
-      <section className="space-y-6">
-        <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-          Tüm {category.name} Rehberleri ({guides.length})
-        </h2>
-
-        {guides.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {guides.map(guide => (
-              <GuideCard key={guide.id} guide={guide} />
-            ))}
-          </div>
-        ) : (
-          <div className="bg-slate-100 dark:bg-slate-800/40 p-8 rounded-2xl text-center space-y-2">
-            <p className="text-sm text-slate-600 dark:text-slate-400">
-              Bu kategoride henüz yayınlanmış rehber bulunmamaktadır.
-            </p>
-            <Link href="/" className="text-xs font-semibold text-emerald-600 hover:underline">
-              Ana Sayfaya Dön
-            </Link>
-          </div>
-        )}
-      </section>
-
+      <CategoryResults name={category.name} entries={guides.map(guide => ({
+        slug: guide.slug,
+        terms: normalizeTurkish([guide.title, ...guide.keywords, ...guide.aliases].join(' ')),
+        card: <GuideCard key={guide.slug} guide={guide} />
+      }))} />
     </div>
   );
 }

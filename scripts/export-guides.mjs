@@ -12,7 +12,9 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'neleredikkat-export-'));
 
 try {
   const src = fs.readFileSync(path.join(root, 'src/data/guides.ts'), 'utf8');
-  const lines = src.split('\n');
+  const extra = fs.readFileSync(path.join(root, 'src/data/essentials.ts'), 'utf8');
+  fs.writeFileSync(path.join(tmp, 'essentials.ts'), extra);
+  const lines = src.replace("from './essentials'", "from './essentials.ts'").split('\n');
   if (!lines[0].startsWith("import { Guide } from '@/types/guide'")) {
     throw new Error('guides.ts ilk satırı beklenen import değil');
   }

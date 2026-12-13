@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { getGuideBySlug, GUIDES, getGuideById } from '@/data/guides';
+import { PRODUCTS } from '@/data/products';
 import { getCategoryBySlug } from '@/data/categories';
 import { getJourneyBySlug } from '@/data/journeys';
 import { getNeedChain } from '@/data/needChains';
@@ -121,6 +122,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     notFound();
   }
 
+  const product = PRODUCTS.find(item => item.slug === guide.slug);
   const category = getCategoryBySlug(guide.categorySlug);
   const guideHubs = getHubsForGuide(guide.id);
 
@@ -206,7 +208,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
     : null;
 
   return (
-    <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+    <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
       
       {/* Schema.org Structured Data Scripts */}
       <script
@@ -253,7 +255,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
           <span className="flex items-center gap-1 font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-lg">
             <CheckSquare className="w-3.5 h-3.5 text-emerald-600" />
-            {guide.checklistItems.length} kritik kontrol
+            {guide.checklistItems.length} kontrol maddesi
           </span>
 
           <span className="flex items-center gap-1 font-medium text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-700/50 px-3 py-1 rounded-lg">
@@ -267,10 +269,23 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </span>
         </div>
 
-        {/* H1 Main Query Title */}
+        <div className="flex items-center gap-4 sm:gap-8">
+          <div className="flex-1 space-y-3">
+            {product && <div className="sm:hidden rounded-xl w-24 bg-emerald-50"><div aria-hidden className="product-photo" style={{ backgroundPosition: (product.tile % 4 * 100 / 3) + '% ' + Math.floor(product.tile / 4) * 50 + '%' }}/></div>}
         <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
           {guide.title}
         </h1>
+
+        <nav aria-label="Rehber kısayolları" className="flex gap-2 flex-wrap text-sm font-semibold">
+          <a href="#checklist" className="rounded-xl inline-flex gap-2 items-center bg-emerald-700 px-4 py-3 text-white hover:bg-emerald-800"><CheckSquare size={17}/>Kontrol listesine git</a>
+          {guide.redFlags.length > 0 && <a href="#riskler" className="rounded-xl px-4 py-3 border border-slate-300 hover:border-rose-500">Riskleri gör</a>}
+        </nav>
+
+          </div>
+          {product && <div className="hidden sm:block bg-emerald-50 rounded-3xl w-44 p-3">
+            <div aria-hidden className="product-photo" style={{ backgroundPosition: (product.tile % 4 * 100 / 3) + '% ' + Math.floor(product.tile / 4) * 50 + '%' }}/>
+          </div>}
+        </div>
 
         {/* Güven bandı (E-E-A-T): gözden geçiren + uzmanlık kaynağı */}
         {(guide.reviewedBy || guide.expertiseArea) && (
@@ -351,9 +366,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
       <section className="bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-6 sm:p-8 space-y-4">
         <h2 className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4" />
-          Kısa Özet & Dikkat Edilecekler
+          Nereden başlamalı?
         </h2>
-        <div className="space-y-3 text-slate-700 dark:text-slate-300 text-sm leading-relaxed font-normal">
+        <div className="space-y-3 text-slate-700 dark:text-slate-300 text-base leading-relaxed font-normal">
           {guide.intro.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
@@ -387,7 +402,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
       {/* Bölüm 5: Kırmızı Bayraklar 🚩 */}
       <section>
-        <RedFlags flags={guide.redFlags} />
+        <div id="riskler"><RedFlags flags={guide.redFlags} /></div>
       </section>
 
       {/* Paylaşım: kırmızı bayrak görseli + bağlantı butonları */}

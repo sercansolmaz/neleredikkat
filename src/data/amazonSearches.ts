@@ -13,6 +13,10 @@ export type AmazonSearch = { label: string; query: string };
 const s = (label: string, query: string): AmazonSearch => ({ label, query });
 
 export const AMAZON_SEARCHES: Record<string, AmazonSearch[]> = {
+  'akilli-telefon-alirken': [s('Akıllı telefon', 'akıllı cep telefonu')],
+  'tablet-alirken': [s('Tablet', 'tablet bilgisayar'), s('Kalemli tablet', 'kalemli tablet')],
+  'elektrikli-supurge-alirken': [s('Torbalı süpürge', 'toz torbalı elektrikli süpürge'), s('Torbasız süpürge', 'torbasız elektrikli süpürge')],
+  'mikrodalga-firin-alirken': [s('Mikrodalga fırın', 'mikrodalga fırın')],
   'laptop-alirken': [s('Laptop', 'dizüstü bilgisayar'), s('Oyun laptopu', 'oyun laptopu'), s('Ofis laptopu', 'ofis dizüstü bilgisayar')],
   'televizyon-alirken': [s('Televizyon', 'televizyon'), s('OLED televizyon', 'oled televizyon'), s('Televizyon askı aparatı', 'televizyon duvar askı aparatı')],
   'guvenlik-kamerasi-alirken': [s('Güvenlik kamerası', 'güvenlik kamerası'), s('Wi-Fi ev kamerası', 'wifi ip kamera'), s('Dış mekan kamerası', 'dış mekan güvenlik kamerası')],

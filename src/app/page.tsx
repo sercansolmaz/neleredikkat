@@ -3,16 +3,17 @@ import React from 'react';
 import Link from 'next/link';
 import SearchBar from '@/components/SearchBar';
 import GuideCard from '@/components/GuideCard';
-import CategoryCard from '@/components/CategoryCard';
+import ProductShelf from '@/components/ProductShelf';
+import { PRODUCTS } from '@/data/products';
 import JourneyCard from '@/components/JourneyCard';
 import HookCarousel from '@/components/HookCarousel';
 import SeasonalPicks from '@/components/SeasonalPicks';
-import { GUIDES, getPopularGuides, getLatestGuides } from '@/data/guides';
+import { GUIDES, getLatestGuides } from '@/data/guides';
 import { CATEGORIES, getCategoryBySlug } from '@/data/categories';
 import { HOOK_CARDS, SEASONS, getSeasonForMonth } from '@/data/homeHighlights';
 import type { SeasonKey } from '@/data/homeHighlights';
 import { DECISION_JOURNEYS } from '@/data/journeys';
-import { ShieldCheck, Compass, Sparkles, Layers, ArrowRight, Calculator } from 'lucide-react';
+import { ShieldCheck, Compass, Check, ArrowRight, Calculator } from 'lucide-react';
 import { DECISION_HUBS } from '@/data/hubs';
 
 export const metadata: Metadata = {
@@ -24,7 +25,11 @@ const findGuide = (slug: string) => GUIDES.find(g => g.slug === slug && g.status
 const guideHref = (g: { categorySlug: string; slug: string }) => `/${g.categorySlug}/${g.slug}/`;
 
 export default function HomePage() {
-  const popularGuides = getPopularGuides(6);
+  const products = PRODUCTS.map(item => {
+    const guide = findGuide(item.slug);
+    if (!guide) throw new Error('Ürün rehberi bulunamadı: ' + item.slug);
+    return { ...item, href: guideHref(guide), count: guide.checklistItems.length };
+  });
   const latestGuides = getLatestGuides(6);
 
   const hookCards = HOOK_CARDS.flatMap(card => {
@@ -76,45 +81,44 @@ export default function HomePage() {
   };
 
   return (
-    <div className="space-y-16 pb-12">
+    <div className="space-y-10 pb-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />
       
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-emerald-50/80 via-white to-slate-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-900 py-16 sm:py-24 border-b border-slate-200/60 dark:border-slate-800">
-        
-        {/* Background Subtle Grid Pattern */}
-        <div className="absolute inset-0 opacity-[0.03] dark:opacity-[0.05] pointer-events-none bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:16px_16px]" />
-
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10 space-y-6">
-          
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-xs font-semibold border border-emerald-200 dark:border-emerald-800 animate-in fade-in">
-            <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-            <span>Karar vermeden önce kontrol et</span>
-          </div>
-
-          <div className="space-y-3">
-            <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-              Neye dikkat etmelisin?
-            </h1>
-            <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 font-normal max-w-xl mx-auto">
-              Bir ürün, hizmet veya karar yaz. Kontrol etmen gerekenleri kısa rehberler ve interaktif kontrol listeleriyle hemen gör.
+      <section className="shop-hero">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.18fr_1fr] gap-4 items-center py-9 sm:py-14 lg:py-16">
+          <div className="relative z-10">
+            <p className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-4">
+              <ShieldCheck size={18} /> {GUIDES.filter(g => g.status === 'published').length} rehber · {CATEGORIES.length} kategori
             </p>
+            <h1 className="text-[clamp(2rem,5vw,3.8rem)] font-extrabold leading-[1.08] tracking-[-0.052em]">
+              Almadan önce<br/><span className="text-emerald-700 dark:text-emerald-400">nelere dikkat etmeli?</span>
+            </h1>
+            <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300 mt-4 mb-6 max-w-lg">
+              Ürünü seç, satıcıya ne soracağını öğren. Mağazada kontrol ettiklerini tek tek işaretle.
+            </p>
+            <SearchBar size="large" placeholder="Telefon, klima, araba…" />
+            <Link href="/ne-almaliyim/" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-300 mt-5 hover:underline">
+              <Compass size={18}/> Kararsız mısın? 3 soruda rehberini bul <ArrowRight size={16}/>
+            </Link>
           </div>
-
-          {/* Large Hero Search Bar */}
-          <div className="pt-2">
-            <SearchBar size="large" autoFocus />
+          <div className="hero-display hidden lg:block" aria-hidden="true">
+            <div className="orbit" />
+            <div className="hero-products" />
+            <span className="hero-mark"><Check strokeWidth={3} size={34}/></span>
           </div>
-          <Link href="/ne-almaliyim/" className="inline-block text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-4 hover:text-emerald-600">
-            Ne arayacağını bilmiyor musun? 3 soruda bul →
-          </Link>
-
-
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+        <ProductShelf items={products} />
+        <nav aria-label="Tüm kategoriler" className="space-y-4 scroll-mt-24" id="kategoriler">
+          <h2 className="text-2xl font-bold tracking-tight">Tüm kategoriler</h2>
+          <div className="flex flex-wrap gap-2.5">
+            {CATEGORIES.map(c => <Link key={c.slug} href={`/${c.slug}/`} className="inline-flex items-center gap-2 rounded-xl bg-white dark:bg-slate-800 px-4 py-3 border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:border-emerald-600">
+              {c.name} <span className="text-slate-500 dark:text-slate-400">{GUIDES.filter(g => g.categorySlug === c.slug && g.status === 'published').length}</span>
+            </Link>)}
+          </div>
+        </nav>
         {/* Almadan önce bil: kırmızı bayrak kartları */}
         <section id="almadan-once-bil" className="space-y-6 scroll-mt-24">
           <div className="space-y-1">
@@ -138,11 +142,11 @@ export default function HomePage() {
               Karar Merkezleri
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Büyük kararları aşamalara bölen, hesaplama araçlarıyla desteklenen kapsamlı rehber çatıları.
+              Bütçeni hesapla, seçeneklerini daralt ve sıradaki adımı gör.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {DECISION_HUBS.map(hub => (
               <Link
                 key={hub.slug}
@@ -165,47 +169,19 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Section 1: Popüler Rehberler */}
-        <section className="space-y-6">
-          <div className="flex items-center justify-between">
-            <div className="space-y-1">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-amber-500" />
-                Popüler Rehberler
-              </h2>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Kullanıcıların karar vermeden önce en çok kontrol ettiği konular.
-              </p>
-            </div>
-            <Link
-              href="/arama"
-              className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
-            >
-              Tümünü Gör
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {popularGuides.map(guide => (
-              <GuideCard key={guide.id} guide={guide} />
-            ))}
-          </div>
-        </section>
-
         {/* Section 2: Karar Yolculukları */}
         <section className="bg-gradient-to-r from-amber-500/10 via-slate-100/50 to-emerald-500/10 dark:from-amber-950/30 dark:via-slate-800/40 dark:to-emerald-950/30 rounded-3xl p-6 sm:p-8 border border-amber-200/50 dark:border-amber-900/40 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-500 text-white text-[11px] font-bold uppercase tracking-wider mb-2">
                 <Compass className="w-3.5 h-3.5" />
-                Popüler Karar Yolculukları
+                Karar yolculukları
               </div>
               <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white">
-                Karmaşık Kararları Adım Adım Tamamlayın
+                Birden fazla alışverişi birlikte planla
               </h2>
               <p className="text-xs text-slate-600 dark:text-slate-300 mt-1">
-                Birden fazla ürün ve karar gerektiren durumlar için hazırlanmış sıralı rehber rotaları.
+                Yeni bir eve taşınırken veya bebek beklerken ihtiyaçlarını sırayla gözden geçir.
               </p>
             </div>
 
@@ -213,33 +189,14 @@ export default function HomePage() {
               href="/yolculuklar"
               className="inline-flex items-center gap-2 text-xs font-bold text-amber-900 dark:text-amber-200 bg-amber-200/70 dark:bg-amber-900/60 hover:bg-amber-300 px-4 py-2.5 rounded-xl transition-colors self-start sm:self-auto"
             >
-              Tüm Yolculukları İncele
+              Tümünü gör
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {DECISION_JOURNEYS.map(journey => (
+            {DECISION_JOURNEYS.slice(0, 3).map(journey => (
               <JourneyCard key={journey.id} journey={journey} />
-            ))}
-          </div>
-        </section>
-
-        {/* Section 3: Kategoriler */}
-        <section className="space-y-6">
-          <div className="space-y-1">
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Layers className="w-5 h-5 text-emerald-600" />
-              Kategoriler
-            </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              Teknolojiden ev kiralama ve çocuk bakımına kadar tüm tüketici karar alanları.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {CATEGORIES.map(category => (
-              <CategoryCard key={category.id} category={category} />
             ))}
           </div>
         </section>
@@ -251,7 +208,7 @@ export default function HomePage() {
               Son Güncellenen Rehberler
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Sisteme en son eklenen ve revize edilen güncel kontrol listeleri.
+              Yeni ürünleri ve güncellenen kontrol listelerini keşfet.
             </p>
           </div>
 
