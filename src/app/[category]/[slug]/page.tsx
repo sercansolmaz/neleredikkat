@@ -1,3 +1,4 @@
+import { SaveGuide } from '@/components/ReadingList';
 import React from 'react';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -279,6 +280,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
         <nav aria-label="Rehber kısayolları" className="flex gap-2 flex-wrap text-sm font-semibold">
           <a href="#checklist" className="rounded-xl inline-flex gap-2 items-center bg-emerald-700 px-4 py-3 text-white hover:bg-emerald-800"><CheckSquare size={17}/>Kontrol listesine git</a>
+          <SaveGuide slug={guide.slug} title={guide.shortTitle} />
           {guide.redFlags.length > 0 && <a href="#riskler" className="rounded-xl px-4 py-3 border border-slate-300 hover:border-rose-500">Riskleri gör</a>}
         </nav>
 

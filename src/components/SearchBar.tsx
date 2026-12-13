@@ -25,6 +25,7 @@ const ROTATING_EXAMPLES = [
 export default function SearchBar({ placeholder, autoFocus = false, size = 'large' }: SearchBarProps) {
   const router = useRouter();
   const [query, setQuery] = useState('');
+  const [selected, setSelected] = useState(-1);
   const [isOpen, setIsOpen] = useState(false);
   const [placeholderIndex, setPlaceholderIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -46,6 +47,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+        setSelected(-1);
         setIsOpen(false);
       }
     };
@@ -55,9 +57,10 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!query.trim()) return;
+    if (!query.trim()) { containerRef.current?.querySelector('input')?.focus(); return; }
     setIsOpen(false);
-    router.push(`/arama?q=${encodeURIComponent(query.trim())}`);
+    router.push(results[selected]?.href ?? `/arama/?q=${encodeURIComponent(query.trim())}`);
+    setSelected(-1);
   };
 
   const handleChipClick = (term: string) => {
@@ -81,10 +84,21 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
           onChange={e => {
             const value = e.target.value;
             setQuery(value);
+            setSelected(-1);
             setIsOpen(value.trim().length >= 2);
           }}
           onFocus={() => query.trim().length >= 2 && setIsOpen(true)}
-          onKeyDown={e => { if (e.key === 'Escape') setIsOpen(false); }}
+          onKeyDown={e => {
+            if (e.key === 'Escape') { setIsOpen(false); setSelected(-1); }
+            if (results.length && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+              e.preventDefault();
+              setIsOpen(true);
+              const next = e.key === 'ArrowDown' ? (selected + 1) % results.length :
+                selected <= 0 ? results.length - 1 : selected - 1;
+              setSelected(next);
+              document.getElementById('nd-match-' + next)?.scrollIntoView({block:'nearest'});
+            }
+          }}
           autoFocus={autoFocus}
           placeholder={
             placeholder ||
@@ -129,20 +143,22 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
 
       {/* Live Search Autocomplete Dropdown */}
       {isOpen && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-white dark:bg-slate-800 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden z-50 animate-in fade-in duration-150">
+        <div className="absolute top-full left-0 right-0 mt-2 bg-white dark:bg-slate-800 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 max-h-[48dvh] overflow-y-auto z-50 animate-in fade-in duration-150">
           {results.length > 0 ? (
             <div className="p-2 space-y-1">
               <div className="px-3 py-1.5 text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
                 Arama sonuçları ({results.length})
               </div>
-              {results.map(result => (
+              {results.map((result, index) => (
                 <button
+                  id={'nd-match-' + index}
+                  data-active={index === selected}
                   key={`${result.type}-${result.href}`}
                   onClick={() => {
                     setIsOpen(false);
                     router.push(result.href);
                   }}
-                  className="w-full text-left flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/60 transition-colors group"
+                  className="data-[active=true]:bg-emerald-50 dark:data-[active=true]:bg-emerald-950 w-full text-left flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/60 transition-colors group"
                 >
                   <div className="space-y-0.5 min-w-0">
                     <span className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors block truncate">
@@ -161,7 +177,7 @@ export default function SearchBar({ placeholder, autoFocus = false, size = 'larg
 
               <div className="pt-2 border-t border-slate-100 dark:border-slate-700 px-3 py-2">
                 <button
-                  onClick={handleSubmit}
+                  onClick={() => handleChipClick(query.trim())}
                   className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
                   Tüm sonuçları gör ("{query}")

@@ -13,7 +13,7 @@ import { CATEGORIES, getCategoryBySlug } from '@/data/categories';
 import { HOOK_CARDS, SEASONS, getSeasonForMonth } from '@/data/homeHighlights';
 import type { SeasonKey } from '@/data/homeHighlights';
 import { DECISION_JOURNEYS } from '@/data/journeys';
-import { ShieldCheck, Compass, Check, ArrowRight, Calculator } from 'lucide-react';
+import { ShieldCheck, Compass, Plus, ArrowRight, Calculator } from 'lucide-react';
 import { DECISION_HUBS } from '@/data/hubs';
 
 export const metadata: Metadata = {
@@ -28,7 +28,9 @@ export default function HomePage() {
   const products = PRODUCTS.map(item => {
     const guide = findGuide(item.slug);
     if (!guide) throw new Error('Ürün rehberi bulunamadı: ' + item.slug);
-    return { ...item, href: guideHref(guide), count: guide.checklistItems.length };
+    const checks = [...guide.checklistItems].sort((a,b) => Number(b.importance === 'critical') - Number(a.importance === 'critical'));
+    const preview = checks.slice(0, 3).map(({ id, text }) => ({ id, text }));
+    return { ...item, href: guideHref(guide), count: checks.length, preview, risk: guide.redFlags[0]?.title };
   });
   const latestGuides = getLatestGuides(6);
 
@@ -81,11 +83,11 @@ export default function HomePage() {
   };
 
   return (
-    <div className="space-y-10 pb-12">
+    <div className="space-y-9 pb-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />
       
       <section className="shop-hero">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.18fr_1fr] gap-4 items-center py-9 sm:py-14 lg:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.18fr_1fr] gap-4 items-center py-8 sm:py-11 lg:py-10">
           <div className="relative z-10">
             <p className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-4">
               <ShieldCheck size={18} /> {GUIDES.filter(g => g.status === 'published').length} rehber · {CATEGORIES.length} kategori
@@ -94,17 +96,24 @@ export default function HomePage() {
               Almadan önce<br/><span className="text-emerald-700 dark:text-emerald-400">nelere dikkat etmeli?</span>
             </h1>
             <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300 mt-4 mb-6 max-w-lg">
-              Ürünü seç, satıcıya ne soracağını öğren. Mağazada kontrol ettiklerini tek tek işaretle.
+              Önemli ayrıntıları öğren, riskleri gör ve alışverişte kendi kontrol listeni kullan.
             </p>
             <SearchBar size="large" placeholder="Telefon, klima, araba…" />
             <Link href="/ne-almaliyim/" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-300 mt-5 hover:underline">
-              <Compass size={18}/> Kararsız mısın? 3 soruda rehberini bul <ArrowRight size={16}/>
+              <Compass size={18}/> 3 soruda sana uygun rehberi bul <ArrowRight size={16}/>
             </Link>
           </div>
-          <div className="hero-display hidden lg:block" aria-hidden="true">
+          <div className="hero-display hidden lg:block">
             <div className="orbit" />
             <div className="hero-products" />
-            <span className="hero-mark"><Check strokeWidth={3} size={34}/></span>
+            {[
+              ['Telefon', '/teknoloji/akilli-telefon-alirken/', 'pin-phone'],
+              ['Laptop', '/teknoloji/laptop-alirken/', 'pin-laptop'],
+              ['Kulaklık', '/ses-muzik-creator/kulaklik-alirken/', 'pin-audio']
+            ].map(([name, href, cls]) =>
+              <Link key={name} href={href} className={'hero-pin ' + cls}>
+                <Plus size={17} strokeWidth={2.5}/>{name}
+              </Link>)}
           </div>
         </div>
       </section>
