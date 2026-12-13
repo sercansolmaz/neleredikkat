@@ -63,7 +63,7 @@ GitHub'a push etmek siteyi **yayınlamaz**; yayın yalnız `wrangler deploy` ile
 
 ## Kurallar ve kararlar
 
-- **Amazon TR:** Arama bağlantıları `src/data/amazonSearches.ts`'te; etiket `ekipmantavsiy-21` (`src/lib/amazon.ts`, `NEXT_PUBLIC_AMAZON_TR_TAG` ile değiştirilebilir). İkinci el, kiralama, hizmet seçimi ve taşıt rehberleri kapsam dışı. Sorgu eklerken rehberin güvenlik uyarılarıyla çelişmemeli (ör. park yatağa ek yatak araması kaldırıldı). Bağlantılar `rel="sponsored nofollow noopener"` ve açıklama metniyle.
+- **Amazon TR:** Arama bağlantıları `src/data/amazonSearches.ts`'te; etiket `neleredikkat-21` (`src/lib/amazon.ts`, `NEXT_PUBLIC_AMAZON_TR_TAG` ile değiştirilebilir). İkinci el, kiralama, hizmet seçimi ve taşıt rehberleri kapsam dışı. Sorgu eklerken rehberin güvenlik uyarılarıyla çelişmemeli (ör. park yatağa ek yatak araması kaldırıldı). Bağlantılar `rel="sponsored nofollow noopener"` ve açıklama metniyle.
 - **Diğer siteler:** ekipmantavsiyesi.com ve audiogearprices.com ile çapraz bağlantı/entegrasyon **istenmiyor** (kullanıcı kararı).
 - **`guides.ts`:** ~9.500 satır; ilk ~57 rehber tek tırnaklı TS nesnesi, kalanlar çift tırnaklı JSON biçiminde. Düzenlerken biçimi koru. Yeni içerik için mümkünse ayrı veri dosyası kullan (`seoOverrides.ts`, `guideFaqs.ts` gibi).
 - **Site haritası:** yeni statik sayfa eklenince `STATIC_PAGES`'e gerçek tarihle ekle; `new Date()` kullanma.
@@ -81,4 +81,3 @@ GitHub'a push etmek siteyi **yayınlamaz**; yayın yalnız `wrangler deploy` ile
 - Puanı hâlâ düşük kalan 3 rehber (kalite denetimi betiği: oturumdaki `audit.mts` mantığı — kriter/kontrol/kırmızı bayrak/soru sayıları + kalıp metin).
 - Kartlara gerçek fotoğraf (lisanslı kaynak).
 - Yılbaşından sonra hediye bandı kendiliğinden kaybolur; hediye rehberi sayfası 2027 için güncellenmeli.
-- neleredikkat için ayrı Amazon izleme kimliği (şu an ekipmantavsiyesi ile ortak).
