@@ -1,0 +1,14 @@
+{
+ "focus": "Atölye tezgâhında kullanılabilir açıklık ve erişim",
+ "trial": "Atölye için sabitleyiciler seçerken en sık çalıştığın parçanın kalınlığını ölç. Tutulması gereken noktanın kenardan ne kadar içeride kaldığını da kaydet. Aday sıkıştırma aparatında çeneler arasındaki açıklıkla çenenin içeri uzanabildiği mesafeyi ayrı bul. Koruyucu ped takıldığında hangi ölçünün değiştiğini sor.",
+ "scenario": "Model yapımında küçük boyalı parçalarla çalışıyorsan satıcıdan temiz bir numune üzerinde temas yüzeyinin iz bırakıp bırakmadığını göstermesini iste. Geniş panellerle çalışıyorsan tezgâhın alttaki traversleriyle aparat gövdesinin yerleşimini ölçü çiziminde karşılaştır. İşine uygun ürün sınıfını atölye sorumlusuna doğrulat.",
+ "mistake": "Ürünün toplam ray boyunu açılabilecek çene mesafesi sanma. Hareketli gövde ve sabit uç uzunluğun bir kısmını kaplar. En küçük açıklığı da kontrol et. İnce parçalar için üreticinin sunduğu aksesuar listesini incele.",
+ "cost": "Yedek pabuç ve takım adedi",
+ "value": "Aynı anda kaç sabitleme noktasına ihtiyaç duyduğunu önceki projelerinden çıkar. Kutudaki adedin çift mi tek aparat mı olduğunu öğren. Tekli yedek pedlerle birlikte aynı boydan birkaç tane almanın bedelini karışık setle karşılaştır.",
+ "seller": "Pedler yerindeyken net çene açıklığını ve kenardan erişim derinliğini teknik çizimde gösterebilir misiniz?",
+ "question": "Dar tezgâhta hangi ek ölçü önemli?",
+ "answer": "Ayar kolunun çevrildiği sırada ihtiyaç duyduğu boşluğu ve gövdenin tezgâh altına ne kadar indiğini sor. Yakındaki çekmece kulplarını çizimde işaretle.",
+ "check1": "Parçanın kalınlığını ölçtüm.",
+ "check2": "Erişim derinliğini çizimden buldum.",
+ "check3": "Yedek pedlerin fiyatını aldım."
+}

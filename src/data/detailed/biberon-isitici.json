@@ -1,0 +1,14 @@
+{
+ "focus": "Geniş boyunlu şişelerin hazneye yerleşmesi",
+ "trial": "Biberon ısıtıcı için evde kullandığın şişeleri yan yana diz. Taban çapı, en geniş gövde ölçüsü ve yüksekliklerini yaz. Çıkarılabilen alt parçası veya farklı taban biçimi olan modellerin tam adını üreticinin uyum tablosunda ara. Gerekli sepet ya da adaptörün kutuya dahil olduğunu doğrula.",
+ "scenario": "Evde sabit bir hazırlık köşesi kuruyorsan tezgâh üzerinde kapak açıkken gereken yüksekliği ve çıkarılan sepetin konacağı alanı ölç. Seyahat için bir model arıyorsan üreticinin desteklediği güç kaynağını ve taşınacak parçaların boyunu öğren. Kendi şişenle gereken aksesuarları birlikte düşün.",
+ "mistake": "Ambalajdaki süreyi bütün şişeler ve içerikler için geçerli sayma. Tanıtımda kullanılan şişe malzemesini, başlangıç koşullarını ve miktarı öğren. Hangi içeriğin ve kabın uygun olduğunu ilgili üretici talimatlarından ve bebeğini takip eden sağlık uzmanından teyit et.",
+ "cost": "Ek hazne ve şişe adaptörü",
+ "value": "İkinci bir biberon serisi kullanıyorsan aynı cihazla uyumu için ek parça gerekip gerekmediğini araştır. Ayrı satılan aparatı ve varsa seyahat çantasını fiyata ekle. Modelin servis kanalından yedek sepet bedelini sor.",
+ "seller": "Şişemin tam model adıyla uyumu gösteren kılavuz bölümünü ve standart kutudaki aparatları paylaşabilir misiniz?",
+ "question": "Mağaza örneğinde hangi ayrıntılar görülebilir?",
+ "answer": "Cihaz çalışmıyorken boş bir örnek şişenin sepete rahatça yerleşip yerleşmediğini görevliye gösterterek incele. Ekran yazılarının oturduğun yerden okunabildiğine ve düğmelerin işaretlerine bak.",
+ "check1": "Şişelerin geniş yerini ölçtüm.",
+ "check2": "Kılavuzdaki kap türlerini kontrol ettim.",
+ "check3": "Adaptörü kutu listesinde buldum."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "At ve binici için ayrı uyum değerlendirmesi",
+ "trial": "Eyerler için seçim randevusuna binicilik eğitmenin ve yetkin bir eyer uyum uzmanıyla hazırlan. Kullanım disiplinini, mevcut eyerin modelini ve önceki değerlendirme notlarını bir araya getir. Aday seçeneklerin hangi at için değerlendirildiğini kaydet. Atın ve binicinin ihtiyaçlarını aynı denemede ayrı başlıklarda ele aldır.",
+ "scenario": "Kulüp atlarıyla derse giriyorsan önce kulübün hangi ekipmanı sağladığını öğren. Belirli bir at için kişisel eyer alacaksan yerinde uzman değerlendirmesi ve sonraki kontrol randevularının programa dahil edilip edilmediğini sor. Deneme döneminde ürünün ne zaman geri alınacağını ve taşıma sorumluluğunu netleştir.",
+ "mistake": "Aynı oturma ölçüsünü taşıyan iki eyerin bütün biçimlerinin eşleştiğini düşünme. Satıcının ölçüleri nereden aldığını gösteren teknik çizimi uzmana ilet. Özellikle ikinci el bir üründe dış kaplamaya bakarak teknik uygunluk kararı verme. Durum raporu talep et.",
+ "cost": "Uyum hizmeti ve aksesuarlar",
+ "value": "Deneme ziyareti, uzman ayarı, taşıma ve takip değerlendirmesini ayrı fiyatlandır. İlan fotoğrafında görünen aksesuarların hangilerinin pakette olduğunu yazdır. Mevcut malzemelerinden uzman tarafından uygun bulunanları yeni alışveriş listesinden çıkar.",
+ "seller": "Yerinde değerlendirme ve takip görüşmesini kim yapıyor, denediğim eyerin tam seri bilgilerini teslim belgesinde görebilir miyim?",
+ "question": "Farklı bir model önerilirse önceki teklif nasıl kullanılır?",
+ "answer": "İlk değerlendirmede kaydedilen ihtiyaçları uzmanla yeniden gözden geçir. Yeni modelde hangi ölçünün veya özelliğin değiştiğini not alıp aynı hizmet kapsamıyla yeni fiyat iste.",
+ "check1": "Kulübün sağladığı parçaları öğrendim.",
+ "check2": "Uzman değerlendirmesini planladım.",
+ "check3": "Takip ziyaretini teklifte gördüm."
+}

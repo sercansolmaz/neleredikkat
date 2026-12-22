@@ -1,0 +1,14 @@
+{
+ "focus": "Kayıt hafızasında mesajları ayırma ve geri dinleme",
+ "trial": "Telesekreterler için mağaza denemesinde kendi sesinle kısa bir karşılama kaydet. Örnek bir arama yaparak başında isim, sonunda geri dönüş saati bulunan bir mesaj bırak. Cihazın yanında durmadan normal oturma mesafenden dinle. Mesajın başlangıç ve bitişinin anlaşılabildiğine bak.",
+ "scenario": "Evde birkaç kişi aynı hattı kullanıyorsa yeni mesaj sayısının kolay görülmesi ve eski kayda dönmenin basitliği önemli olabilir. Küçük bir işyerinde ise mesai içi ve dışı karşılama kayıtlarını ayırabildiğini, mesajların tarih ve saat bilgisinin nasıl duyurulduğunu değerlendir.",
+ "mistake": "Toplam kayıt süresini tek aramada bırakılabilecek mesaj süresi sanma. Karşılama kaydının hafızadan pay alıp almadığını ve hafıza dolduğunda yeni arayanın hangi duyuruyu işittiğini öğren. Mevcut hat hizmetinle cihazın uyumunu sağlayıcına doğrulat.",
+ "cost": "Hat hizmeti ve cihaz bedeli",
+ "value": "Sabit hat paketinde zaten sunulan mesaj hizmetini listele. Ayrı bir masa cihazıyla yerel dinleme ve fiziksel tuşların bedelini karşılaştır. Kablosuz telefon setinde kayıt dinlemenin baz üniteden mi el cihazından mı yapılabildiğini sor.",
+ "seller": "Tek bir mesaj için tanınan süre nedir ve karşılama kaydından sonra gelen mesajlara ne kadar alan kalır?",
+ "question": "Türkçe menü ile Türkçe sesli yönlendirme aynı mı?",
+ "answer": "Ekran dilini ve arayanın duyduğu kayıt dilini ayrı dene. Kendi sesinle karşılama eklediğinde sistemin diğer anonslarının hangi dilde kaldığını kontrol et.",
+ "check1": "Deneme mesajını baştan dinledim.",
+ "check2": "Tek arama sınırını öğrendim.",
+ "check3": "Hat uyumunu doğruladım."
+}

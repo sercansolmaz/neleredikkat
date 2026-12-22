@@ -7,11 +7,12 @@ import ContactForm from '@/components/ContactForm';
 export const metadata: Metadata = {
   title: 'İletişim',
   description: 'Öneri, şikayet, soru, sponsorluk ve rehber talepleriniz için Nelere Dikkat iletişim formu ve e-posta adresi.',
-  alternates: { canonical: 'https://neleredikkat.com/iletisim' },
+  alternates: { canonical: 'https://neleredikkat.com/iletisim/' },
   openGraph: {
     title: 'İletişim | Nelere Dikkat',
     description: 'Öneri, şikayet, soru, sponsorluk ve rehber talepleriniz için bize ulaşın.',
-    url: 'https://neleredikkat.com/iletisim',
+    url: 'https://neleredikkat.com/iletisim/',
+    images: ['/og/teknoloji/default.png'],
     type: 'website'
   }
 };
@@ -20,7 +21,7 @@ const CONTACT_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
   name: 'İletişim',
-  url: 'https://neleredikkat.com/iletisim',
+  url: 'https://neleredikkat.com/iletisim/',
   inLanguage: 'tr'
 };
 

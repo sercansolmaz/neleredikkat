@@ -1,0 +1,14 @@
+{
+ "focus": "Pileli en ölçüsü ve kanatların odaya göre kaydı",
+ "trial": "Perde yıkama hizmeti için evdeki her pencereye kısa bir ad ver. Tül, fon, astar ve storları ayrı satırlara yaz. Perdeler asılıyken alt kenarın zemine uzaklığını fotoğrafla. Firmanın eni korniş üzerinden mi, kumaşı açarak mı ölçtüğünü ve fiyat hesabına hangi boyu kattığını öğren.",
+ "scenario": "Salonda birbirine benzeyen ama farklı uzunlukta fonlar varsa sağ ve sol kanadı teslim listesinde işaretlet. Mekanizmalı mutfak perdesinde ise storun kasasıyla birlikte alınıp alınmayacağını, zincir ve bağlantı parçalarının kimde kalacağını sor. Yeniden takma gününü evde bulunabileceğin saate göre planla.",
+ "mistake": "Telefonda duyduğun birim fiyatı doğrudan pencere genişliğiyle çarpmak yanıltıcı olabilir. Örnek bir kanadı görevliyle ölçüp hesaplanan alanı not et. Astarlı veya işlemeli bölgelerin ayrı ücretlendirilip ücretlendirilmediğini aynı örnek üzerinden netleştir.",
+ "cost": "Sökme, ütü ve yeniden asma",
+ "value": "Kornişten çıkarma, kanca takma, ütü ve ikinci ziyaret ücretlerini teklifte işaretle. Asgari sipariş tutarı varsa küçük oda perdelerini ayrı göndermenin maliyetini hesapla. Hasarlı düğme ve kancaların sayısını teslimden önce kaydet.",
+ "seller": "Salonun iki fonu için ölçtüğünüz eni, boyu ve söküp yeniden asma dahil hesap dökümünü paylaşabilir misiniz?",
+ "question": "Teslimde perdelerin doğru odaya döndüğünü nasıl anlarım?",
+ "answer": "Oda listesindeki kodlarla paket etiketlerini karşılaştır. Perdeler asılınca alt hizayı, sağ ve sol kanadın birleşmesini ve pilelerin dağılımını ilk fotoğraflarla kontrol et.",
+ "check1": "Pencerelere oda kodu verdim.",
+ "check2": "Örnek kanadın hesabını gördüm.",
+ "check3": "Asma randevusunu netleştirdim."
+}

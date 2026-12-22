@@ -1,0 +1,14 @@
+{
+ "focus": "Çekmece durumu ve sıcaklık kayıtlarını birlikte değerlendirme",
+ "trial": "İkinci el derin dondurucu için satıcıdan her çekmecenin çıkarılmış hâlini ve ön tutamaklarını gösteren fotoğraflar iste. Alt köşelerdeki çatlakları, ray hizasını ve gövde üzerindeki model etiketini incele. Üreticinin parça çiziminden o seride bulunan sepet ve rafları say. Eksik olanları kodlarıyla not et.",
+ "scenario": "Kullanımdaki bir cihazı yerinde göreceksen satıcının elindeki sıcaklık kayıtlarını ve bakım belgelerini incele. Uzun süredir boş duran bir üründe son çalışma tarihini ve hangi koşullarda bekletildiğini öğren. Her iki durumda da soğutma performansının ve kapı contasının bağımsız servis tarafından kontrol edilmesini talep et.",
+ "mistake": "Sadece panelde görünen sayıyı iç hacimde yapılmış bir ölçüm olarak yorumlama. İlgili modelde ekranın ayar değerini mi ölçülen sıcaklığı mı gösterdiğini kılavuzdan bul. Cihaz çalışırken çekilen tek bir fotoğrafın açıklamadığı noktaları uzman incelemesine bırak.",
+ "cost": "Nakliye, yerleştirme ve eksik çekmeceler",
+ "value": "Kırık bir çekmece önünün bütün çekmeceden ayrı temin edilip edilemediğini sor. Kata taşıma ve kurulum ücretini dahil et. Teslim sonrası ilk çalıştırma koşullarını servisten öğren. Yeni cihazla kıyaslarken iki modelin enerji etiketi koşullarını incele.",
+ "seller": "Cihazın tam kodunu, çekmecelerin ön yüzlerini ve en son servis formunda belirtilen işlemleri paylaşabilir misiniz?",
+ "question": "Sandık tipi ikinci el modelde hangi ek ölçüler önemli?",
+ "answer": "Kapağın açık yüksekliğini, sepetlerin ray üzerinde hareket edebildiği mesafeyi ve en derin bölüme erişimi kontrol et. Taşıma güzergâhındaki kapıları ölç.",
+ "check1": "Eksik çekmeceleri listeden buldum.",
+ "check2": "Ekranın gösterdiği değeri araştırdım.",
+ "check3": "Soğutma kontrolü için servis teklifi aldım."
+}

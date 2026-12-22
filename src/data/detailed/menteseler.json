@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak bindirmesi ve komşu çekmecenin açılması",
+ "trial": "Dolap menteşeleri için yedek ararken kapağın kapalı konumda gövde kenarının ne kadarını örttüğünü ölç. Açık durumda menteşe kolunu, gövdeye bağlı tablayı ve kapaktaki yuvayı aynı karede fotoğrafla. Mevcut parçanın üzerindeki harf ve rakamları ayrı bir yakın çekimle kaydet. Satıcıdan çizim üzerinde karşılıklarını göstermesini iste.",
+ "scenario": "Dolabın hemen yanında duvar varsa kapak kolunun duvara ilk değdiği yeri hesaba kat. İç çekmeceli bir gardıropta ise özellikle menteşe tarafını incele. Kapağın iç kenarı çekmece rayının önünde kalıyorsa çekmeceyi dışarı alabilmek için gereken açıklığı mobilyacıya ölçtür.",
+ "mistake": "Yuva çapı aynı olan iki parçanın kapağı aynı konumda tutacağını varsayma. Kolun kıvrımı, montaj tablasının yüksekliği ve vidaların merkezleri arasındaki mesafe için eski parçayla adayın çizimlerini yan yana getir. Kapak malzemesini ve kalınlığını da belirt.",
+ "cost": "Montaj tablası ve yavaşlatıcı",
+ "value": "Kutu içinde yalnızca hareketli kol varsa uyumlu tablaları ayrıca fiyatlandır. Yavaş kapanma özelliğinin gövdeye dahil mi sonradan eklenen bir parça mı olduğunu öğren. Bir kapak için önerilen takım sayısını kapak ağırlığıyla birlikte sor.",
+ "seller": "Mevcut tablayı koruyarak kullanabileceğim menteşenin kodunu ve açık konumdaki kapak taşmasını gösterebilir misiniz?",
+ "question": "İki kapak aynı yan paneli paylaşıyorsa neye bakmalıyım?",
+ "answer": "Kapakların paneli hangi oranlarda örttüğünü üstten gösteren bir kroki hazırla. Orta dikme için önerilen kol biçimini bu kroki üzerinden doğrulat.",
+ "check1": "Kapak bindirmesini ölçtüm.",
+ "check2": "Tabla kodunu fotoğrafladım.",
+ "check3": "İç çekmecenin yolunu kontrol ettim."
+}

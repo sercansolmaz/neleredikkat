@@ -1,0 +1,14 @@
+{
+ "focus": "Uzamış tablaya göre sandalye yerleşimi",
+ "trial": "Odanın zeminine masanın kapalı ve açık halini iki farklı renkte kağıt bantla işaretle. Mevcut sandalyelerini uzun kenara diz. Birini oturacak kadar geriye çekince arkandaki çekmecenin açılıp açılmadığını dene. Satıcıdan açık masanın altını gösteren bir fotoğraf iste ve ayakların genişleme sırasında nerede kaldığını işaretle.",
+ "scenario": "Masa her akşam açılacaksa ilave tablayı tek başına çıkarabildiğini görmek, en uzun açık ölçüden daha çok işine yarayabilir. Yalnızca bayramlarda misafir ağırlıyorsan ayrı saklanan bir tabla da yeterli olabilir. Bu kez dolapta ayrılan yeri ölç ve parçayı mutfaktan salona taşırken geçeceğin dönüşleri hesaba kat.",
+ "mistake": "İlanda yazan kişi sayısı çoğu zaman senin kolçaklı sandalyelerinin genişliğini yansıtmaz. İki ayağın arasındaki net mesafeyi ölçmeden sadece toplam boya göre sandalye sipariş etme.",
+ "cost": "İlave tabla ve uygun boy örtü",
+ "value": "Teklifte gösterilen açık boy için kaç ek tabla gerektiğini ve tamamının paketten çıkıp çıkmadığını sor. Mekanizmanın parçası değişebiliyorsa en çok hareket eden rayın ayrıca temin edilebildiğini doğrula.",
+ "seller": "İki ek parça takıldığında köşedeki ayaklar arasındaki net mesafeyi ve tablanın altındaki en alçak noktayı ölçebilir misiniz?",
+ "question": "Ortadan açılan bir masa duvar dibinde rahat kullanılır mı?",
+ "answer": "Bazı mekanizmalarda her iki uç birlikte hareket eder. Böyle bir tasarımda duvar tarafındaki uca da hareket alanı bırakman gerekebilir. Satıcıdan masanın açılışını kesintisiz gösteren bir video iste ve başlangıçtaki ayak konumlarını son haliyle karşılaştır.",
+ "check1": "Açık masa çevresinde sandalye ve servis geçişini denedim.",
+ "check2": "İlave tablanın kapalıyken saklandığı yeri gördüm.",
+ "check3": "Kolçakların masa eteğinin altına sığdığını ölçtüm."
+}

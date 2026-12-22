@@ -1,0 +1,14 @@
+{
+ "focus": "Ayrılabilir kabin ve çok bölmeli tasarım",
+ "trial": "Evcil hayvan arabaları arasında çıkarılabilir kabinli bir model düşünüyorsan şasideki toplam ölçüyle tek başına taşınan kabinin boyutlarını ayır. Görevlinin kabini boş halde ayırıp yeniden yerleştirmesini izle. Kabin tek başına taşınırken kullanılabilecek tutamaçları ve üreticinin bu kullanım için verdiği sınırları kontrol et.",
+ "scenario": "Veteriner randevularında kabini bekleme alanına yanında götürmek istiyorsan kapı açılmadan erişilen evrak cebine ve boş kabinin ağırlığına bak. Birden fazla hayvan için ayrı bölmeli model arıyorsan her bölümün girişini, iç genişliğini ve bireysel yük sınırını öğren. Hayvanlarına uygunluğunu veterinerle değerlendir.",
+ "mistake": "Toplam taşıma kapasitesini iki bölüme eşit bölerek karar verme. Alt bölüm bazen yalnızca eşya sepeti olarak tasarlanır. Üreticinin her bölüm için belirttiği kullanım amacını ve kabinlerin birbirinden bağımsız kullanım koşullarını kılavuzdan doğrula.",
+ "cost": "İkinci kabin ve astar seti",
+ "value": "İki katlı tanıtım görselinde ikinci kabinin fiyata dahil olup olmadığını sor. Birden fazla kabin için gereken yedek astarları ve temizlik parçalarını say. Tek kabinle başlayacaksan sonradan ek parça bulunabildiğini doğrula.",
+ "seller": "Kabinlerin her biri ayrı taşımaya uygun mu ve gövdeden ayrılmış halde kendi ağırlıkları nedir?",
+ "question": "Ürün asansöre sığsa bile hangi ölçüler önemli?",
+ "answer": "Kabini ayırırken yukarı doğru kaldırman gereken mesafeyi ve bağlantılara yandan erişim alanını öğren. Dar bir girişte bu işlemi gösterecek boş ürün örneğini incele.",
+ "check1": "Her kabinin kullanım amacını okudum.",
+ "check2": "Bağımsız taşıma sınırını öğrendim.",
+ "check3": "İkinci kabin bedelini doğruladım."
+}

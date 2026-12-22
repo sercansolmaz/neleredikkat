@@ -1,0 +1,14 @@
+{
+ "focus": "Oturma planı üzerinde gerçek misafir deneyimi",
+ "trial": "Etkinlik mekânı teklifindeki kapasiteyi kendi programınla sınamak için ölçekli bir yerleşim iste. Sahneyi, ses masasını, ikram noktalarını ve fotoğraf alanını plana eklet. En arkadaki sandalyeye oturup konuşmacının duracağı noktaya bak. Araya kolon veya dekor giren yerleri işaretle.",
+ "scenario": "Bir sunum düzenliyorsan salondaki olağan aydınlatmayla örnek bir slaytı arka sıradan okumayı dene. Yemekli bir kutlamada ise masalar doluyken servis ekibinin izleyeceği yolu ve misafirlerin masadan kalkarken kullanacağı alanı incele. Girişten salon ve tuvaletlere kadar erişimi yerinde kontrol et.",
+ "mistake": "İlan edilen kiralama süresinin tamamını etkinliğe ayırma. Dekorun gelişi, ses provası ve etkinlik sonrasındaki toplama için verilen saatleri ayrı yaz. Aynı gün başka bir grubun salonu kullanıp kullanmayacağını öğren.",
+ "cost": "Asgari kişi taahhüdü ve süre aşımı",
+ "value": "Davetlilerin bir kısmı gelemezse ödemenin hangi sayı üzerinden yapılacağını sor. İki farklı katılım düzeyi için servis ve ekipman dahil toplam teklif iste. Bir saatlik uzama halinde personel ve mekân bedellerini de karşılaştır.",
+ "seller": "Salonu seçtiğim düzende gösteren planı ve dışarıdan getireceğim hizmetler için uygulanan ücretleri paylaşabilir misiniz?",
+ "question": "Açık hava etkinliğinde kapalı alternatif nasıl incelenir?",
+ "answer": "Yedek salonu da aynı oturma planıyla gez. Hava değiştiğinde geçiş kararının ne zaman verileceğini, hazırlık sorumlusunu ve ek bedeli önceden öğren.",
+ "check1": "Son sıradan görüşü kontrol ettim.",
+ "check2": "Kurulum saatlerini ayırdım.",
+ "check3": "Farklı katılımlarla teklif aldım."
+}

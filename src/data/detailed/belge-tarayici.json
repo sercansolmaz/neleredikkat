@@ -1,0 +1,14 @@
+{
+ "focus": "Karma evrak destesi ve aranabilir Türkçe metin",
+ "trial": "Belge tarayıcı denemesine gerçek kişisel bilgi içermeyen örnek evraklar hazırla. Bir çift taraflı sayfa, küçük bir makbuz ve Türkçe karakterler içeren bir form seç. Cihazın desteklediği ölçülerle eşleştir. Görevlinin taradığı dosyada sayfa sırasını ve arama kutusuna yazdığın kelimelerin bulunup bulunmadığını kontrol et.",
+ "scenario": "Eski belgeleri arşivliyorsan arka yüzünde soluk not bulunan bir örneğin boş sayfa ayarıyla kaybolup kaybolmadığını incele. Gün içinde seri form işliyorsan taranan dosyaların otomatik adlandırılmasını ve ayrı klasörlere aktarılmasını dene. Yıpranmış belgeler için uygun yöntemi üreticiye sor.",
+ "mistake": "Dakikada taranan yüz sayısını tamamlanan dosya sayısıyla karıştırma. Aynı desteyi çift taraflı ve metin tanıma açıkken denet. İlk sayfanın alınmasından son dosyanın bilgisayarda açılmasına kadar geçen zamanı ölç.",
+ "cost": "Metin tanıma lisansı ve besleme parçaları",
+ "value": "Türkçe metin tanımanın kutuyla gelen yazılımda olup olmadığını öğren. Bilgisayar başına ek lisans bedelini ve besleme silindiri setinin fiyatını sor. Aylık belge miktarını teklif isterken belirt.",
+ "seller": "Örnek bir taramada Türkçe karakterleri arayabileceğim dosyayı ve çift taraflı sayfaların sırasını gösterebilir misiniz?",
+ "question": "Buluta yüklemeden dosya oluşturmak mümkün mü?",
+ "answer": "Kullandığın işletim sisteminde yerel kaydetme seçeneğini ve metin tanımanın nerede gerçekleştirildiğini sor. Denemede internet bağlantısı olmadan aynı dosyayı oluşturmayı iste.",
+ "check1": "Karma belge örneklerini hazırladım.",
+ "check2": "Türkçe sözcükleri dosyada aradım.",
+ "check3": "Kaydetme süresini ölçtüm."
+}

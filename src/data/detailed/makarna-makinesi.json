@@ -1,0 +1,14 @@
+{
+ "focus": "Silindir eni ve tezgâha bağlama payı",
+ "trial": "Makarna makinesi alırken en sık hazırladığın lazanya kabının veya mantı kalıbının iç genişliğini ölç. Makinenin iki yan desteği arasında kalan gerçek silindir enini öğren. Bu ölçüde bir kâğıt şerit kesip kalıbına yerleştir. Tek geçişten çıkan yaprağın hangi yönde daha az artık bırakacağını gör.",
+ "scenario": "Elle çevrilen bir model istiyorsan kelepçenin tezgâh kenarındaki kalınlığa ve altındaki çıkıntılara uyduğunu doğrula. Kolun dönüş payını çizimde kontrol et. Motorlu bir set düşünüyorsan hamurun çıkışında iki elinle çalışacağın alanı belirle. Seçtiğin kesici başlığın motorla birlikte kullanılabildiğini üretici listesinden öğren.",
+ "mistake": "Kalınlık kademelerinin sayısını incelik ölçüsü gibi okuma. İki üreticide aynı kademe farklı kalınlıkta yaprak verebilir. Satıcıdan uç kademelerin ölçülerini ve benzer hamurla yapılmış örneği iste. Hazır makarna genişliği ile yaprak kalınlığını ayrı değerlendir.",
+ "cost": "Kesici başlıklar ve bakım araçları",
+ "value": "Paketin içinde gelen şerit kesicileri tariflerine göre listele. Sadece geniş yaprak hazırlıyorsan tek gövde bedelini de sor. Temizleme fırçası, kurutma askısı ve bağımsız başlık için gereken saklama alanını hesapla.",
+ "seller": "Kelepçenin kabul ettiği tezgâh kalınlığını ve çevirme koluyla birlikte makinenin toplam enini verebilir misiniz?",
+ "question": "Küçük bir mutfakta hamur yaprağını nereye alacağım?",
+ "answer": "En uzun yaprağı bir kâğıt şeritle canlandır. Makinenin iki tarafında giriş ve çıkış için boş alan bırakarak tepsinin yerini dene.",
+ "check1": "Kalıbımı kâğıt şeritle denedim.",
+ "check2": "Tezgâh kenarını ölçtüm.",
+ "check3": "Kesici çeşitlerini tariflerimle eşleştirdim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Küçük porsiyonların tutarlılığı",
+ "trial": "Otomatik balık yemleme makinesi alırken kullandığın yemin tane boyunu ve biçimini satıcıya göster. Aynı tür yemle art arda yapılan dağıtımların ayrı kaplarda biriktirildiği bir gösterim iste. Porsiyonlar arasındaki farkı ve haznenin dibine yaklaşıldığında çıkışın değişip değişmediğini gör.",
+ "scenario": "Her öğünü önceden ayrı hazırlamak istiyorsan bölmeli düzenekte kullanılabilir göz sayısını günlük programa göre hesapla. Düzenli aralıklarla aynı kuru yemi dağıtacaksan döner haznenin en küçük açıklığında verdiği miktarı mevcut düzeninle karşılaştır. Program başına dönüş sayısının nasıl gösterildiğine bak.",
+ "mistake": "Akvaryumun toplam genişliğini ölçüp aparata yer bulacağını düşünme. Kapağın yemleme boşluğunun yerini, cam kenarındaki çerçeveyi ve aydınlatmanın kapladığı alanı ölç. Çıkış ağzının konumunu montaj çiziminde bu ölçülerle karşılaştır.",
+ "cost": "Yedek hazne ve sabitleme ayağı",
+ "value": "Birden fazla akvaryum arasında geçiş yapacaksan ikinci bir ayağın maliyetini öğren. Hazne kapağı veya porsiyon sürgüsü kaybolduğunda tek parça sipariş edilebilen modelleri ayrıca işaretle.",
+ "seller": "Kullandığım pul yemle en küçük ayarda peş peşe çıkan porsiyonların fotoğrafını paylaşabilir misiniz?",
+ "question": "Elektrik kesilince ayarlarım silinir mi?",
+ "answer": "Kılavuzda saat bilgisinin ve öğün programının ayrı ayrı nasıl saklandığına bak. Güç geri geldiğinde ekranda hangi bilgilerin göründüğünü satıcıdan öğren.",
+ "check1": "Yemin biçimini satıcıya gösterdim.",
+ "check2": "Dağıtım örneklerini yan yana inceledim.",
+ "check3": "Kapaktaki açıklığın yerini ölçtüm."
+}

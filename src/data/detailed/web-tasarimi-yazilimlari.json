@@ -1,0 +1,14 @@
+{
+ "focus": "Siteyi başka bir hizmete taşıyabilme",
+ "trial": "Web tasarımı yazılımları arasından seçim yapmak için deneme alanında bir ana sayfa, birkaç yazı, kategori ve görsel içeren küçük bir site hazırla. Bir yazının adresini kendin belirle. Sayfa başlığını, görsel açıklamasını ve menü sırasını değiştir. Daha sonra dışa aktarım dosyasını açıp bu bilgilerin hangilerini bulabildiğini kontrol et.",
+ "scenario": "Yalnızca portfolyo sunacaksan telefonda yatay bir fotoğrafın nasıl kırpıldığını ve ziyaretçinin büyük görsele kaç dokunuşta ulaştığını incele. Yayın ekibi kuruyorsan örnek bir taslağı ikinci kullanıcıya gönder. Yazarın düzenleme, editörün onaylama ve yayına alma adımlarını ayrı hesaplarla dene.",
+ "mistake": "Kendi alan adını bağlayabilmekle bütün siteyi başka bir sunucuya taşıyabilmeyi birbirine karıştırma. Yazılar, resimler, form kayıtları ve tema için ayrı aktarım seçeneklerini öğren. Dışa aktardığın bir sayfayı boş bir deneme projesine alıp dahili bağlantıları kontrol et.",
+ "cost": "Yenileme bedeli ve eklentiler",
+ "value": "İlk yıl indiriminden sonraki barındırma ücretini, alan adı yenilemesini ve kullanacağın form eklentilerini listele. Daha çok yazı eklediğinde planın içerik sınırını ve ek editör maliyetini incele. Taşıma desteğini ayrıca fiyatlandır.",
+ "seller": "Deneme sitemdeki kategori bağlantılarıyla görsel dosyalarının tamamını hangi biçimde dışarı alabilirim?",
+ "question": "Tema değişince yaptığım düzenlemeler kalır mı?",
+ "answer": "Örnek projeyi çoğaltıp kopyada tema değiştir. Mobil menüyü, metin düzenini ve özel alanları eski kopyayla aynı ekran genişliğinde karşılaştır.",
+ "check1": "Deneme yazısına adres verdim.",
+ "check2": "Görselleri aktarımda buldum.",
+ "check3": "Editör rolünü ikinci hesapta denedim."
+}

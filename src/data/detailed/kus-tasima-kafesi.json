@@ -1,0 +1,14 @@
+{
+ "focus": "Taşıma kutusunun iç ölçüleri ve randevuya erişim",
+ "trial": "Kuş taşıma kafesi almadan önce kuşunun türünü ve planladığın yolculuğun süresini veteriner hekimle konuş. Önerdiği iç ölçülerle tünek düzenini not et. Satıcının verdiği dış ölçüden yola çıkmak yerine iç tabanı, tünek üstündeki alanı ve arkada kuyruğa kalan mesafeyi gösteren çizimi iste.",
+ "scenario": "Veteriner ziyaretinde kullanılacak bir taşıma kutusunda muayene sırasında erişimin hangi kapaktan sağlanabileceğini kliniğe sor. Bir ulaşım firmasıyla yolculuk planlıyorsan firmanın güncel kabul koşullarını doğrudan kendisinden al. Kulp ve dışarı taşan kaplar dahil ölçüleri bu bilgilerle ayrı karşılaştır.",
+ "mistake": "Kapı açıkken çekilmiş bir ürün fotoğrafı iç düzenin kapandığında ne kadar yer kapladığını göstermeyebilir. Yemlik, tünek ve taban çekmecesi yerinde bir örneği incele. Türüne uygunluk için tel aralığını, havalandırma düzenini ve malzeme bilgisini hekime doğrulat.",
+ "cost": "Tünek ve değişebilir taban",
+ "value": "Kutuya hangi iç parçaların dahil olduğunu listele. Tabanın temizlenme biçimini üretici talimatından öğren. Tünek veya kap değiştirilecekse markanın sunduğu uyumlu seçeneklerle parça maliyetlerini araştır. Boş kafesin taşıma ağırlığını da sor.",
+ "seller": "Kulp kapalı ve açık konumdayken toplam yüksekliği ve tünekle arka duvar arasındaki iç mesafeyi paylaşabilir misiniz?",
+ "question": "Mağazada boş kafesle hangi ayrıntıları inceleyebilirim?",
+ "answer": "Taban çekmecesinin hareketini, kapı çerçevesindeki çıkıntıları ve sapın eline oturmasını kontrol et. İç parçaların yerleşimini hekime göstermek üzere fotoğrafla.",
+ "check1": "İç ölçüleri hekimle görüştüm.",
+ "check2": "Taşıma koşullarını firmaya sordum.",
+ "check3": "Kulp payını hesaba kattım."
+}

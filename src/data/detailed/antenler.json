@@ -1,0 +1,14 @@
+{
+ "focus": "Alıcının girişinden yayın türüne uyum kontrolü",
+ "trial": "Televizyon için antenler arasında seçim yapmadan önce izlemek istediğin kanalların evine hangi yayın yoluyla ulaştığını öğren. Televizyonun veya harici alıcının tam modelini not et. Kullanım kılavuzundaki giriş adını ve binadaki mevcut sistemi yetkili servisle paylaşarak gereken anten türünü netleştir.",
+ "scenario": "Apartmanda ortak yayın sistemi varsa yeni bir ürün satın almadan önce yönetimden hangi hizmetlerin daireye geldiğini sor. Bağımsız bir evde yerel yayın izlemek istiyorsan bölgeni bilen anten servisinden keşif iste. Çevredeki binalarla kuruluma ayrılabilecek konumu birlikte değerlendirmelerini talep et.",
+ "mistake": "İlandaki kanal sayısını adresinde izleyebileceğin yayınların kesin listesi gibi okuma. Satıcının örnek aldığı konumu ve kullanılan alıcıyı öğren. Aynı semtteki bir kullanıcı yorumunu kendi dairen için sonuç saymadan önce koşulları karşılaştır.",
+ "cost": "Bağlantı kablosu ve kurulum",
+ "value": "Paketteki kablonun uzunluğunu ve uç tipini sor. Mevcut tesisatın değerlendirilmesi, gerekiyorsa ek parçalar, servis ziyareti ve kanal ayarı için ayrı fiyat al. Deneme hizmeti varsa ücretin satın alma sırasında düşülüp düşülmediğini öğren.",
+ "seller": "Alıcımın modeline uygun bağlantıyı ve kutuya dahil olan kabloyla besleme parçalarını ayrı ayrı belirtebilir misiniz?",
+ "question": "Televizyon değişince anteni de yenilemek gerekir mi?",
+ "answer": "Önce eski ve yeni alıcının desteklediği yayın türlerini karşılaştır. Mevcut antenin yeni kurulumla kullanılabilirliğini servise doğrulatıp yalnızca eksik parçalara teklif iste.",
+ "check1": "İstediğim yayın türünü belirledim.",
+ "check2": "Bina sistemini yönetimden öğrendim.",
+ "check3": "Kablo ve hizmet bedelini ayırdım."
+}

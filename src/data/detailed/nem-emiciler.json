@@ -1,0 +1,14 @@
+{
+ "focus": "Hazneye uygun dolum paketi ve raf boşluğu",
+ "trial": "Nem emiciler arasında seçim yaparken yalnızca pakette yazan dolgu ağırlığına bakma. Ürünü yerleştirmeyi düşündüğün dolabın boş rafını ölç. Haznenin üst kapağı takılıyken kapladığı alanı ve kullanım talimatında çevresinde bırakılması istenen boşluğu birlikte değerlendir.",
+ "scenario": "Mevsimlik giysileri sakladığın dolabı seyrek açıyorsan dolum durumunun dışarıdan görülebilmesi işine yarar. Birkaç ayrı saklama bölmesi için alışveriş yapıyorsan çoklu pakette kaç bağımsız hazne bulunduğunu say. Tek kutudan çıkan birkaç yedek aynı anda farklı dolaplarda kullanacağın ayrı ürünler olmayabilir.",
+ "mistake": "İlanda belirtilen süreyi her ortamda geçerli bir yenileme takvimi gibi okuma. Üreticinin süreyi hangi koşullarda verdiğini ve değişim zamanını nasıl tarif ettiğini ambalajdan kontrol et. Sürekli tekrarlayan rutubetin kaynağını değerlendirmek için uzmana başvur.",
+ "cost": "İlk hazne ve sonraki dolumlar",
+ "value": "Başlangıç paketindeki dolum sayısını yaz. Aynı modelin yedek paket fiyatını bulup bir yenileme döneminde tüm dolapların için gerekecek tutarı hesapla. Sadece haznesi ucuz olduğu için yedeği zor bulunan bir seriye bağlanma.",
+ "seller": "Bu kutuda kaç hazne ve kaç dolum var, yedeğin tam sipariş kodunu paylaşabilir misiniz?",
+ "question": "Aynı ağırlıktaki başka bir dolum paketi uyar mı?",
+ "answer": "Tablet çapı, torba biçimi ve haznenin desteklediği dolum türü değişebilir. Üreticinin uyumluluk listesinde modelin açıkça geçip geçmediğini kontrol et.",
+ "check1": "Rafın kullanılabilir alanını ölçtüm.",
+ "check2": "Bağımsız hazne sayısını öğrendim.",
+ "check3": "Yedek dolum kodunu kaydettim."
+}

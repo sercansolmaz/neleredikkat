@@ -1,0 +1,14 @@
+{
+ "focus": "Tünekler yerleştiğinde açık kalan yatay alan",
+ "trial": "Muhabbet kuşu kafesi karşılaştırırken tepe süsü ve dış yemlikler hariç iç ölçüleri iste. Kafesin üstten görünüşünü kâğıda çiz. Satın almayı düşündüğün tüneklerin, yemliklerin ve oyuncakların konumlarını işaretle. Yerleşimden sonra bir uçtan diğerine ne kadar kesintisiz alan kaldığını gör.",
+ "scenario": "Tek bir kuş için mevcut kafesi yeniliyorsan alıştığı aksesuarların yeni kafesin tellerine uygunluğunu araştır. Birden fazla kuşla yaşıyorsan alan ihtiyacını ve kaynakların yerleşimini kuşlar konusunda deneyimli veterinere danış. Görseldeki kuş sayısını kapasite bilgisi yerine kullanma.",
+ "mistake": "Katalogdaki tel kalınlığını iki tel arasında kalan açıklıkla karıştırma. Kapı çevresi dahil net aralık ölçülerini ve kaplama malzemesini üreticiden iste. Türüne uygunluğu uzmanla doğrulamadan yalnızca dış ölçülere göre sipariş verme.",
+ "cost": "Çekmece ve yedek yemlik",
+ "value": "Alt tepsinin tamamen çıkacağı mesafeyi kafesin duracağı yerde ölç. Özel yuvaya geçen yemliklerin tekli yedek fiyatını araştır. Ayaklı bir ürün düşünüyorsan sehpanın paket içeriğinde olup olmadığını kontrol et.",
+ "seller": "İç genişliği, kapıdaki en geniş tel açıklığını ve alt çekmece dışarıdayken gereken toplam derinliği paylaşabilir misiniz?",
+ "question": "Temizlik için kapının boyu neden önemli?",
+ "answer": "Büyük aksesuarları çıkarırken her defasında kafes gövdesini ayırmak gerekebilir. En geniş tünek veya yemliğin kapıdan geçişini ölçü çizimi üzerinden kontrol et.",
+ "check1": "İç yerleşimi kâğıda çizdim.",
+ "check2": "Tel açıklığını uzmana sordum.",
+ "check3": "Çekmecenin önünde alan bıraktım."
+}

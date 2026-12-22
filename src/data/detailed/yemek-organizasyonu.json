@@ -1,0 +1,14 @@
+{
+ "focus": "Menü teklifinden masaya gelen porsiyona",
+ "trial": "Yemek organizasyonu için tadım randevusunda yiyeceklerin nasıl sunulacağını sor. Paylaşılan bir başlangıç tabağının kaç kişiye ayrıldığını ve ana yemeğin örnek porsiyonunu gör. Teklifteki her kalemi masaya gelecek servis sayısına çevir. İçeceklerin süreyle mi adetle mi hesaplandığını öğren.",
+ "scenario": "Ayakta bir davet planlıyorsan ikramın salonun uzak köşelerine nasıl ulaşacağını ve servis aralıklarını konuş. Uzun masalı bir yemekte ilk masayla son masaya ana yemeğin geliş zamanı arasındaki farkı sor. Programdaki konuşmalar için servise ara verilecek bölümleri belirt.",
+ "mistake": "Menüde aynı adın yazmasının tadımda gördüğün sunumun aynen geleceğini gösterdiğini düşünme. Mevsime göre değişebilecek malzemeleri ve alternatifleri yazılı al. Özel beslenme taleplerinin ve alerjen bilgilerinin misafirlere nasıl iletileceğini firma sorumlusuyla netleştir.",
+ "cost": "Personel ve ekipman kiralama",
+ "value": "Servis elemanı, tabak, bardak, masa örtüsü ve etkinlik sonrası toplama bedelini ayrı listele. Kesin misafir sayısını bildireceğin son tarihle ek katılımcı ücretini öğren. Mekânın kendi ekipmanlarını sağlayabildiği bir teklif daha iste.",
+ "seller": "Tadımda seçtiğimiz başlangıçlar her masaya kaç tabakla gelecek ve servis süresi uzarsa hangi giderler değişecek?",
+ "question": "Çocuklar veya ekip çalışanları için menü nasıl hesaplanır?",
+ "answer": "Bu gruplara sunulan seçenekleri ve porsiyon fiyatlarını ayrı sor. Toplam taahhüt edilen misafir sayısında nasıl sayıldıklarını ve servis saatlerinin ne olduğunu yazdır.",
+ "check1": "Paylaşımlı tabak sayısını öğrendim.",
+ "check2": "Servisi etkinlik akışına yerleştirdim.",
+ "check3": "Ekipman giderlerini ayırdım."
+}

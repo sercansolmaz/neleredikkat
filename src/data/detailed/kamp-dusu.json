@@ -1,0 +1,14 @@
+{
+ "focus": "Depo doluyken taşıma ve duş süresi",
+ "trial": "Kamp duşu seçmeden önce kamp alanındaki su noktasından kullanacağın bölüme kadar yürüyeceğin mesafeyi düşün. Ürün sayfasında kuru ağırlıkla su haznesinin kapasitesini ayrı bul. Doluyken taşıyacağın yükü mağazada aynı miktarda su içeren kapalı şişelerle kıyasla. Depoyu yerinde doldurma seçeneğini araştır.",
+ "scenario": "Otomobille kamp yapıyorsan geniş bir haznenin katlandığında bagajda ne kadar yer kapladığına ve hortumun saklanma biçimine bak. Yürüyüş kampında kendi kabından su çekebilen küçük bir model düşünüyorsan mevcut kabının ağız genişliğini ve pompanın ölçülerini karşılaştır.",
+ "mistake": "Katalogdaki dakika bilgisinin hangi akış ayarında ve ne kadar suyla ölçüldüğünü öğren. Kesintisiz çalışma süresini haznenin tek dolumda sağlayacağı süreyle karıştırma. Kısa kullanım aralarında akışı durdurma seçeneğini tanıtımda izle.",
+ "cost": "Ayrı hazne ve taşıma kesesi",
+ "value": "Kutunun tamamını gösteren bir liste iste. Su kabı, askı, taşıma kesesi veya şarj aparatı ayrı satılıyorsa fiyatlarını ekle. Mevcut ekipmanınla birlikte kullanılabildiğini üreticiye doğrulatıp gereksiz parçaları çıkar.",
+ "seller": "En düşük ve en yüksek akış ayarlarında bir haznenin ne kadar sürede boşaldığını gösteren ölçümünüz var mı?",
+ "question": "Kamp dönüşünde çantaya koymadan önce neyi düşünmeliyim?",
+ "answer": "Üreticinin boşaltma ve kurutma talimatını oku. Haznenin içine erişimin kolaylığını, hortumun ayrılıp ayrılmadığını ve parçaları kurutmak için gereken alanı incele.",
+ "check1": "Dolu taşıma yükünü hesapladım.",
+ "check2": "Akış sürelerinin koşullarını sordum.",
+ "check3": "Su kabının sete dahil olduğunu kontrol ettim."
+}

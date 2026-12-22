@@ -1,0 +1,14 @@
+{
+ "focus": "Renk başına miktar ve kalıpların kullanılabilirliği",
+ "trial": "Oyun hamuru seti alırken kutudaki renkleri bir listeye, kalıp ve araçları başka bir listeye yaz. Çocuğun yapmak istediği örnek bir figür seç. Gövde, kulak ve küçük ayrıntılarda kullanacağın renklerin her birinden ne kadar hamur bulunduğunu paket bilgilerinden çıkar. Ambalajdaki yaş ve gözetim uyarılarını bütün parçalar için oku.",
+ "scenario": "Birlikte büyük şekiller yapacaksan en çok gereken rengin tek kutuda yeniden alınabildiğine bak. Aynı masada birkaç çocuk oynayacaksa sık kullanılacak merdane veya baskı kalıbından kaç adet bulunduğunu öğren. Kapakların hangi kaba ait olduğunun kolay anlaşılması toparlarken işini kolaylaştırabilir.",
+ "mistake": "Parça sayısı yüksek görünen setin büyük kısmı kapaklar ve küçük aksesuarlar olabilir. Hamur kaplarındaki net ağırlıkları topla. Satıcıdan görseldeki figürün tek kutu içeriğiyle tamamlandığını gösteren örnek iste. Malzeme ve içerik açıklamalarının okunabildiğini kontrol et.",
+ "cost": "Yedek renk ve saklama kabı",
+ "value": "Tek renk dolumların gramajıyla ana kutuları karşılaştır. Çalışma yüzeyi veya saklama çantası gerekiyorsa bunların bedelini de ekle. Kaplar kapanırken aparatları nereye kaldıracağını ve dolapta bütün kutuya yetecek derinliği ölç.",
+ "seller": "Her rengin net miktarını ve kutudaki kalıpların oluşturduğu gerçek şekil büyüklüklerini paylaşabilir misiniz?",
+ "question": "İki farklı setteki aksesuarların uyacağını nasıl kontrol ederim?",
+ "answer": "Kalıbın geçtiği ağız ölçüsünü ve bağlantı şeklini karşılaştır. Markanın uyum listesinde her iki seri birlikte gösteriliyor mu satıcıya sor.",
+ "check1": "Renk başına miktarı hesapladım.",
+ "check2": "Kalıpların gerçek boyunu gördüm.",
+ "check3": "Yaş bilgilerini paketlerden okudum."
+}

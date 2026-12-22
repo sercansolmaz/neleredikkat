@@ -1,0 +1,14 @@
+{
+ "focus": "Kıl esnekliği ve saçın fırçadan ayrılışı",
+ "trial": "Saç fırçası seçerken günlük bakımında en uzun süren adımı belirle. Saç uçlarını açmak, fön sırasında şekil vermek ve toplarken yüzeyi düzeltmek için baktığın tasarımları ayır. Mağazada izin verilen örnek üzerinde kılların aralığını ve uçlarının biçimini incele. Sapı tuttuğunda bileğinin aldığı açıyı kontrol et.",
+ "scenario": "Yoğun saçta geniş bir tutamı tek seferde kavramak istiyorsan fırçanın kullanılabilir yüzey enini ve dişlerin uzunluğunu karşılaştır. Kısa katlara biçim verirken yuvarlak bir fırça düşünüyorsan gövde çapıyla kıllar dahil dış çapı ayrı öğren. Kuaföründe kullandığın örneğin boyunu referans al.",
+ "mistake": "Sertlik tanımları her üründe aynı hissi ifade etmeyebilir. Kuaföründen kendi saçında uygun bulduğu modelin kıllarını ve taban esnekliğini göstermesini iste. Ortak teşhir ürününü doğrudan saçında denemeden kişisel numune veya gösterim tutamı kullanma olanağını sor.",
+ "cost": "Temizleme tarağı ve yedek yastık",
+ "value": "Kılların arasına dolanan saçın nasıl çıkarıldığını ve tabanın temizliğini ürün belgesinden öğren. Çıkarılabilir yastıklı bir modelde yedek parçayı fiyatlandır. Sapın kaplamasıyla gövdenin farklı bakım gerektirip gerektirmediğini kontrol et.",
+ "seller": "Yuvarlak modelin yalnızca gövde çapını ve kıllar dahil en geniş ölçüsünü yan yana gösterebilir misiniz?",
+ "question": "İki fırça arasında tutuşu nasıl kıyaslayabilirim?",
+ "answer": "Bir elinle sapı çevirirken diğer elinle tutamı tuttuğunu canlandır. Sapın inceldiği bölümün ve başparmak desteğinin elinde nerede kaldığına bak.",
+ "check1": "En sık yaptığım işlemi belirledim.",
+ "check2": "Kıl aralıklarını karşılaştırdım.",
+ "check3": "Gövde çapını ayrı öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Peş peşe kullanım ve yeniden ısınma beklentisi",
+ "trial": "Termosifon alırken evde sıcak su kullandığın saatleri birkaç gün boyunca kaydet. Arka arkaya alınan duşların arasındaki süreyle mutfak kullanımının çakıştığı zamanları ayır. Bu listeyi keşif sırasında yetkili servise göster. Önerilen depo boyu için üreticinin örnek ısınma süresini ve hesabın hangi koşullara dayandığını sor.",
+ "scenario": "Yalnızca hafta sonu kullanılan bir evde ilk kullanım için gereken hazırlık süresi önemli olabilir. Kalabalık bir evde ise bir sonraki kişinin sıcak su bekleyeceği süreyi değerlendir. Mevcut cihazı değiştireceksen dış çapla birlikte duvardan çıkıntıyı ve bakım için bırakılacak boşluğu ölçtür.",
+ "mistake": "Aynı litre değerini taşıyan termosifonların her kullanım koşulunda eşit sonuç vereceğini düşünme. Enerji etiketindeki karşılaştırma koşullarını ve cihazın yerleşim yönünü incele. Montaj yeriyle elektrik ve su altyapısının uygunluğunu yetkili ekibe doğrulat.",
+ "cost": "İlk kurulum ve servis ziyareti",
+ "value": "Fiyata dahil edilen montaj malzemelerini, eski cihazın sökümünü ve ilk çalıştırmayı teklifte ayrı gör. Servisin dönemsel bakım kapsamını ve parça ücretini öğren. Teslimat ekibiyle kurulum randevusunun aynı gün olup olmadığını netleştir.",
+ "seller": "Kullanım çizelgeme göre önerdiğiniz kapasitenin gerekçesini ve yerleşim için gereken boşlukları yazılı verebilir misiniz?",
+ "question": "Dar bir dolaba yerleşim düşünüyorum, hangi belgeyi istemeliyim?",
+ "answer": "Modelin üretici tarafından onaylanan kurulum çizimini iste. Dolabın havalandırma ve servis erişimi bakımından uygunluğunu keşif görevlisine yerinde değerlendirt.",
+ "check1": "Kullanım saatlerini listeledim.",
+ "check2": "Isınma verisinin koşullarını öğrendim.",
+ "check3": "Montaj yerini servise gösterdim."
+}

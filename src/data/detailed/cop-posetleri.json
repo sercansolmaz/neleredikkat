@@ -1,0 +1,14 @@
+{
+ "focus": "Kova ağzına dönen pay ve taban dikişi",
+ "trial": "Çöp poşetleri için kovayı yalnızca üzerindeki litre değerine göre eşleştirme. Üst çevresini ip yardımıyla ölç. Kovanın iç yüksekliğiyle taban genişliğini kaydet. Elinde uygun bir poşet varsa boş halde düzleştirip en ve boyunu ölç. Ağız kısmında dışa kıvırmak için bıraktığın payı da ekle.",
+ "scenario": "Dar bir banyo kovasında kısa aralıklarla değişim yapıyorsan fazla uzun kalan bölüm kapağa sıkışabilir. Mutfakta raylı bir kova kullanıyorsan kenarı sabitleyen çemberin büzgü ipine denk gelip gelmediğini dene. Çift bölmeli kovada her bölmenin çevresini ayrı ölç.",
+ "mistake": "Rulo üzerindeki büyük sayı toplam paket adedi veya hacim bilgisi olabilir. Rulo sayısıyla her rulodaki poşet sayısını ayır. Bir numunede yan körükleri açarak taban dikişinin kovanın içine nasıl yerleştiğini ve üst kenarın geri kayıp kaymadığını gözle.",
+ "cost": "Kullanılan poşet başına bedel",
+ "value": "Farklı paketleri karşılaştırırken toplam içerik adedini hesapla. Uymadığı için ikinci bir poşete ihtiyaç duyduğun günleri hesaba kat. Saplı ve büzgülü seçeneklerin birim fiyatını aynı boyda karşılaştır.",
+ "seller": "Verilen uzunluk büzgü bölümüyle birlikte mi ölçülmüş ve yan körükler açıldığında kullanılabilir en ne kadar?",
+ "question": "Dikdörtgen kova için hangi örnek yararlı olur?",
+ "answer": "Köşelere kadar oturan mevcut bir poşeti çıkarıp düzleştir. Yeni paketin baskılı ölçü çiziminde aynı gövde enini ve taban biçimini ara.",
+ "check1": "Kovanın çevresini ölçtüm.",
+ "check2": "Kenar kıvırma payını ayırdım.",
+ "check3": "Rulodaki gerçek adedi kontrol ettim."
+}

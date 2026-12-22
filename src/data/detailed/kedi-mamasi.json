@@ -1,0 +1,14 @@
+{
+ "focus": "Tarif adı, ambalaj boyu ve porsiyon maliyeti",
+ "trial": "Kedi maması seçerken veterinerinle belirlediğin ürün özelliklerini bir alışveriş listesine geçir. Paketin önündeki seri adına ek olarak hangi yaşam dönemi için sunulduğunu ve tam ya da tamamlayıcı yem açıklamasını kontrol et. Aynı markanın benzer isimli tariflerini arka etiket üzerinden ayır.",
+ "scenario": "Tek kediyle yaşarken son açtığın paketin kaç günde bittiğini not etmek uygun boyu seçmene yardımcı olur. Birkaç kedin varsa her biri için önerilen ürünleri ayrı yaz. Ortak kampanya paketinin gerçekten kullandığın çeşitlerden oluşup oluşmadığını kontrol et. Her kutunun saklama talimatını incele.",
+ "mistake": "Çoklu yaş mama ilanındaki toplam gramı tek poşet miktarı sanma. Kutudaki çeşitleri, her çeşitten kaç poşet çıktığını ve her poşetin net ağırlığını ayrı say. Kedinin tüketmediği çeşitleri de alışveriş hesabında görünür tut.",
+ "cost": "Günlük tüketim ve tekrarlanan sipariş",
+ "value": "Veterinerin uygun gördüğü günlük porsiyonu esas alıp paketin kaç gün yeteceğini hesapla. İndirimli düzenli siparişte ilk kutuyla sonraki teslimlerin fiyatlarını karşılaştır. Teslim tarihini ertelemenin mümkün olup olmadığını öğren.",
+ "seller": "Seçtiğim paketin tam tarif adını, içerik listesini ve sevk edilecek partinin tarih bilgisini gösterebilir misiniz?",
+ "question": "Ambalaj rengi değişmişse aynı mama olduğunu nasıl anlarım?",
+ "answer": "Eski ve yeni paketin ürün kodunu, içerik sırasını ve kullanım açıklamasını karşılaştır. Üreticiden tarif değişikliği bilgisini iste. Gerekiyorsa veterinerinle yeniden değerlendir.",
+ "check1": "Yaşam dönemi etiketini okudum.",
+ "check2": "Karma kutunun çeşitlerini saydım.",
+ "check3": "Sonraki teslim fiyatını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Sap profili ve aynı pasajla kulak karşılaştırması",
+ "trial": "Gitarlar arasında seçim yaparken çalmaktan keyif aldığın birkaç akoru, kısa bir melodi ve ritim kalıbını belirle. Her gitarda aynı sırayla dene. Sapın ilk bölümünde ve gövdeye yakın bölgede elinin ne kadar rahat hareket ettiğini not et. Oturarak çalarken gövdenin kolunun altında nereye geldiğini kontrol et.",
+ "scenario": "Evde ders çalışacaksan öğretmeninin önerdiği gitar türüyle başla. Derslerde kullanacağın tutuş ve oturuşla birkaç gövde boyunu dene. Sahne için elektro gitar arıyorsan kendi askını ve alışık olduğun ses ayarlarını kullanarak prova süresince taşıyacağın ağırlığı da değerlendir.",
+ "mistake": "Farklı tel takımı ve amfi ayarlarıyla duyduğun her farkı gitarın kendisine bağlama. Mağazadan adayları benzer koşullarda hazırlamasını iste. İlk çalgını alıyorsan öğretmeninin de aynı bölümü çalmasını rica edip birkaç adım uzaktan dinle.",
+ "cost": "İlk ayar ve taşıma kılıfı",
+ "value": "Uzman ayar hizmetinin, tellerin ve uygun kılıfın fiyata girip girmediğini öğren. Elektro gitarda evde sesi duyabilmek için gereken ekipmanın maliyetini ayrı yaz. Mevcut ses kartını kullanacaksan giriş uyumunu doğrula.",
+ "seller": "Denediğim gitarın sap profili ve tel takımı nedir, teslimde bu örneği mi yoksa kutudan başka bir gitarı mı alacağım?",
+ "question": "Mağazada ilk defa gitar tutuyorsam neye bakabilirim?",
+ "answer": "Görevlinin yardımıyla çalgıyı otururken dene. Solak veya sağ el seçeneklerini öğretmeninle değerlendir. Aynı türden birkaç modelde omzunun ve bileğinin nasıl hissettiğini karşılaştır.",
+ "check1": "Aynı akorları tekrar denedim.",
+ "check2": "Gövdeyi otururken karşılaştırdım.",
+ "check3": "İlk ayar ücretini öğrendim."
+}

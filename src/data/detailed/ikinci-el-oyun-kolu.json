@@ -1,0 +1,14 @@
+{
+ "focus": "Analog çubukların merkeze dönüşü ve tuş tepkisi",
+ "trial": "İkinci el oyun kolu almadan önce arka etiketten tam modelini öğren. Satıcıdan kolu uyumlu bir cihazın giriş testi ekranında göstermesini iste. İki analog çubuğu ayrı ayrı farklı yönlere hareket ettirdikten sonra serbest bıraktığında ekrandaki işaretçileri izle. Dokunmadan geçen kısa sürede aynı noktada kalıp kalmadıklarına bak.",
+ "scenario": "Yarış oyunları için gaz ve fren olarak kullanacağın tetiklere kademeli basıp gösterge çubuğunun ilerleyişini izle. Platform oyunlarında yön tuşları arasında hızlı geçiş yapmayı dene. Kablosuz oynuyorsan kablo çıkarıldıktan sonra bağlantının sürdüğünü ve kendi cihazınla eşleşebildiğini doğrula.",
+ "mistake": "Sadece bir oyunun menüsünde gezinmek küçük sapmaları gizleyebilir. Oyunda merkeze yakın hareketleri yok sayan ayarların durumunu öğren. Denediğin kolun arka etiketiyle teslim edilecek kolu karşılaştır. Önceki onarımda değiştirilen parçaları ve varsa servis kaydını sor.",
+ "cost": "Pil performansı ve eksik alıcı",
+ "value": "Tam dolumdan sonraki kullanım süresini ve satıcının en son ne zaman denediğini öğren. Şarj kablosu, pil kapağı veya özel alıcı eksikse uyumlu parçaları fiyatlandır. Tutuş lastiklerinin durumunu yakından gör.",
+ "seller": "Tek çekimde iki analog çubuğun serbest konumunu, tetiklerin kademelerini ve tüm tuşların giriş ekranındaki karşılığını gösterebilir misiniz?",
+ "question": "Kabloyla çalışması bilgisayarımda kablosuz da çalışacağını gösterir mi?",
+ "answer": "Tam modelin desteklediği kablosuz bağlantı yöntemini üretici bilgisinden kontrol et. Bilgisayarında gerekli alıcının bulunup bulunmadığını ayrıca doğrula.",
+ "check1": "Çubukların merkeze dönüşünü izledim.",
+ "check2": "Tetiklerin hareketini karşılaştırdım.",
+ "check3": "Kablosuz bağlantıyı ayrı denedim."
+}

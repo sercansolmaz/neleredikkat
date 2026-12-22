@@ -1,0 +1,14 @@
+{
+ "focus": "Görsel sunumdan uygulama çizimlerine teslim listesi",
+ "trial": "İç mimar seçmeden önce evinde çözmek istediğin üç gündelik sorunu fotoğraf ve kısa notlarla anlat. Örneğin yemek masası açıldığında kapanan geçişi veya mutfakta yetişemediğin rafı göster. İlk görüşmede adaydan benzer ölçülerde bitirdiği bir projeyi planıyla birlikte anlatmasını iste. Hangi kararı neden aldığını dinle.",
+ "scenario": "Mobilyaların çoğunu koruyacaksan mevcut eşyaların ölçülerinin projeye kim tarafından aktarılacağını öğren. Baştan yenilenen bir evde özel üretim mobilya çizimleri, malzeme listesi ve sahadaki uygulama ziyaretleri öne çıkabilir. Bu işleri üstlenecek kişilerin ve teslim tarihlerinin teklifte görünmesini sağla.",
+ "mistake": "Portföydeki gerçek uygulama fotoğraflarıyla bilgisayar görsellerini ayır. Beğendiğin görüntüdeki malzemelerin senin bütçenle bulunabilirliğini sor. Plan değiştiğinde hangi çizimlerin yenileneceğini ve kaç değişiklik turunun fiyata dahil olduğunu netleştir.",
+ "cost": "Proje ücreti ve saha ziyaretleri",
+ "value": "Ölçü alma, tasarım, teknik çizim, satın alma desteği ve uygulama takibini ayrı fiyatlandır. Tedarikçi tekliflerini kimin toplayacağını ve bütçe aşımı halinde nasıl alternatif hazırlanacağını sor. Ek ziyaret bedelini de öğren.",
+ "seller": "Teslim edeceğiniz dosyaları ve bir revizyon örneğinde hangi aşamaların tekrar ücretlendirileceğini gösterebilir misiniz?",
+ "question": "İlk görüşmeye ne götürmem işimi kolaylaştırır?",
+ "answer": "Korumak istediğin eşyaların yaklaşık ölçülerini, beğendiğin birkaç örneği ve değişmesini istemediğin ayrıntıları hazırla. Bu listeyi öncelik sırasına koyarak toplam bütçeni hangi işlere ayırmak istediğini anlat.",
+ "check1": "Gündelik kullanım sorunlarını sıraladım.",
+ "check2": "Uygulanmış projeyi planıyla inceledim.",
+ "check3": "Revizyon kapsamını yazılı aldım."
+}

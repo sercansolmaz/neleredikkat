@@ -1,0 +1,14 @@
+{
+ "focus": "Makara kapasitesi ve satın alınan gerçek uzunluk",
+ "trial": "Misinalar arasında seçim yaparken kullandığın makinenin makarası üzerindeki çap ve uzunluk bilgilerini not et. Aday ürünün etiketinde bobine sarılmış toplam uzunluğu ve belirtilen çapı ayrı bul. Makinenin üretici tablosunda aynı tipe ait değerleri incele. Uyum belirsizse tam model koduyla uzman satıcıya danış.",
+ "scenario": "Sık seyahat edip yanında yedek makara taşıyorsan her birine ayıracağın uzunluğu ayrı hesapla. Evde birkaç farklı takım için toplu alım yapıyorsan aynı çapı kullananları grupla. Büyük bobinden geriye kalacak kısmın başka bir takımda işine yarayıp yaramayacağını düşün.",
+ "mistake": "İlanda birbirine yakın görünen sayıların çap mı, paket uzunluğu mu yoksa farklı bir sınıflandırma mı olduğunu birimlerinden kontrol et. Farklı malzeme türlerinde yalnızca renk veya seri adıyla eşdeğerlik kurma. Karşılaştırmayı aynı kullanım amacıyla sunulan seçeneklerle yap.",
+ "cost": "Bobin başına kullanılabilen miktar",
+ "value": "Metre fiyatını hesaplarken etiket uzunluğunu ve proje sonunda artacak miktarı ayrı göster. Mağazada sarım hizmeti sunuluyorsa fiyatın malzemeyi içerip içermediğini sor. Birden fazla makara için ayrı işlem ücreti alınıp alınmadığını öğren.",
+ "seller": "Seçtiğim sürümde tek parça uzunluk ne kadar ve paket bir sürekli bobinden mi birkaç ayrı küçük bobinden mi oluşuyor?",
+ "question": "Çoklu renk seçeneklerini nasıl ayırt edebilirim?",
+ "answer": "Satıcıdan doğal ışıkta çekilmiş gerçek ürün fotoğrafı ve ambalajdaki renk kodunu iste. Rengin belirli aralıklarla değiştiği serilerde üreticinin verdiği renk düzenini incele.",
+ "check1": "Makara tablosunu kaydettim.",
+ "check2": "Çap ve uzunluk birimlerini ayırdım.",
+ "check3": "Artan metrajı hesapladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Sorun kaydı ve onarım teklifindeki sınırlar",
+ "trial": "Çatı onarımı için firmayı aramadan önce evin içinden görülebilen lekelerin yerlerini oda planında işaretle. İlk fark ettiğin tarihi, yağışla ilişkisini ve daha önce aynı yerde yapılmış işleri not et. Çatıya çıkmadan hazırladığın kaydı uzman ekibe ver. Keşif sonunda fotoğraflı bulgu ve öneri raporu iste.",
+ "scenario": "Tek bir odada iz varsa firmadan bu alanla önerilen onarım bölgesi arasındaki ilişkiyi açıklamasını iste. Ortak çatılı bir yapıda birden fazla daireden kayıt geliyorsa yöneticinin bunları aynı plana işlemesi yararlı olabilir. Firmaların aynı bölgeleri inceleyip incelemediğini raporlardan karşılaştır.",
+ "mistake": "İç yüzeydeki izin hemen üstündeki bölümün mutlaka kaynak olduğunu düşünerek kapsamı önceden daraltma. Keşif yapan ekipten gözlenen bulgularla ek inceleme gerektiren alanları ayrı belirtmesini iste. Alternatif tekliflerde hangi işlerin neden önerildiğini karşılaştır.",
+ "cost": "Erişim, atık ve ek işler",
+ "value": "Teklifte profesyonel erişim düzeni, malzeme, işçilik, eski malzemenin taşınması ve son kontrol kalemlerini ara. Açılan bölümde yeni bir bulgu çıkarsa işin genişlemesi için kimden onay alınacağını belirle. İnceleme ücretinin toplamdan düşülüp düşülmediğini sor.",
+ "seller": "İş başlamadan önce onarım sınırlarını ve teslimde yapılacak kontrolleri fotoğraflı teklif üzerinde gösterebilir misiniz?",
+ "question": "İş bittikten sonra hangi belgeleri saklamalıyım?",
+ "answer": "Uygulama fotoğraflarını, kullanılan malzemelerin adlarını ve tarihli teslim raporunu aynı dosyada tut. Yeniden kontrol için iletişim ve randevu bilgilerini kaydet.",
+ "check1": "İçerideki izleri plana aktardım.",
+ "check2": "Keşif raporlarını karşılaştırdım.",
+ "check3": "Ek iş onayını netleştirdim."
+}

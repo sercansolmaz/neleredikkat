@@ -1,0 +1,14 @@
+{
+ "focus": "Boru sırası ve çalacağın melodinin ses aralığı",
+ "trial": "Pan flütler arasından seçim yaparken öğrenmek istediğin kısa bir melodinin en pes ve en tiz notalarını belirle. Üreticinin her boruya karşılık gelen notaları sıraladığı şemayı bul. Parçadaki notaları tek tek işaretleyip hangi sesler için farklı bir teknik gerekebileceğini öğretmeninle konuş. Kalın seslerin hangi tarafta olduğunu kaydet.",
+ "scenario": "Bir ders videosunu takip ediyorsan eğitmenin çalgı yönünü ve kullandığı diziyi öğren. Görüntünün aynalanmış olabileceğini düşünerek nota adlarına bak. Bir toplulukla çalacaksan prova repertuvarından birkaç cümleyi seç. Çalgının akort bilgisini ve diğer enstrümanlarla duyuluşunu öğretmeninle değerlendir.",
+ "mistake": "Daha fazla boru her zaman çalışacağın parçaya daha iyi uyum sağlamaz. Üst kenarın kavisi, yan yana boruların aralığı ve toplam genişlik de tutuşu değiştirir. Mağazadan çizimi gerçek boyda isteyip ellerinin nereye yerleşeceğini incele.",
+ "cost": "Kavisli kılıf ve bakım desteği",
+ "value": "En uzun borunun boyunu ve çalgının yay biçimindeki genişliğini kullanarak kutu seç. Üreticinin malzemeye göre verdiği bakım açıklamalarını oku. Akort kontrolü veya tek boru değişimi için başvurabileceğin atölyeyi ve fiyatı öğren.",
+ "seller": "Satılacak örneğin en pes borusundan başlayarak nota sırasını ve çalan kişinin bakışından yönünü gösterebilir misiniz?",
+ "question": "Kayıttan örnek dinlerken neye dikkat edebilirim?",
+ "answer": "Arka planda eşlik olmadan yavaş bir gam ve kısa bir melodi iste. Komşu borular arasındaki geçişleri ve uzun seslerin bitişlerini ayrı dinle.",
+ "check1": "Melodinin sınır notalarını belirledim.",
+ "check2": "Boru yönünü nota adlarıyla doğruladım.",
+ "check3": "Kılıf için kavsi ölçtüm."
+}

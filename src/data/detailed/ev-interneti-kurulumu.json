@@ -1,0 +1,14 @@
+{
+ "focus": "Daireye kadar gelen bağlantının kapsamı",
+ "trial": "Ev interneti kurulumu için sorgulama yaparken bina numarasının yanında blok ve daire bilgisinin de doğru seçildiğini kontrol et. Sağlayıcıdan bina girişine kadar gelen bağlantıyla daire içinde teslim edilecek bağlantıyı ayrı anlatmasını iste. Kurulum günü görevlinin hangi noktaya kadar işlem yapacağını ve hangi cihazları bırakacağını yaz.",
+ "scenario": "Çalışma masan giriş kapısının yanındaysa mevcut bağlantı noktasını kullanmak yeterli olabilir. Evde eşzamanlı görüntülü toplantılar farklı odalarda yapılıyorsa odalar arasındaki dağıtımı ayrıca planlaman gerekebilir. Kullanacağın odaları ve mevcut ağ prizlerini çiz. Paketteki bağlantı hızıyla uzak odadaki kablosuz deneyimi ayrı değerlendirmek gereksiz paket yükseltmelerini önleyebilir.",
+ "mistake": "Adres sorgusunda bir paketin görünmesini hemen kurulum yapılabileceği şeklinde yorumlama. Dairen için bağlantı olanağının teyit edilip edilmediğini ve randevuya kadar beklenen işlemleri sor. Taşınma gününe erişim sözü veriliyorsa yazılı tarih iste.",
+ "cost": "Kurulum, cihaz ve iç hat giderleri",
+ "value": "İlk faturadaki tek seferlik ücretlerle aylık cihaz bedelini ayır. Modem veya başka bir bağlantı cihazı ödünç veriliyorsa abonelik sonunda iade edilecek parçaları kaydet. Kurulum ekibinin yapmadığı daire içi işler için ayrıca teklif al.",
+ "seller": "Dairemde interneti hangi noktada çalışır halde teslim ediyorsunuz ve odalara kadar olan işlemlerin hangileri pakete dahil?",
+ "question": "Kurulum tamamlandığında hangi sonucu kaydetmeliyim?",
+ "answer": "Görevlinin teslim noktasında yaptığı ölçümün tarihini, kullanılan cihazı ve bağlantı biçimini yaz. Sonra sürekli çalıştığın odada kendi bilgisayarınla aldığın sonucu ayrıca not et. Bir sorun çıktığında iki ölçüm arasındaki farkı destek ekibine anlatabilirsin.",
+ "check1": "Blok ve daire düzeyinde uygunluğu teyit ettim.",
+ "check2": "Modem ile iç kablolama bedellerini ayırdım.",
+ "check3": "Teslim noktasını ve randevu aralığını öğrendim."
+}

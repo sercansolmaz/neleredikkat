@@ -1,0 +1,14 @@
+{
+ "focus": "Çevrimdışı dil çifti ve bağlama göre anlam",
+ "trial": "Sözlük ve çeviri yazılımları arasından seçim yapmak için günlük hayatta iki farklı anlamda kullandığın bir kelimeyi iki cümleye yerleştir. Bir de deyim ve kısa bir teknik paragraf ekle. Sonuçlarda örnek cümleleri, sözcük türlerini ve alternatif karşılıkları incele. İhtiyacın olan çeviri yönünü tersine çevirip aynı özellikleri tekrar ara.",
+ "scenario": "Seyahatte bağlantı olmadan tabela okumak istiyorsan dil paketini indirip kendi hazırladığın örnek bir yazıyı çevrimdışı kamera ekranında dene. Makale okurken kullanacaksan seçtiğin terimi kişisel sözlüğe kaydet. Başka bir belgede aynı terimi ararken notlarına kaç adımda ulaşabildiğini ölç.",
+ "mistake": "Bir dilin listede görünmesini bütün işlevlerin o dilde çalıştığına yorma. Tek kelime arama, sesli telaffuz, görüntüden metin alma ve belge çevirisi için desteklenen dil çiftlerini ayır. Deneme yaparken özel bilgiler içermeyen metinler kullan.",
+ "cost": "Belge kotası ve dil paketleri",
+ "value": "Aylık karakter veya sayfa hakkını kendi örnek belgen üzerinde kontrol et. Biçimlendirilmiş çıktı, ek sözlük ve ikinci cihaz erişimi için gereken planları karşılaştır. Çevrimdışı verilerin telefonda kapladığı alanı öğren.",
+ "seller": "Türkçeden seçtiğim dile ve ters yönde internet kapalıyken hangi araçları kullanabildiğimi gösterebilir misiniz?",
+ "question": "Kendi terim listemi başka bir uygulamaya taşıyabilir miyim?",
+ "answer": "Birkaç örnek kayıt oluşturup dışa aktarmayı dene. Dosyayı yeniden açarak Türkçe karakterlerin, notların ve iki dildeki karşılıkların ayrı kaldığını kontrol et.",
+ "check1": "Çok anlamlı kelimeyi cümlede denedim.",
+ "check2": "Dil paketini çevrimdışı açtım.",
+ "check3": "Kişisel terimleri dışarı aktardım."
+}

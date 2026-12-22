@@ -1,0 +1,14 @@
+{
+ "focus": "Dolu cepte telefonun hareketi",
+ "trial": "Koşu kemerini boş denemek yerine telefonunu kılıfıyla, ev anahtarını ve normalde yanında taşıdığın kartı cebine yerleştir. Fermuarı zorlamadan kapatabildiğini kontrol et. Yerinde kısa adımlarla hareket ettiğinde telefon kemerin içinde mi kayıyor, yoksa kemerin tamamı mı yer değiştiriyor ayır. Bu iki durum farklı bir cep veya bel ayarı gerektirebilir.",
+ "scenario": "Kısa şehir koşularında anahtarı ayrı bir bölmede taşımak telefonun çizilmesini önlemeye yardımcı olabilir. Uzun antrenmanda küçük bir matara veya yiyecek taşıyacaksan bunları çıkardığında ağırlığın bir tarafa toplanıp toplanmadığına bak. Yol boyunca sık kullandığın eşyaya ulaşmak için kemeri tamamen döndürmen gerekiyorsa cep yerleşimini yeniden düşün.",
+ "mistake": "Ürün açıklamasındaki en büyük telefon boyutunu ekranın köşegeniyle kıyaslamak yanıltıcıdır. Kılıfın kalınlığı ve fermuarın gerçek açıklığı telefonu içeri sokarken belirleyici olur.",
+ "cost": "Uyumlu matara ve yedek toka",
+ "value": "Matara gözlü bir modelde fotoğraftaki şişenin pakete dahil olup olmadığını öğren. Evdeki mataranın çapı uyuyorsa sırf uyumlu bir şişe için daha pahalı set almak gerekmeyebilir. Tokanın ve lastik bandın ayrı değiştirilebilmesi uzun kullanımda avantaj sağlayabilir.",
+ "seller": "Telefon gözünün fermuar açıklığını ve cep boşken dikişten dikişe iç ölçülerini paylaşabilir misiniz?",
+ "question": "Ayarlı tokalı kemer mi, tek parça esnek kemer mi seçmeliyim?",
+ "answer": "Mevsime göre farklı kalınlıkta kıyafet giyiyorsan tokalı modelin ayar aralığı işini kolaylaştırabilir. Tek parça bir model düşünüyorsan bel ölçünü kemeri gerçekten taşıdığın hizadan al. Dolu haldeki oturuşunu görmeden yalnızca beden harfine göre karar verme.",
+ "check1": "Telefonu kılıfıyla fermuardan geçirdim.",
+ "check2": "Anahtar ve telefonu ayrı bölmelere yerleştirdim.",
+ "check3": "Eşyalar eksildiğinde kemerin dengesini tekrar değerlendirdim."
+}

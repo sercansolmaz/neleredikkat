@@ -1,0 +1,14 @@
+{
+ "focus": "Hacim çizgileri ve en küçük okunabilir bölüm",
+ "trial": "Sıvı ölçmek için ölçekler arasında seçim yaparken en sık kullandığın miktarları bir kâğıda yaz. İlan görselindeki derecelendirmeyi büyütüp her miktarın ayrı bir çizgiye denk gelip gelmediğine bak. Sayılar arasında kalan küçük aralıkları sayarak bir bölmenin hangi değeri gösterdiğini kontrol et.",
+ "scenario": "Az miktarda renk karışımı hazırlıyorsan küçük hacimleri rahat görebileceğin dar bir gövde işine yarayabilir. Büyük miktarda su ölçmek içinse sapı rahat kavranan ve aktarma ağzı geniş kaba denk gelen bir model düşün. Ölçeğin kullanılacağı malzemeye uygunluk açıklamasını üreticiden öğren.",
+ "mistake": "Aynı kapta birden fazla birim gösterildiğinde iki sütunun çizgilerini karıştırmak kolaydır. Gövdeyi tutacağın eline göre çevir ve kullanacağın birimin karşıdan görünmesini dene. Üstteki son işaretle kabın ağzı arasındaki paya bak.",
+ "cost": "Tek kap veya kademeli set",
+ "value": "Bir büyük ölçekte ilk işaret ihtiyacının üzerinde başlıyorsa küçük bir kap da gerekebilir. İki ayrı hacim için tekli fiyatlarla iç içe geçen setin bedelini karşılaştır. Baskının dayanımı için bakım talimatını incele.",
+ "seller": "En alt işaretin değeriyle iki komşu çizgi arasındaki farkı gösteren yakın plan bir fotoğraf paylaşabilir misiniz?",
+ "question": "Ölçekte çok sayıda çizgi olması yeterli mi?",
+ "answer": "Çizgi sıklığıyla üreticinin belirttiği ölçüm toleransı farklı bilgilerdir. Hassasiyet gerektiren bir proje için izin verilen sapmayı proje sorumlusuyla netleştirip ürün belgesinde ara.",
+ "check1": "En küçük miktarımı listeme yazdım.",
+ "check2": "İki çizgi arasını hesapladım.",
+ "check3": "Sapı tutarken birimleri kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Yelken envanterini belgelerle eşleştirme",
+ "trial": "İkinci el yelkenliler için ilan incelerken teknede görülen her yelkenin adını, üretim tarihini ve hangi çantada bulunduğunu listele. Satıcının seyir sırasında çektiği görüntüleri mevcut envanterle karşılaştır. Önceki onarımlara ait faturaları ve varsa yelkencinin durum raporunu iste. Satış dışında tutulan parçaları işaretle.",
+ "scenario": "Ailenle hafta sonu konaklayacaksan kamara yataklarını, mutfaktaki saklama alanını ve kokpitte masanın açıldığı düzeni yerinde gör. Yarış programına katılmayı düşünüyorsan ekip sayısını ve sınıf beklentilerini kulüple görüş. Mevcut yelken takımının uygunluğunu bağımsız bir uzmana değerlendirterek eksikleri belirle.",
+ "mistake": "İlandaki model yılına bakıp motorun, donanımın ve elektronik cihazların aynı yaşta olduğunu varsayma. Seri etiketleriyle bakım kayıtlarını eşleştir. Teknenin genel durumu için bağımsız deniz ekspertizi, karada inceleme ve uzman eşliğinde seyir denemesi planla.",
+ "cost": "Bağlama yeri ve yıllık bakım",
+ "value": "Teknenin çıkıntılar dahil tam boyunu ve enini marinaya bildirerek yer teklifi al. Karaya alma, kışlama, motor bakımı ve yelken onarımı için ayrı kalemler aç. İlk yıl yapılacak işleri tekrarlayan giderlerden ayır.",
+ "seller": "Satışa dahil yelkenleri son kontrol tarihleriyle birlikte listeleyip ekspertiz için teknenin ne zaman görülebileceğini bildirebilir misiniz?",
+ "question": "Aynı modelin iki ilanında yatak sayısı neden farklı?",
+ "answer": "İç yerleşim seçeneklerine ve salon masasının yatağa dönüşüp dönüşmediğine bak. Sürekli hazır yatakları her akşam kurulacak alanlardan ayrı say.",
+ "check1": "Yelken listesini faturalarla eşleştirdim.",
+ "check2": "Bağımsız inceleme kapsamını konuştum.",
+ "check3": "Marinaya tam ölçüleri ilettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Sahnede kanal sayısı ve paralel çıkış ihtiyacı",
+ "trial": "DI kutuları için grubun sahne yerleşimini bir kâğıda çiz. Enstrüman, klavye ve diğer kaynakların çıkışlarını ayrı kaydet. Hangi kaynağın miksere tek kanal, hangisinin sağ ve sol olarak gitmesini istediğini ses teknisyenine bildir. Sahne amfisine de ses gitmesi gereken noktaları işaretle.",
+ "scenario": "Kendi bas gitarınla farklı prova odalarına gidiyorsan mevcut enstrüman çıkışına uygun model ve besleme seçeneklerini teknisyenle karşılaştır. İki çıkışlı bir klavyede stereo düzeni korumak istiyorsan iki bağımsız kanalın aynı kutuda mı yoksa ayrı ürünlerle mi sağlandığını incele.",
+ "mistake": "Ön panelde iki jak görünmesini iki kanal sayma. Bunlardan biri aynı sinyali başka bir cihaza ileten paralel çıkış olabilir. Üreticinin işaretli bağlantı çiziminde her kanalın bağımsız giriş ve çıkış bilgisini bul. İhtiyacı prova sisteminde uzmana doğrulat.",
+ "cost": "Kanal başına ekipman bütçesi",
+ "value": "İki tekli modelin ve bir çift kanallı kutunun maliyetini aynı kablo listesiyle hesapla. Sahne çantanda bulunan kabloları ayır. Mekânın sağlayacağı parçaları ve gerekiyorsa üreticinin önerdiği güç aksesuarlarını ayrıca yaz.",
+ "seller": "İki ayrı kaynağı bağımsız olarak aktarabiliyor mu ve her kanal için paralel çıkış seçeneği var mı?",
+ "question": "İki modeli provada nasıl dinleyebilirim?",
+ "answer": "Teknisyenden aynı müzik cümlesini aynı sistemde benzer seviyelerde kaydetmesini iste. Nota başlangıçlarını ve sessiz araları dinle. Kaynağı değiştirerek yapılmış gösterimleri ayrı değerlendir.",
+ "check1": "Sahne kaynaklarını listeledim.",
+ "check2": "Bağımsız kanalları çizimde buldum.",
+ "check3": "Kablo bedelini teklife ekledim."
+}

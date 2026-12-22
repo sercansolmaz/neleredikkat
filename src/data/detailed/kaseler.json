@@ -1,0 +1,14 @@
+{
+ "focus": "Kenar yüksekliği, taban ve gerçek servis miktarı",
+ "trial": "Kaseler için sevdiğin bir örneğin ağzına kadar aldığı suyla normalde koyduğun çorba miktarını ayrı ölç. Yeni ürünün hacim açıklamasında hangi seviyenin esas alındığını sor. Ağız çapı ve yüksekliği aynı görünen iki kâsenin dip genişliği değiştiğinde servis alanının nasıl farklılaştığına bak.",
+ "scenario": "Kahvaltıda yoğurt ve meyveyi birlikte karıştırıyorsan kenarlarda boşluk kalan derin bir kâse seçebilirsin. Sofra ortasında meze sunmak içinse kaşığın rahatça girebildiği geniş ve alçak bir biçim işine yarayabilir. Kaşığı içine koyduğunda sapın nereye dayandığını dene.",
+ "mistake": "Bir kâsenin yüksekliğini takım adediyle çarparak dolap payını hesaplama. İç içe geçen gövdelerde iki kâsenin üst üste ölçüsünü iste. Bulaşık makinesindeki tel aralığını da düşünerek bir sıraya kaç tanesinin yerleşebileceğini kontrol et.",
+ "cost": "Takım ve tek parça yenileme",
+ "value": "Günlük kullanımda eksilen bir kâseyi tekli sipariş edip edemeyeceğini öğren. Sır veya desen serisinin kodunu sakla. Standart takım yerine birkaç servis kâsesi ekleyeceğin bir alışverişle toplam bedeli karşılaştır.",
+ "seller": "İki kâse iç içeyken toplam yükseklik ve tek kâsenin masaya oturan taban çapı nedir?",
+ "question": "İnternette kâse rengini nasıl değerlendirebilirim?",
+ "answer": "Aynı serinin düz tabağıyla birlikte çekilmiş bir fotoğraf iste. Derin iç yüzeydeki gölgelerin rengi koyu gösterebileceğini düşünerek dış kenarı da incele.",
+ "check1": "Servis miktarımı ölçtüm.",
+ "check2": "Kaşığın konumunu denedim.",
+ "check3": "Dolapta takım yüksekliğini kontrol ettim."
+}

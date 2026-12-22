@@ -1,0 +1,14 @@
+{
+ "focus": "Bir öğrencinin kayıttan rapora uzanan deneyimi",
+ "trial": "Eğitim yönetim sistemi denemesinde hayali bir sınıf ve birkaç örnek öğrenci oluştur. Bir öğrenci videoyu yarıda bıraksın, diğeri testi tamamlasın, bir başkası geç teslim yapsın. Eğitmen hesabında bu durumları ayrı ayrı bul. Öğrenci görünümüne geçtiğinde bir sonraki adımın nasıl anlatıldığını incele.",
+ "scenario": "Kurum içi eğitimlerde çalışanların farklı tarihlerde başladığı bir dersin son tarihlerini gruplara göre ayarlamayı dene. Ücretli atölyeler düzenliyorsan yeni kayıt, kontenjan değişikliği ve ders materyaline erişimin kapanması gibi işlemleri örnek bir sınıfta takip et.",
+ "mistake": "Yönetim panelindeki tamamlanma çubuğunun neyi saydığını öğrenmeden rapora güvenme. Video sayfasını açmak, izlemeyi bitirmek ve sınavdan geçmek farklı ölçütlerdir. Koşulu değiştirdiğinde eski kayıtların nasıl etkilendiğini sor.",
+ "cost": "Etkin öğrenci ve arşiv maliyeti",
+ "value": "Yıl boyunca kayıtlı öğrenci sayısıyla aynı ayda giriş yapanların sayısını ayrı hesapla. Eğitimlerin yoğunlaştığı ay için örnek fatura iste. Video depolama, eğitmen hesapları ve arşiv sınıflarının hangi sınırları kullandığını öğren.",
+ "seller": "Bir öğrencinin birden fazla sınav denemesini tarihleriyle birlikte dışarı aktarabileceğim örnek raporu gösterebilir misiniz?",
+ "question": "Ders içeriğini başka sisteme taşımak kolay mı?",
+ "answer": "Deneme sınıfındaki soru bankasını, dosyaları ve sonuçları ayrı ayrı indirmeyi dene. Yeni sistemde hangi parçaların yeniden oluşturulması gerekeceğini aktarım örneği üzerinden öğren.",
+ "check1": "Üç farklı öğrenci kaydı oluşturdum.",
+ "check2": "Tamamlanma ölçütünü değiştirdim.",
+ "check3": "Sınav denemelerini raporda buldum."
+}

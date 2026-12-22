@@ -1,0 +1,14 @@
+{
+ "focus": "Kışlık çorapla iç hacim ve paça uyumu",
+ "trial": "Kar botu denerken giymeyi planladığın çorabı ve kışlık pantolonu yanında götür. Sağ ve sol botu birlikte giyip mağazada yürü. Adım atarken topuğunun hareketini ve ayak parmaklarının ön bölümde hissettiği boşluğu değerlendir. Pantolon paçasının bot ağzına nasıl oturduğuna bak.",
+ "scenario": "Gün boyunca dışarıyla kapalı mekân arasında geçiş yapıyorsan bağcıkları eldivenle açıp kapatmanın kolaylığını incele. Uzun bir tatilde yanında tek çift götüreceksen iç astarın bakımını ve üreticinin önerdiği kurutma koşullarını değerlendir. Kullanacağın zemine uygunluk için uzman mağazaya danış.",
+ "mistake": "Kalın görünen astarı doğrudan kendi kullanım koşulların için yeterli sayma. Üreticinin verdiği bilgilerin hangi deneme koşullarına dayandığını sor. Botun dış malzemesiyle dil ve dikiş bölgelerine ait açıklamaları ayrı oku.",
+ "cost": "İç bot ve bakım ürünleri",
+ "value": "Çıkarılabilir bir iç katmanı olan modelde yedeğinin bulunup bulunmadığını ve tek çift fiyatını öğren. Önerilen bakım ürünlerini başlangıç maliyetine ekle. Valizde taşıyacaksan kutu ağırlığından çok iki botun birlikte ağırlığını karşılaştır.",
+ "seller": "Bu numaranın iç taban uzunluğunu ve baldır hizasındaki açıklığın ayar aralığını paylaşabilir misiniz?",
+ "question": "Botu internetten seçerken hangi ölçüleri not edebilirim?",
+ "answer": "İki ayağını markanın tarif ettiği şekilde ölç. Tablonun ayak boyu mu yoksa taban uzunluğu mu verdiğini kontrol et. Farklı genişlik seçeneklerini de sor.",
+ "check1": "Kışlık çorabımla iki botu denedim.",
+ "check2": "Paçayı bot ağzıyla karşılaştırdım.",
+ "check3": "Astar bakımını etiketten okudum."
+}

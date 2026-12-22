@@ -1,0 +1,14 @@
+{
+ "focus": "Ölçek çizgisini kendi mamanla karşılaştırma",
+ "trial": "Evcil hayvan mama kürekleri içinden seçim yaparken mama saklama kabının iç ağız genişliğini ve tabana kadar derinliğini ölç. Aday küreğin en geniş kısmıyla sapın toplam boyunu karşılaştır. Boş bir saklama kabında kürek tabana geldiğinde elinin kenara sıkışmadan dönebileceği alan kaldığını kontrol et.",
+ "scenario": "Aynı mamayı her gün ölçüyorsan boş bir kâseyi mutfak tartısında sıfırla. Küreğin aynı çizgisine kadar doldurduğun kuru mamayı birkaç kez ayrı ayrı tart. Farklı boyda taneleri olan iki mama kullanıyorsan her biri için sonucu ayrıca kaydet. Porsiyon miktarını veteriner hekimin önerisine göre belirle.",
+ "mistake": "Kürek üzerindeki hacim çizgisini doğrudan gram olarak okuma. İri tanelerin arasında kalan boşluklarla küçük parçaların yerleşimi farklı olabilir. Çizgilerin içten mi dıştan mı okunabildiğini ve sapı tuttuğunda başparmağının işaretleri kapatıp kapatmadığını incele.",
+ "cost": "Paket klipsi ve temizleme kolaylığı",
+ "value": "Sapında torba klipsi olan modellerde klips uzunluğunun kendi paketinle uyumuna bak. Kapak içinde saklanan bir kürek arıyorsan yuva ölçüsünü iste. Temizlik talimatlarını ve ayrı bir yedek gerektiğinde tekli satış bedelini öğren.",
+ "seller": "Ölçek çizgilerinin birimini, küreğin dış enini ve sap dahil uzunluğunu aynı görüntüde gösterebilir misiniz?",
+ "question": "Dar mama kabına aktarırken hangisi daha rahat olur?",
+ "answer": "Küreğin dökme kenarını beslenme kabının iç çapıyla karşılaştır. Sivri ve yuvarlak uçlu örneklerde tanelerin hangi genişlikte dağıldığını gözlemle.",
+ "check1": "Saklama kabının ağzını ölçtüm.",
+ "check2": "Ölçeği kendi mamamla tarttım.",
+ "check3": "Çizgilerin birimini doğruladım."
+}

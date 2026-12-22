@@ -1,0 +1,14 @@
+{
+ "focus": "Masa altında diz payı ve oturma derinliği",
+ "trial": "Çocuk çalışma sandalyesi bakarken evdeki masanın yerden üst kenarına ve çekmecenin altına kadar olan iki yüksekliği ölç. Çocuğun en rahat oturduğu sandalyeyi referans al. Mağazada görevliyle oturumu ayarlayıp sırtını dayadığında diz arkasında ne kadar boşluk kaldığına ve ayaklarının nerede destek bulduğuna bak.",
+ "scenario": "Çizim yaparken kollarını genişçe masaya koyuyorsa kolçakların masaya yaklaşmasını engelleyip engellemediğini kontrol et. Bilgisayar çalışmasında klavye ve fareyi her zamanki yerlerine koyup sandalyeyi ne kadar yaklaştırabildiğini dene. Çocuğa iki durumda da en rahat bulduğu ayarı sor.",
+ "mistake": "En düşük oturum yüksekliği tabloya uyduğu hâlde derin bir minder çocuğun sırtlığa ulaşmasını zorlaştırabilir. Koltuk önünden sırt desteğine kadar net mesafeyi öğren. Derinlik değişebiliyorsa en kısa konumda kalıcı olarak kullanabileceğini görevliye doğrulat.",
+ "cost": "Ayak desteği ve döşeme bakımı",
+ "value": "Ayak desteği gerekiyorsa masanın altında ayıracağın alanı ve ek fiyatını hesapla. Zemine uygun tekerlek seçeneklerini mağazaya sor. Minder kılıfının temizlik biçimini, yedek döşeme ve ayar parçaları için servis koşullarını incele.",
+ "seller": "Sandalyenin en düşük konumunda oturum derinliğini ve kolçakların yerden yüksekliğini ölçebilir misiniz?",
+ "question": "Küçük bir odada sandalyenin kaplayacağı alanı nasıl bulurum?",
+ "answer": "Yıldız ayakların en dış noktaları arasını ölç. Çocuğun geriye çekilip kalkması için gereken mesafeyi masa ve yatak arasında işaretle.",
+ "check1": "Çekmece altı yüksekliğini ölçtüm.",
+ "check2": "Çocukla çizim pozisyonunu denedim.",
+ "check3": "Sırt desteğine erişimi gözlemledim."
+}

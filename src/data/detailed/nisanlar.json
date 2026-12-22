@@ -1,0 +1,14 @@
+{
+ "focus": "Etkinlik nişanlarında yazı alanı ve prova baskısı",
+ "trial": "Bir kutlamada dağıtacağın nişanlar için örnek metni en uzun isimle oluştur. Tasarımda tarih, sembol ve kenar payı çıktıktan sonra yazıya kalan yeri satıcıdan gerçek ölçekte iste. Kâğıt prova alıp kıyafet üzerinde nasıl göründüğünü ve konuşma mesafesinden adın okunup okunmadığını kontrol et.",
+ "scenario": "Mezuniyet töreninde herkes için farklı isim yazılacaksa listeden ilk, orta ve son kaydın tasarım örneklerini iste. Bir dernek buluşmasında tek amblem kullanılacaksa çizimdeki ince çizgilerin ve küçük harflerin seçilen boyda nasıl çıktığına bak. Kumaşa uygun bağlantı biçimini organizatörle değerlendir.",
+ "mistake": "Ekranda büyütülmüş tasarımın baskıda aynı ayrıntıyı vereceğini düşünme. Üreticinin daha önce aynı malzeme ve boyla hazırladığı örneği incele. Parlak yüzeylerde etkinlik ışığının yazıyı örttüğü açıları değerlendirmek için iki farklı görüntü iste.",
+ "cost": "Kişiselleştirme ve sonradan eklenen adetler",
+ "value": "Tek tasarımın çoğaltılmasıyla her isim için ayrı baskı arasındaki fiyatı öğren. Davetli listesi değişirse yeni isimlerin hangi tarihe kadar eklenebildiğini sor. Tekrar baskı, sunum kartı ve teslimat bedellerini teklife dahil et.",
+ "seller": "Baskıya girmeden önce Türkçe karakterleri ve arka bağlantı yönünü kontrol edebileceğim bir prova gönderiyor musunuz?",
+ "question": "Sayıyı kesinleştirmeden nasıl sipariş planlarım?",
+ "answer": "İsimli parçaları onaylı katılımcılarla eşleştir. Son anda katılacak kişiler için ortak tasarımlı boş örneklerin maliyetini ve üreticinin en düşük ek sipariş miktarını karşılaştır.",
+ "check1": "Uzun isimle prova aldım.",
+ "check2": "Baskıyı konuşma mesafesinden okudum.",
+ "check3": "Son liste tarihini belirledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Özgün parçaları ve müdahale sınırını kayıt altına alma",
+ "trial": "Ahşap restorasyon teklifi isterken mobilyanın önünü, arkasını, altını ve çekmece içlerini fotoğraflayıp parçaları numaralandır. Usta damgası, el yazısı, eski kulp ve yüzeyde korumak istediğin izleri yakın çekimlerle belgeleyip dosyaya ekle. Uygulayıcıdan hangi parçalara dokunmayı önerdiğini görüntüler üzerinde işaretlemesini iste.",
+ "scenario": "Aileden kalan bir sandıkta kapağın içindeki notların ve yaşanmışlık izlerinin korunması senin için öncelikli olabilir. Her gün kullanılacak bir yemek masasında ise açılır mekanizmanın çalışması ve ek tablanın diğer yüzeylerle uyumu öne çıkabilir. Beklentilerini teslimde gözlemleyebileceğin sonuçlarla tarif et.",
+ "mistake": "Yenilenmiş bir parçanın parlak fotoğrafına bakıp aynı işlemi hemen onaylama. Ustadan benzer kaplamaya sahip önceki bir işin ara aşamalarını göstermesini iste. Geri dönüşü zor değişiklikler için işe başlamadan önce ayrı onay noktaları belirle.",
+ "cost": "Eksik parçanın üretilmesi ve nakliye",
+ "value": "Teklifte mevcut parçayı onarma ve yeniden üretme bedellerini ayır. Atölyeye taşıma, ambalaj ve geri teslimi de eklet. Söküm sırasında yeni bir sorun görülürse ek işin nasıl belgeleneceğini konuş.",
+ "seller": "Çıkarılan özgün parçaları numaralarıyla teslim alabilir miyim ve yapılan işlemleri fotoğraflı olarak kaydediyor musunuz?",
+ "question": "Birden fazla ustanın teklifini nasıl karşılaştırabilirim?",
+ "answer": "Aynı parça listesini her ustaya gönder. Korunacak, onarılacak ve yenilenecek bölümleri ayrı sütunlara yazıp kapsamı eşleşen işlemlerin fiyatlarını karşılaştır.",
+ "check1": "Özgün işaretleri fotoğrafladım.",
+ "check2": "Korunacak izleri ustaya gösterdim.",
+ "check3": "Ek işler için onay aşaması belirledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Tasmaya takılan ağırlık ve yürüyüş güzergâhında kapsama",
+ "trial": "Köpek takip cihazı için mevcut tasmanın kayış enini, kalınlığını ve bağlantı halkasının yerini ölç. Cihazın tek başına değil, taşıyıcı parça ve koruyucu kılıfla birlikte ağırlığını öğren. Köpeğinin yapısına ve tasma biçimine uygunluğunu veterinerine danış. Satıcının örnek uygulamasında son kayıt zamanının nerede gösterildiğini bul.",
+ "scenario": "Şehir içi yürüyüşlerde aile bireyleri sırayla köpeği gezdiriyorsa ortak erişimin nasıl yönetildiğini incele. Hafta sonu kırsal rotalara gidiyorsan hizmet sağlayıcısına bölgedeki bağlantı kapsamını sor. Haritada kayıt olmadığında uygulamanın son bilinen konumu nasıl ayırt ettiğini deneme hesabında gör.",
+ "mistake": "Reklamdaki pil süresini her izleme ayarında geçerli sayma. Örnek sürenin hangi güncelleme aralığına ve hareket düzenine dayandığını öğren. Cihazı düzenli gözetimin veya kimlik künyesinin yerine koymadan kullanım amacını belirle.",
+ "cost": "Takip aboneliği ve klips",
+ "value": "Paketin ne kadar süre bağlantı hizmeti sunduğunu kontrol et. Aile hesabı, yurt dışı kapsamı ve geçmiş yürüyüş kayıtları için ayrı ücretleri listele. Kayış değişirse yeniden alman gerekecek bağlantı parçasının fiyatını sor.",
+ "seller": "Mevcut tasma ölçülerime uygun klips ve kısa aralıklı takipte beklenen pil süresi hakkında bilgi verebilir misiniz?",
+ "question": "Deneme hesabında gerçek yürüyüş kaydını nasıl yorumlarım?",
+ "answer": "Rotadaki birkaç noktanın zamanlarına bak. Uzun aralıklarla kayıt alınan bölümlerde çizginin ara yolu nasıl gösterdiğini sor. Hangi noktaların gerçekten kaydedildiğini ayırt et.",
+ "check1": "Klipsli ağırlığı öğrendim.",
+ "check2": "Rota kapsamını sorguladım.",
+ "check3": "Yenileme ücretini hesapladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Grup rezervasyonu için tekne ve hizmet kapsamı",
+ "trial": "Raftlar için alım veya kiralama düşünüyorsan önce etkinliği düzenleyen yetkili su sporları işletmesiyle görüş. Planlanan parkuru, grubun büyüklüğünü ve deneyim düzeyini bildir. Hangi tekne sınıfının uygun olduğunu uzman ekibin değerlendirmesini iste. Teklifte belirtilen kişi sayısının rehberi içerip içermediğini öğren.",
+ "scenario": "Tek günlük bir ekip etkinliğinde ulaşım, rehberlik, kişisel ekipman ve soyunma alanlarını kapsayan hizmeti değerlendirebilirsin. Kulüp adına sezonluk alım yapacaksan teknenin depolanacağı yeri ve teslimat koşullarını tesis yöneticisiyle incele. Yetkili bakım ve teknik kontrol hizmetlerini dönem bütçesine ekle.",
+ "mistake": "İlan fotoğrafında gördüğün oturma yerlerinden kapasite çıkarma. Üreticinin teknik belgesindeki tam sürümü ve kullanım koşullarını organizasyonun uzmanına doğrulat. Kiralama ile yalnızca ekipman satışı yapan teklifleri aynı başlıkta karşılaştırma.",
+ "cost": "Kişi başı ücret ve transfer",
+ "value": "Başlangıç ve dönüş transferlerinin hangi noktalar arasında verildiğini yazdır. Kendi grubunun sayısı değişirse fiyatın tekne başına mı kişi başına mı güncelleneceğini öğren. Hava nedeniyle tarih değiştirme koşullarını da önceden sor.",
+ "seller": "Rehber ve ekipman dahil kesin grup bedelini, katılım koşullarını ve etkinlik günü görevli kuruluşu paylaşabilir misiniz?",
+ "question": "Sezonluk kiralamada hangi hizmetleri ayrıca sormalıyım?",
+ "answer": "Uzman kontrollerinin takvimini, taşıma sorumluluğunu ve ekipman hizmet dışında kaldığında sunulan alternatifi iste. Teklifin sezon sonu toplama ve depolamayı kapsayıp kapsamadığını doğrula.",
+ "check1": "Grup koşullarını işletmeyle görüştüm.",
+ "check2": "Rehberin kapasitedeki yerini sordum.",
+ "check3": "Transfer kapsamını belirledim."
+}

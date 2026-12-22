@@ -1,0 +1,14 @@
+{
+ "focus": "Dönem baskısını ve yayın bağlamını araştırma",
+ "trial": "Eski reklamlar arasından bir gazete veya dergi ilanı seçerken ilanın tamamını kenarlarıyla gösteren yüksek çözünürlüklü bir fotoğraf iste. Sayfa numarası, küçük baskı tarihi ve yayın adını not al. Kütüphane kataloğunda veya erişebildiğin dergi arşivinde aynı sayının kapak ve içindekiler bilgilerini araştır.",
+ "scenario": "Bir markanın yıllara göre değişen ambalajını belgeliyorsan reklamın yayımlandığı tarihi ve farklı bölgelere ait baskıları önceliklendir. Duvara asmak için alıyorsan kesimin düzgünlüğünü, kat izlerinin çizime nerede denk geldiğini ve paspartu altında kalacak yazıları ölçülü görüntü üzerinden incele.",
+ "mistake": "Kâğıdın sararmasını tek başına dönem baskısı kanıtı sayma. Sonradan yapılan tıpkıbasımlar da eski bir görünüm taşıyabilir. Satıcıdan yaprağın arka yüzünü, hangi yayından ayrıldığını ve varsa satın alma geçmişini gösteren kayıtları iste.",
+ "cost": "Çerçeveleme ve gönderi biçimi",
+ "value": "İlan bedeline uygun ölçüde koruyucu dosya, paspartu ve çerçeve maliyetini ekle. Katlanmadan gönderim seçeneğini ve büyük sayfalarda destek kartonunun boyunu öğren. Bir derginin tamamını satın alma seçeneğiyle tek yaprak fiyatını kıyasla.",
+ "seller": "Fotoğraftaki nüshanın arkasını ve kesilmiş kenarını cetvelle birlikte gösterip yayın bilgisini paylaşabilir misiniz?",
+ "question": "Aynı görseli taşıyan iki ilan neden farklı koleksiyon değeri görebilir?",
+ "answer": "Yayın dili, baskı boyutu, metindeki yerel farklılıklar ve korunma durumu değişebilir. Benzer satışları incelerken bu ayrıntıları aynı olan örnekleri ayır.",
+ "check1": "Yayın sayısını katalogda araştırdım.",
+ "check2": "Arka yüz görüntüsünü inceledim.",
+ "check3": "Paspartu için kenar payını ölçtüm."
+}

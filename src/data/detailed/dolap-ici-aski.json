@@ -1,0 +1,14 @@
+{
+ "focus": "Boru kesiti ve dolap kapağına kalan mesafe",
+ "trial": "Dolap içi askı seçerken askı borusunun yuvarlak mı oval mi olduğunu belirle. Çapı veya iki yöndeki genişliği ölç. Borunun üst kısmıyla raf arasındaki mesafeyi de not et. Askı kancasının boruya geçirilirken yapacağı dönüş için ne kadar alan kaldığını karşılaştır.",
+ "scenario": "Kalın ceketleri asacaksan omuz uçlarını destekleyen geniş bir askıya en hacimli ceketini geçirip kapağı kapatmayı dene. Pantolonları katlı saklıyorsan çok katlı askının en alt çubuğundan çekmece üstüne kadar kalan mesafeyi ölç. Arkadaki pantolonu diğerlerini çıkarmadan alıp alamadığına bak.",
+ "mistake": "İlan fotoğrafında boş askıların birbirine çok yakın durması dolabının kapasitesini göstermez. Birkaç sık kullandığın giysiyi yan yana as. Kapladıkları boru uzunluğunu adetlerine bölüp yeni askının omuz kalınlığıyla birlikte düşün.",
+ "cost": "Paket adedi ve özel parçalar",
+ "value": "Kıyafetlerini etek, pantolon, gömlek ve ceket olarak ayır. Mandallı veya kaydırmaz çubuklu askı gerektirenleri say. Karışık paketle aynı adetleri tek tür kutulardan almanın maliyetini kıyasla.",
+ "seller": "Kancanın giriş açıklığını, iç genişliğini ve askının en dış iki ucu arasındaki mesafeyi paylaşabilir misiniz?",
+ "question": "Çocuk dolabında yetişkin boy askı kullanabilir miyim?",
+ "answer": "Giysinin omuz dikişleri arasını ölçüp askı uçlarının nerede biteceğine bak. Dar dolaplarda askıyı düz konumda tutup kapağın sürtmeden kapanmasını da kontrol et.",
+ "check1": "Boru kesitini ölçtüm.",
+ "check2": "Üst raf boşluğunu kaydettim.",
+ "check3": "Ceketle kapağın kapanmasını denedim."
+}

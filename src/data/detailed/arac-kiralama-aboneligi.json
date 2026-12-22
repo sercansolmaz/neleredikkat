@@ -1,0 +1,14 @@
+{
+ "focus": "Aylık kilometre sınırı ve aracı değiştirme koşulları",
+ "trial": "Araç kiralama aboneliği için son birkaç ayın yolculuklarını ayrı ayrı çıkar. Bir ayda yaptığın uzun geziyi diğer aylara eşit bölmeden önce kilometre hakkının aylık mı tüm dönem üzerinden mi izlendiğini öğren. Aynı rotayı iki farklı sözleşme örneğiyle hesaplayıp aşım tutarına bak.",
+ "scenario": "Yalnızca bir proje süresince araç kullanacaksan erken teslimde uygulanan hesabı yazılı iste. Aile içinde dönüşümlü kullanımda ek sürücü şartlarını ve farklı şehirlerde bakım hizmetinin nasıl yürüdüğünü incele. Aracın serviste kaldığı günler için sunulan ikame seçeneğini öğren.",
+ "mistake": "Başlangıç ekranında gördüğün aylık fiyatın seçtiğin süreye ait olduğundan emin ol. Peşin ödeme, uzun taahhüt veya düşük kilometre seçeneği fiyata etki edebilir. Teslim adresini ve ihtiyacın olan araç sınıfını ekleyerek son rakamı tekrar gör.",
+ "cost": "Teslimat ve dönem sonunda iade",
+ "value": "Başlangıçta alınacak teminatı aylık giderden ayrı kaydet. Evden teslim alma, mevsimlik lastik hizmeti ve geri dönüşteki inceleme bedelini teklif üzerinde bul. Abonelik uzarsa yeni fiyatın ne zaman bildirileceğini sor.",
+ "seller": "Bir ay az sonraki ay fazla kilometre yaparsam iki ayın örnek fatura dökümünü paylaşabilir misiniz?",
+ "question": "Aracı dönem içinde değiştirmek istersem neyi kontrol etmeliyim?",
+ "answer": "Değişimin mümkün olduğu ilk tarihi, yeni araç sınıfının ücretini ve kilometre hesabının nasıl devredileceğini öğren. Teslimatlar arasında araçsız kalacağın gün olup olmadığını sor.",
+ "check1": "Yolculuklarımı aylara ayırdım.",
+ "check2": "Aşım teklifini örnekle hesapladım.",
+ "check3": "Araç değişim takvimini öğrendim."
+}

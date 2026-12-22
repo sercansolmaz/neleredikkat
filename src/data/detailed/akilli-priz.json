@@ -1,0 +1,14 @@
+{
+ "focus": "İnternet kesildiğinde zamanlama davranışı",
+ "trial": "Akıllı prizi hangi iş için istediğini bir cümleyle yaz. Masadaki lambanın belirli saatte kapanması ile ev dışından telefondan açılması farklı işlevlerdir. Ürünün yardım sayfasında zamanlamanın nerede saklandığını ve uzaktan erişim için ek merkez gerekip gerekmediğini ayrı ayrı ara. Uygulamanın ekran görüntülerinde seçtiğin model kodunu kontrol et.",
+ "scenario": "Sadece programlı aydınlatma isteyen biri için üzerinde erişilebilir bir düğme ve tekrar eden haftalık program yeterli olabilir. Tüketim alışkanlıklarını incelemek isteyen biri ise geçmiş kayıtların hangi aralıkta tutulduğuna ve dışarı aktarılıp aktarılamadığına bakmalı. Uygulamanın ana ekranındaki anlık değer, geçmiş ayı karşılaştıracağın bir raporun bulunduğunu göstermez.",
+ "mistake": "Aynı markanın farklı prizlerini tek ürün sanmak kolaydır. Enerji izleme özelliğinin satıcının tanıtım görselinde görünen üst sürüme ait olup olmadığını siparişteki kodla eşleştir.",
+ "cost": "Kontrol merkezi ve geçmiş veri aboneliği",
+ "value": "Evde zaten bir merkez varsa desteklenen cihaz listesinde tam modeli bul. Yeni bir merkez alman gerekecekse maliyetini tek prizle birlikte hesapla. Geçmiş tüketimi yalnızca ücretli pakette görebiliyorsan bu bedeli de uzun dönem bütçene ekle.",
+ "seller": "İnternet bağlantısı yokken daha önce tanımlanmış haftalık programın davranışını açıklayan üretici belgesini gönderebilir misiniz?",
+ "question": "Birden fazla kişi aynı prizi ayrı telefonlardan yönetebilir mi?",
+ "answer": "Uygulamadaki ev üyesi davetini ve misafir yetkilerini incele. Her kullanıcının kendi hesabıyla giriş yapabildiğini, zamanlama değiştirme izninin sınırlandırılıp sınırlandırılmadığını ve eski kullanıcıların erişiminin kaldırılabildiğini doğrula.",
+ "check1": "İhtiyacım olan otomasyonu üreticinin destek listesinde buldum.",
+ "check2": "Seçtiğim modelde enerji geçmişinin kapsamını öğrendim.",
+ "check3": "Aile üyelerine ayrı hesapla erişim verilebildiğini kontrol ettim."
+}

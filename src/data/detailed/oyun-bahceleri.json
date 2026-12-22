@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun bölümünün iç ölçüsü ve katlı paket",
+ "trial": "Oyun bahçeleri için çizimde yazan dış ölçüyü salonda işaretle. Ardından üreticinin verdiği iç taban ölçüsünü aynı yere çiz. Köşelerdeki geniş bağlantıların ve içeride kalan bölümlerin oyun alanından ne kadar yer aldığını gör. Yaş ve kullanım sınırlarını kılavuzdan kontrol et.",
+ "scenario": "Her akşam kaldırılacak bir oyun bahçesinde görevlinin kurup topladığı modeli baştan sona izle. Katlanan parçalarla ayrı taşınanları say. Sürekli aynı odada kalacak bir üründe ise kapıların açıldığı alanı, yerleşim kurallarını ve kendi oturduğun noktadan iç kısmı görebilmeyi değerlendir.",
+ "mistake": "Mağaza fotoğrafında görünen her aksesuarın bu kullanım için onaylandığını düşünme. Üreticinin oyun, dinlenme ve varsa diğer kullanım biçimlerini nasıl ayırdığını oku. Kutunun kendi parça listesiyle görseldeki eşyaları karşılaştır.",
+ "cost": "Taşıma çantası ve değişebilir kılıf",
+ "value": "Seyahatte kullanacaksan bütün parçaların tek çantaya girip girmediğini ve paket ağırlığını öğren. Yıkanabilir bölümün kılıfı ayrı satılıyorsa bakım etiketini ve yedek fiyatını incele. Yetkili servisin model için sunduğu desteği sor.",
+ "seller": "Açık iç tabanla katlanmış paketin ölçülerini ve her kullanım biçimine ait üretici talimatlarını paylaşabilir misiniz?",
+ "question": "Küçük bir asansörde nasıl yer hesaplarım?",
+ "answer": "Katlı çantanın sert kalan en uzun parçasını öğren. Asansör giriş açıklığıyla kabin içindeki dönüş alanını ayrı ölç. Tutacakların ve dış ceplerin payını ekle.",
+ "check1": "İç sınırı zeminde işaretledim.",
+ "check2": "Tüm parçaların toplanmasını izledim.",
+ "check3": "Kullanım biçimlerini kılavuzdan ayırdım."
+}

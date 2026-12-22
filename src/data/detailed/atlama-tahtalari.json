@@ -1,0 +1,14 @@
+{
+ "focus": "Havuz projesiyle eşleşen ürün ve teslim belgeleri",
+ "trial": "Atlama tahtaları için bir tesis adına fiyat araştırıyorsan önce mevcut havuzun onaylı proje belgelerini ve kullanıcı profilini tesis sorumlusuyla bir araya getir. Yetkin bir havuz tasarım uzmanından ilgili alanın bu kullanım için uygunluğunu değerlendirmesini iste. Değerlendirmede adı geçen ürün sınıfını, model kodlarını ve sınırlamaları teklif dosyasına ekle.",
+ "scenario": "Var olan bir tesis ekipmanı değiştirilecekse önceki kurulumun belgelerini ve son uzman incelemesini temin et. Yeni bir spor alanı planlanıyorsa işletmeciyle tasarım ekibinin görevlerini ayır. Proje kapsamında hangi incelemelerin istendiğini ve yetkili tarafların kabul sürecini yazılı olarak netleştir.",
+ "mistake": "Başka bir havuzun fotoğrafından hareketle aynı tahtanın elindeki tesise uyacağına karar verme. Ürün boyu veya satıcının genel uygunluk ifadesi projeye özel incelemenin yerini tutmaz. Eksik belge ve açık soruları uzman ekibe ilet. Uygunluk netleşmeden satın alma adımına geçme.",
+ "cost": "Projelendirme ve yetkili teslim kontrolleri",
+ "value": "Teklifte proje çalışmasını, profesyonel kurulumu, bağımsız incelemeyi ve işletmeye teslim belgelerini ayrı fiyatlandır. İlerideki kontrollerin kim tarafından yapılacağını, planını ve servis bölgesini öğren. Mevcut ekipmanın kaldırılması gerekiyorsa kapsamını da sor.",
+ "seller": "Teklifteki modelin teknik dosyasını ve tesis uzmanının incelemesine sunulacak kabul belgelerinin listesini paylaşabilir misiniz?",
+ "question": "İki tedarikçinin çalışma kapsamını nasıl kıyaslayabilirim?",
+ "answer": "Aynı proje belgesini esas alıp tasarım, uygulama ve kabul sorumlularını ayrı sütunlara yaz. Teklif dışında kalan işleri tesis yöneticisiyle değerlendir.",
+ "check1": "Proje belgelerini tesis sorumlusundan aldım.",
+ "check2": "Uygunluk değerlendirmesini uzmana ilettim.",
+ "check3": "Teslim sorumlularını listeledim."
+}

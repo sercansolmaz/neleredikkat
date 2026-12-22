@@ -1,0 +1,14 @@
+{
+ "focus": "Pişirme turunda çıkan gerçek porsiyon",
+ "trial": "Waffle makinesi fotoğrafında kaç dilim gördüğünü saymadan önce plakanın tamamını incele. Ortadan bölünmüş tek bir yuvarlak kalıpla birbirinden bağımsız küçük kalıpları ayırt et. Kullanacağın servis tabağına göre kâğıttan bir örnek keserek bir turda kaç kişilik servis çıkacağını kestir.",
+ "scenario": "Hafta sonu kalabalık bir sofrada sıcak servis yapmak istiyorsan art arda iki tur arasındaki bekleme süresini ürün tanıtımında izle. Tek kişilik kahvaltıda ise büyük plakanın saklandığı dolaptan çıkarılması ve iş bitince temizlenmesi pişirmeden daha fazla zaman alabilir.",
+ "mistake": "Kutudaki tost ve ızgara plakalarını görünce waffle plakasının da pakette olduğunu düşünme. Aynı gövde farklı setlerle satılabilir. Seçili setin kodunu kılavuzdaki parça çizimiyle eşleştir.",
+ "cost": "Yedek plaka ve taşma tepsisi",
+ "value": "Çıkarılabilir plakaya ödeyeceğin farkı değerlendirirken üst ve alt parçanın ayrı satılıp satılmadığını araştır. Taşan hamurun biriktiği kanal gövdeye sabitse temizlik talimatını da önceden oku.",
+ "seller": "Bu paketle gelen waffle kalıbının iç ölçülerini ve plakaların izin verilen yıkama yöntemini paylaşabilir misiniz?",
+ "question": "Hazır ışığı waffle pişince mi yanar?",
+ "answer": "Gösterge yalnızca plakanın seçilen sıcaklığa geldiğini bildiriyor olabilir. Kılavuzda ön ısıtma uyarısıyla pişirme süresinin sona erdiğini bildiren işaretin ayrı ayrı açıklanıp açıklanmadığına bak.",
+ "check1": "Kalıbı servis tabağımla karşılaştırdım.",
+ "check2": "Seçtiğim setin parçalarını doğruladım.",
+ "check3": "Gösterge ışığının anlamını okudum."
+}

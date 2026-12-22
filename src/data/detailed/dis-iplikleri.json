@@ -1,0 +1,14 @@
+{
+ "focus": "İplik biçimi, kullanım hissi ve paket uzunluğu",
+ "trial": "Diş iplikleri arasında karşılaştırma yaparken önce diş hekiminin önerdiği ürün türünü yaz. Kutuda rulo iplik, bant veya saplı tekli ürün olarak nasıl tanımlandığına bak. İçerik açıklamasında aroma, kaplama ve malzeme bilgisini incele. Daha önce kullandığın bir serinin tam adını eski ambalajdan doğrula.",
+ "scenario": "Banyoda saklayacağın ruloda kutunun tek elle açılıp kapanması ve kalan ipliğin görünmesi işine yarayabilir. Yolculuklarda küçük bir çanta taşıyorsan tekli ambalajlı ürünlerin kapalı ölçülerini karşılaştır. Özel bir diş uygulaman varsa uygun seçimi hekiminle konuş.",
+ "mistake": "İlan görselinde birden fazla rulo varken başlıktaki metrajın tek kutuya mı toplam pakete mi ait olduğunu kontrol et. Benzer renkteki aromalı ve aromasız seçenekleri sepete ekledikten sonra ürün koduyla yeniden karşılaştır.",
+ "cost": "Metre fiyatı ve tekrar sipariş",
+ "value": "İki rulo ürünü toplam uzunluk üzerinden kıyasla. Saplı bir model düşünüyorsan adet başına bedeli ayrı hesapla. Günlük maliyeti tahmin etmek için önceki kutunun ne kadar sürede bittiği bilgisiyle hareket et.",
+ "seller": "Bu paket kaç ayrı kutu içeriyor ve her rulonun uzunluğunu gösteren güncel etiket fotoğrafını gönderebilir misiniz?",
+ "question": "Eski ürünümle aynı hissi arıyorsam ne sorabilirim?",
+ "answer": "Üreticinin bant genişliği, iplik yapısı ve kaplama açıklamalarını eski paketle karşılaştır. Ürün serisi yenilendiyse hangi özelliklerin değiştiğini üretici desteğinden öğren.",
+ "check1": "Hekimimin önerdiği türü kaydettim.",
+ "check2": "Aroma seçeneğini doğruladım.",
+ "check3": "Toplam metrajı kutulara ayırdım."
+}

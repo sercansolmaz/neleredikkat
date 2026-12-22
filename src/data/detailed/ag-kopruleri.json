@@ -1,0 +1,14 @@
+{
+ "focus": "Bağlanacak cihazlar ve uçların görevleri",
+ "trial": "Ağ köprüleri için önce iki uçta bulunacak cihazları bir kâğıda çiz. İnternet bağlantısının geldiği noktayı, kabloyla bağlamak istediğin yazıcıyı veya televizyonu ve her uçta boş kalan ağ girişlerini işaretle. Ürünün bağlantı şemasındaki okları kendi çiziminle eşleştir.",
+ "scenario": "Salondaki tek bir kablolu cihazı var olan kablosuz ağa katacaksan cihazın kullanacağı istemci modunu ürün menüsünde görmeyi iste. Bir atölyeyle ofis arasına bağlantı kurduracaksan iki uçta kullanılacak ünitelerin birbirini desteklediğini ve teklifin her iki noktayı kapsadığını kurulum firmasına doğrulat.",
+ "mistake": "Kutunun üzerinde yazan kablosuz hız değerini dosya aktarım beklentin olarak alma. Kablolu portun özelliklerini ve benzer yerleşimdeki örnek aktarım sonuçlarını birlikte incele. Örnekteki mesafe ve aradaki duvarları öğren.",
+ "cost": "İkinci ünite ve bağlantı aksesuarları",
+ "value": "İkili setlerle tek cihaz ilanlarını karşılaştırırken her uca düşen adaptör, montaj aparatı ve kabloları tek tek say. Uzak noktada birden çok cihaz kullanacaksan gerekebilecek ağ anahtarını da teklifine eklet.",
+ "seller": "Mevcut yönlendiricimle tek ünite kullanacağım senaryonun bağlantı çizimini ve uygun çalışma modunu gösterebilir misiniz?",
+ "question": "Köprü kurduğum odada telefonum da kablosuz bağlanabilir mi?",
+ "answer": "Seçtiğin moddayken aynı anda kablosuz erişim noktası hizmeti verilip verilmediğini ürünün mod tablosundan kontrol et. Bazı çizimler yalnızca kablolu çıkışı gösterir.",
+ "check1": "Uçlardaki cihazları çizdim.",
+ "check2": "Kablolu port özelliklerini karşılaştırdım.",
+ "check3": "Paketteki ünite sayısını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kayak odasından ilk lifte ulaşım",
+ "trial": "Kayak otelinin haritadaki konumundan başlayıp ekipmanını alacağın odanın çıkışını ve kullanacağın ilk lifti haritada bul. Aradaki yolun hangi bölümünü botlarla yürüyeceğini sor. Otele dönüş güzergâhını da çiz. Sabah kolay görünen bir iniş gün sonunda ekipmanla yokuş çıkmanı gerektirebilir.",
+ "scenario": "İlk dersini alacaksan eğitmenle buluşma alanı en yakın liftin yanında olmayabilir. Kayak okuluna ulaşımı ve ekipman kiralama sırasını ders başlangıcına göre planla. Farklı seviyelerde kayan bir grupla gidiyorsan öğlen buluşmak istediğin yere kayak yapmayan birinin de nasıl ulaşacağını araştır. Servisin dönüş saatleri grubun gününü belirleyebilir.",
+ "mistake": "Piste sıfır ifadesini her pistten kayarak otele dönebileceğin şeklinde yorumlama. Otelin bağlantılı olduğu güzergâh kapalıyken hangi ulaşımın sağlandığını ve hizmetin saatlerini öğren.",
+ "cost": "Lift kartı ve ekipman dolabı",
+ "value": "Konaklama paketindeki kartın hangi günlerde ve hangi liftlerde kullanılabildiğini yaz. Varış ve ayrılış saatlerini düşündüğünde yararlanamayacağın günleri hesaptan çıkar. Kayak dolabının oda başına mı, kişi başına mı fiyatlandığını ve bot kurutma alanının dahil olup olmadığını kontrol et.",
+ "seller": "Yeni başlayanlar için ayrılan ders alanına otelden sabah nasıl gidiliyor ve son dönüş servisi hangi noktadan kalkıyor?",
+ "question": "Kayak yapmadığım gün için de kartlı paket avantajlı olur mu?",
+ "answer": "Gezi programından gerçekten kayacağın günleri say. Oda ve kartı ayrı aldığın seçeneğe aynı öğünleri ve ulaşımı ekle. Dinlenmeye ayırdığın günlerde kullanabileceğin hizmetleri ancak pakette açıkça belirtilmişse karşılaştırmaya kat.",
+ "check1": "Kayak odasıyla ders alanı arasındaki yolu öğrendim.",
+ "check2": "Otele dönüşteki servis saatlerini kaydettim.",
+ "check3": "Kartın geçerli günlerini seyahat planımla eşleştirdim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Araç başına kilometre dağılımı ve ikame süresi",
+ "trial": "Uzun dönem filo kiralama için son yılın kullanımını araçların plakasını veya çalışan adlarını paylaşmadan görev türüne göre ayır. İl içinde düzenli çalışan araçlarla şehirler arası saha araçlarının aylık kilometrelerini sırala. Firmadan bu dağılıma göre araç bazlı ve ortak kilometre havuzlu iki ayrı teklif iste.",
+ "scenario": "Yoğun saha satışında arıza veya periyodik bakım günlerinde ikame aracın ne zaman ve hangi sınıfta sağlanacağı önem kazanır. Mevsimlik işlerde araçların farklı aylarda teslim alınabilmesi ve sözleşme sonlarının iş takvimine uyması daha değerli olabilir. İki senaryo için teslim planı iste.",
+ "mistake": "Aylık kira bedellerini araç donanım paketi ve yıllık mesafe eşleşmeden sıralama. Lastik, bakım, yol yardımı ve hasar yönetimi kapsamlarını aynı sütunlarda karşılaştır. İade incelemesinde kullanılan örnek durum raporunu önceden gör.",
+ "cost": "Aşım, erken iade ve ek hizmet",
+ "value": "Bir saha aracının tahmin edilen mesafeyi aştığı, diğerinin az kullanıldığı bir yıl kurgula. İki teklif için yıl sonu hesaplamasını yazılı al. Ekip küçüldüğünde bir aracın erken iadesinin kalan fiyatlara etkisini sor.",
+ "seller": "Bakım için serviste kalan aracın yerine hangi süre ve bölgelerde ikame sunuyorsunuz, bu hizmetin ek bedeli hangi durumda doğuyor?",
+ "question": "Aylık raporda hangi alanları görmek işime yarar?",
+ "answer": "Güncel kilometre, sıradaki bakım, kapalı servis kaydı ve ek ücretleri araç koduyla birlikte iste. Temsili dosyayı işletmenin raporlama tablosuna aktarmayı dene.",
+ "check1": "Kilometreleri iş türüne ayırdım.",
+ "check2": "İkame şartlarını yazılı aldım.",
+ "check3": "Yıl sonu hesabını örnekledim."
+}

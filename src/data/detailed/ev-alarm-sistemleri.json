@@ -1,0 +1,14 @@
+{
+ "focus": "Paket sahipliği ve üyelik boyunca ödenecek tutar",
+ "trial": "Ev alarm sistemleri için teklif toplarken satıcılardan aynı konut ve aynı hizmet süresi üzerinden yazılı fiyat iste. Peşin ödemeyi, aylık hizmeti, ekipman kirasını ve kurulum işçiliğini ayrı sütunlara yaz. Her bir kalemin ilk dönem sonunda hangi koşulla değişebileceğini teklif metninde bul.",
+ "scenario": "Kirada oturuyorsan adres değişikliğinde hangi parçaların taşınacağını, sökümü kimin yapacağını ve yeni kurulumun ücretini öğren. Uzun süre aynı evde kalmayı düşünüyorsan sözleşme sonunda ekipmanın kime ait olacağını sor. Bakım ziyaretlerinin hangi dönemlerde planlandığını ve randevu seçeneklerini karşılaştır.",
+ "mistake": "İlk ay için gösterilen kampanya bedelini bütün döneme yayma. İndirim bitiminden sonraki aylık tutar, zorunlu paketler ve faturaya eklenen hizmetlerle toplamı yeniden hesapla. Bir kalem belirsizse iki teklif arasındaki farkı değerlendirmeden önce sağlayıcıdan açıklama al.",
+ "cost": "Taşınma ve hizmet sonlandırma",
+ "value": "Örnek bir taşınma tarihi belirleyip o gün için hesap dökümü iste. Geri alınacak ekipmanın listesini, teslim yöntemini ve varsa kalan dönem masraflarını not et. Servis ziyaretlerindeki yol ve parça ücretlerini ayrıca sor.",
+ "seller": "Kampanya sonrası aylık bedeli, ekipman mülkiyetini ve başka adrese nakil ücretini aynı belgede paylaşabilir misiniz?",
+ "question": "Müşteri desteğini üyelik öncesi nasıl değerlendirebilirim?",
+ "answer": "Örnek bir fatura düzeltme talebinin hangi kanaldan açıldığını, kayıt numarasının nerede göründüğünü ve sonucu nasıl takip edeceğini sor.",
+ "check1": "Kampanya dönemlerini ayırdım.",
+ "check2": "Ekipman sahipliğini yazılı öğrendim.",
+ "check3": "Adres değişikliği maliyetini hesapladım."
+}

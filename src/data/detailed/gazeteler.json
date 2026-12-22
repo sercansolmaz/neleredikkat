@@ -1,0 +1,14 @@
+{
+ "focus": "Bölge baskısı ve aboneliğin ilk teslim günü",
+ "trial": "Gazeteler için abonelik seçerken ilgilendiğin yerel sayfanın veya ekin tam adını, basım gününü ve dağıtım bölgesini not et. Yayınevinden adresine teslim edilen baskının bir örneğini iste. Basılı sayfayla dijital sürümü aynı tarih üzerinden karşılaştır. Aradığın yazının ikisinde de yer alıp almadığına bak.",
+ "scenario": "Sabah işe çıkmadan okumayı planlıyorsan mahalledeki olağan teslim saatini ve hafta sonu farkını öğren. Araştırma amacıyla eski haberleri inceliyorsan dijital arşivin başladığı tarihi ve sayfa görüntüsü sunulup sunulmadığını dene. Bölgesel eklerin arşivde nasıl sıralandığını kontrol et.",
+ "mistake": "Hafta sonu paketini her gün basılı teslim sunan bir abonelik sanma. İlanda hangi günlerin basılı, hangilerinin dijital olduğunu ayrı işaretle. Kampanyalı ilk dönemin kaç sayı içerdiğini ve ilk gazetenin hangi gün geleceğini sor.",
+ "cost": "Dağıtım bedeli ve eksik sayı",
+ "value": "Adresine ek teslimat ücreti çıkıp çıkmadığını öğren. Seyahatteyken dağıtımı durdurmanın süreye nasıl yansıdığını ve gelmeyen bir sayı için hangi kanala başvuracağını sor. Yazlık adresine taşıma seçeneğini de incele.",
+ "seller": "Bölgeme ulaşan baskıda hangi yerel ekler yer alıyor ve abonelik başlangıcında ilk dağıtım tarihi nasıl belirleniyor?",
+ "question": "Arşiv araması için nasıl bir örnek kullanabilirim?",
+ "answer": "Tarihini ve başlığını bildiğin bir yazıyı önce anahtar sözcükle sonra tarih seçerek ara. Türkçe karakterlerin ve gazetenin sayfa numarasının sonuçta nasıl gösterildiğini kontrol et.",
+ "check1": "Bölge baskısını doğruladım.",
+ "check2": "Teslim günlerini ayırdım.",
+ "check3": "Bilinen bir yazıyı aradım."
+}

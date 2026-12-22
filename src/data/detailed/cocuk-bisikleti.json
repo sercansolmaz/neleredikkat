@@ -1,0 +1,14 @@
+{
+ "focus": "Kadroya erişim ve boy tablosunun karşılığı",
+ "trial": "Çocuk bisikleti seçerken çocuğun güncel boyunu ve iç bacak uzunluğunu markanın ölçüm çizimine göre belirle. Aday kadronun en düşük sele yüksekliğini ve gidona uzanma mesafesini mağazadan iste. Görevli eşliğinde sabit tutulan bisiklette çocuğun otururken omuzlarını ve ellerini nasıl konumlandırdığını gözlemle.",
+ "scenario": "İlk pedallı bisikletini arayan bir çocuk için inip binerken kadronun üst bölümünde kalan boşluğu görevliyle değerlendir. Mevcut bisikletini değiştiren çocukta ise eski modelde zorlandığı hareketi sor. Fren kollarına erişim ve gidon genişliği gibi konuları iki model yan yanayken karşılaştır.",
+ "mistake": "Uzun yıllar kullanır düşüncesiyle büyük kadroya yönelmek bugünkü uyumu gözden kaçırabilir. Aynı tekerlek çapında farklı kadro biçimlerini incele. Çocuğun şu an rahat erişebildiği ayarlardan başlayarak üreticinin sunduğu büyüme payını öğren.",
+ "cost": "Teslim ayarı ve sonraki servis",
+ "value": "Satış fiyatında mağaza kurulumunun, çocuğa göre yapılan ayarların ve ilk servis ziyaretinin bulunup bulunmadığını sor. Taşıma sırasında sık sık merdiven çıkıyorsanız aksesuarlar takılıyken bisikletin toplam ağırlığını da öğren.",
+ "seller": "Bu kadronun boy tablosunu ve çocukla deneme yapabileceğimiz en yakın iki bedenin ölçülerini gönderebilir misiniz?",
+ "question": "Yaşı aynı olan iki çocuk için aynı boy uygun olur mu?",
+ "answer": "Bacak ve kol uzunlukları değişebildiğinden her çocuk için ayrı ölçü al. Mağazadaki denemede çocuğun kendi geri bildirimini de dinle.",
+ "check1": "Güncel iç bacak ölçüsünü aldım.",
+ "check2": "Gidona erişimi görevliyle değerlendirdim.",
+ "check3": "Kurulum kapsamını mağazaya sordum."
+}

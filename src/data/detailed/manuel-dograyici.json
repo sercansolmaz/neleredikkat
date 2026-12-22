@@ -1,0 +1,14 @@
+{
+ "focus": "Hazne tabanı ve küçük porsiyonların dağılımı",
+ "trial": "Manuel doğrayıcı satın almadan önce bir tarifte kullandığın soğanı, maydanozu veya cevizi hangi miktarda hazırladığını yaz. Üreticinin uygun gördüğü malzemelerden biriyle yapılmış küçük porsiyon gösterimi iste. Hazne duvarında kalanlarla tabağa aktarılan parçaların boylarını yakından incele.",
+ "scenario": "Kahvaltılık ezme hazırlıyorsan karışımın tabanda ve kenarlarda ne kadar biriktiğini görmek iste. Salata için daha iri parçalar arıyorsan birkaç kısa hareketten sonra çıkan sonucu incele. Çekme ipli bir tasarımla üstten basmalı modeli mutfak tezgâhındaki boşluğa ve elinin rahat ettiği harekete göre değerlendir.",
+ "mistake": "Toplam hazne hacmini bir seferde doğranabilecek sebze miktarı kabul etme. Ortadaki mekanizmanın kapladığı yere ve malzeme için belirtilen dolum çizgisine bak. Gösterimde sebzelerin kaba girmeden önce ne kadar küçültüldüğünü de hesaba kat.",
+ "cost": "Kapak mekanizması ve yedek kap",
+ "value": "Hareketi sağlayan bölümün kapakla birlikte mi değiştiğini satıcıya sor. Hazneyi servis veya saklama kabı olarak da kullanacaksan düz kapağın kutu içeriğinde bulunmasını kontrol et. Parçalara göre temizlik talimatlarını incele.",
+ "seller": "Bir avuç maydanozla yapılan örnekte kapağın altında ve hazne kenarında kalan miktarı görebilir miyim?",
+ "question": "Küçük bir mutfakta çekme ipi için nasıl yer hesaplarım?",
+ "answer": "Tanıtımda ipin tamamen uzadığı mesafeyi öğren. Tezgâh üzerinde kabı koyacağın noktadan yana doğru uzandığında dolap ve diğer cihazlara kalan alanı ölç.",
+ "check1": "Tarif miktarımı not ettim.",
+ "check2": "Parça iriliğini görüntüden karşılaştırdım.",
+ "check3": "Tezgâhtaki hareket alanını ölçtüm."
+}

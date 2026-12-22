@@ -1,0 +1,14 @@
+{
+ "focus": "Tabla altı diz açıklığı ve örtünün kapladığı alan",
+ "trial": "Kotatsu seçerken günlük kullanacağın yer minderini zemine koyup otur. Dizlerinin yerden yüksekliğini ve bacaklarını uzattığında gereken derinliği ölç. Satıcıdan masa tablasının altındaki en düşük parçaya kadar mesafeyi iste. Ayakların iç açıklığını çizip karşılıklı oturan iki kişi için kalan alanı değerlendir.",
+ "scenario": "Kışın oturma odasında kullanacaksan örtünün dört yönde kaplayacağı alanı bir çarşafla yalnızca yerleşim amacıyla canlandır. Yazın aynı gövdeyi alçak masa olarak değerlendirmek istiyorsan üreticinin bu kullanım için gösterdiği düzeni incele. Üst tablanın her iki durumda nasıl durduğunu ürün görsellerinden karşılaştır.",
+ "mistake": "Yurt dışından gelen bir modelde yalnız fişin biçimine bakarak sipariş verme. Isıtıcı ünitenin ve kumandanın etiket bilgilerini yetkili servise göster. Bulunduğun yerde kullanıma uygunluğunu üreticiden doğrula. Örtü seçimi ve izin verilen yerleşim için ilgili modelin talimatlarını incele.",
+ "cost": "Örtü, zemin minderi ve servis",
+ "value": "İlanda görünen kalın örtüyle altlığın paket içinde bulunup bulunmadığını öğren. Üreticinin önerdiği tekstil boylarını, bakım fiyatlarını ve depolama hacmini hesaba kat. Kumanda veya ısıtıcı ünitesi için yerel servis ve parça teminini sor.",
+ "seller": "Tabla altındaki en düşük noktayı, ayakların iç aralığını ve bu setin içerdiği tekstil parçalarını gösterebilir misiniz?",
+ "question": "Küçük salonda hangi ölçü çoğunlukla unutulur?",
+ "answer": "Oturmak ve kalkmak için minderin arkasında kalan boşluğu ölç. Örtünün kenarlarıyla odadaki geçiş yolunu birlikte işaretleyip kapının açılmasını dene.",
+ "check1": "Minder üzerinde diz yüksekliğimi ölçtüm.",
+ "check2": "Örtünün yerleşimini çizdim.",
+ "check3": "Ünite uyumunu servise sordum."
+}

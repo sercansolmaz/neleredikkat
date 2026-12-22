@@ -1,0 +1,14 @@
+{
+ "focus": "Takımdaki uçların bisiklet üzerindeki parçalarla eşleşmesi",
+ "trial": "Bisiklet araçları için takım almadan önce bisikletinin model yılını ve sonradan değişen parçalarını yaz. Servisinden bu donanımla eşleşen aletlerin adlarını ve ölçülerini iste. Ürün listesindeki her ucun karşısına hangi parça için önerildiğini not et. Aynı ölçünün farklı biçimlerde tekrarlandığı yerleri ayır.",
+ "scenario": "Tura çıkarken yanında taşıyacağın küçük bir set düşünüyorsan kapalı boyunu sele altı çantanın ağzıyla karşılaştır. Eldivenle tutma yüzeylerini ve uçların üzerindeki yazıları incele. Evde bir bakım köşesi hazırlıyorsan ayrı saplı parçaların kapladığı alanı ve kolay yenilenen uç tiplerini değerlendir.",
+ "mistake": "Yüksek parça sayısına güvenip her işlem için uygun bir set aldığını düşünme. Üreticinin belirli bir alet veya uzman hizmeti istediği işleri bisikletçinle birlikte belirle. Ucun şekli kadar erişim boyunun da parçaya göre değişebileceğini mağazada örnekler üzerinde gör.",
+ "cost": "Tekil araç ve kutu içeriği",
+ "value": "Elindeki temel parçaları listeden düşüp eksikleri ayrı satın almanın bedelini çıkar. Aşınan uçların tek başına temin edilip edilmediğini ve çantada sabit yuvalarının bulunmasını kontrol et. Ölçüm işlevi bulunan ürünlerde servis ve doğrulama giderini sor.",
+ "seller": "Kutunun içindeki bütün uçların ölçülerini ve kapalı takımın gerçek boyutlarını gösteren bir çizim paylaşabilir misiniz?",
+ "question": "Birden fazla bisikletim varsa nasıl liste hazırlayayım?",
+ "answer": "Her bisikletin donanımına karşılık gelen araçları ayrı sütunlara yaz. Ortak olanları işaretleyip yalnızca tek modele özgü parçaları servisle doğrula.",
+ "check1": "Uç listesini servisle eşleştirdim.",
+ "check2": "Kapalı kutunun boyunu ölçtüm.",
+ "check3": "Eksikleri ayrı fiyatlandırdım."
+}

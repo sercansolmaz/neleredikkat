@@ -1,0 +1,14 @@
+{
+ "focus": "Renk numunesi ile iş kapsamını netleştirme",
+ "trial": "Mobilya boyama hizmeti için teklif isterken parçanın tamamını, kenarlarını ve mevcut yüzeydeki kabarmaları gün ışığında fotoğraflayıp gönder. Ustadan aynı tür yüzey üzerinde seçtiğin renk ve parlaklıkta bitirilmiş bir numune iste. Numuneyi mobilyanın duracağı odada hem perde açıkken hem akşam aydınlatmasında incele.",
+ "scenario": "Bir konsolu yenileteceksen çekmece yanlarının, kulp çevrelerinin ve ayakların hangi renkte kalacağını fotoğraf üzerine işaretle. Mutfak kapaklarında ise kapakların arka yüzleri, görünen gövde kenarları ve dolapların arasındaki dar çıtalar için ayrı iş kalemleri açtır. Bunların hangilerinin atölyeye gideceğini öğren.",
+ "mistake": "Küçük bir renk kartından seçtiğin tonun geniş bir kapakta nasıl duracağına hemen karar verme. Damarların görünmesini istiyorsan aynı desenli yüzeyde bitmiş bir iş gör. Dokunun ne ölçüde kapanacağını konuş.",
+ "cost": "Söküm, nakliye ve yeniden takma",
+ "value": "Teklifte yüzey düzeltme işlerini parça sayısıyla birlikte yazdır. Eski kulp deliklerinin kapatılmasını, menteşelerin geri takılmasını ve atölyeden dönüş taşımasını karşılaştır. Teslim sonrasında fark edilen ton ayrımları için izlenen süreci sor.",
+ "seller": "Onayladığım numunenin renk kodunu ve parlaklık derecesini iş formuna ekleyebilir misiniz?",
+ "question": "Evdeki diğer mobilyayla aynı görünüm yakalanabilir mi?",
+ "answer": "Mevcut parçanın bir çekmecesini referans olarak göster. Yan yana duran iki yüzeyi farklı açılardan inceleyip kabul edebileceğin ton farkını numune aşamasında belirt.",
+ "check1": "Boyanacak kenarları işaretledim.",
+ "check2": "Numuneyi akşam ışığında gördüm.",
+ "check3": "Geri montaj kapsamını yazdırdım."
+}

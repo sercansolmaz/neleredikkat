@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak kapandıktan sonra rafta kalan alan",
+ "trial": "Saklama kabı için mutfak dolabının iç enini ölçerken menteşenin en dar noktasını da hesaba kat. Kabın tabanını, kapağın kenarını ve varsa yan mandalların kapalı halde dışarı ne kadar taştığını ayrı öğren. Aynı rafta yan yana dizmek istediğin adetle en geniş ölçüyü çarp.",
+ "scenario": "Kuru gıda dolabında kullanacaksan sık aldığın paketin içeriğini evdeki bir ölçü kabıyla karşılaştır. Yemek taşımak istiyorsan kabın dolu halde çantada hangi yönde duracağını ve üreticinin kapakla ilgili taşıma açıklamasını incele. Isıtma veya dondurma için gövdeyle kapağın talimatlarını ayrı kontrol et.",
+ "mistake": "Takımın toplam hacmine bakarak bütün kapların ihtiyacına uyacağını düşünme. Özellikle iç içe geçen setlerde en küçük kaplar beklediğinden az yer sunabilir. Birden fazla öğün için aynı boy gerekiyorsa adetleri ayrı yaz.",
+ "cost": "Yedek kapak ve conta",
+ "value": "Kapak kodlarının farklı boylarda ortak olup olmadığını sor. Conta ayrı satılıyorsa uygun boyun fiyatını öğren. Kapağı kaybolduğunda aynı gövdeyi tekrar kullanabilmek için üreticinin parça listesini incele.",
+ "seller": "Mandallar kapalıyken dıştan dışa ölçüleri ve kapağıyla üst üste iki kabın toplam yüksekliğini verebilir misiniz?",
+ "question": "Un paketi için kap hacmini nasıl seçebilirim?",
+ "answer": "Paket üzerindeki ağırlık doğrudan hacmi göstermez. Kendi aldığın ürünü ölçü kabıyla değerlendir. Kaşığı rahatça kullanabilmek için ağız genişliğine ve üstte kalacak paya bak.",
+ "check1": "Rafın dar bölümünü ölçtüm.",
+ "check2": "Kapak payını genişliğe ekledim.",
+ "check3": "Yedek conta boyunu öğrendim."
+}

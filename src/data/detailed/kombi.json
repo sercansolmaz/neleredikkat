@@ -1,0 +1,14 @@
+{
+ "focus": "Ev keşfi ve sıcak su kullanımının teklife yansıması",
+ "trial": "Kombi teklifi alırken evin bulunduğu katı, dışa bakan cepheleri, pencere tiplerini ve mevcut ısıtma tesisatını yetkili firmaya bildir. Evde sıcak su kullanılan noktaları ve aynı saatlere denk gelen ihtiyaçları listele. Keşif raporunda cihaz seçiminin hangi ölçümlere ve kullanım varsayımlarına dayandığını yazılı iste.",
+ "scenario": "Mevcut cihazı değiştireceksen eski kurulum belgelerini ve bakım kayıtlarını keşif görevlisine göster. Hangi parçaların tekrar kullanılabileceğini ve yenilenmesi gerekenleri ayrı yazdır. Yeni bir eve taşınıyorsan odalara göre yapılan ısı ihtiyacı değerlendirmesini ve sıcak su beklentisinin kapasite seçimine etkisini firmayla görüş.",
+ "mistake": "Sadece metrekareye bakarak iki daireye aynı cihazı seçmek yanıltıcı olabilir. Isıtma için verilen değerlerle sıcak su tarafındaki değerleri ayrı karşılaştır. İki teklifteki sıcak su miktarlarının hangi sıcaklık koşulları için verildiğini danışmana sor.",
+ "cost": "Yetkili kurulum ve servis kapsamı",
+ "value": "Cihaz, eski ünitenin kaldırılması, gerekli proje çalışmaları, montaj ve ilk çalıştırmayı teklif üzerinde ayrı satırlarda gör. Oda kumandasının paket içeriğini ve uyumlu seçeneklerin fiyatını öğren. Yakınındaki yetkili servisten bakım ziyareti bedelini sor.",
+ "seller": "Keşifte belirlediğiniz cihazın tam modelini ve kurulumdan ilk çalıştırmaya kadar hizmete dahil kalemleri paylaşabilir misiniz?",
+ "question": "İki modelin servis tekliflerini nasıl kıyaslarım?",
+ "answer": "Rutin ziyarette yapılacak işlemleri, yedek parçaların nasıl fiyatlandığını ve randevu bölgelerini aynı listeye aktar. İsteğe bağlı ek hizmetleri ayrı tut.",
+ "check1": "Eş zamanlı sıcak su ihtiyacını yazdım.",
+ "check2": "Keşif raporunu firmadan aldım.",
+ "check3": "İlk çalıştırma kapsamını öğrendim."
+}

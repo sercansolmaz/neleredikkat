@@ -1,0 +1,14 @@
+{
+ "focus": "Katlandığında dolaba girecek en uzun parça",
+ "trial": "Ütü masası için saklama dolabının kapı açıklığını ve iç yüksekliğini ayrı ölç. Ütü koyma yerinin ana tablanın dışına ne kadar uzandığını, katlı durumda ayakların hangi tarafta toplandığını öğren. Sapı veya çıkıntılı kilidi hesaba katarak dolap kapağının kapanacağı derinliği kontrol et.",
+ "scenario": "Gömlek ütülüyorsan dar ucun omuz dikişinin altına nasıl oturduğunu temiz bir gömlekle mağazada dene. Çarşaf ve geniş kumaşlarda tablanın düz kısmının boyu daha önemli olabilir. Buhar kazanlı cihaz kullanıyorsan üreticinin desteklediği cihaz ölçüleriyle ağırlık sınırını ayrıca sor.",
+ "mistake": "En yüksek ayar değerine bakıp aradaki her yüksekliğin seçilebildiğini düşünme. Görevliden kademeleri tek tek göstermesini iste. Rahat çalıştığın seviyeye en yakın konumda ayağının denk geldiği çapraz destekleri gözden geçir.",
+ "cost": "Kılıf ve alt keçe",
+ "value": "Tablanın sadece dış boyunu değil burun biçimini de yedek kılıf çizimiyle karşılaştır. Paket içinde keçe olup olmadığını öğren. Standart dışı biçimde bir masa için kılıfın sipariş süresini ve fiyatını sor.",
+ "seller": "Ütü dayanağı dahil katlanmış dış ölçüleri ve zeminden itibaren seçilebilir çalışma yüksekliklerini paylaşabilir misiniz?",
+ "question": "Otururken ütü masası seçimi nasıl değişir?",
+ "answer": "Kendi sandalye yüksekliğini mağazadaki oturma yeriyle karşılaştır. Tabla uygun seviyeye indiğinde dizlerine ve ayağına kalan alanı kontrol et.",
+ "check1": "Katlı masanın çıkıntılarını hesaba kattım.",
+ "check2": "Gömlek omzunu dar uçta denedim.",
+ "check3": "Yedek kılıf biçimini doğruladım."
+}

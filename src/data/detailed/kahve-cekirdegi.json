@@ -1,0 +1,14 @@
+{
+ "focus": "Demleme düzenine uygun paket büyüklüğü",
+ "trial": "Son açtığın kahve çekirdeği paketinin kaç demlemede bittiğini hatırla. Sık kullandığın tarife giren miktarla haftada kaç kez kahve hazırladığını birlikte düşün. Alacağın paketin ne kadar süre açık kalacağını hesapla. Satıcıdan raftaki partinin kavurma tarihini iste ve bunu ürün fotoğrafındaki tarihle karıştırma.",
+ "scenario": "Sütlü espresso hazırlarken kahvenin süt içinde ne kadar belirgin kaldığını merak edebilirsin. Hafta sonu filtre kahveyi sade içiyorsan aynı çekirdeğin soğurken nasıl değiştiğine bakmak daha anlamlıdır. Küçük bir tadım paketi alıp alıştığın ekipmanda iki farklı çekirdeği karşılaştır. İlk denemede suyu, fincanı ve tarifi sabit tutarak damak zevkine hangisinin daha yakın olduğunu not et.",
+ "mistake": "Paket üzerindeki meyve veya çikolata notalarını ürünün içine eklenmiş malzemeler sanma. Bir tat tanımı mı yoksa eklenen bir aroma mı olduğunu anlamak için içindekiler ve ürün açıklamasını birlikte oku.",
+ "cost": "Kargo ve öğütüm ayarı için ayrılan çekirdek",
+ "value": "Yeni bir espresso çekirdeğine geçtiğinde öğütücüyü ayarlamak için kullandığın miktarı da düşün. Sık sık farklı paket açıyorsan her paketten içebildiğin fincan sayısını kaydet. Büyük pakette küçük birim fiyat farkı, son kısmı kullanmadan bırakıyorsan kaybolabilir.",
+ "seller": "Şu an gönderilecek partinin kavurma tarihini ve tadım notlarını hangi demleme yöntemiyle belirlediğinizi paylaşabilir misiniz?",
+ "question": "Aynı ülkenin kahvesini yeniden alırsam önceki tadı bulur muyum?",
+ "answer": "Ülke adı tek başına aynı partiyi anlatmaz. Beğendiğin pakette üretici, bölge, işleme biçimi ve kavurma profili yazıyorsa etiketini sakla. Yeni alışverişte satıcıya bunları göstererek benzer seçenekleri sor.",
+ "check1": "Paketi bitirme süremi kendi demleme düzenime göre hesapladım.",
+ "check2": "Gönderilecek partinin kavurma tarihini doğruladım.",
+ "check3": "İki çekirdeği aynı tarif ve ekipmanla karşılaştırdım."
+}

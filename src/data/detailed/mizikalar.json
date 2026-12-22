@@ -1,0 +1,14 @@
+{
+ "focus": "Dersin akort düzeni ve delik numaraları",
+ "trial": "Mızıkalar için ilk alışverişinde öğrenmek istediğin parçanın ders sayfasını aç. Eğitmenin çalgı türünü, tonunu ve delik numaralarını nerede belirttiğine bak. Mağaza ilanındaki ton seçeneğini işaretledikten sonra kutunun üzerindeki harfi ve üreticinin nota dizilim çizelgesini iste. Örnek dersteki ilk birkaç notayı çizelgede bul.",
+ "scenario": "Bir arkadaşının gitarına eşlik edeceksen çalınacak parçaların tonlarını ve öğretmenin önerdiği pozisyonu birlikte not et. Tek başına nota okuyarak melodi çalışacaksan sık kullandığın seslerin seçtiğin düzende nerede yer aldığını incele. Kromatik bir model düşünüyorsan sürgü konumunu gösteren ders örneğine bak.",
+ "mistake": "Delik sayısı aynı görünen her mızıkada ses dizilimi eşleşmeyebilir. Özellikle aynı serinin farklı akort seçeneklerinde kutu son ekini kontrol et. Ürünün kişisel kullanım niteliği nedeniyle mağazadaki deneme biçimini ve açılmamış ürün değişim koşullarını öğren.",
+ "cost": "Yedek plaka ve saklama kutusu",
+ "value": "Başlangıçta ihtiyacın olan tonları seçip çoklu pakette kullanmadıklarını ayır. Çalgının modeline göre tek başına yedek ses plakası temin edilip edilmediğini sor. Kutu içindeki taşıma kabının boyunu ve bakım aksesuarlarını incele.",
+ "seller": "Seçtiğim ton için üfleme ve çekme notalarını delik sırasıyla gösteren üretici çizelgesini paylaşabilir misiniz?",
+ "question": "İki kayıttaki tını farkını nasıl değerlendirebilirim?",
+ "answer": "Aynı müzisyenin benzer ses yüksekliğinde çaldığı kısa örnekleri bul. Mikrofon ve efekt bilgilerini inceleyip farklı tonlardaki modelleri ayrı değerlendir.",
+ "check1": "Dersin çalgı türünü öğrendim.",
+ "check2": "Nota dizilimini örnekle eşleştirdim.",
+ "check3": "Kutudaki ton işaretini doğruladım."
+}

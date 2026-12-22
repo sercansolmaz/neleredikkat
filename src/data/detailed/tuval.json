@@ -1,0 +1,14 @@
+{
+ "focus": "Şase derinliği ve yüzeyin fırça izine etkisi",
+ "trial": "Tuval seçimine sık kullandığın fırçayla hazırlanmış küçük bir deneme parçasını inceleyerek başla. Mağazadan aynı serinin ince ve iri dokulu örneklerini iste. Kuru yüzeye yandan bakarak dokuma izlerinin ne kadar belirgin olduğunu gör. Kullanacağın boya için astar uyumunu ürün açıklamasından doğrula.",
+ "scenario": "Ayrıntılı portre çalışıyorsan göz ve saç gibi küçük bölümlerde çizginin doku üzerinde nasıl göründüğünü incele. Kenarlarını da boyayıp çerçevesiz sergilemek istediğin bir işte şasenin kalınlığına ve köşelerdeki kumaş katlarına bak. Yan yüzeyler için gereken boyayı hesaba kat.",
+ "mistake": "Etiketteki en ve boyun mevcut çerçeveye uyacağını varsayma. Çerçevenin iç yuvasını ve derinliğini ölç. Tuvalin yan kenarındaki kumaş ve bağlantıların kapladığı toplam kalınlığı satıcıdan iste. Büyük boylarda arka desteklerin yerini de öğren.",
+ "cost": "Hazır gerilmiş tuval ve özel üretim",
+ "value": "Standart ölçüde hazır bir tuvalin bedelini aynı dokuda özel germe hizmetiyle karşılaştır. Sergi için taşıma paketi ve uygun çerçeveyi de fiyatlandır. Bir seri hazırlıyorsan aynı yüzeyi sonraki aylarda temin edip edemeyeceğini sor.",
+ "seller": "Bu tuvalin astarı hangi boya türleri için hazırlanmış ve dıştan ölçülen şase derinliği ne kadar?",
+ "question": "Çevrim içi siparişte yüzey dokusunu nasıl görebilirim?",
+ "answer": "Satıcıdan aynı kumaşın yakınında cetvel bulunan, karşıdan ve yandan ışık alan iki fotoğraf iste. Mevcut tuvalindeki dokumayla aynı alan içindeki görünümü karşılaştır.",
+ "check1": "Astar uyumunu etiketten okudum.",
+ "check2": "Çerçeve yuvasını ölçtüm.",
+ "check3": "Köşelerdeki kumaş katına baktım."
+}

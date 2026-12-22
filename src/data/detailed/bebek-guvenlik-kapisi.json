@@ -1,0 +1,14 @@
+{
+ "focus": "Geçişin konumu ve üreticinin onayladığı ölçü aralığı",
+ "trial": "Bebek güvenlik kapısı için geçişin alt, orta ve üst genişliğini ayrı kaydet. Süpürgelik, korkuluk veya eğimli bölüm varsa ölçü çizimine ekle. Konumu belirterek ölçüleri üreticiye veya yetkili kurulum ekibine gönder. Bu konum için açıkça onaylanan modelleri ve kullanım sınırlarını sor.",
+ "scenario": "İki oda arasındaki geçişte kapı açıkken yetişkinlere kalan net alanı ve mevcut oda kapısının hareketini incele. Merdivenle ilişkili bir konum söz konusuysa o noktaya özel uygunluk bilgisini ve yerinde uzman değerlendirmesini iste. Benzer ölçüde bir oda geçişinin onayını başka yere genelleme.",
+ "mistake": "Ürün adında verilen en geniş açıklığın standart kutuyla karşılandığını varsayma. Üreticinin o model için izin verdiği uzatma parçalarının hangilerinin paketten çıktığını kontrol et. Seçilen modelin yaş ve kullanım uyarılarını kılavuzdan oku.",
+ "cost": "Onaylı ek parçalar ve kurulum",
+ "value": "Ölçüye uygun tam takımın ürün kodlarını teklif üzerinde gösterterek fiyat al. Keşif, uzman montajı ve teslim kontrolünü ayrı sor. Taşınma planın varsa yeni bir yerde uygunluğun yeniden değerlendirilmesi için destek sunulup sunulmadığını öğren.",
+ "seller": "Bu geçiş konumunda üreticinin onayını gösteren kılavuz sayfasını ve gereken tüm parçaların listesini gönderebilir misiniz?",
+ "question": "Gösterilen genişliklerden hangisi günlük geçiş alanını anlatır?",
+ "answer": "Toplam montaj açıklığıyla kanat açıkken iki sabit yan parça arasında kalan net geçiş farklı olabilir. Her ikisini ölçülendirilmiş çizimde ayrı bul.",
+ "check1": "Geçişi farklı yüksekliklerde ölçtüm.",
+ "check2": "Konum uygunluğunu uzmana sordum.",
+ "check3": "Gereken ek parçaları doğruladım."
+}

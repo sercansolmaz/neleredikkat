@@ -1,0 +1,14 @@
+{
+ "focus": "Sabit ayak izinden hareket alanına geçiş",
+ "trial": "Bahçe salıncağı için satıcıdan iki ayrı ölçü takımı iste. İlki ayakların zemindeki en dış noktalarını, ikincisi üreticinin öngördüğü hareket ve çevre boşluklarını göstersin. Seçtiğin yerde bu sınırları işaretle. Yakındaki kapının açılma yönünü, bahçe yolunu ve güneşlik üstünde kalan dalları çizime ekle.",
+ "scenario": "İki kişinin yan yana kitap okuyacağı bir modelde kolçaklar arasındaki net oturma genişliğini ve minderli sırt açısını dene. Mevsim sonu depoya kaldıracaksan sökülebilir parçaların en uzununu ölçtür. Taşıyıcı çerçevenin kapıdan nasıl geçirileceğini kurulum ekibiyle konuş.",
+ "mistake": "Fotoğrafta görünen minder sayısından hareketle kişi kapasitesi belirleme. Üreticinin model için belirttiği kullanım sınırlarını ve zemin koşullarını oku. Satın alacağın varyantın ölçülerinin ilandaki diğer boylarla karışmadığını kutu kodundan doğrula.",
+ "cost": "Güneşlik kumaşı ve kurulum",
+ "value": "Gölgelik kumaşının tek başına değiştirilebildiğini ve yedeklerinin renk kodlarını öğren. Minder kılıflarındaki bakım etiketine bak. Montaj hizmetinin kapsamını, teslim noktasıyla kurulacak bahçe arasındaki taşımayı ve mevsimlik örtü fiyatını sor.",
+ "seller": "Güneşliğin farklı konumları dahil kurulum alanını ve iki kolçak arasında kalan net oturum genişliğini gösterebilir misiniz?",
+ "question": "Minderleri evdeki dolaba kaldırabilir miyim?",
+ "answer": "Oturma ve sırt minderlerinin birleşik mi ayrı mı olduğunu öğren. En geniş parçanın katlanmadan kapladığı boyu dolabın içiyle ve kapı açıklığıyla karşılaştır.",
+ "check1": "Hareket alanını ayrıca işaretledim.",
+ "check2": "Minderli oturumu denedim.",
+ "check3": "Gölgelik yedeğinin kodunu öğrendim."
+}

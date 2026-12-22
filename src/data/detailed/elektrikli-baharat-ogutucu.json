@@ -1,0 +1,14 @@
+{
+ "focus": "Az miktarda baharatın haznede dağılımı",
+ "trial": "Elektrikli baharat öğütücü için satıcının çektiği tanıtımda hazneye kaç kaşık tane konduğunu izle. Bir yemekte kullandığın kadar karabiberle yapılmış bir örnek iste. Çıktı beyaz bir tabağa yayıldığında iri parçalarla ince tozun nasıl dağıldığını ve haznede ne kadar kaldığını incele.",
+ "scenario": "Kahvaltıda doğrudan tabağa baharat ekliyorsan çıkış ağzından dökülen miktarı kontrol edebildiğin bir değirmen işine yarayabilir. Kendi köri karışımını hazırlıyorsan öğütülenleri genişçe bir kâseye aktarırken kenarda birikenleri kolayca alabileceğin çıkarılabilir bir kap sana zaman kazandırır.",
+ "mistake": "Her küçük öğütücüyü tarçın kabuğu veya yağlı tohumlar için uygun kabul etme. Sık kullandığın malzemeleri sırala ve kılavuzun izin verdiği örneklerle karşılaştır. Belirsiz kalanları üreticiye tek tek sor.",
+ "cost": "Ayrı kap ve kapak edinme",
+ "value": "Yoğun kokulu baharatlarla tatlı tariflerinde kullandıklarını ayırmak istiyorsan ikinci haznenin tek başına satılıp satılmadığını araştır. Kokunun temas ettiği kapağın da yedek pakete dahil olup olmadığını öğren.",
+ "seller": "En küçük önerilen porsiyonu ve bu porsiyondan çıkan karabiberi aynı çekimde gösterebilir misiniz?",
+ "question": "Tezgâhta baharat kırıntısı kalmasını nasıl değerlendirebilirim?",
+ "answer": "Öğütme bittiğinde değirmen kaldırılırken çekilmiş bir görüntü iste. Ağız altında kalıntı toplayan çıkarılabilir taban varsa nasıl temizlendiğine bak.",
+ "check1": "Bir yemeklik porsiyonu belirledim.",
+ "check2": "Tariflerimi malzeme listesiyle karşılaştırdım.",
+ "check3": "Yedek kabın kapağını sordum."
+}

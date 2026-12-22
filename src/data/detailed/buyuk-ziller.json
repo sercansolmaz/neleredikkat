@@ -1,0 +1,14 @@
+{
+ "focus": "Vuruştan sonra sesin ne kadar sürdüğünü dinleme",
+ "trial": "Büyük ziller için mağaza denemesine bir müzik cümlesi seçerek başla. Zilin tek vurguyla girdiği ve hemen ardından sessiz bir bölümün geldiği birkaç ölçü belirle. Görevlinin aynı çalım aracıyla benzer şiddette verdiği örneklerde vuruşun başlangıcını, sesin yayılışını ve duyulmaz olduğu noktayı ayrı ayrı not et.",
+ "scenario": "Orkestrada çift zil kullanacaksan parçaların eşleşmesini, tutma kayışlarını ve iki eline gelen ağırlık farkını eğitmeninle incele. Askıda çalınacak tek zil içinse kullanacağın sehpanın kapladığı alanı ve tokmak değişince duyulan tınıyı değerlendir. Kendi prova salonundan tanıdığın bir pasajı referans al.",
+ "mistake": "İnternette yankılı bir salonda kaydedilmiş uzun sesi doğrudan zilin özelliği gibi yorumlama. Kayıt mesafesini ve varsa ek ses işlemlerini sor. Aynı odada alınmış, son vuruştan sonra kesilmeden devam eden iki örneği karşılaştır.",
+ "cost": "Çift eşleşmesi ve koruyucu çanta",
+ "value": "Satış adedini teyit et. Kayışlar, elde tutma pedleri ve taşıma çantası ayrı olabiliyor. Çantanın iç çapını, bölücü kumaşını ve kubbe yüksekliğine bıraktığı payı incele. Sehpa kullanıyorsan uyumlu taşıyıcıyı fiyatlandır.",
+ "seller": "Satılacak zillerin her birinin ağırlığını ve vuruştan sessizliğe kadar uzanan işlenmemiş kaydı paylaşabilir misiniz?",
+ "question": "Topluluk içinde sesin baskınlığını nasıl anlayabilirim?",
+ "answer": "Provada kısa bir bölümün salonun arkasından dinlenmesini iste. Zil vurgusundan sonra diğer çalgıların yeniden seçildiği anı müzisyenlerle değerlendir.",
+ "check1": "Sessizlik içeren pasajı seçtim.",
+ "check2": "Sönme süresini aynı odada dinledim.",
+ "check3": "Satışın çift olduğunu kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Bağlantı yönü ve gereken veri işlevi",
+ "trial": "USB adaptörler için siparişe iki cihazın soketlerini fotoğraflayarak başla. Mevcut kablonun boşta kalan ucunu ve adaptörün takılacağı cihazı aynı çizimde göster. Satıcının fotoğrafındaki fiş ve yuvaları çiziminle eşleştir. Adaptörün veri aktarımı, görüntü çıkışı veya yalnızca güç için sunulduğunu teknik tabloda bul.",
+ "scenario": "Fotoğraf makinesindeki dosyaları dizüstüne taşıyacaksan sık kullandığın bir klasörün aktarım süresini aynı kablo ve diskle karşılaştır. Toplantıda ekran bağlayacaksan dizüstündeki bağlantının görüntü çıkış desteğini üreticiden doğrula. Örnek sunuyu harici ekranda açıp hedef çözünürlükte küçük metinleri incele.",
+ "mistake": "İki ucun fiziksel olarak oturmasına bakarak bütün işlevlerin çalışacağını varsayma. Aynı biçimdeki bağlantı noktalarının desteklediği özellikler farklı olabilir. Adaptörün hangi yönde çalıştığını ve kablonun da gerekli özelliği desteklediğini ayrı ayrı kontrol et.",
+ "cost": "Kısa ara kablo ve taşıma payı",
+ "value": "Geniş gövdeli bir adaptörü takarken yanındaki girişlerin boş kalıp kalmadığını ölç. Koruyucu kılıfın bağlantı çevresini ne kadar daralttığını incele. Ek bir kablo gerekiyorsa kutu içeriğini ve istenen aktarımı sağlayacak kablonun bedelini birlikte değerlendir.",
+ "seller": "Bu adaptörle tarif ettiğim yönde veri aktarımı yapılabildiğini ve gereken bağlantı özelliklerini gösteren belge var mı?",
+ "question": "Birden çok cihazım için tek adaptör yeter mi?",
+ "answer": "Her cihazın bağlantısını, kablo ucunu ve istenen işlevi ayrı satıra yaz. Ortak kalan seçenekleri satıcının destek tablosunda tek tek işaretle.",
+ "check1": "Bağlantı yönünü çizdim.",
+ "check2": "İstenen işlevi tabloda buldum.",
+ "check3": "Yan giriş açıklığını ölçtüm."
+}

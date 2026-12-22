@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuk kenarına varış ve basamak derinliği",
+ "trial": "Evcil hayvan merdiveni seçerken zeminden koltuğun oturulan bölümüne kadar yüksekliği ölç. Minderin ön kenarında ne kadar çöktüğünü not et. Merdivenin toplam yüksekliğini, üst basamağın derinliğini ve koltuğa bitiştiğinde kalan aralığı gösteren çizimi iste. Evcil hayvanının durumuna uygun seçenekleri veteriner hekimle görüş.",
+ "scenario": "Koltuk önünde az yerin varsa merdivenin tabanını kartondan kesip geçiş yoluna yerleştir. Üstten bakınca son basamağın ne kadarının koltuğun çıkıntısı altında kaldığını gör. Merdiveni yatakla koltuk arasında taşımak istiyorsan iki yüksekliği ayrı değerlendir. Birine uygun ölçü diğerine uymayabilir.",
+ "mistake": "Yalnızca basamak sayısı üzerinden zorluk derecesi çıkarmak güçtür. Basamakların tek tek yüksekliklerini ve ayak konabilecek düz alanı sor. Malzemenin yük altında nasıl davrandığına ilişkin üretici açıklamasını ve tabanın kullanılacağı yüzeyleri incele. Uygunluğu belirsizse hayvanı denemeye zorlama.",
+ "cost": "Yedek kılıf ve taban parçaları",
+ "value": "Kumaş dış kaplamanın çıkarılabildiğini ve yıkama sonrasında nasıl kurutulduğunu öğren. Tek basamak örtüsü veya altlık ayrı yenilenebiliyorsa bedelini sor. Katlanan bir modelde kapalı boyu ve taşıma ağırlığını karşılaştır.",
+ "seller": "Üst basamağın koltuk kenarına göre konumunu ve her basamağın kullanılabilir net derinliğini gösterebilir misiniz?",
+ "question": "Merdivenle rampa arasında hangi ölçüleri karşılaştırabilirim?",
+ "answer": "Mobilya yüksekliğini sabit tutarak iki seçeneğin zeminde kapladığı uzunluğu çiz. Hayvanın hareketlerine uygun tercihi veteriner hekimle değerlendir.",
+ "check1": "Koltuk kenarını ölçtüm.",
+ "check2": "Taban şablonunu yerleştirdim.",
+ "check3": "Basamak ölçülerini hekimle görüştüm."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Okulda yardımsız giyme ve konç açıklığı",
+ "trial": "Çocuk kar botu seçerken çocuğun okulda giydiği kışlık çorabı ve kar pantolonunu yanında götür. Oturabileceği bir yerde iki botu da kendi başına giymesini iste. Dili içeri kaçıyor mu, astar topukta toplanıyor mu ve kapanan bantları yeniden açabiliyor mu gözle.",
+ "scenario": "Okulda iç ayakkabıya geçiliyorsa botların kolay çıkarılması ve dolapta dik durabildiği yükseklik önem kazanır. Kar tatili için alıyorsan pantolonun iç paçasıyla botun üst kısmını birlikte dene. Paça bot ağzını örtünce kapama parçası rahatsız ediyor mu çocuğa sor.",
+ "mistake": "Beden tablosundaki iç uzunluğu çocuğun ayak uzunluğu gibi okuma. Her iki ayağını markanın ölçüm tarifine göre ölçtür. Çocuğun yürürken topuğunun nasıl hareket ettiğine ve ayağının hangi bölümünde sıkışma hissettiğine bak. Gelecek yıl için fazladan payı tek ölçüt yapma.",
+ "cost": "Çıkarılabilir astar ve yedek içlik",
+ "value": "Çocuk botu çıkarınca astar da dışarı geliyorsa kendi başına geri yerleştirebildiğini gör. Yedek içliğin istenen numarada bulunup bulunmadığını öğren. İsim yazılabilen etiket ve yedek parça fiyatını okul ihtiyaçlarına göre değerlendir.",
+ "seller": "Bu numarada botun üst çevresi ne kadar açılıyor ve içlik çıkarılmadan günlük kullanım mümkün mü?",
+ "question": "Çocuk sağ ve sol botu nasıl ayırt edebilir?",
+ "answer": "Botların içindeki işaretleri ve dış yandaki kapanışları birlikte inceleyin. İkisini yan yana koyup ayırt edebildiğini gör. Benzer botların bulunduğu okulda isim alanını da kontrol et.",
+ "check1": "Çocuğumun botları giymesini izledim.",
+ "check2": "Pantolonun iç paçasını denettim.",
+ "check3": "Okul dolabının yüksekliğini ölçtüm."
+}

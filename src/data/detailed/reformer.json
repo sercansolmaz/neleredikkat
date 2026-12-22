@@ -1,0 +1,14 @@
+{
+ "focus": "Ders hareketlerinde taşıyıcı alan ve stüdyo yerleşimi",
+ "trial": "Reformer seçerken eğitmeninle daha önce kullandığın cihazın modelini not et. Ray boyunca hareket eden platformun enini ve hareket aralığını, omuz dayanaklarının konumunu ve ayak barındaki ayar seçeneklerini karşılaştır. Mağazada uzman eşliğinde tanıtım randevusu al. Sana uygunluğu eğitmeninle birlikte değerlendir.",
+ "scenario": "Ev için katlanabilir bir ürün düşünüyorsan kullanım konumunun yanı sıra saklama konumundaki yüksekliği ve iki konum arasında gereken alanı sor. Stüdyoda birden fazla cihaz bulunacaksa eğitmenin dolaşım yolunu ve aksesuar depolamasını yerleşim çizimine ekle. Üreticinin kullanım sınıfını kontrol et.",
+ "mistake": "Yay renklerinin farklı markalarda aynı özellikleri anlattığını varsayma. Üretici tablosunu eğitmenine göster. Ek kutu, sıçrama tahtası veya diğer aksesuarların denediğin modelle uyumunu doğrulat. Kurulum ve teknik kontroller için yetkili hizmet iste.",
+ "cost": "Teslimat ve dönemlik bakım",
+ "value": "Kapı genişliği, merdiven dönüşleri ve asansör ölçülerini nakliye ekibine bildir. Kurulum sonrası kontrolü, önerilen servis aralığını ve değişen parçaların ücretini al. Ticari kullanım için hizmet kapsamının değişip değişmediğini sor.",
+ "seller": "Teşhirdeki modelin platform ölçülerini ve pakete dahil aksesuarlarla ilk bakımın bedelini paylaşabilir misiniz?",
+ "question": "Kısa deneme randevusundan sonra hangi ayrıntıları kaydetmeliyim?",
+ "answer": "Eğitmenle uygun bulduğun ayarların o modeldeki karşılıklarını ve platformun hareket hissini not et. Satın alma öncesinde farklı bir sürüm gönderilip gönderilmeyeceğini kontrol et.",
+ "check1": "Platform genişliğini karşılaştırdım.",
+ "check2": "Dolaşım alanını çizime ekledim.",
+ "check3": "Yetkili bakım teklifini aldım."
+}

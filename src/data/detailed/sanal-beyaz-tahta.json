@@ -1,0 +1,14 @@
+{
+ "focus": "Misafir katılımı ve oturum sonunda notları toplama",
+ "trial": "Sanal beyaz tahta denemesinde örnek bir proje alanı oluştur. Bir başlık, birkaç renkli not ve aralarında bağlantılar ekle. Kendi ikinci cihazında misafir görünümünü aç. Katılımcının hesap oluşturmadan not bırakıp bırakamadığını, başka çerçevelere geçişi ve çalışmayı hangi biçimde indirebildiğini kontrol et.",
+ "scenario": "Ders veriyorsan telefondan giren bir öğrencinin hedef bölümü bulmasını ve yazı eklemesini dene. Ekip çalıştayında kullanacaksan zamanlayıcı, oylama ve grupların ayrı alanlara ayrılması seçeneklerine bak. Sunum sırasında herkesin aynı bölümü görmesi için gereken adımları önceden incele.",
+ "mistake": "Ücretsiz plandaki tahta sayısını aynı anda düzenlenebilen proje sayısıyla karıştırma. Arşivdeki bir tahtaya dönüp düzeltme yapmak istediğinde hangi hakların kaldığını öğren. Dışa aktarılan dosyada küçük yazıların ve Türkçe karakterlerin görünüşünü incele.",
+ "cost": "Düzenleyici koltuğu ve tek seferlik konuklar",
+ "value": "Sürekli çalışan kişilerle yalnızca toplantı günü katılanları ayrı say. Davet edilen bir misafir düzenleme istediğinde ücretli kullanıcıya dönüşme koşullarını öğren. Büyük görsel indirme ve geçmiş sürümleri açma özelliklerini paket fiyatına dahil et.",
+ "seller": "Bir günlük çalıştaya davet ettiğim katılımcılar kendi hesaplarını açmadan hangi araçları kullanabilir ve oturumdan sonra erişimleri nasıl yönetilir?",
+ "question": "Sonuçları belgeye dönüştürmek kolay mı?",
+ "answer": "Örnek tahtadaki çerçeveleri sıralayıp çok sayfalı çıktı al. Bir notu sayfa sınırına yaklaştırarak kesilen yer olup olmadığına ve bağlantıların korunmasına bak.",
+ "check1": "Misafir ekranından not ekledim.",
+ "check2": "Çerçeve sırasını çıktıda doğruladım.",
+ "check3": "Geçici katılımcı bedelini sordum."
+}

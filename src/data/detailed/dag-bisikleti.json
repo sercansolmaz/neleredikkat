@@ -1,0 +1,14 @@
+{
+ "focus": "Kadro erişimi ve gerçek kullanım rotası",
+ "trial": "Dağ bisikleti için rotalarını düşünerek orman yolu, şehir içi bağlantı ve daha teknik parkurların haftandaki yerini yaz. Bu listeyle uzman bisiklet mağazasına git. İki komşu kadro boyunu aynı koşullarda deneme randevusu iste. Sele ve gidona erişiminin uzman tarafından sana göre değerlendirilmesini sağla.",
+ "scenario": "Şehir içinden bisikletle parkura gidiyorsan dönüşte kullanacağın bagaj ya da çamurluk için uygun aksesuar seçeneklerini öğren. Araçla uzak parkurlara gidiyorsan taşıyıcı uyumunu, gövde ağırlığını ve servis noktasının mesafesini incele. Kiralık bir örnekle eğitimli rehber eşliğinde deneyim kazanmayı değerlendirebilirsin.",
+ "mistake": "Tekerlek boyutunu kadro bedeni yerine kullanma. Aynı tekerlekle farklı gövde uzunlukları sunulabilir. Mağazada denediğin yıl, model ve donanım paketini yaz. İnternetteki fiyatı karşılaştırırken seçili kadro kodunu da eşleştir.",
+ "cost": "İlk hazırlık ve uzman bakımı",
+ "value": "Kutudaki pedal, aksesuar ve servis hizmetlerinin tam listesini al. Süspansiyon ve diğer parçaların üretici bakım planına göre yetkili servisten dönemlik fiyat iste. Kullanımına uygun kişisel ekipmanları bütçene ekle.",
+ "seller": "Denediğim kadro boyunun geometri çizimini ve satışa dahil ilk kontrol hizmetlerini paylaşabilir misiniz?",
+ "question": "İkinci el bir aday için hangi belgeyi istemeliyim?",
+ "answer": "Servis tarihlerini ve sonradan değişen parçaların listesini iste. Üretici donanım tablosuyla karşılaştırdıktan sonra teknik durumu bağımsız bisiklet uzmanına satın almadan önce incelet.",
+ "check1": "Rotamı mağazaya anlattım.",
+ "check2": "İki kadro boyunu karşılaştırdım.",
+ "check3": "Servis teklifini bütçeye ekledim."
+}

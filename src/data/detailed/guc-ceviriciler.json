@@ -1,0 +1,14 @@
+{
+ "focus": "Cihaz etiketiyle çevirici teklifinin eşleşmesi",
+ "trial": "Güç çeviriciler için teklif istemeden önce kullanmayı planladığın cihazların tam modelini ve üretici etiketindeki bilgileri kaydet. Hangi cihazların aynı anda çalışmasının beklendiğini yaz. Mevcut enerji kaynağının ve kullanım ortamının uygunluğunu yetkili elektrik uzmanına değerlendirterek ihtiyaç duyulan ürün türünü netleştir.",
+ "scenario": "Seyahatte tek bir cihaz için çözüm arıyorsan önce cihaz üreticisinin mevcut adaptörle ilgili açıklamasını sor. Sabit bir çalışma alanında birden çok cihaz düşünüyorsan ilgili uzmana yerinde keşif yaptır. Kurulum, servis ve ortam gereksinimlerinin teklif üzerinde ayrı görünmesini iste.",
+ "mistake": "Satış başlığında öne çıkan güç değerini bütün çalışma koşullarına genelleme. Üreticinin sürekli ve kısa süreli değerleri hangi koşullarda açıkladığını uzmana incelet. Fiş biçiminin eşleşmesini tek başına teknik uygunluk kabul etme. Bağlantı ve kontrol işlemlerini uzman ekibe bırak.",
+ "cost": "Kurulum ve aksesuar gideri",
+ "value": "Tam sistem teklifinde gereken bağlantı parçalarının ve profesyonel işçiliğin bulunup bulunmadığını öğren. Kullanım yerinde verilecek teknik destekle servise gönderim koşullarını karşılaştır. Satıcının ayrıca önerdiği aksesuarların gerekçesini uzmana sor.",
+ "seller": "Listemdeki cihazlar için uygunluğu gösteren üretici belgelerini ve teslimde yapılacak uzman kontrollerini paylaşabilir misiniz?",
+ "question": "İki modelin katalog değerleri neden doğrudan kıyaslanamayabilir?",
+ "answer": "Süre, ortam ve yük koşulları farklı olabilir. Her iki üreticiden aynı kullanım senaryosuna karşılık gelen değerleri isteyip teknik değerlendirmeyi yetkili uzmana yaptır.",
+ "check1": "Cihaz kodlarını ve etiketleri topladım.",
+ "check2": "Kullanım ortamını uzmana anlattım.",
+ "check3": "Kurulum giderini teklifte gördüm."
+}

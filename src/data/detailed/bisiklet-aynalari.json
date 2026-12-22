@@ -1,0 +1,14 @@
+{
+ "focus": "Gidon biçimi ve sürüş konumundan görünen alan",
+ "trial": "Bisiklet aynaları için gidonun biçimini, elciğin uç yapısını ve yakınındaki kumandaları gösteren bir fotoğraf hazırla. Uzman mağazaya bağlantı yerinin hangi ölçüsünün gerekli olduğunu sor. Üreticinin desteklediği modelleri karşılaştır. Bisiklet hareketsizken olağan oturuşunda aynada kolunun ne kadar yer kapladığını değerlendir.",
+ "scenario": "Şehir içinde çantayla kullandığın bir bisikletin varsa omuz askısı ve montunla görüş alanını kontrol et. Katlanır bir modelde aynanın kapandığında taşıma boyuna etkisini mağazada incele. Görevlinin katlama sırasında hangi parçaların konum değiştirdiğini göstermesini iste. Teknik montajı uzmana bırak.",
+ "mistake": "İki yönlü ürün ifadesinin hem sağ hem sol ayna içeren paket anlamına geldiğini varsayma. Tek bir parçanın iki tarafa da uyabilmesi ile çiftli set arasında fark vardır. Sipariş kodundaki sağ ve sol açıklamasını doğrula.",
+ "cost": "Bağlantı aparatı ve yedek yüzey",
+ "value": "Gidon için gerekli adaptörün kutuda bulunup bulunmadığını öğren. Aynanın yalnızca yansıtıcı bölümünün değiştirilebildiği seçeneklerde yedek fiyatını sor. Montaj ve son ayar hizmetini paket tutarına ekle.",
+ "seller": "Bisikletimin mevcut elciğiyle uyumlu bağlantı türü hangisi ve ayna dahil toplam dış genişlik ne kadar değişir?",
+ "question": "Dar kapıda kullanım için hangi ölçü önemlidir?",
+ "answer": "Gidonun iki uç arasındaki mevcut enini ölç. Aynanın taşıma konumundaki çıkıntısını öğren. Depo kapısı ve asansör açıklığıyla bu yeni genişliği karşılaştır.",
+ "check1": "Gidon biçimini mağazaya gösterdim.",
+ "check2": "Duruşuma göre görüşü değerlendirdim.",
+ "check3": "Sağ ve sol paketini ayırdım."
+}

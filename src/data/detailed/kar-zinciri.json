@@ -1,0 +1,14 @@
+{
+ "focus": "Lastik ebadı ve araç kılavuzunda izin verilen seçenekler",
+ "trial": "Kar zinciri ararken araç park hâlindeyken mevcut lastiklerin yanaklarında yazan tam ebatları kaydet. Ön ve arka lastiklerin kayıtlarını ayrı tut. Aracın model yılına ait kullanım kılavuzunda zincirle ilgili bölümü bulup mevcut jant ve lastik birleşimine ilişkin açıklamayı yetkili servise göster.",
+ "scenario": "Mevsimlik lastik değiştiren biriysen yazlık takımla aldığın uyum bilgisinin kışlık takım için de geçerli olduğunu varsayma. Birden fazla araç için filo alışverişi yapıyorsan araç modelinin yanına her aracın güncel lastik ölçüsünü ve üreticinin izin verdiği ürün sınıfını ayrı satırlara yaz.",
+ "mistake": "Jant çapının aynı olması tek başına yeterli bir eşleşme sağlamaz. Satıcının ürün kodu tablosunda lastik ölçüsünün tamamını bul. Araç üreticisinin getirdiği kısıtlamalarla zincir tablosu uyuşmuyorsa siparişi ertele ve ilgili araç için yazılı teyit iste.",
+ "cost": "Takım içeriği ve taşıma çantası",
+ "value": "Farklı ilanlardaki takım ifadesinin kaç parça içerdiğini açtır. Ürünün tam kodunu, saklama kutusunun boyutunu ve eksik parça durumunda sunulan desteği karşılaştır. Ambalaj açılmadan önce ölçü değişimi seçeneklerini öğren.",
+ "seller": "Seçtiğim zincir koduyla mevcut lastik ebadını aynı satırda gösteren güncel üretici tablosunu paylaşabilir misiniz?",
+ "question": "Aynı aracın başka donanım paketine ait yorumlara güvenebilir miyim?",
+ "answer": "Yorumdaki aracın jant ve lastik seçeneği seninkinden farklı olabilir. Kendi aracının üretim yılı ve donanımı üzerinden servisle eşleştirme yap.",
+ "check1": "Ön ve arka ebatları kaydettim.",
+ "check2": "Kılavuzdaki kısıtlamaları servise sordum.",
+ "check3": "Ürün kodunu tabloda doğruladım."
+}

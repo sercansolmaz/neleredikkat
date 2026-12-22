@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun alanına uygun dönüş ve kutu içeriği",
+ "trial": "Uzaktan kumandalı araba için evde ayırabileceğin boşluğun enini ölç. Satıcıdan düz bir alanda düşük hızda tam dönüşü gösteren bir video iste. Katalogdaki araç uzunluğunun yanında dönerken ne kadar yer kullandığına bak. Ambalajdaki yaş bilgisi ve kullanım ortamı açıklamasını kontrol et.",
+ "scenario": "Salonda oynamak için alıyorsan kumandanın elde nasıl tutulduğunu ve yön düğmelerinin küçük ellere göre aralığını incele. Kardeşler aynı anda iki araç kullanacaksa aynı modelin bağımsız kumandalarla birlikte çalışıp çalışmadığını mağazada gösterterek gör. Farklı renkleri bu özelliğin kanıtı sayma.",
+ "mistake": "Kutuda pil dahil ifadesi yalnızca arabanın güç paketini anlatabilir. Kumanda için gereken parçaları, kutudan çıkan şarj aksesuarlarını ve üretici talimatlarını ayrı ayrı oku. İlk gün ayrıca alınması gerekenleri listele.",
+ "cost": "Orijinal yedek paket ve lastikler",
+ "value": "Seçtiğin model için üreticinin onayladığı yedek paketin sipariş kodunu sor. Kaybolabilecek kumanda ve aşınabilecek lastiklerin tek başına bulunmasını araştır. İkinci bir araçla ortak kullanabileceğin aksesuarları üretici listesinden doğrula.",
+ "seller": "Araç ve kumanda için kutuda ayrı ayrı neler geliyor ve tanıtımdaki oyun süresi hangi koşullarda ölçülmüş?",
+ "question": "Halıda ve düz zeminde davranışı nasıl karşılaştırabilirim?",
+ "answer": "Üreticinin izin verdiği yüzeyleri belirle. Aynı modelin farklı zeminlerde kalkışını ve yön değiştirmesini gösteren görüntüleri iste. Evindeki halının dokusunu örnektekiyle karşılaştır.",
+ "check1": "Dönüş alanını salonla karşılaştırdım.",
+ "check2": "Kumanda için gerekenleri yazdım.",
+ "check3": "Yedek paketin kodunu öğrendim."
+}

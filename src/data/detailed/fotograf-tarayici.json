@@ -1,0 +1,14 @@
+{
+ "focus": "Albümdeki baskılar ve film şeritleri",
+ "trial": "Fotoğraf tarayıcı seçimine arşivinden küçük bir deneme dosyası ayırarak başla. Beyaz kenarlı bir aile fotoğrafı, koyu gölgeli bir sokak görüntüsü ve arkasında tarih yazan bir baskı seç. Satıcıdan otomatik düzeltmeleri kapatıp açarak aldığı taramaları özgün dosya boyutunda incelemek için iste.",
+ "scenario": "Kutular dolusu benzer boyda baskın varsa her fotoğrafı ayrı bir dosyaya ayıran yazılımın kenarları nasıl kırptığına bak. Film negatiflerini de aktaracaksan arşivindeki şerit genişliğini ve kare düzenini belirle. Üreticinin desteklediği film tutucular arasında aynı biçimi ara.",
+ "mistake": "Baskı taramasından alınan büyütülmüş bir örneğe bakıp negatif performansına karar verme. Kendi filminle aynı türde bir negatiften elde edilen görüntüyü iste. Saç tellerini, gölge içindeki dokuları ve kadraj kenarlarını yakınlaştırarak incele.",
+ "cost": "Film tutucular ve arşiv alanı",
+ "value": "Deneme taramasının kapladığı alanı toplam kare sayınla çarp. Düzenlenmiş kopyalar için de yer ayır. Kutuda bulunmayan film tutucuları ve ayrıca lisanslanan renk düzenleme araçlarını toplam bütçeye ekle.",
+ "seller": "Bilgisayarımın işletim sisteminde film tarama menüsünü ve kutudan çıkan tutucuları görebilir miyim?",
+ "question": "Baskıların arkasındaki notları fotoğraflarla nasıl eşleştirebilirim?",
+ "answer": "Çift taraflı tarama sunan yazılımın örnek dosya adlarını incele. Ayrı geçiş yapıyorsan ön ve arka görüntüler için aynı sıra numarasına farklı son ekler verebildiğini kontrol et.",
+ "check1": "Albümden farklı baskılar ayırdım.",
+ "check2": "Film tutucunun ölçüsünü öğrendim.",
+ "check3": "Örnek taramanın boyutunu hesapladım."
+}

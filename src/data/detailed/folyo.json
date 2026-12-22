@@ -1,0 +1,14 @@
+{
+ "focus": "Rulo eni ve tek parçada kaplanan yüzey",
+ "trial": "Mutfak folyosu almadan önce sık kullandığın servis kaplarının ağız ölçülerini al. Bir kâğıdı kabın üstüne serip kenarlarından tutmak istediğin payı katla. Kâğıdı açarak gereken eni ve boyu ölç. Rulonun hangi yönde açılmasıyla daha az artık kalacağını iki farklı yerleşimde hesapla.",
+ "scenario": "Küçük sandviçleri tek tek paketleyeceksen maket boyutunda birkaç kâğıt kesip bir rulo genişliğinden kaç parça çıkacağını say. Geniş tepsileri kapatmak için alıyorsan ek yerinden kaçınabileceğin eni bul. Ürün etiketinden gıdayla temas ve planladığın kullanım koşulları için verilen bilgileri oku.",
+ "mistake": "Yalnızca uzunluk değerine bakarak farklı enlerdeki ruloları sıralama. İki ölçüyü aynı birime getirip çarparak toplam alanı bul. Kendi örneğinde artan dar şeritlerin kullanılabilirliğini düşün. Kalınlık belirtilmişse benzer özellikteki seçenekleri yan yana getir.",
+ "cost": "Kesim aparatı ve dolum rulosu",
+ "value": "Tezgâh üstü bir dağıtıcın varsa iç yatak uzunluğunu ve kabul ettiği rulo çapını ölç. Karton göbeğin boyunu, kutulu ürünün kesim biçimini ve yedek rulo maliyetini sor. Tek kap için kullandığın boydan yaklaşık sarım sayısını çıkar.",
+ "seller": "İlandaki ölçülere karton göbek dahil mi ve folyonun net eniyle toplam uzunluğu ambalajda nasıl belirtilmiş?",
+ "question": "Kısa ama geniş rulo ne zaman avantaj sağlar?",
+ "answer": "Tek parçada kapatmak istediğin tepsinin çevresinde gereken katlama payını hesaba kat. Dar ruloyla üst üste getireceğin parçaların toplam alanını karşılaştır.",
+ "check1": "Kâğıtla katlama payını buldum.",
+ "check2": "İki rulonun alanını hesapladım.",
+ "check3": "Dağıtıcı iç ölçüsünü kontrol ettim."
+}

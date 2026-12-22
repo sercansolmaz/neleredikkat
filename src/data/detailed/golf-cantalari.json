@@ -1,0 +1,14 @@
+{
+ "focus": "Sopa bölmeleri ve dolu çantanın dengesi",
+ "trial": "Golf çantaları arasında seçim yaparken bir turda yanında taşıdığın sopaları ve aksesuarları say. Mağazada mümkünse kalın saplı vuruş sopanı, birkaç demiri ve başlık kılıflarını aday çantaya yerleştir. Ortadaki sopayı tek elle çıkarırken diğer sapların da yukarı kalkıp kalkmadığını izle.",
+ "scenario": "Sahayı yürüyerek dolaşıyorsan iki askıyı kendi boyuna ayarlayıp yüklü çantayla kısa bir yürüyüş yap. Ayaklı modelin zemine bırakıldığında hangi açıyla durduğuna bak. Taşıma arabası kullanıyorsan sabitleme kayışını geçirdiğinde top cebine ve içecek bölmesine erişimini dene.",
+ "mistake": "Üstte gördüğün bölme sayısını tabana kadar inen ayırıcı sayısı sanma. İç kumaşın nerede bittiğini gösteren bir fotoğraf iste. Geniş saplı sopalar için ayrılmış gözün hem ağız ölçüsünü hem alt kısımdaki kullanılabilir alanını öğren.",
+ "cost": "Yağmur başlığı ve askı yenileme",
+ "value": "Yağmur başlığının kutudan çıktığını ve sopaların kılıfları üzerindeyken kapanabildiğini kontrol et. Askılar çıkarılabiliyorsa tekil satış bedelini sor. Arabaya özel ek tutucu gerekiyorsa çantayla birlikte fiyatlandır.",
+ "seller": "Üst bölmelerin hangilerinde tabana kadar ayrı astar var ve en geniş gözün iç ölçüsü nedir?",
+ "question": "Otomobilin bagajına sığacağını nasıl anlarım?",
+ "answer": "En uzun sopan yerindeyken başlıktan çanta tabanına kadar ölçü al. Bagajın giriş açıklığını ve içteki çapraz mesafeyi ayrı ayrı karşılaştır.",
+ "check1": "Kalın sapı bölmeye yerleştirdim.",
+ "check2": "Dolu çantayla kısa mesafe yürüdüm.",
+ "check3": "Kayış takılıyken cepleri kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Beşik bağlantısı ve sessiz çalışma seçenekleri",
+ "trial": "Dönence seçmeden önce beşiğin marka ve modelini bir yere yaz. Üst kenarın profilini gösteren bir fotoğrafla birlikte üreticiye gönder. Bağlantı parçasının o beşikle kullanımının açıkça onaylandığı belgeyi iste. Fotoğraftaki beşik seninkine benziyor diye uyum varsayma.",
+ "scenario": "Gün içinde yalnızca hareketli figürleri göstermek istiyorsan müziğin bağımsız kapanıp kapanmadığını mağaza örneğinde dinle. Akşamları başka bir odadan kumanda etmeyi düşünüyorsan kumandanın hangi işlevleri desteklediğini öğren. Bazı modellerde ses düzeyini değiştirmek için yine ana üniteye dönmek gerekebilir.",
+ "mistake": "Seçenek menüsündeki her rengi aynı kutu içeriğiyle eşleştirme. Görseldeki ahşap kol, müzik kutusu ve figürler farklı satıcılarda ayrı ürünler olarak listelenebilir.",
+ "cost": "Askı kolu ve müzik modülü",
+ "value": "Tam set fiyatını oluştururken yalnızca üreticinin birlikte kullanılmasını onayladığı bileşenleri hesaba kat. Müzik kutusu ayrıysa çalışma süresinin ayarlanabilmesi için ne kadar ek ödeme yaptığını hesapla.",
+ "seller": "Bu beşik modeli için üreticinin uyumluluk belgesini ve dönencenin kullanımının ne zaman sonlandırılacağına ilişkin kılavuz bölümünü gönderebilir misiniz?",
+ "question": "Melodi bitince dönme de durur mu?",
+ "answer": "Mağaza görevlisinden kısa programı başlatıp sonuna kadar göstermesini iste. Ses kesildikten sonra motorun ve varsa ışığın davranışını gözle. Programı yeniden açınca eski ses ayarının korunup korunmadığını da dinle.",
+ "check1": "Beşiğimin model kodunu doğruladım.",
+ "check2": "Kutudaki bağlantı parçalarını öğrendim.",
+ "check3": "Sessiz modu çalışırken izledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Ders sonunda ortaya çıkacak çalışma ve malzemeler",
+ "trial": "Sanat atölyesi ilanındaki bitmiş eserin kim tarafından ve kaç oturumda hazırlandığını sor. Eğitmenden ilk kez katılanların aynı sürede tamamladığı birkaç farklı örnek göstermesini iste. Çalışmanın hangi aşamalarının önceden hazırlandığını ve hangi bölümlerinde kendi tasarımını yapabileceğini öğren.",
+ "scenario": "Arkadaşlarınla tek akşamlık bir etkinliğe gidiyorsan herkesin eserini aynı gün götürüp götüremeyeceğini netleştir. Belirli bir tekniği öğrenmek istiyorsan eğitmenin uygulama yaptıktan sonra bireysel düzeltmelere ayıracağı süreyi ve bir sonraki derste nasıl ilerleyeceğini sor.",
+ "mistake": "İlanda bütün malzemeler dahil yazdığı halde fotoğraftaki büyük boy tuval veya özel çerçeve ek seçenek olabilir. Standart paketteki yüzey ölçüsünü, renk çeşitlerini ve ortak kullanılan araçları ayrı ayrı listele.",
+ "cost": "Son işlem ve teslimat",
+ "value": "Kuruma, çerçeveleme veya atölyede yapılacak başka bir işlem gerekiyorsa teslim tarihini öğren. Yeniden gelmen mümkün olmayacaksa paketleme ve kargo ücretini sor. Malzeme yenileme ücretinin hangi aşamada doğacağını netleştir.",
+ "seller": "İlk kez katılan birinin standart paketle hazırladığı örneği ve o günkü grubun azami katılımcı sayısını paylaşabilir misiniz?",
+ "question": "Kendi çizimimi götürmek istiyorsam nasıl hazırlanmalıyım?",
+ "answer": "Eğitmene düşündüğün çalışmanın boyutunu ve tekniğini önceden anlat. Çizimin ayrıntı düzeyinin ayrılan sürede tamamlanabilir olup olmadığını ve hangi biçimde getirmen gerektiğini öğren.",
+ "check1": "Başlangıç düzeyinden örnek gördüm.",
+ "check2": "Tuval ölçüsünü ve araçları öğrendim.",
+ "check3": "Eserin teslim gününü netleştirdim."
+}

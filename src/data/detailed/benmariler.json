@@ -1,0 +1,14 @@
+{
+ "focus": "Servis kaplarının derinliği ve menü yerleşimi",
+ "trial": "Benmariler için planladığın bir öğünün tüm yemeklerini kâğıda yaz. Her birinin yanına aynı anda serviste bulunması gereken porsiyonu ekle. Satıcının ölçü çiziminde büyük ve küçük kapların birlikte nasıl yerleştirildiğini bul. Mevcut gastronom küvetlerinin kenarlarını ve derinliklerini üreticinin desteklediği ölçülerle karşılaştır.",
+ "scenario": "Açık büfede müşterinin ulaşacağı servis yönünü, kapakların açık konumunu ve kepçe koyulacak alanı incele. Personelin porsiyon verdiği bir tezgahta ise dolu kabın değişeceği tarafta ne kadar yer kaldığını ve yedek kapların nerede bekleyeceğini planla. İşletmenin gıda sorumlusuna ürün uygunluğunu değerlendir.",
+ "mistake": "Çok sayıda kap görünen görselin bütün paketi temsil ettiğini varsayma. Ara kayıtlar, kapaklar ve küvetler ayrı kalemler olabilir. Sıcak tutma ile pişirme işlevlerini karıştırmadan satın alacağın modelin üretici açıklamasını kontrol et.",
+ "cost": "Yedek küvet ve kurulum",
+ "value": "İkinci servis turuna gereken küvetleri de say. Kapaklarla ara parçaların fiyatını ve kurulum yerinin uzman ekip tarafından hazırlanması için teklif al. Temizlik amacıyla ayrılan parçaların yıkama alanına sığacağını ölç.",
+ "seller": "Tam ve küçük kapların birlikte kullanıldığı yerleşimleri, izin verilen küvet derinliklerini ve kutu içeriğini paylaşabilir misiniz?",
+ "question": "Servis sırasında hangi hareketi prova edebilirim?",
+ "answer": "Mağazadaki boş ve kapalı cihazda görevlinin bir küveti kaldırıp diğerini yerleştirmesini izle. Kapak ve servis gereçlerinin bu harekete engel olup olmadığını değerlendir.",
+ "check1": "Menüyü kaplara dağıttım.",
+ "check2": "Küvet derinliklerini eşleştirdim.",
+ "check3": "Servis yönünü belirledim."
+}

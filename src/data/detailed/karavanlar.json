@@ -1,0 +1,14 @@
+{
+ "focus": "Gece düzenine geçince içeride kalan alan",
+ "trial": "Karavanlar için mağaza veya kiralama alanında bir akşamın küçük provasını yap. Masayı yatağa dönüştürmesi için görevliden yardım iste. Yataklar açıkken tuvalet kapısının, buzdolabının ve dolapların ne kadar açıldığını kontrol et. Her gece taşınacak minderlerin, sandalyelerin ve kişisel çantaların yerini belirle.",
+ "scenario": "Sık şehir değiştireceksen kurulum ve toplama sırasında ayıracağın süreyi bir kiralama deneyiminde not et. Uzun süre aynı kamp alanında kalmayı planlıyorsan iç oturma düzenini ve yağmurlu günlerde herkesin içeride kullanabileceği alanı düşün. Seyahat koltuğu sayısıyla yatak sayısını ayrı doğrula.",
+ "mistake": "İlandaki boş ağırlıktan yola çıkarak bütün ekipmanınla yolculuk yapılabileceğini varsayma. Araç belgelerini ve tam donanımlı ağırlığı bağımsız uzmana incelet. Çekme karavanda kendi aracınla uyum ve kullanım koşullarını ilgili yetkili kurumlardan doğrula.",
+ "cost": "Kamp yeri ve kışlık park",
+ "value": "Yıl içinde ayırabileceğin gece sayısına göre park, bakım ve kamp alanı giderlerini hesapla. Tente ve taşıyıcı gibi sonradan eklenen parçaların teklif kapsamını sor. İkinci elde yaşam bölümünün profesyonel incelemesini de fiyatlandır.",
+ "seller": "Tüm yataklar açıkken iç geçiş yolunu ve satışa dahil sabit donanımları görüntülü gösterebilir misiniz?",
+ "question": "Kısa kiralama denemesinde neyi ölçebilirim?",
+ "answer": "Yatağa dönüşen yüzeyin net boyunu, sırt dayanağıyla masa arasındaki mesafeyi ve kendi mutfak kaplarının sığdığı çekmeceyi ölç. Her gün yer değiştiren eşyaları listele.",
+ "check1": "Yatakları açık halde gördüm.",
+ "check2": "Seyahat koltuklarını belgede doğruladım.",
+ "check3": "Park giderini bütçeye ekledim."
+}

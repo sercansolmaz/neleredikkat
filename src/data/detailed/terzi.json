@@ -1,0 +1,14 @@
+{
+ "focus": "Prova sırası ve geri dönüşü zor kesimler",
+ "trial": "Terziye götüreceğin giysinin üstünde rahatsız olduğun noktaları hareket ederek belirle. Ceketi iliklediğinde oluşan çekmeyi veya yürürken dönen yan dikişi aynada göster. Terziden bir tarafta önerdiği değişikliği geçici biçimde işaretlemesini iste. Diğer tarafla farkını ön, yan ve arka görünüşte karşılaştır.",
+ "scenario": "Pantolon paçasını kısaltacaksan giyeceğin ayakkabıyı ve kemeri provaya götür. Elbisenin boyu ve beli birlikte değişecekse önce üst kısmın oturuşunu konuş. Bel çizgisinin yeri değiştiğinde etek ucunun nerede kaldığını ikinci kez kontrol etmek için prova takvimine zaman ekle.",
+ "mistake": "Eski bir giysinin ölçüsünü yeni kumaşa aynen taşıtmak beklediğin sonucu vermeyebilir. Yanında getirdiğin örnekte sevdiğin ayrıntıyı tarif et. Kumaşın esnemesi, astarın bolluğu ve içeride kalan dikiş payı için terzinin önerisini dinle.",
+ "cost": "Astar, aksesuar ve ek prova",
+ "value": "Kol kısaltmada manşet düğmelerinin, paçada orijinal dikişin ve ceket daraltmada astarın nasıl ele alınacağını sor. Kumaş ve fermuarı kimin temin edeceğini netleştir. İlk provadan sonraki düzeltmelerin bedelini öğren.",
+ "seller": "Kesimden önce işaretli hâliyle tekrar prova yapabilir miyiz ve teslim fişinde hangi işlemler yazacak?",
+ "question": "Teslim günü kısa bir provada nelere bakabilirim?",
+ "answer": "Giysiyi normalde kullandığın parçalarla giyip otur, yürü ve kollarını uzat. Cep ağızlarının duruşunu ve iki tarafın hizasını aynada incele.",
+ "check1": "Ayakkabımı provaya götürdüm.",
+ "check2": "Değişiklikleri işaretli hâlde gördüm.",
+ "check3": "Astar işçiliğini teklife eklettim."
+}

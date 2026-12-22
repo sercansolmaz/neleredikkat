@@ -1,0 +1,14 @@
+{
+ "focus": "Kanal düzeni ve televizyon kumandasıyla geçiş",
+ "trial": "Uydu alıcısı almadan önce televizyonda kullandığın girişleri ve binanın yayın sistemiyle ilgili bilgileri not et. Uyumluluğu servisle doğrula. Mağazada sık izlediğin kanallardan kısa bir favori listesi oluştur. Bir kanalı listenin başına taşıyıp cihazı kapattıktan sonra sıranın korunduğunu kontrol et.",
+ "scenario": "Ailede herkes farklı kanallar izliyorsa birden fazla favori grubu oluşturmayı ve kumandayla gruplar arasında geçmeyi dene. Yayın takviminden program takip ediyorsan ekran rehberindeki Türkçe karakterlere, yazı boyuna ve günler arasında hareket etmeye bak. Oturma mesafene yakın bir yerden okumayı dene.",
+ "mistake": "Alıcının desteklediği görüntü özelliğinin her yayında ve her televizyonda aynı sonucu vereceğini düşünme. İstediğin kanal veya hizmet için gereken ek üyelikleri ve yetkili cihaz koşullarını yayın sağlayıcısından öğren.",
+ "cost": "Bağlantı kablosu ve ikinci kumanda",
+ "value": "Televizyona gidecek kablonun kutuda olup olmadığını ve uzunluğunu kontrol et. Kumanda üzerindeki sık kullandığın tuşlar küçükse uyumlu alternatif fiyatı iste. Kurulumla kanal sıralama hizmetini servis teklifinde ayrı gör.",
+ "seller": "Yeni kanal araması sonrasında mevcut favori sıralamasını korumak veya listeyi geri yüklemek mümkün mü?",
+ "question": "Cihazı kapaklı dolaba koymak istiyorsam ne sormalıyım?",
+ "answer": "Kumandanın düşündüğün konumdan çalışıp çalışmayacağını ve üreticinin yerleşim için istediği boşlukları kontrol et. Yan tarafa takılan aksesuarlar için kalan mesafeyi de ölç.",
+ "check1": "Favori grubunu yeniden açtım.",
+ "check2": "Kanal rehberini uzaktan okudum.",
+ "check3": "Kablo boyunu televizyonla karşılaştırdım."
+}

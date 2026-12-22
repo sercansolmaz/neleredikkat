@@ -1,0 +1,14 @@
+{
+ "focus": "Çekmeceye sığan paket ve kapı açılma payı",
+ "trial": "Dondurucular için hacim seçimine en çok sakladığın kaplardan birkaçını yan yana dizerek başla. Kapakların dışarı taşan kenarlarını da ölç. Aday cihazın en dar çekmecesinin iç ölçülerini iste. Mağazada kapların kâğıttan taban örneklerini yerleştirip her sıraya kaç tane sığdığını say.",
+ "scenario": "Mevsimlik sebzeleri ince poşetlere ayırıyorsan dikey bir çekmecede paketlerin etiketlerini üstten görebildiğine bak. Büyük tepsiler veya iri paketler saklıyorsan sandık tipi bir modelde sepetleri kaldırmadan tabana erişimi dene. Üst kapağın açılacağı yerde varsa duvar rafını hesaba kat.",
+ "mistake": "Dikey cihazın duvar boşluğuna sığması çekmecelerin tamamen çıkacağını göstermez. Menteşe tarafında kalan mesafeyi ve kapının iç kısmındaki çıkıntıları kontrol et. Temizlik için en alt çekmeceyi alırken gerekli açılma açısını görevliye gösterterek öğren.",
+ "cost": "Enerji etiketi ve ek sepetler",
+ "value": "Kullanılabilir hacimleri yakın modellerin etiketlerindeki yıllık tüketimi karşılaştır. Tahmini gider için kendi elektrik faturandaki birim tutarı kullan. İlave sepet, yedek çekmece önü ve kapı yönü değişikliği hizmetini fiyatlandır.",
+ "seller": "En alttaki çekmecenin iç derinliğini ve kapak açıkken tamamen çıkması için gereken yan boşluğu ölçebilir misiniz?",
+ "question": "Dondurucuyu koyacağım oda yıl boyunca aynı sıcaklıkta kalmıyorsa neye bakmalıyım?",
+ "answer": "Odanın yaz ve kış sıcaklıklarını not et. Üreticinin seçtiğin model için belirttiği çalışma ortamı aralığıyla karşılaştırıp yerleşimi yetkili servise danış.",
+ "check1": "Paketlerin tabanını çizdim.",
+ "check2": "En dar çekmeceyi ölçtürdüm.",
+ "check3": "Kapı açılma payını kontrol ettim."
+}

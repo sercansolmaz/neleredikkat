@@ -1,0 +1,14 @@
+{
+ "focus": "Su ısıtıcısının modeline göre servis parça kodu",
+ "trial": "Anot çubukları için alışveriş yapmadan önce su ısıtıcısının erişilebilir ürün etiketini veya faturasını bul. Model kodunu, hacim bilgisini ve üretim sürümünü yetkili servise ilet. Servisten cihazın parça çizelgesindeki uygun kodu ve değişim gereksinimi hakkındaki değerlendirmesini iste. Teknik incelemeyi servise bırak.",
+ "scenario": "Evinde tek cihaz için bakım planlıyorsan parçanın hizmet bedeline dahil olup olmadığını öğren. Bir işletmede farklı tarihlerde alınmış ısıtıcılar varsa dış görünüşleri aynı olsa da her biri için üretici kayıtlarını ayrı kontrol ettir. Sipariş listesini cihaz kodlarına göre gruplandır.",
+ "mistake": "İlandaki çubuk boyunu veya bağlantı görselini tek başına uyumluluk kanıtı sayma. Aynı hacimdeki cihazların farklı sürümlerinde ayrı parçalar listelenebilir. Eski kodun yerine yeni kod verildiyse değişim kaydını servisten talep et. Montaj dahil teklifi doğrulanmış kodla al.",
+ "cost": "Parça, bakım ve servis ziyareti",
+ "value": "Rutin bakım randevusunda kontrol ücretinin kapsamını sor. Uygun parça stokta yoksa ikinci gelişin bedelini ve temin süresini öğren. Dışarıdan alınan parçanın yetkili hizmete kabul koşullarını alışverişten önce netleştir.",
+ "seller": "Bu ürün kodunun cihazımın üretim sürümüyle eşleştiğini gösteren parça listesini ve işçilik dahil teklifinizi paylaşabilir misiniz?",
+ "question": "Bir sonraki randevu için neyi saklayabilirim?",
+ "answer": "Servis formunda kontrol tarihini, cihazın modelini, değişen parçanın kodunu ve teknisyenin takip önerilerini bul. Sonraki görüşmede doğru kayda ulaşmak için formu faturayla birlikte sakla.",
+ "check1": "Cihaz sürümünü servise ilettim.",
+ "check2": "Parça numarasını doğrulattım.",
+ "check3": "Ek ziyaret bedelini öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Mama sandalyesi tepsisiyle cep arasındaki boşluk",
+ "trial": "Mama önlükleri arasından seçim yaparken bebeğinin kullandığı sandalyenin tepsisiyle gövdesi arasındaki boşluğu gözle. Aday önlüğün yaka altından cep başlangıcına kadar olan uzunluğunu ve cebin öne doğru çıkıntısını öğren. Tepsi hizasında sıkışıp kapanacak bir cep dökülenleri toplamakta zorlanabilir.",
+ "scenario": "Evde her öğünden sonra önlüğü yıkayabileceksen cebin iç köşelerine kolay ulaşılmasına bak. Dışarıda yemek için çantaya koyacağın bir modelde ise katlanınca ne kadar yer kapladığını ve ıslak önlüğü ayrı taşıyabileceğin bir kılıf bulunup bulunmadığını incele.",
+ "mistake": "Ürün görselinde önlük düz dururken açık görünen cep, asılı halde farklı biçim alabilir. Mağaza örneğini üst kısmından tutup cebin kendiliğinden açık kalıp kalmadığına bak. Üreticinin yaş ve boy açıklamalarını da kontrol et.",
+ "cost": "Yıkama aralığı ve yedek sayısı",
+ "value": "Kumaş önlüğün bakım etiketini okuyup kuruması için ayırabileceğin süreyi düşün. İki yıkama arasındaki öğünleri say. Çoklu pakette hangi boydan kaç önlük bulunduğunu doğrulayıp kullanacağın parçaların maliyetini hesapla.",
+ "seller": "En dar ve en geniş yaka ayarında önlüğün ölçülerini ve cebin yandan görünüşünü gönderebilir misiniz?",
+ "question": "Uzun kollu modelde hangi ölçüyü istemeliyim?",
+ "answer": "Yakanın yanından manşete kadar olan boyu ve manşetin açıklığını sor. Bebeğinin öğünde giydiği üstle karşılaştırarak kol kumaşının bilekte ne kadar toplanacağını değerlendir.",
+ "check1": "Cep hizasını tepsiyle karşılaştırdım.",
+ "check2": "Yaka ayarlarını ambalajdan okudum.",
+ "check3": "Kurutma süresine göre adet belirledim."
+}

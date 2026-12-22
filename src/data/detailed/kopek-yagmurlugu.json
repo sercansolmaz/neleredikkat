@@ -1,0 +1,14 @@
+{
+ "focus": "Sırt boyu ve göğüs tasması açıklığı",
+ "trial": "Köpek yağmurluğu seçerken markanın beden çiziminde sırt ölçüsünün başladığı ve bittiği noktaları bul. Köpeğin doğal duruşundayken sırt boyunu ve göğüs çevresini ayrı ayrı kaydet. Günlük yürüyüşte kullandığın tasmanın bağlantı halkasının sırtta nereye geldiğini de ölçü çizimine ekle.",
+ "scenario": "Şehir içindeki kısa gezilerde sık giydirip çıkaracağın bir model arıyorsan baştan geçen açıklıkla gövdeden kapanan seçenekleri karşılaştır. Çamurlu patikalarda göbek kısmına su sıçrıyorsa alt panelin genişliğini incele. Köpeğin yürürken ön bacaklarını rahatça ileri uzatabildiğini ve tuvalet açıklığının yerini kontrol et.",
+ "mistake": "Yalnızca kilo aralığına göre beden seçmek özellikle uzun gövdeli köpeklerde yanıltabilir. Göğüsle sırt farklı bedenlere denk geliyorsa iki boyun da bitmiş ürün ölçüsünü satıcıdan iste. Ayar bantlarının hangi bölgede pay bıraktığını öğren.",
+ "cost": "Astar ve yıkama sonrası bakım",
+ "value": "Çıkarılabilir astar düşünüyorsan dış katmanla astarın bakım etiketlerini ayrı oku. Her yürüyüşten sonra yıkaman gereken bölümlerin kuruması için yer ve süreyi hesaba kat. Yedek toka bulunup bulunmadığını sor.",
+ "seller": "Sırt açıklığının yakadan uzaklığını ve kapaklı kısmın genişliğini seçtiğim beden için ölçebilir misiniz?",
+ "question": "İki beden arasında kaldığımda hangi görüntü yardımcı olur?",
+ "answer": "Benzer göğüs çevresine ve sırt uzunluğuna sahip bir köpeğin yandan yürüyüş videosunu iste. Eteğin kuyruğa, ön kenarın bacaklara göre duruşunu incele.",
+ "check1": "Sırtın ölçüm noktalarını buldum.",
+ "check2": "Tasma halkasının konumunu kaydettim.",
+ "check3": "Alt panelin açıklığını inceledim."
+}

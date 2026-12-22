@@ -1,0 +1,14 @@
+{
+ "focus": "Aylık hizmet takvimi ve örnek hesap dökümü",
+ "trial": "Bina yönetim şirketi seçerken son birkaç ayda apartmanda yapılan işleri kişisel bilgi içermeyen bir listeye dönüştür. Temizlik, asansör servisi, ortak alan arızaları ve sakinlerden gelen talepleri ayır. Aday firmadan bu işlerden hangisini kendi ekibinin yapacağını, hangisi için dışarıdan teklif toplayacağını belirtmesini iste.",
+ "scenario": "Az daireli bir apartmanda düzenli saha ziyareti ve giderlerin kolay okunması öncelikli olabilir. Birden çok blokta çalışan personel ve ayrı ortak alanlar varsa blok bazında masraf dökümünü ve taleplerin sorumlu ekibe nasıl aktarıldığını örnek rapor üzerinden incele.",
+ "mistake": "Daire başına yazan küçük yönetim bedelini tüm hizmetlerin aylık toplamı sanma. Personel, yazılım, banka işlem giderleri ve dış hizmetler için ayrı satırlar iste. Aynı örnek ayda iki firmanın sunduğu toplamı karşılaştır.",
+ "cost": "Devir işlemleri ve ek toplantılar",
+ "value": "İlk kayıtların aktarılması, geçmiş belgelerin düzenlenmesi ve sözleşme sonunda dosyaların teslim edilmesi için alınacak ücretleri sor. Rutin ziyaret dışında toplantı veya saha çağrısı gerektiğinde hangi tarifenin geçerli olduğunu yazılı öğren.",
+ "seller": "Kişisel verileri çıkarılmış bir aylık raporla birlikte örnek bir arıza talebinin açılıştan kapanışa kadar kaydını gösterebilir misiniz?",
+ "question": "Mevcut müşterilerle görüşürken ne sorabilirim?",
+ "answer": "Firmanın izinli referanslarından benzer büyüklükte bir bina seç. Beklenmeyen bir gider çıktığında tekliflerin nasıl sunulduğunu ve sakinlerin sonuçtan nasıl haberdar edildiğini sor.",
+ "check1": "Aylık işleri gruplara ayırdım.",
+ "check2": "Örnek gider dökümünü inceledim.",
+ "check3": "Devir bedelini teklifte gördüm."
+}

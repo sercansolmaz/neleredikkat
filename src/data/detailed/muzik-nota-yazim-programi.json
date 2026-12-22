@@ -1,0 +1,14 @@
+{
+ "focus": "Partisyondan ayrı partilere geçerken korunan işaretler",
+ "trial": "Müzik nota yazım programı denerken kendi hazırladığın kısa bir örneğe iki çalgı, tekrar işareti, bağlı notalar ve Türkçe bir bölüm adı ekle. Her çalgının partisini ayrı çıkar. Ana partisyona yeni bir ölçü eklediğinde bölüm başlıklarının ve sayfa sonlarının tekil partilerde nasıl değiştiğini incele.",
+ "scenario": "Koro için düzenleme yapıyorsan aynı melodinin altına birkaç kıta yazıp hecelerin hizasını kontrol et. Grup arkadaşların başka bir yazılım kullanıyorsa kendi örneğini ortak kabul edilen bir nota dosyası biçiminde gönder. Karşı programda açılan dosyayı tekrar içeri alarak düzenlenebilir kalan öğeleri karşılaştır.",
+ "mistake": "Dinleme örneğinin güzel duyulmasını basılı notanın okunaklı olduğuna işaret sayma. Gerçek boyda bir sayfa yazdırıp nota sehpasına koy. Prova harfleri, suslar ve sayfa çevirme noktalarını bir müzisyenle gözden geçir.",
+ "cost": "Ses kütüphanesi ve lisans kapsamı",
+ "value": "Önce yalnızca nota girişi, baskı ve dosya paylaşımı için gereken sürümü fiyatlandır. Sanal enstrümanların hangi pakette bulunduğunu ayrı yaz. Ev ve prova bilgisayarında aynı hesabı kullanma hakkını ve güncelleme bedelini sor.",
+ "seller": "Deneme sürümünde ayrı partileri düzenlenebilir biçimde dışarı aktarabilir miyim ve çıktı üzerinde filigran bulunuyor mu?",
+ "question": "Klavye ile nota girişi hızını nasıl karşılaştırabilirim?",
+ "answer": "Aynı dört ölçüyü iki programda da yaz. Bir notanın süresini değiştirip ardından pasajı başka bir ölçüye kopyala. Hangi düzeltmelerde fareye dönmek zorunda kaldığını not et.",
+ "check1": "Ayrı çalgı partilerini çıkardım.",
+ "check2": "Türkçe heceleri baskıda okudum.",
+ "check3": "Dosyayı ikinci programda açtım."
+}

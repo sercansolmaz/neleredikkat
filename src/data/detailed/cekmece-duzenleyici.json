@@ -1,0 +1,14 @@
+{
+ "focus": "Çekmece kapanırken kullanılabilen yükseklik",
+ "trial": "Çekmece düzenleyici için iç tabanın ön ve arka kenarını ayrı ölç. Ray çıkıntılarını ve köşelerdeki yuvarlaklığı işaretle. Çekmeceyi yavaşça kapatırken üzerinden geçen sabit parçanın yüksekliğini kontrol et. Bölmelerden birine koyacağın en uzun eşyayı kartondan bir örnekle canlandır.",
+ "scenario": "Mutfakta çatal ve bıçakların sap boylarına göre farklı uzunlukta bölmeler gerekebilir. Çalışma masasında küçük kablolar ve adaptörler içinse çıkarılabilir kısa ayraçlar daha esnek olabilir. Her iki durumda da arkadaki göze elinle ulaşabildiğin mesafeyi çekmece tam açıkken ölç.",
+ "mistake": "Genişleyen bir modelin en büyük dış ölçüsü bütün bölmelerin aynı anda büyüdüğü anlamına gelmez. Orta sıranın sabit enini ve yalnızca yanlara eklenen gözlerin biçimini çizimde bul. Taban kenarında sürtünme yaratacak bir sıkışma payı bırakma.",
+ "cost": "Modül sayısı ve ek ayraçlar",
+ "value": "Çekmece tabanını aynı ölçekte kâğıda geçir. Satılan kutu boylarını kesip aralarında kalacak boşlukları gör. Paket halinde kullanmadan bırakacağın modüller varsa tekli kutuların toplamını hesapla. Ek ayraç fiyatını da dahil et.",
+ "seller": "En dar konumda dıştan ölçü ve tamamen açıldığında her yan gözün net iç genişliği nedir?",
+ "question": "Bölücülerin kaymasını mağazada nasıl değerlendirebilirim?",
+ "answer": "Boş örnekte ayraçların tabana hangi yöntemle oturduğuna bak. Görevli izin verirse bir gözü eşyayla doldurup komşu göz boşken bölücünün yerinde kalıp kalmadığını dene.",
+ "check1": "Ray çıkıntılarını plana çizdim.",
+ "check2": "Arka göze erişimi ölçtüm.",
+ "check3": "Sabit ve hareketli bölmeleri ayırdım."
+}

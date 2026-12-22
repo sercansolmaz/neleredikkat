@@ -1,0 +1,14 @@
+{
+ "focus": "Pedin iç çamaşırında kapladığı alan ve kat izi",
+ "trial": "Göğüs pedi seçeneklerini karşılaştırırken en sık kullandığın iç çamaşırının kup bölümünü düzleştirmeden içten ölç. Dairesel bir örnekle kavisli tasarımın kenardan kenara ölçüsünü ayrı iste. Temiz bir kumaş üzerinde benzer büyüklükte bir kâğıt örnekle kenarın dikişe denk geldiği yerleri değerlendir. Perakende paketin dış ölçüsünü pedin boyuyla karıştırma.",
+ "scenario": "Ev dışında değişim için çanta hazırlıyorsan tekli sargının nasıl açıldığını ve iki pedin birlikte mi ayrı mı paketlendiğini incele. Yıkanabilir seçeneklerde evindeki yıkama programını ve kurutma alanını bakım etiketiyle karşılaştır. Temiz yedekleri ve kullanılmış olanları ayrı taşıyacağın bölmeleri planla.",
+ "mistake": "Kutudaki adet bilgisini çift sayısı sanmak sipariş miktarını değiştirebilir. Ürün görselindeki kat izlerini ve yapışkan şeritlerin yerini yakından kontrol et. Kıyafetin altında görünüm senin için önemliyse önce küçük bir paketle kendi günlük giysilerin altında değerlendir.",
+ "cost": "Çift başına bedel ve yıkama filesi",
+ "value": "Tek kullanımlık pakette toplam adedi ikiye bölüp çift başına fiyatı hesapla. Yıkanabilir üründe file ve taşıma kesesinin dahil olup olmadığını öğren. Kuruma aralığında ihtiyaç duyacağın yedekleri sayıya ekle.",
+ "seller": "Ambalajsız pedin açık enini, kenar biçimini ve bir paketin kaç çift içerdiğini gösterebilir misiniz?",
+ "question": "Renkli kumaşın iç ve dış tarafını nasıl ayırt edebilirim?",
+ "answer": "Üreticinin yüzeyleri tanımladığı çizimi iste. İç katman, dış kaplama ve kenar dikişine ait malzeme açıklamalarını ayrı ayrı oku.",
+ "check1": "Açık ped ölçüsünü öğrendim.",
+ "check2": "Paket adedini çifte çevirdim.",
+ "check3": "Sargı biçimini kontrol ettim."
+}

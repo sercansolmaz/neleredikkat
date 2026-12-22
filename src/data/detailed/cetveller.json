@@ -1,0 +1,14 @@
+{
+ "focus": "Sıfır çizgisi ve kâğıt üzerindeki okunabilirlik",
+ "trial": "Cetveller arasından seçim yaparken yanında çizgili bir defter, koyu renkli bir kâğıt ve sık kullandığın kalemi bulundur. Başlangıç işaretinin cetvelin tam ucunda mı yoksa içeride mi olduğunu incele. Kısa bir çizgi çizip cetveli ters yönden yerleştir. İşaretleri iki yönde de rahat okuyabildiğini kontrol et.",
+ "scenario": "Teknik çizim için alıyorsan aynı noktayı birkaç kez işaretleyip çizgi kalınlığının en küçük bölüntüyü ayırt etmeyi zorlaştırıp zorlaştırmadığına bak. Desen çalışmasında saydam bir gövde üzerinden alttaki çizgileri takip etmeyi dene. Defter kenarında kullanacaksan cetvelin kaymadan tutulabilmesine öncelik ver.",
+ "mistake": "Çantaya sığacak uzunluğu ölçerken yalnızca son numaraya göre karar verme. Sıfırdan önceki kenar, askı deliği ve son çizginin arkasındaki bölüm toplam boyu artırabilir. Üst ve alt kenarın hangi birimlerle işaretlendiğini de incele.",
+ "cost": "Koruyucu kılıf ve takım seçimi",
+ "value": "Gönye ve açıölçerli bir takım düşünüyorsan her parçanın üzerinde gerçekten kullanacağın ölçekleri bul. Çizim çantanda koruyucu bir göz yoksa kılıf maliyetini ekle. Tekli cetvelle takımın toplam uzunluklarını karşılaştır.",
+ "seller": "Sıfır işaretini, en küçük bölüntüyü ve cetvelin gerçek dış boyunu aynı fotoğrafta gösterebilir misiniz?",
+ "question": "Mürekkepli kalemle çizgi çekerken hangi ayrıntıyı deneyebilirim?",
+ "answer": "Kendi kaleminle izin verilen örnek kâğıtta bir çizgi çiz. Cetveli kaldırınca kenar boyunca leke oluşup oluşmadığına ve ucun çıkıntılara takılıp takılmadığına bak.",
+ "check1": "Başlangıç payını ölçtüm.",
+ "check2": "Koyu kâğıtta rakamları okudum.",
+ "check3": "Kalemle kenarı denedim."
+}

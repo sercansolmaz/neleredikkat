@@ -1,0 +1,14 @@
+{
+ "focus": "Uygulamadan sonra kalan doku ve günlük işlere dönüş",
+ "trial": "El kremi alırken ürünü en sık kullanacağın anı düşün. Mağazadan kişisel bir deneme numunesi iste. Etiket talimatına göre değerlendirdiğin küçük örneğin dağılımını ve bir süre sonra elde kalan hissi not et. Koku tercihinde ilk izleniminle daha sonra fark ettiğin aromayı ayrı değerlendir.",
+ "scenario": "Bilgisayar başında çalışıyorsan gündüz kullanacağın üründe parmak uçlarında kalan hissi incele. Evde akşam kullanımı için daha yoğun bir kıvam arıyorsan tüpten çıkan miktarı ve elin üzerinde nasıl yayıldığını karşılaştır. İki aday arasında seçim yaparken benzer miktarlardaki kişisel örnekleri farklı zamanlarda değerlendir.",
+ "mistake": "Ambalaj renginden veya bitkisel görsellerden ürünün içeriğini tahmin etme. Kullanmaktan kaçındığın bileşenler varsa güncel etiketi incele. Koku ve doku yorumlarını kişisel deneyimler olarak değerlendir. Cildinle ilgili özel bir durum varsa seçimini sağlık uzmanına danış.",
+ "cost": "Pompa, küçük tüp ve paket hacmi",
+ "value": "Çantaya girecek tüpün kapağını ve açma yönünü kontrol et. Masa üstünde pompalı bir ürün düşünüyorsan tek basışta verdiği miktarı gösteren örnek iste. Aynı serinin küçük ve büyük boylarını ortak miktar başına maliyetle karşılaştır.",
+ "seller": "Seçtiğim boyun içerik listesini ve kapağın kapalı hâlde göründüğü gerçek ambalaj fotoğrafını paylaşabilir misiniz?",
+ "question": "Hediye setindeki kremler aynı dokuda mı olur?",
+ "answer": "Ürün adlarını ve ambalajdaki kıvam açıklamalarını tek tek oku. Set içindeki kokuları ve her tüpün net miktarını ayrıca kontrol et.",
+ "check1": "Kişisel deneme örneği istedim.",
+ "check2": "Elde kalan dokuyu değerlendirdim.",
+ "check3": "Kapak biçimini çantamla karşılaştırdım."
+}

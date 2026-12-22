@@ -1,0 +1,14 @@
+{
+ "focus": "Kapaklar açıkken kalan geçiş",
+ "trial": "Konsol mobilyanın dış ölçülerini zemine işaretle. En geniş kapağın açık konumunu temsil etmek için aynı ende bir karton kullan. Çekmecenin tam açıldığında ulaşacağı noktayı da ekle. Yemek masasındaki sandalyeyi geriye çektiğinde çekmeceyi rahatça kullanıp kullanamadığını kontrol et.",
+ "scenario": "Misafir ağırlarken tabaklara hızla ulaşmak istiyorsan rafın önündeki net açıklığı en büyük servis tabağınla karşılaştır. Döner kapaklar dar bir yerde sorun çıkarıyorsa sürgülü seçeneğe de bak. Ancak sürgülü kapak bir bölümü sürekli kapatabilir. İki büyük servis parçasını yan yana yerleştireceksen hangisine erişmek için diğerini çıkaracağını önceden düşün.",
+ "mistake": "Konsolun dış derinliğini doğrudan rafın kullanılabilir derinliği sayma. Arkalık, kapak ve iç menteşeler tabakların sığacağı alanı azaltabilir. Ayarlanabilir raflarda aradığın yükseklikte gerçekten bir bağlantı noktası bulunduğunu sor.",
+ "cost": "Ek raf ve teslimat montajı",
+ "value": "Kadehler ile günlük tabaklar için iç bölmeyi yeniden düzenlemen gerekiyorsa ek raf ve taşıyıcıların fiyatını öğren. Süpürgeliğin gövdeyi duvardan uzaklaştırdığı payı ölç. Teslimat teklifinde odaya taşıma, üreticinin istediği sabitleme ve kapak ayarının kapsamını doğrula.",
+ "seller": "Kapak tam açıkken iki menteşe arasında ve rafın ön kenarıyla arkalık arasında ne kadar net yer kalıyor?",
+ "question": "Ayaklı konsol mu, yere oturan gövde mi daha kullanışlı olur?",
+ "answer": "Mevcut temizlik aletinin zemine yakın yüksekliğini ölç. Ayaklı modelde ön açıklığın yanında orta desteklerin yerini de incele. Çok sayıda destek başlığın ilerlemesini engelliyorsa görünüşte açık kalan bölümün ne kadarını temizleyebildiğini düşün.",
+ "check1": "Sandalyeyi çektiğimde kapak hareketini denedim.",
+ "check2": "En büyük servis tabağımı net raf derinliğiyle kıyasladım.",
+ "check3": "Ek raf ve kurulum kapsamını öğrendim."
+}

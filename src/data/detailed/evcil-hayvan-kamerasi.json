@@ -1,0 +1,14 @@
+{
+ "focus": "Yere yakın kadraj ve gece görüntüsü",
+ "trial": "Evcil hayvan kamerası almadan önce telefonunu düşündüğün rafın yüksekliğinde tutup odanın bir fotoğrafını çek. Mama kabının, yatağın ve koltuk arkasındaki geçişin nerede kaldığına bak. Satıcıdan benzer yükseklikten yere bakan bir örnek iste. Kameranın hemen altında görüntüye girmeyen alanı karşılaştır.",
+ "scenario": "Gündüz evin farklı köşelerine geçen bir kediyi izlemek istiyorsan yüksek rafla zemin arasında kameranın yön değiştirdiği bir gösterim gör. Gece çoğunlukla aynı yatakta uyuyan bir köpek için loş çekimde koyu tüylerle yatak örtüsünün ayırt edilmesine dikkat et. Örneği telefon ekranında da incele.",
+ "mistake": "Bir hareket bildirimi ekranını izleyip bütün günün kaydedildiğini varsayma. Bildirimle birlikte gelen klibin başında ve sonunda ne kadar görüntü kaldığını sor. Aynı alandan kısa aralıklarla geçildiğinde uygulamanın hangi olayları ayrı gösterdiğini deneme hesabında kontrol et.",
+ "cost": "Kayıt geçmişi ve paylaşılan erişim",
+ "value": "Aylık paket olmadan önceki günün görüntüsüne ulaşılıp ulaşılmadığını öğren. Yerel kart seçeneği varsa desteklenen kart bedelini ekle. Evcil hayvan bakıcısına süreli erişim tanımlama ve sonradan kaldırma seçeneklerine bak.",
+ "seller": "Aynı odanın gündüz ve gece kayıtlarını, özellikle kameranın hemen önündeki zemini gösterecek biçimde paylaşabilir misiniz?",
+ "question": "Sesli iletişim özelliğini satın almadan nasıl değerlendirebilirim?",
+ "answer": "Mağaza örneğinde iki yetişkin arasında kısa bir konuşma denemesi iste. Sesin karşıya geçiş süresini ve uygulamadaki hoparlör ayarlarını dinleyerek karşılaştır.",
+ "check1": "Yatak ve mama kabını kadrajda aradım.",
+ "check2": "Loş çekimi telefonda inceledim.",
+ "check3": "Kayıt geçmişinin kapsamını öğrendim."
+}

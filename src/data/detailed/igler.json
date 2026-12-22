@@ -1,0 +1,14 @@
+{
+ "focus": "El eğirmede boş iğ ağırlığı ve sarım alanı",
+ "trial": "İğler arasında seçim yaparken satıcıdan iplik sarılmamış haldeki ağırlığı ve ağırşağın çapını iste. Ağırşak, mil üzerinde dönen disk biçimli parçadır. Milin ipliği sarabileceğin bölümünü cetvelle aynı karede gösteren bir fotoğraf üzerinden karşılaştır.",
+ "scenario": "Ders çantanda küçük yün örnekleri taşıyıp renk karışımları deniyorsan az yer kaplayan ve ipliği kolay boşaltılan bir model işini görebilir. Tek renk uzun bir çalışma planlıyorsan sarım alanı doldukça iğin elde nasıl hissettirdiğini atölyedeki dolu bir örnekle değerlendir.",
+ "mistake": "Yalnızca desenli diskin fotoğrafına bakarak seçim yapma. Askıda kullanılan bir iğle bir çanak üzerinde döndürülen modelin çalışmana nasıl uyacağını öğrenmek için kurs eğitmenine derslerde hangi türün gösterildiğini sor.",
+ "cost": "Destek çanağı ve taşıma kutusu",
+ "value": "Destekli bir iğ seçtiysen çanağın ayrıca satılıp satılmadığını kontrol et. Seyahate götüreceğin modelin mil uzunluğunu kanca dahil ölçerek uygun kutuyu da bütçeye ekle.",
+ "seller": "Göndereceğiniz el yapımı iğin kendi ağırlığını ve mil üzerindeki kullanılabilir sarım boyunu ölçebilir misiniz?",
+ "question": "Aynı ağırlıktaki iğlerin dönüş hissi neden farklı olabilir?",
+ "answer": "Diskin çapı ve ağırlığın merkeze yakın veya kenarlarda toplanması değişebilir. İzin verilen bir atölye denemesinde aynı yünden küçük örneklerle çalışarak hangi modelde ritmini daha rahat koruduğuna bak.",
+ "check1": "Boş iğin ağırlığını öğrendim.",
+ "check2": "Ders için gereken türü sordum.",
+ "check3": "Kancanın kutuya sığacağını ölçtüm."
+}

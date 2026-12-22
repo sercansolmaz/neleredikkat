@@ -1,0 +1,14 @@
+{
+ "focus": "Kar üzerinde yürüyüş için bot ve bağlama eşleşmesi",
+ "trial": "Kar ayakkabıları arasında botun üzerine takılan yürüyüş modellerini arıyorsan denemeye kış botunu götür. Tabanın en geniş yerini ve dış uzunluğunu ölç. Bağlama sisteminin desteklediği bot aralığını üretici çiziminde bul. Görevliden ayakkabının çerçevede nasıl durduğunu göstermesini iste. Eldivenle açılan tokaların yerlerini incele.",
+ "scenario": "Günübirlik bir etkinlik için çantana koyacağın eşyaları tart. Daha uzun bir gezi planında taşıyacağın fazladan kıyafet ve malzemeyi listeye ekle. Üreticinin boy tablosunda yük hesabına hangi kalemleri kattığını kontrol et. Parkuruna ve tecrübe düzeyine uygun modeli gezi eğitmeniyle değerlendir.",
+ "mistake": "Bot numarasını tek başına ürün boyu seçmek için kullanma. Aynı numaralı botların dış taban yapısı ve topuk genişliği farklı olabilir. Çerçevenin boyu ve eniyle bağlantı bölümünün botuna uyumunu ayrı incele. Kiralık bir örneği eğitmen eşliğinde deneme seçeneğini araştır.",
+ "cost": "Kiralama, çanta ve parça temini",
+ "value": "Gezi sayın azsa kiralama paketinin teslim ve geri dönüş günlerini öğren. Satın alacaksan iki parçanın birlikte taşıma ağırlığını ve çantanın boyunu sor. Uyumlu yedek kayışların servis üzerinden edinilme bedelini kontrol et.",
+ "seller": "Bu çerçeve boyunun önerildiği toplam yük aralığını ve bot bağlama sınırlarını aynı tabloda gösterebilir misiniz?",
+ "question": "Sırt çantama dışarıdan takacağım bir model için hangi ölçüler gerekli?",
+ "answer": "Üreticinin taşıma konumunda iki parçanın birlikte enini ve kalınlığını öğren. Çantanın bağlantı noktalarına uygunluğu için satıcıya kendi modelini göster.",
+ "check1": "Bot tabanını dıştan ölçtüm.",
+ "check2": "Çanta yükünü hesapladım.",
+ "check3": "Bağlama örneğini görevliyle gördüm."
+}

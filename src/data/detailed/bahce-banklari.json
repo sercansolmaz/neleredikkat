@@ -1,0 +1,14 @@
+{
+ "focus": "Oturma genişliği ve ayakların basacağı zemin",
+ "trial": "Bahçe bankları için düşündüğün yeri ölçerken bahçe yolunun en dar bölümünü ve bankın önündeki ayak uzatma alanını işaretle. Taş döşemeyle toprağın birleştiği yerde her bir ayağın hangi yüzeye denk geleceğini çiz. Üreticinin önerdiği zemin ve sabitleme koşullarını kurulum ekibiyle doğrula.",
+ "scenario": "Kapı yanında kısa süre oturup ayakkabı değiştirmek için kullanacaksan oturma yüksekliğini ve kolçakların kalkarken eline denk geldiği konumu dene. Uzun sohbetler için bir gölge köşesi hazırlıyorsan yan yana oturun. Arka tahtaların omuzlarına temasını ve minder eklendiğinde kalan derinliği değerlendirin.",
+ "mistake": "Toplam uzunluğa bakarak kişi sayısı çıkarma. Kolçaklar ve kıvrımlı yan paneller oturma alanından yer alabilir. İçte kalan düz genişliği ölçtür. Bankın ortasında sabit masa gibi bir parça varsa iki tarafın kullanılabilir ölçülerini ayrı iste.",
+ "cost": "Yüzey bakımı ve taşıma",
+ "value": "Ahşap, metal ve karışık malzemelerde bakım gerektiren bölümleri ürün belgesinde bul. Tek çıta veya ayak parçası teminini sor. Bahçe girişinden son konuma taşıma, montaj ve gerekiyorsa zemin hazırlığını fiyatlandır.",
+ "seller": "Ayakların merkezleri arasındaki mesafeyi ve iki kolçak arasında kalan oturma genişliğini paylaşabilir misiniz?",
+ "question": "Saklama bölmeli bir bankı duvar dibine koyabilir miyim?",
+ "answer": "Kapağın yukarı kalkarken arkaya ne kadar taştığını gösteren çizimi incele. Duvarla bank arasında bırakılacak açıklığı yerleşim planına ekle.",
+ "check1": "Ayak noktalarını zeminde işaretledim.",
+ "check2": "Minderle oturma derinliğine baktım.",
+ "check3": "Taşıma güzergâhını ölçtüm."
+}

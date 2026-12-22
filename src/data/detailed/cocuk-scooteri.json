@@ -1,0 +1,14 @@
+{
+ "focus": "Gidon yüksekliği ve ayak tablasının kullanılabilir boyu",
+ "trial": "Çocuk scooterı bakarken çocuğun güncel boyunu ve kullandığı ayakkabının taban uzunluğunu kaydet. Modelin üretici tarafından belirtilen yaş, boy ve ağırlık aralıklarını incele. Mağaza görevlisi ürünü sabit tutarken çocuğun gidonu kavradığında omuzlarının nerede durduğuna ve ayakkabısının tabla üzerinde ne kadar yer kapladığına bak.",
+ "scenario": "Parkta kullanacağınız scooterı sık sık elde taşıyacaksan katlanmış boyunu ve taşıma noktasını kontrol et. Evde dar bir girişin varsa gidon genişliğini de ölç. İlk scooterını seçen bir çocuk için direksiyon hareketinin nasıl olduğunu görevlinin gösterdiği sabit örnekte incele. Çocuğun alışık olduğu hareketi eğitmeniyle konuş.",
+ "mistake": "Gidonun yerden yüksekliğini ayak tablasından ölçülen değerle doğrudan karşılaştırma. İki adayın ölçü çiziminde başlangıç noktasını bul. Çocuğun şu an rahat ulaşabildiği ayarı işaretle. İleride kullanabileceği aralığı ancak bugünkü uyumu değerlendirdikten sonra karşılaştır.",
+ "cost": "Koruyucu ekipman ve servis",
+ "value": "Uygun koruyucu ekipman için ayrı bir bütçe ayır. Tekerleklerin ve elciklerin aynı seri için yedek satışını araştır. Satış sonrası ayar, bakım ve parça değişimlerini hangi servisin üstlendiğini öğren.",
+ "seller": "Bu modelin tabladan gidona en düşük ölçüsünü ve ayakkabının basabileceği düz alanı gösterebilir misiniz?",
+ "question": "İki bedenin de yaş aralığı uyuyorsa ne yapmalıyım?",
+ "answer": "Görevliden iki ürünü yan yana getirip yükseklik ayarlarını göstermesini iste. Çocuğun ellerinin konumunu ve ayakkabının tabladaki yerini birlikte incele.",
+ "check1": "Ayakkabı tabanını ölçtüm.",
+ "check2": "Gidonun ölçüm noktasını buldum.",
+ "check3": "Koruyucu ekipmanı bütçeye ekledim."
+}

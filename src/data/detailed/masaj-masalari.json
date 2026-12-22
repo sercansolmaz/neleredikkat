@@ -1,0 +1,14 @@
+{
+ "focus": "Çalışma yüksekliği ve katlı masanın taşıma boyu",
+ "trial": "Masaj masaları için odanın iç ölçülerini alıp baş desteği dahil toplam boyu zemine işaretle. İki yan boyunca yürürken dolap, tabure ve malzeme arabasına kalan mesafeyi ölç. Mağazada masanın farklı yüksekliklerdeki konumlarını görevliye gösterterek kendi çalışma düzenine uyan ayarları belirle.",
+ "scenario": "Aynı odada sabit hizmet vereceksen yüzey genişliğinin ortadaki bölüme erişimini nasıl etkilediğini dene. Farklı adreslerde çalışıyorsan masayı kılıfına yerleştirilmiş hâlde kaldırıp taşıma sapının konumuna bak. Kapalı masanın köşelerinin merdiven dönüşüne ve bagaj ağzına sığacağını kontrol et.",
+ "mistake": "Sadece çıplak gövdenin ağırlığını gösteren ilanla bütün aksesuarları içeren taşıma ağırlığını kıyaslama. Başlık, kol destekleri ve kılıfı birlikte tarttır. Üreticinin açıkladığı çalışma yüküyle farklı koşullarda verilen diğer yük değerlerini ayrı okuyup kullanım amacını firmaya bildir.",
+ "cost": "Döşeme ve başlık yenileme",
+ "value": "Döşeme malzemesinin bakım talimatını, kullandığın örtü ölçülerini ve yedek minder teminini incele. Başlık bağlantı aralığını kaydet. Standart çarşafın uymadığı modellerde özel tekstil ve kılıf fiyatlarını ekle.",
+ "seller": "Çantaya konmuş tam takımın ölçülerini ve başlık takılıyken açılmış masanın toplam uzunluğunu paylaşabilir misiniz?",
+ "question": "Birden fazla kişi aynı masayı kullanacaksa neyi denemeli?",
+ "answer": "Her uygulayıcı kendi tercih ettiği yüksekliği belirlesin. Ardından iki ayar arasında geçiş için gereken işlemleri ve süreyi mağaza gösteriminde karşılaştırın.",
+ "check1": "Başlık payını plana ekledim.",
+ "check2": "Yükseklik aralığını denedim.",
+ "check3": "Tam takımın ağırlığını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Açılan paketten gerçekten tüketilen miktar",
+ "trial": "Süt alırken evde en sık kullandığın bardağı veya kahve sürahisini bir ölçü kabıyla karşılaştır. Normalde koyduğun miktarı not et. Bir paket açtığında hangi gün ne kadar kullandığını birkaç alışveriş boyunca takip ederek kendi mutfağına uygun ambalajı bul.",
+ "scenario": "Hafta boyunca yalnızca sabah kahvesine biraz süt ekliyorsan küçük paketleri ayrı zamanlarda açmak daha az ürünün artmasını sağlayabilir. Sık sık sütlü tatlı yapıyorsan tarifte kullanılan miktara yakın bir ambalaj ölçmeyi kolaylaştırır. Saklama ve açıldıktan sonraki kullanım bilgilerini her ürünün kendi etiketinden oku.",
+ "mistake": "Paketlerin yüksekliğini karşılaştırarak miktara karar verme. Tabanı dar bir kutu rafta büyük görünebilir. Net hacmi ve ürünün tam adını oku. Aromalı bir içecekle sade sütü karşılaştırıyorsan içindekiler listesini de ayrı incele.",
+ "cost": "Artan miktar ve çoklu paket",
+ "value": "Son alışverişinde tükettiklerinle elinde kalanları iki ayrı satıra yaz. Ödediğin toplamı gerçekten kullandığın bardak sayısına böl. Büyük kutuyla küçük kutular arasında fark azsa buzdolabında kapladıkları alanı ve alışveriş sıklığını da hesaba kat.",
+ "seller": "Çoklu pakette her kutunun net miktarı nedir ve gönderilecek ürünün saklama açıklamasını gösterebilir misiniz?",
+ "question": "Kahve için iki sütü evde nasıl karşılaştırabilirim?",
+ "answer": "Aynı kahveden iki eşit fincan hazırla. Her birine aynı miktarda süt ekle. Kendi alıştığın tarifte kahve tadının ne kadar belirgin kaldığına ve içim hissine bak.",
+ "check1": "Bardağımın aldığı miktarı ölçtüm.",
+ "check2": "Ambalajdaki saklama bilgisini okudum.",
+ "check3": "Tükettiğim bardak başına fiyatı hesapladım."
+}

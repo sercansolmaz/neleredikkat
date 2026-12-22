@@ -1,0 +1,14 @@
+{
+ "focus": "Çene erişimi ve ölçümü tekrarlayabilme",
+ "trial": "Kumpaslar için mağaza denemesine iç açıklığı, dış genişliği ve derinliği bilinen temiz bir örnek parça götür. Görevliyle çenelerin ulaşması gereken noktaları belirle. Parçanın kenarındaki çıkıntının düz ölçüm yüzeyine engel olup olmadığına bak. Aynı ölçümü birkaç kez tekrarlayıp okumaların nasıl dağıldığını kaydet.",
+ "scenario": "Dar bir kanalın iç enini kontrol ediyorsan iç çenelerin uç kalınlığını ve ulaşabildiği mesafeyi karşılaştır. Tezgâhta çok sayıda benzer parçayı ayırıyorsan ekranı normal çalışma konumundan okumayı ve sürgüyü tek elle hareket ettirmeyi dene. Ölçüm sonuçlarını kaydedeceksen veri çıkışını incele.",
+ "mistake": "Dijital ekrandaki basamak sayısından ölçüm doğruluğu sonucu çıkarma. Katalogda çözünürlük, üreticinin açıkladığı hata sınırı ve ölçüm aralığını ayrı bul. İşin belirli bir tolerans gerektiriyorsa ölçüm sorumlusundan uygun cihaz ve doğrulama belgesini değerlendirmesini iste.",
+ "cost": "Kalibrasyon ve taşıma kutusu",
+ "value": "Belge talep edilen işlerde kalibrasyon hizmetinin fiyata dahil olduğunu ve rapordaki cihaz numarasını sor. Koruyucu kutu, yedek pil ve varsa veri kablosunu listele. Gelecekteki kontrol hizmetinin teslim süresini öğren.",
+ "seller": "Seçtiğim boyun iç çene uzunluğunu ve ölçüm aralığı boyunca verilen hata sınırlarını teknik tabloda gösterebilir misiniz?",
+ "question": "İki modelin sürgü hissini nasıl karşılaştırabilirim?",
+ "answer": "Aynı örnekte çeneleri farklı açıklıklara getirip yeniden başlangıca dön. Hareket boyunca takılma hissini ve ekrandaki değerleri okuma kolaylığını karşılaştır.",
+ "check1": "Örnek parçanın kanalını ölçtüm.",
+ "check2": "Okumaları birkaç kez tekrarladım.",
+ "check3": "Kalibrasyon belgesinin kapsamını öğrendim."
+}

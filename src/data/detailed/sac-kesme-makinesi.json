@@ -1,0 +1,14 @@
+{
+ "focus": "Berberdeki kesimi tarak ölçüleriyle eşleştirme",
+ "trial": "Saç kesme makinesi almadan önce berberine yanlarda ve üstte hangi uzunlukları kullandığını sor. Tarak numaralarının yanına milimetre karşılıklarını yazdır. Aday makinelerin kılavuzlarında bu uzunlukları tek tek bul. Kutudaki en kısa ve en uzun tarak arasında istediğin ara değerler de var mı kontrol et.",
+ "scenario": "Saçını her yerde aynı boyda tutuyorsan tek ayarın kolay kilitlenmesi yeterli gelebilir. Yanlardan üste geçişte birkaç boy kullanan biriysen ayar göstergesinin aynadan okunması ve aynı uzunluğa geri dönmenin kolaylığı daha önemli olabilir. Teşhir ürününde kapalı halde ayarları incele.",
+ "mistake": "Aksesuar sayısını doğrudan kesim seçeneği sayma. Pakette sağ ve sol kulak çevresi için ayrı taraklar, temizleme fırçası ve taşıma kesesi de sayılmış olabilir.",
+ "cost": "Yedek tarak ve başlık",
+ "value": "En sık kullanacağın tarağın parça kodunu bul. Bir dişi kırıldığında yalnızca o tarağı mı yoksa bütün seti mi alman gerekeceğini öğren. Ayarlanabilir tek taraklı sürümle sabit taraklı paketi bu maliyet üzerinden de karşılaştır.",
+ "seller": "Tarak takılıyken seçebileceğim en kısa uzunluk nedir ve her kademenin karşılığını gösteren tabloyu gönderebilir misiniz?",
+ "question": "Seyahatte şarj standını taşımam gerekir mi?",
+ "answer": "Şarj kablosunun doğrudan gövdeye bağlanıp bağlanmadığını kılavuzdaki kutu çiziminden kontrol et. Bazı setlerde taşıma kesesinin içinde yalnızca makineye yer ayrılmış olabilir.",
+ "check1": "Kesim uzunluklarımı berberime sordum.",
+ "check2": "Ara kademeleri tabloda buldum.",
+ "check3": "Tekli tarak fiyatını öğrendim."
+}

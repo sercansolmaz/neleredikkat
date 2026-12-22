@@ -1,0 +1,14 @@
+{
+ "focus": "Panel yerleşimi ve kapının açılacağı yön",
+ "trial": "Köpek oyun çiti için odanın üstten bir taslağını çıkar. Koltuk kenarlarını, insan geçişini ve çitin kapısını işaretle. Aday panelin bağlantılarla birlikte gerçek uzunluğunu kullanarak oluşturmak istediğin şekli yere kâğıt bantla çiz. Köpeğinin yatağıyla su kabını bu şeklin içine koy. Boş kalan alanı ölç.",
+ "scenario": "Gündüz salonda kullanıp akşam kaldıracaksan kapılı parçanın katlanmış pakette nasıl durduğunu gör. Bahçede kullanmayı düşünüyorsan üreticinin hangi zeminlere izin verdiğini ve dış mekân açıklamalarını incele. Köpeğinin boyu, hareketleri ve alışkanlıkları için çitin uygunluğunu veteriner hekim veya eğitmenle değerlendir.",
+ "mistake": "Paketin toplam uzunluğunu doğrudan oda genişliğiyle kıyaslama. Bir kısmı köşelere ve yan duvarlara ayrılabilir. Köşelerin izin verilen açılarını, panel aralıklarını ve kapı eşiğinin yüksekliğini ayrıntılı çizimden öğren. Açık bir kenarın nasıl tamamlandığını satıcının örnek kurulumundan kontrol et.",
+ "cost": "Ek kapı ve koruyucu taban",
+ "value": "İleride bölümü büyütmek istersen aynı bağlantı sisteminin tek panel satışını araştır. Zemin koruyucularının ve taşıma kayışlarının kutuya dahil olup olmadığını öğren. Kapı için ayrıca bir modül gerekirse fiyatını ekle.",
+ "seller": "Dikdörtgen kurulumda kapının net geçişini ve içten içe oluşan alanı gösteren bir plan paylaşabilir misiniz?",
+ "question": "Çiti kaldıracağım yeri nasıl ölçebilirim?",
+ "answer": "Katlı panellerin kilit ve ayaklarla birlikte kalınlığını sor. Saklama yerinin yüksekliğiyle birlikte paketi içeri döndürmek için gereken koridor açıklığına bak.",
+ "check1": "Panelleri zeminde canlandırdım.",
+ "check2": "Kapı yönünü plana ekledim.",
+ "check3": "İçteki boş alanı ölçtüm."
+}

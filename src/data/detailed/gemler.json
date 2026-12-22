@@ -1,0 +1,14 @@
+{
+ "focus": "Binicilik okulunun ekipman kaydı ve uzman uyumu",
+ "trial": "Gemler için alışveriş yapmadan önce binicilik okulunun kullandığı ekipman kaydını eğitmeninle incele. Hangi ata ait olduğunu, kayıttaki ürün kodunu ve ölçünün nasıl ifade edildiğini netleştir. Hayvanın bireysel ihtiyaçları için at sağlığı uzmanı ve deneyimli ekipman uyum uzmanından değerlendirme iste.",
+ "scenario": "Derslerde farklı atlarla çalışan bir öğrenciysen okulun hangi malzemeyi kendisinin sağladığını öğren. Kendi atın için bir parçayı yeniliyorsan eski faturadaki kodu uzmanla birlikte kontrol et. Eski seçimin bugün de uygun olup olmadığına güncel değerlendirmeyle karar ver.",
+ "mistake": "Benzer halkalar veya renkler iki ürünün eşdeğer olduğunu göstermez. Katalog çiziminde ölçünün alındığı noktaları ve üreticinin parça adını bul. Satıcının önerdiği başka bir modeli yalnızca fiyat veya görüntü benzerliğiyle seçme.",
+ "cost": "Uzman görüşmesi ve deneme hizmeti",
+ "value": "Mağaza bir deneme hizmeti sunuyorsa süresini, teminatı ve uzman eşliğinde değerlendirme ücretini ayrı sor. Kullanım sonrası değişim koşullarını alışverişten önce öğren. Okuldan ödünç alınabilen malzemelerin bedelini kişisel alışveriş listesinden çıkar.",
+ "seller": "Uzmanın belirttiği model koduna ait ölçü çizimini, malzeme açıklamasını ve deneme hizmetinizin koşullarını paylaşabilir misiniz?",
+ "question": "Yarışma planı varsa hangi bilgiyi istemeliyim?",
+ "answer": "Katılacağın organizasyonun güncel ekipman listesini sorumlu kişiden edin. Tam ürün kodunu ve üretici çizimini eğitmenine göstererek kayıt öncesinde uygunluğunu teyit ettir.",
+ "check1": "Okulun ekipman kaydını inceledim.",
+ "check2": "Modeli uzmana doğrulattım.",
+ "check3": "Deneme ücretini ve koşullarını öğrendim."
+}

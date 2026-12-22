@@ -1,0 +1,14 @@
+{
+ "focus": "Askı kancasından etek ucuna kullanılabilir boy",
+ "trial": "Elbise çantaları için giysini yolculukta kullanacağın askıya geçir. Askının çantaya oturacağı noktadan giysinin en altına kadar ölç. Omuzları geniş bir cekette askının uçları arasını da kaydet. Kılıf içindeki üst boşluğun ve alt kat yerinin bu ölçülerden ne kadar pay aldığını satıcıya sor.",
+ "scenario": "Bir davet elbisesi taşıyorsan geniş etek ve katlı kumaşın tabanda sıkışmayacağı körük derinliğine bak. Kısa iş seyahatinde iki ceket ve gömlek taşıyacaksan askı yuvasının birden fazla kancayı kabul ettiğini ve katlandığında sapların hizalandığını dene. Ayakkabı bölmesinin giysiye baskı yapıp yapmadığını incele.",
+ "mistake": "Çantanın açık boyundan katlı haldeki seyahat ölçüsünü tahmin etme. Askı, dış cepler ve taşınan kumaş kalınlığı ölçüyü değiştirebilir. Taşıma firmasının güncel bagaj koşullarıyla dolu ölçüleri eşleştir.",
+ "cost": "Askı ve omuz kayışı",
+ "value": "Özel bir askı sistemi kullanan çantada ek askıların fiyatını öğren. Ayakkabı kesesi veya çapraz taşıma kayışının pakete dahil olup olmadığını kontrol et. Kıyafetleri ayrı kılıflarla taşımakla tek geniş çanta kullanmanın toplam bedelini karşılaştır.",
+ "seller": "Askının oturduğu yerden tabandaki dikişe kadar iç boyu ve yan körüğün açık genişliğini verebilir misiniz?",
+ "question": "Hassas süslemeli bir elbiseyi seçime nasıl dahil ederim?",
+ "answer": "Fermuarın elbise üstünde kaldığı çizgiyi ve iç astarın kumaşını incele. Katlama hattına gelen boncuk veya dantel varsa terzinin taşıma önerisini al.",
+ "check1": "Askılı giysimi ölçtüm.",
+ "check2": "Kat yerini süslemelerle karşılaştırdım.",
+ "check3": "Dolu çantanın boyutunu öğrendim."
+}

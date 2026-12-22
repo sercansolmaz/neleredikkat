@@ -1,0 +1,14 @@
+{
+ "focus": "Çalışan makineyi izleme ve taşıma teklifi",
+ "trial": "İkinci el çamaşır makinesi için satıcıdan cihazın yerinde çalıştığı bir zamanda randevu iste. Normal bir yıkama sırasında programın ilerleyişini ve sıkma bölümündeki sesi gözlemle. Makinenin durduğu zemini ve çevresindeki eşyaları da not et. Olağandışı bir sesin kaynağını tahmin etmek yerine bağımsız servisten değerlendirme iste.",
+ "scenario": "Küçük banyoda kurulum yapacaksan kapak açıkken toplam derinliği ve deterjan çekmecesinin önüne kalan alanı ölç. Ailece sık çamaşır yıkıyorsanız en çok kullanacağınız programın kapasitesini ve süresini üretici kılavuzunda bul. Ön panelde yazan kapasiteyi bütün programlara uygulama.",
+ "mistake": "Parlak dış yüzeyi bakım geçmişi yerine koyma. Model koduyla servis faturalarının uyuştuğunu kontrol et. Kapak çevresindeki lastiğin, çekmecenin ve menteşenin görünümünü incele. Eksik veya değişmesi önerilen parçaların fiyatını servisten öğren.",
+ "cost": "Söküm, nakliye ve kurulum",
+ "value": "Teklifte eski adresten teslim alma, taşıma için gereken üretici parçaları ve yeni adreste uzman kurulumunun bulunmasını iste. Kat taşıma ücretini iki adres için de sor. Servis kontrolü sonrası ortaya çıkan giderleri satış fiyatına ekle.",
+ "seller": "Son tamirde hangi işlem yapıldı ve servis kaydını kişisel bilgileri kapatarak gösterebilir misiniz?",
+ "question": "Satıcı yalnızca kısa video gönderiyorsa ne isteyebilirim?",
+ "answer": "Aynı kayıtta makinenin modelini, panelde seçili programı ve çalışırken çıkan sesi görmek iste. Videoyu ön elemede kullanıp ödeme öncesinde yerinde inceleme ayarla.",
+ "check1": "Sıkma bölümünü yerinde gözledim.",
+ "check2": "Model kodunu faturayla eşleştirdim.",
+ "check3": "İki adres için taşıma bedeli aldım."
+}

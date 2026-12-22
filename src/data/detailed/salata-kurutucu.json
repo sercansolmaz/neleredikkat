@@ -1,0 +1,14 @@
+{
+ "focus": "İç sepetin hacmi ve kapağın çalışma alanı",
+ "trial": "Salata kurutucu seçerken her zamanki salata kâseni tezgâha koy. Bir öğünde kullandığın yıkanmamış yaprakları sıkıştırmadan bu kâseye doldurup kapladıkları alanı gözle. Adayın iç sepetinin üst çapını ve derinliğini karşılaştır. Kapağın ortasındaki mekanizmanın sepet içine ne kadar uzandığını sor.",
+ "scenario": "Roka ve küçük yeşillikleri sık kullanıyorsan sepet deliklerinin biçimini yakın çekimde incele. İri marul yapraklarında ise sepetle dış kap arasında kalan boşluğu ve tabanda suyun toplanacağı yeri kontrol et. Ürünü mutfak dolabının altında kullanacaksan üstten basılan kolun en yüksek konumunu ölç.",
+ "mistake": "Dış kâsenin litre değerini tek seferde kurutabileceğin miktar gibi değerlendirme. Modelin kılavuzunda önerilen doluluğu öğren. Mağaza gösteriminde mekanizma durduğunda kapağın açılışına ve sepet çıkarılırken tezgâha ne kadar su taşındığına bak.",
+ "cost": "Parçalı kapak ve servis kâsesi",
+ "value": "Kapağın temizlik için hangi parçalara ayrıldığını üretici görsellerinden bul. Ayrı alınabilen iç sepetin ve mekanizma parçasının fiyatını öğren. Dış kabı sofrada kullanmayı düşünüyorsan tabanındaki çıkıntıları ve saklama kapağını incele.",
+ "seller": "Sepetin net iç ölçülerini ve kapağın altındaki mekanizmayı yandan gösterebilir misiniz?",
+ "question": "Kollu veya ipli tasarımı nasıl kıyaslayabilirim?",
+ "answer": "Tezgâhta bir elinle gövdeyi tutarken diğer eline kalan hareket alanını belirle. İpin uzandığı yönü ve kolu çevirmek için gereken boşluğu karşılaştır.",
+ "check1": "Salata kâsemi referans aldım.",
+ "check2": "İç sepetin derinliğini öğrendim.",
+ "check3": "Kapak yüksekliğini dolapla karşılaştırdım."
+}

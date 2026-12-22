@@ -1,0 +1,14 @@
+{
+ "focus": "Türkçe harfler ve örnek kelimeler",
+ "trial": "Alfabe oyuncakları için kutunun önündeki birkaç büyük harf yerine tüm parçaları gösteren listeyi incele. Türkçedeki ç, ğ, ı, ö, ş ve ü harflerini ayrı ayrı bul. Küçük ve büyük harflerin birlikte verildiği bir modelde noktalı ve noktasız harflerin nasıl eşleştirildiğine bak. Üreticinin yaş uyarılarını oku.",
+ "scenario": "Çocuğun kendi adını oluşturmasını istiyorsan adında birden fazla geçen harfleri say. Aynı harften yalnızca bir parça çıkıyorsa istediğin sözcükler tamamlanamayabilir. Sesli bir oyuncak düşünüyorsan mağaza örneğinde harf adlarıyla örnek kelimeleri dinle. Sesin hangi dil seçeneğinde başladığını kontrol et.",
+ "mistake": "İlanın Türkçe yazılmış olması oyuncağın da Türkçe seslendirmeye sahip olduğunu göstermez. Aynı kasanın farklı dil sürümleri varsa kutudaki kodu siparişle eşleştir. Örnek çizimlerin ve sözcüklerin hangi harfe bağlandığını incele.",
+ "cost": "Ek harf takımı ve saklama kutusu",
+ "value": "İki kelimeyi aynı anda kurmak için gereken parçaları listele. İkinci bir set almak yerine aynı seriye ait ek harf paketi olup olmadığını araştır. Bölmeli kutunun ve sesli modelde gereken pillerin dahil olduğunu doğrula.",
+ "seller": "Seçili kutudaki her harfin adetlerini ve Türkçe seslendirmeden kısa bir örneği paylaşabilir misiniz?",
+ "question": "Parça sayısı yüksek set daha çok kelime sunar mı?",
+ "answer": "Sayılar, işaretler ve resimli kartlar toplam parça sayısına girebilir. Kurmayı düşündüğün birkaç sözcüğü doğrudan kutu listesiyle eşleştirerek kullanabileceğin tekrarları belirle.",
+ "check1": "Türkçe harflerin tamamını buldum.",
+ "check2": "İsimdeki tekrarları saydım.",
+ "check3": "Kutu dilini doğruladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Yön değiştirirken boşluk ve kadraj kayması",
+ "trial": "Makro çekim rayı denemesinde fotoğraf makinenle küçük yazılı bir kartı kadraja al. Canlı görüntüyü büyütüp bir harfin köşesini referans seç. Ayar düğmesini bir yönde hareket ettirdikten sonra tersine çevir. Görüntüde hareket başlamadan önce düğmenin ne kadar döndüğünü gözle. Aynı noktaya geri dönmeyi dene.",
+ "scenario": "Ürün fotoğraflarında art arda farklı netlik düzlemleri çekiyorsan küçük ilerlemelerin tekrarlanabilirliği ve düğme üzerindeki işaretlerin okunması önem kazanır. Doğada küçük nesneler çekerken rayın çantana sığması, ayar düğmesine eldivenle ulaşman ve kadrajı hızla değiştirebilmen daha değerli olabilir.",
+ "mistake": "Rayın toplam boyunu kameranın hareket edebildiği mesafe sanma. Taşıyıcı tabla, durdurucular ve makinenin gövdesi kullanılabilir hareketi sınırlayabilir. Kendi lensinle en yakın konumda düğmenin erişilebilirliğini kontrol et.",
+ "cost": "Hızlı bağlantı plakası ve motor seçeneği",
+ "value": "Mevcut tripod başlığının kabul ettiği plakayı ve rayın alt bağlantısını karşılaştır. Ek bir adaptör gerekiyorsa maliyeti ve yüksekliği hesaba kat. Motorlu sürümde kumanda ünitesiyle bağlantı kablolarının pakete girip girmediğini öğren.",
+ "seller": "Bir tam düğme turunda taşıyıcının ilerlediği mesafe ve kilitleme sonrası kadrajı gösteren bir deneme paylaşabilir misiniz?",
+ "question": "Çift yönlü rayın bana faydası olur mu?",
+ "answer": "Çekim sırasında tripodun yerini bozmadan konuyu sağa sola kaydırmaya ne kadar ihtiyaç duyduğunu gözle. Ek eksenin oluşturduğu yüksekliği ve ağırlığı bu kolaylıkla birlikte değerlendir.",
+ "check1": "Yön değişimindeki boşluğu gözledim.",
+ "check2": "Kendi lensimle erişimi denedim.",
+ "check3": "Tripod plakasını eşleştirdim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Başlığın çıkarılması ve temizlik parçaları",
+ "trial": "Burun kılı düzeltici seçeneklerini karşılaştırırken ürünün temizleme çizimini aç. Başlık, gövde ve koruma kapağının hangi parçalar olarak gösterildiğine bak. Üreticinin suyla temizlenebildiğini belirttiği bölümleri işaretle. Mağazada kapalı bir örneği elinde tutup başlık kilidini ve saklama kapağını incele. Gerçek ürünün parça kodunu kaydet.",
+ "scenario": "Seyahat için alıyorsan çantada kapağın ne kadar sağlam oturduğuna, pil türüne ve taşınacak ek şarj parçasına bak. Evde çok amaçlı bir bakım takımı kullanıyorsan aynı sapla uyumlu ayrı bir başlık bulunup bulunmadığını öğren. Yeni bir gövde almadan önce kullanılan seriyle eşleştir.",
+ "mistake": "İlan görselinde su damlası olması tüm gövdenin yıkanabileceğini göstermez. Modelin kendi bakım açıklamasını kontrol et. Pakette birbirine benzeyen başlıkların hangi amaçla verildiğini ve hangilerinin tek başına yenilenebildiğini ayır. Kişisel kullanım ürünlerinde ortak teşhir örneğini sadece dış özellikleri için incele.",
+ "cost": "Yedek başlık ve enerji gideri",
+ "value": "Yedek parça siparişinde başlığın tam takım mı yoksa yalnız dış kapak mı olduğunu sor. Pil veya şarj aksesuarlarının kutuya dahil olup olmadığını kontrol et. Saklama kabı ve küçük bakım fırçasını listeye ekle.",
+ "seller": "Bu gövdeyle uyumlu yedek başlığın kodunu ve hangi parçaların nasıl temizlendiğini gösteren sayfayı paylaşabilir misiniz?",
+ "question": "Çantada fazla yer tutup tutmadığını nasıl anlarım?",
+ "answer": "Koruyucu kapak takılı boyu ve en geniş noktayı ölçtür. Ayrı kutu veya şarj aparatı taşıyacaksan onları da yerleşime dahil et.",
+ "check1": "Başlığın kodunu kaydettim.",
+ "check2": "Temizlik simgelerini kılavuzda buldum.",
+ "check3": "Kapaklı boyu çantamla karşılaştırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Yoğun saatte bölünen hesabın takibi",
+ "trial": "Deneme hesabında gerçek menünün küçük bir bölümünü oluştur. Aynı masaya farklı pişirme tercihleriyle iki yemek ve ortak bir içecek gir. Sonra bir kişiyi başka masaya taşı, kalanlardan birinin sadece kendi payını ödediğini varsay. Mutfak çıktısını ve kapanış raporunu yan yana koyup siparişlerin iki kez sayılmadığını kontrol et.",
+ "scenario": "Öğle saatinde paket servise ağırlık veren küçük bir lokantada siparişleri tek kuyrukta görmek ve hazır olanı işaretlemek değerli olabilir. Masaya servis yapılan kalabalık bir restoranda ise aynı adisyonu farklı garsonların güncellemesi, ikramın kim tarafından girildiği ve ara ödemelerin kaydı daha fazla önem kazanır. Tanıtımı yapan kişiden her iki akışı kendi menünle göstermesini iste.",
+ "mistake": "Hızlı sipariş ekranına bakıp iptal ve düzeltme adımlarını atlamak, yoğun saatte yöneticiyi sürekli kasaya çağırmana yol açabilir. Yanlış siparişin hangi yetkiyle düzeltildiğini dene.",
+ "cost": "Ek terminal lisansı ve mutfak yazıcısı",
+ "value": "Kasadaki bilgisayara ek olarak her garsonun telefonundan sipariş girmesi gerekiyorsa kullanıcı başına ve cihaz başına ücretleri ayrı hesapla. Mevsimlik personel çalıştırıyorsan sezon dışında lisansları azaltıp azaltamayacağını öğren.",
+ "seller": "Kısmen ödenmiş bir masayı başka garsona devrettiğimde kalan tutarı ve önceki tahsilatları hangi raporda görürüm?",
+ "question": "İnternet kesildiğinde sadece sipariş alabilmek yeterli mi?",
+ "answer": "Mutfak çıktısı, masa taşıma ve adisyon kapatma ayrı işlevlerdir. Deneme ortamında bağlantı geri geldiğinde biriken işlemlerin nasıl göründüğünü incele. Özellikle aynı siparişin ikinci kez mutfağa gitmediğini ve vardiya toplamının değişmediğini kontrol et.",
+ "check1": "Kendi menümle bir masayı böldüm ve kalan hesabı doğruladım.",
+ "check2": "İptal edilen kalemin mutfakta nasıl göründüğünü kontrol ettim.",
+ "check3": "Yoğun sezondaki terminal ve kullanıcı maliyetini çıkardım."
+}

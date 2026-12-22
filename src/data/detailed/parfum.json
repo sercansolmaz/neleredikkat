@@ -1,0 +1,14 @@
+{
+ "focus": "Kokunun gün içinde değişimi",
+ "trial": "Parfüm denerken her kağıt şeride kokunun tam adını ve denediğin saati yaz. Şeritleri birbirine değdirmeden ayrı tut. Mağazadan çıktıktan sonra ilk izlenimini not et ve daha sonra aynı şeritleri yeniden değerlendir. Açılışta beğendiğin turunçgil ya da baharat hissinin geriye kalan kokuyla ilişkisine dikkat et.",
+ "scenario": "Kalabalık bir çalışma ortamında gün boyunca kullanacağın kokuda yakın mesafeden aldığın izlenim öne çıkabilir. Açık havada kısa süreli bir buluşma için seçtiğin kokuda ise ilk bölüm senin için daha önemli olabilir. İki ayrı kullanım amacı için beğendiğin şeritleri ayır. Tek şişe alacaksan en sık karşılaşacağın ortama göre karar ver.",
+ "mistake": "Aynı isimle satılan farklı yoğunlukları birbirinin daha kuvvetli kopyası gibi düşünme. Şişenin altındaki tam sürüm adını kaydet. Beğendiğin numunenin başka bir seriye ait çıkması büyük şişe siparişinde hayal kırıklığı yaratabilir.",
+ "cost": "Keşif seti ve seyahat boyu",
+ "value": "Hacim başına fiyat büyük şişede daha düşük görünebilir. Fakat birkaç kokuyu dönüşümlü kullanıyorsan bir şişeyi bitirme süreni düşün. Küçük bir keşif setinin bedeli daha sonra tam boy alışverişinden düşülüyorsa hangi çeşitlerde geçerli olduğunu sor.",
+ "seller": "Bu numunenin tam ürün adı ile sattığınız şişenin sürüm ve yoğunluk bilgisi aynı mı?",
+ "question": "Hediye alırken kişinin sevdiği tek bir koku notasını bilmek yeterli mi?",
+ "answer": "Sevdiği bir parfümün tam adını ve en sık hangi ortamda kullandığını öğrenmek daha iyi bir başlangıçtır. Benzer bir nota farklı karışımlarda geri planda kalabilir. Emin olamadığında birkaç koku içeren küçük bir set seçme alanı bırakır.",
+ "check1": "Deneme şeritlerine ad ve saat yazdım.",
+ "check2": "İlk izlenimimle daha sonra kalan kokuyu ayrı değerlendirdim.",
+ "check3": "Numuneyle sipariş edeceğim şişenin sürümünü eşleştirdim."
+}

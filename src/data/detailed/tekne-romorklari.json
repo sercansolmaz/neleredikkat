@@ -1,0 +1,14 @@
+{
+ "focus": "Tekne ölçülerine ve araç belgelerine göre teklif",
+ "trial": "Tekne römorkları için fiyat istemeden önce teknenin modelini, gövde ölçülerini ve donanım listesini topla. Taşınacak gerçek ağırlığın uzman tarafından doğrulanmasını iste. Çekici araçla römorkun teknik belgelerini yetkili kuruluşa birlikte incelet. Gövde desteği ve uyum kararlarını tekne ile römork konusunda yetkin uzmanlara bırak.",
+ "scenario": "Tekneyi yılda birkaç kez marina ile bakım tesisi arasında taşıyacaksan aynı güzergâh için profesyonel nakliye teklifleri al. Sık yer değiştiriyorsan römorku sezon boyunca nerede saklayacağını ve hangi servislerin modele destek verdiğini öğren. Katılacağın rotalar için güncel belge koşullarını ilgili kurumlardan doğrula.",
+ "mistake": "Römorkun toplam ağırlık değerini taşıyabileceği yükle karıştırma. Boş römork, tekne ve ilave ekipman kalemlerini ayrı yazdır. Benzer uzunlukta bir teknenin fotoğrafına dayanarak uygunluk çıkarma. Model kodu ve teknik değerlendirmeyi teklifin parçası yap.",
+ "cost": "Saklama, servis ve teslimat",
+ "value": "Uzman değerlendirmesi, uyumlu donanım, teslimat ve takip kontrollerini fiyatlandır. Sezon dışında boş römork için park maliyetini sor. Servise giderken gereken nakliye ücretini ve yedeklerin bekleme süresini hesaba kat.",
+ "seller": "Teknemin tam modeline ve çekici araca göre uygunluk değerlendirmesini hangi belgelerle sunuyorsunuz?",
+ "question": "İkinci el römork için neyi inceletebilirim?",
+ "answer": "Mevcut kayıtları, önceki bakım belgelerini ve değişen parçaların listesini bağımsız uzmana göster. Satın alma öncesi durum incelemesiyle beklenen masrafları yazılı talep et.",
+ "check1": "Tekne donanımını listeledim.",
+ "check2": "Araç belgelerini uzmana gösterdim.",
+ "check3": "Saklama giderini karşılaştırdım."
+}

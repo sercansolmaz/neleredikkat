@@ -1,0 +1,14 @@
+{
+ "focus": "Ders türüne göre çap ve saklama alanı",
+ "trial": "Pilates topu için gittiğin derste kullanılan örneğin etiketini eğitmeninle incele. Küçük destek topu mu yoksa büyük egzersiz topu mu aradığını netleştir. Denediğin modelin ürün kodunu ve kullanım için belirtilen çapını kaydet. Kendi programına uygun boyu eğitmenine doğrulat.",
+ "scenario": "Her hafta stüdyoya malzeme taşıyorsan topun hangi halde taşınabileceğini ve çantada ne kadar yer istediğini öğren. Evde sürekli açık bırakacaksan belirtilen çapta bir daireyi zeminde işaretle. Dolabın iç rafıyla kapı açıklığının bu boyuta uyup uymadığını ölç.",
+ "mistake": "Fotoğraftaki kişinin boyundan top çapını tahmin etme. Seri içinde renkler farklı boylarla eşleştirilmiş olabilir. Sepete eklediğin seçeneğin çapını, üreticinin kullanım sınırlarını ve kutu içindeki kılavuzu kontrol et.",
+ "cost": "Pompa ve yedek tıpa",
+ "value": "Kutuda hangi pompa ucunun bulunduğunu ve kendi pompanla uyumluluğunu satıcıya sor. Yedek tıpanın ayrı satın alınabilmesiyle birlikte toplam bedeli hesapla. Ders ücretine ekipman kullanımı dahilse eve de aynı ürünü almanın sana ne kadar fayda sağlayacağını düşün.",
+ "seller": "Dersimde kullandığım modelin bu renkteki çapını ve kutudaki pompa parçalarının listesini verebilir misiniz?",
+ "question": "Benzer büyüklükteki iki topu mağazada nasıl ayırabilirim?",
+ "answer": "İki ürünün kendi kullanım açıklamasını ve yüzey dokusunu karşılaştır. Eğitmenin önerdiği türün model adını kontrol et. Farklı amaçlarla üretilmiş topları yalnız görünüşten eşleştirme.",
+ "check1": "Ders topunun kodunu kaydettim.",
+ "check2": "Saklama çapını zeminde işaretledim.",
+ "check3": "Pompa içeriğini doğruladım."
+}

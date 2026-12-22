@@ -1,0 +1,14 @@
+{
+ "focus": "İlk yapıyı tamamlayacak şekil dağılımı",
+ "trial": "Manyetik yapı seti seçerken kutunun önündeki örneklerden birini belirle. Kılavuzdaki parça çizelgesinde o yapı için kaç kare, üçgen ve özel bağlantı gerektiğini say. Kutudaki adetlerle karşılaştır. Fotoğrafta birden fazla set kullanıldıysa bunu gösteren küçük yazıları ara.",
+ "scenario": "Tek başına tasarım yapan bir çocuk geniş tabanlar ve aynı biçimden çok sayıda parçayla çalışmak isteyebilir. Kardeşler aynı anda oynayacaksa iki ayrı yapının ihtiyaç duyduğu şekilleri listele. Her iki yapıda da gereken tek bir tekerlekli taban paylaşımı zorlaştırabilir.",
+ "mistake": "Sayıya dahil edilen çıkartma, kart ve süslemeleri yapı parçalarından ayır. Üreticinin yaş sınırını ve parça bütünlüğüyle ilgili uyarılarını ambalajdan oku. Ürünün model ve üretici bilgileri ile kullanım talimatlarının açıkça sunulduğunu kontrol et.",
+ "cost": "Genişletme paketi ve saklama kutusu",
+ "value": "Mevcut setin varsa üreticinin birlikte kullanım için açıkça belirttiği serileri araştır. Sadece eksik geometrik biçimleri sağlayan ek paketle ikinci bir başlangıç kutusunu karşılaştır. Saklama kutusunun büyüyen koleksiyon için yeterli olup olmadığını ölç.",
+ "seller": "Kapaktaki köprü örneği bu kutuyla tek başına tamamlanabiliyor mu ve gereken şekillerin adetlerini gösteren sayfayı gönderebilir misiniz?",
+ "question": "Parçaları toplarken eksik olup olmadığını nasıl takip edebilirim?",
+ "answer": "Kılavuzdaki şekil listesini sakla. Ayrı bölmeli kutuda her biçime bir yer ayırırsan sayım sırasında eksik kalan grubu daha kolay fark edebilirsin.",
+ "check1": "Örnek yapının parçalarını saydım.",
+ "check2": "Yaş sınırını kutudan doğruladım.",
+ "check3": "Aksesuarları yapı parçalarından ayırdım."
+}

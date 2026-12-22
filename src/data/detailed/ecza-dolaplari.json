@@ -1,0 +1,14 @@
+{
+ "focus": "Kilitli bölümde kullanılabilir raf aralıkları",
+ "trial": "Ecza dolapları için dış ölçüden önce içine koymayı düşündüğün kapalı kutuların boyutlarını not et. En yüksek kutunun ölçüsünde boş bir karton örnek hazırla. Teşhir dolabında üst rafa yerleştirdiğinde kapağın içindeki kilit mekanizmasının kutuya denk gelip gelmediğini incele.",
+ "scenario": "Birden fazla kişinin eşyasını ayrı tutacaksan rafların önüne isimlik takılabilmesi ve etiketleri okumak için kutuları çıkarmak zorunda kalmaman önemli olabilir. Küçük bir dolapta ise yüksekliği değişebilen tek bir raf, aralıkları ihtiyacına uymayan birkaç sabit raftan daha kullanışlı olabilir.",
+ "mistake": "Katalogda banyo duvarında gördüğün dolabı aynı yere koymadan önce saklamayı düşündüğün ürünlerin kendi saklama koşullarını oku. Uygun yer konusunda eczacına danış. Dolabın kilitlenebilmesini tek başına konum seçimi için yeterli görme.",
+ "cost": "Montaj hizmeti ve yedek anahtar",
+ "value": "Kurulum hizmetini teklifine ekleterek hangi duvar türlerinin kapsandığını öğren. Kutudaki anahtar sayısını ve gerektiğinde üreticiden yedek kilit temin etmenin maliyetini sor. Raf klipsleri kaybolduğunda ayrı bulunup bulunmadığını araştır.",
+ "seller": "Kapak içindeki parçaların raflara doğru ne kadar çıktığını ve rafların hangi aralıklarla ayarlanabildiğini ölçebilir misiniz?",
+ "question": "Dar koridorda kapak açılımını nasıl planlayabilirim?",
+ "answer": "Kapak genişliğine göre kartondan bir örneği duvar önünde hareket ettir. Yakındaki oda kapısının kolunu ve dolabın hemen altındaki eşyanın yüksekliğini hesaba kat.",
+ "check1": "Kutu örneğini rafla karşılaştırdım.",
+ "check2": "Saklama koşullarını eczacıma sordum.",
+ "check3": "Yedek anahtar sayısını öğrendim."
+}

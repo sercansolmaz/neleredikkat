@@ -1,0 +1,14 @@
+{
+ "focus": "Kapıdan kalan net açıklık ve banyo içindeki hareket",
+ "trial": "Duşakabin seçerken banyoyu yukarıdan çizer gibi bir krokide göster. Klozet, lavabo, çamaşır makinesi ve havlu askısının duvardan çıkıntılarını işaretle. Aday kabinlerin kapı hareketlerini bu çizime ekle. Satıcıya toplam cephe uzunluğuyla içeri girmek için kalacak net açıklığı ayrı ayrı yazdır.",
+ "scenario": "Dar bir banyoda sürgülü kapı önde boşluk bırakabilir ama sabit camlar arasında kalan giriş beklediğinden küçük olabilir. Dışarı açılan bir model düşünüyorsan kapının sonuna kadar açıldığı konumda hem önünde duracağın alanı hem de kulpun yakındaki dolaba mesafesini kontrol et.",
+ "mistake": "Şeffaf ve desenli cam arasındaki farkı yalnızca katalogdaki stüdyo fotoğrafıyla değerlendirme. Arkasında banyondakine benzer renkli bir duvar bulunan teşhir örneğine bak. Profil kenarlarına ve temizlemek için erişeceğin alt bölümlere dikkat et.",
+ "cost": "Yedek teker ve fitil",
+ "value": "Seçtiğin seriye ait fitilin ve varsa sürgü tekerleklerinin ürün kodlarını öğren. Bakım için hangi parçaların servis tarafından değiştirilebildiğini sor. Özel ölçü gerektiren modellerde tek bir camın yenilenme süresini ve servis kapsamını karşılaştır.",
+ "seller": "Kulp dahil kapının hareket çizimini, net giriş genişliğini ve cam seçeneğinin tam ürün bilgisini paylaşabilir misiniz?",
+ "question": "Mağazada aynı serinin daha büyük örneği varsa neyi ölçmeliyim?",
+ "answer": "Profil biçimini ve kulp tutuşunu yerinde incele. Kendi siparişinin giriş açıklığını daha büyük teşhirden oranlamak yerine ölçüne özel çizimde doğrula.",
+ "check1": "Kapı yolunu plana çizdim.",
+ "check2": "Net giriş açıklığını öğrendim.",
+ "check3": "Fitilin yedeğini sordum."
+}

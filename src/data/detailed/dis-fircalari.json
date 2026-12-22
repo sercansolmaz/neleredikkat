@@ -1,0 +1,14 @@
+{
+ "focus": "Fırça başının gerçek ölçüsü ve sapın kavranması",
+ "trial": "Diş fırçaları arasında yeni bir model ararken rahat kullandığın fırçanın kıllı bölümünün boyunu ve enini ölç. Başın arkasındaki çıkıntıları ve sapın başa bağlandığı kısmın biçimini de incele. Satıcıdan seçili boyun yandan fotoğrafını iste. Kıl özellikleri konusunda diş hekiminin önerisini esas al.",
+ "scenario": "Evde birden fazla kişi aynı seriyi kullanıyorsa farklı sap renklerinin pakette gerçekten bulunduğunu kontrol et. Sık seyahat ediyorsan fırçanın taşıma kutuna sığıp sığmadığını, başa geçirilen kapağın nasıl durduğunu ve bakım açıklamalarını incele.",
+ "mistake": "Fotoğraftaki kılların renkli bölümlerinden sertlik derecesi çıkarmaya çalışma. Paket üzerinde yazan sınıfı ve tam ürün kodunu karşılaştır. Aynı tasarımın farklı yaş veya baş boyu için sunulan seçeneklerini sipariş ekranında ayrı ayrı kontrol et.",
+ "cost": "Çoklu paket ve seçilebilir boy",
+ "value": "Tekli fırça bedelini hesaplamak için paket toplamını gerçekten kullanacağın adetlere böl. Hediye olarak eklenen başka boydaki ürünü aynı fırça gibi hesaba katma. Saklama kabına ihtiyacın varsa mevcut kutunun uyumunu öğren.",
+ "seller": "Seçtiğim paketteki bütün fırçaların baş ölçüsüyle kıl sınıfı aynı mı ve renkler önceden belirlenebiliyor mu?",
+ "question": "Saptaki kalınlık farkını satın almadan nasıl değerlendiririm?",
+ "answer": "Mağazada varsa yalnızca tutuş denemesine ayrılmış örneği eline al. Parmaklarının denk geldiği girintileri incele. İnternette alışveriş yapıyorsan kullandığın sapın en geniş kısmını referans göster.",
+ "check1": "Mevcut fırçanın başını ölçtüm.",
+ "check2": "Paketteki kıl sınıfını okudum.",
+ "check3": "Tekli ürün bedelini hesapladım."
+}

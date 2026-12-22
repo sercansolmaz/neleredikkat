@@ -1,0 +1,14 @@
+{
+ "focus": "Hava dağıtma parçası ve yatağa erişim",
+ "trial": "Futon kurutucular için ürün çiziminde sıcak havanın yatağa hangi parçayla dağıtıldığını incele. Hortumlu veya serilen özel örtülü modellerin desteklediği yatak ölçülerini not et. Kullandığın futonun dolgu malzemesi ve bakım talimatıyla cihaz üreticisinin izin verdiği kullanım alanlarını karşılaştır.",
+ "scenario": "Yere serdiğin tek kişilik futonu her sabah kaldırıyorsan program öncesi hazırlık ve parçaları toplama süresini tanıtımda izle. Sabit bir yatakta kullanmak istiyorsan yatağın yüksekliğini ve üreticinin tarif ettiği cihaz konumundan yatağa kadar olan mesafeyi ölç. Hortumun kullanılabilir boyunu sor.",
+ "mistake": "Tanıtımdaki kısa programın bütün yatağı kurutma süresi olduğunu düşünme. Kılavuzda ön ısıtma, havalandırma ve kurutma işlemlerinin hangi adlarla verildiğine bak. İki modeli aynı işlev ve benzer yatak ölçüsü üzerinden değerlendir.",
+ "cost": "Dağıtım örtüsü ve filtre",
+ "value": "Yatağın için daha büyük bir hava dağıtım örtüsü gerekiyorsa fiyatını öğren. Üreticinin değiştirilmesini istediği filtrelerin kodlarını bul. Satıcıdan seçtiğin programın ölçülmüş enerji tüketimi varsa hangi koşullarda elde edildiğini belirtmesini iste.",
+ "seller": "Bu modelde kullandığım dolgu türü ve yatak boyu için uygun programı gösteren kılavuz bölümünü paylaşabilir misiniz?",
+ "question": "Saklama dolabında ne kadar yer ayırmalıyım?",
+ "answer": "Hortumun gövde içine girip girmediğine bak. Örtü, başlık ve kablonun birlikte toplandığı bir görsel iste. Dolapta ayrılan alanı bu kapalı biçimle karşılaştır.",
+ "check1": "Futonun bakım etiketini okudum.",
+ "check2": "Hortumun erişeceği mesafeyi ölçtüm.",
+ "check3": "Programların amaçlarını ayrı inceledim."
+}

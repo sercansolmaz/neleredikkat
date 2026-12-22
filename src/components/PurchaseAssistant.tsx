@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react';
+import {quick,sections} from '@/lib/catalog';
+import {normalizeTurkish} from '@/lib/search';
 import AffiliateLink from '@/components/AffiliateLink';
 import { AMAZON_DISCLOSURE } from '@/lib/amazon';
 
@@ -47,11 +49,11 @@ export default function PurchaseAssistant({ guides, categories }: PurchaseAssist
   const headingRef = useRef<HTMLHeadingElement>(null);
 
   const guide = guides.find(item => item.slug === guideSlug && item.categorySlug === categorySlug);
-  const query = filter.trim().toLocaleLowerCase('tr-TR');
-  const filteredGuides = guides.filter(item => item.categorySlug === categorySlug && (
-    item.shortTitle.toLocaleLowerCase('tr-TR').includes(query) ||
-    item.keywords.some(keyword => keyword.toLocaleLowerCase('tr-TR').includes(query))
-  ));
+  const query = normalizeTurkish(filter);
+  const tokens=query.split(' ').filter(Boolean);
+  const match=(s:string)=>{const text=normalizeTurkish(s);return tokens.every(t=>text.includes(t))};
+  const filteredGuides=guides.filter(item=>item.categorySlug===categorySlug&&match([item.shortTitle,...item.keywords].join(' ')));
+  const short=step===2?quick.filter(x=>x.section===categorySlug&&match(x.name+' '+x.topic)):[];
   const result = situation !== null && guide !== undefined;
   const heading = result ? guide.title : step === 1 ? 'Ne için bakıyorsun?' : step === 2 ? 'Hangisi?' : 'Durumun ne?';
 
@@ -110,6 +112,7 @@ export default function PurchaseAssistant({ guides, categories }: PurchaseAssist
 
       {!result && step === 1 && (
         <div className={gridClass}>
+          {Object.entries(sections).filter(([slug])=>!categories.some(c=>c.slug===slug)).map(([slug,name])=><Link prefetch={false} className={cardClass} href={'/rehberler/?bolum='+slug} key={slug}><strong>{name}</strong><small className="block">Kısa rehberlere git →</small></Link>)}
           {categories.map(category => (
             <button key={category.slug} type="button" className={cardClass} onClick={() => {
               setCategorySlug(category.slug);
@@ -141,7 +144,10 @@ export default function PurchaseAssistant({ guides, categories }: PurchaseAssist
               </button>
             ))}
           </div>
-          {filteredGuides.length === 0 && <p role="status" className="text-sm text-slate-500 dark:text-slate-400">Rehber bulunamadı. Filtreyi temizleyebilir veya başka bir kategori seçebilirsin.</p>}
+          {!!short.length&&<section className="space-y-3"><h3 className="font-bold">Seçim rehberleri · {short.length}</h3>
+          <div className={gridClass}>{short.slice(0,6).map(q=><Link prefetch={false} className={cardClass} key={q.slug} href={q.href}>{q.name} →</Link>)}</div>
+          {short.length>6&&<Link href={'/rehberler/?bolum='+categorySlug+'&q='+encodeURIComponent(filter)} className="underline">Tüm eşleşmeleri gör</Link>}</section>}
+          {filteredGuides.length === 0 && !short.length && <p role="status" className="text-sm text-slate-500 dark:text-slate-400">Rehber bulunamadı. Filtreyi temizleyebilir veya başka bir kategori seçebilirsin.</p>}
         </div>
       )}
 

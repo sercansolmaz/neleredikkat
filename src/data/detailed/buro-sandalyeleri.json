@@ -1,0 +1,14 @@
+{
+ "focus": "Kolçak yüksekliği ve masaya yaklaşma payı",
+ "trial": "Büro sandalyeleri için mağazaya gitmeden önce masanın alt kenarını ve çekmecenin yere uzaklığını ölç. Beğendiğin sandalyede oturma yüksekliğini günlük duruşuna göre ayarla. Kolçakların üst seviyesini bu konumda ölçerek masaya ne kadar yaklaşabileceğini hesapla. Sandalyeyi boşken aldığın ölçülerle yetinme.",
+ "scenario": "Yazı yazarken sık öne geliyorsan klavye ve fareye uzandığında kolçakların masaya dayandığı yeri incele. Görüşmelerde arkaya yaslanıyorsan sırtlık hareket ederken başlığın nereye geldiğine bak. Ortak kullanılan bir ofiste ayarların kolay bulunup bulunmadığını ikinci bir kişinin denemesini izleyerek değerlendir.",
+ "mistake": "Geniş bir oturağı otomatik olarak daha rahat sayma. Sırtını dayadığında ön kenarın bacaklarına denk geldiği noktayı ve yan destekler arasında kalan alanı kontrol et. Sürgülü oturma yüzeyinin hareket aralığını görevliye gösterterek dene.",
+ "cost": "Tekerlek ve yedek kolçak pedi",
+ "value": "Zeminin için önerilen tekerlek seçeneğinin pakete dahil olduğunu öğren. Yıpranan kolçak üstü veya oturak kumaşı için parça fiyatı iste. Kurulum hizmetini ve değişim halinde büyük paketin nasıl taşınacağını teklif üzerinde gör.",
+ "seller": "Kolçakların en alçak konumuyla oturma yüzeyi arasındaki yükseklik nedir ve kolçak pedleri ayrı satılıyor mu?",
+ "question": "Evde sandalyenin kapladığı alanı nasıl canlandırırım?",
+ "answer": "Tekerlekli tabanın en geniş çapını zemine işaretle. Sandalyeyi geriye çektiğinde dolap kapaklarına ve odadan geçen bir kişiye kalacak mesafeyi ölç.",
+ "check1": "Masa altındaki çekmeceyi ölçtüm.",
+ "check2": "Oturarak kolçak yüksekliğini kontrol ettim.",
+ "check3": "Taban çapını zeminde işaretledim."
+}

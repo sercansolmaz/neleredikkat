@@ -1,0 +1,14 @@
+{
+ "focus": "Kasa bağlantısı ve tokanın bilekteki yeri",
+ "trial": "Saat kordonu yenilerken mevcut kordonun kasaya bağlandığı iki çıkıntı arasındaki net açıklığı ölçtür. Kasanın dış çapını ayrı kaydet. Saat modelinin arka kapaktaki kodunu kullanarak düz uçlu, kavisli veya özel bağlantılı seçenekleri ayır. Eski kordonun kısa ve uzun yarısını tokanın gövdesi hariç ölç.",
+ "scenario": "Masa başında uzun süre yazı yazıyorsan tokanın bileğinin altına hangi açıyla geldiğini kendi saatinde incele. Katlanır toka düşünüyorsan kapandığında masaya temas eden bölümü dene. Takım elbiseyle kullanacaksan kordonun kasaya yakın kalınlığının gömlek manşetine etkisine bak.",
+ "mistake": "Kasanın yanındaki bağlantı genişliğiyle tokaya giren ucun genişliği farklı olabilir. Eski tokayı korumak istiyorsan ikinci ölçüyü ayrıca aldır. Pimlerin ve varsa hızlı çıkarma mekanizmasının yeni kordonla birlikte gelip gelmediğini saatçiye doğrulat.",
+ "cost": "Toka aktarımı ve bakla ayarı",
+ "value": "Metal bir bilezikte koluna göre çıkarılabilecek bakla sayısını ve küçük ayar seçeneklerini incele. İşçilik ücretini ve çıkarılan baklaların teslimini sor. Deri kordonlarda astar, dikiş ve kenar kaplamasının bakım bilgilerini oku.",
+ "seller": "Kasa tarafı ve toka tarafının enlerini, iki parçanın ayrı boylarını ve bağlantı biçimini paylaşabilir misiniz?",
+ "question": "Bilek çevrem aynıyken farklı saatlerde neden başka boy kullanıyorum?",
+ "answer": "Kasanın bilek üzerinde kapladığı mesafe ve tokadaki katlanma payı değişebilir. Rahat ettiğin delikle birlikte mevcut saatin kapalı iç çevresini referans al.",
+ "check1": "Kasa aralığını ölçtürdüm.",
+ "check2": "Toka ucunun enini doğruladım.",
+ "check3": "Kısa parçanın boyunu kaydettim."
+}

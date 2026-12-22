@@ -1,0 +1,14 @@
+{
+ "focus": "Kartlar yerleştiğinde kalınlık ve erişim",
+ "trial": "Cüzdan değiştirmeden önce sürekli kullandığın kartları, seyrek gerekenleri ve fişleri ayrı gruplara ayır. Kâğıt para katlamadan taşımak istiyorsan en büyük banknotun ölçüsünde boş bir kâğıt kes. Mağazada deneme kartlarıyla sık kullandığın gözleri doldurup cüzdanın kapalı kalınlığına ve kenarların hizasına bak.",
+ "scenario": "Toplu taşımada sık kart çıkarıyorsan dış cebe tek elle erişmeyi ve kartı kavrayacak kadar kenar kalıp kalmadığını dene. Nakit ödeme yapıyorsan bozuk para gözü doluyken kâğıt para bölümünü aç. Fermuarın köşede banknota sürtüp sürtmediğini kontrol et.",
+ "mistake": "Fotoğraftaki kart sayısını bağımsız göz sayısıyla karıştırma. Aynı bölmeye birkaç kart konmuş olabilir. Birbiri üzerine binen yuvaların en arkasındaki kartı, ön sıralar doluyken çıkarmayı dene. Şeffaf kimlik penceresinin iç ölçüsünü ayrıca sor.",
+ "cost": "Fermuar değişimi ve kişiselleştirme",
+ "value": "İsim baskısı düşünüyorsan örnekteki harf boyunu ve Türkçe karakterleri önceden gör. Kişiselleştirme bedelini eklemeden önce boş ve dolu ölçüleri karşılaştır. Çıtçıt veya fermuar yenileme için mağazanın sunduğu hizmeti öğren.",
+ "seller": "Her bağımsız göze bir kart yerleştirildiğinde cüzdanın yandan görünümünü ve kat yerindeki kalınlığını paylaşabilir misiniz?",
+ "question": "Ön cepte taşımak için hangi ölçüyü dikkate almalıyım?",
+ "answer": "En dar pantolon cebinin girişini ve kullanılabilir derinliğini ölç. Dolu cüzdanın sert köşelerinin otururken nerede kaldığına da bak.",
+ "check1": "Günlük kartlarımı ayırdım.",
+ "check2": "Arkadaki kartı çıkarmayı denedim.",
+ "check3": "Dolu kalınlığı cebimle karşılaştırdım."
+}

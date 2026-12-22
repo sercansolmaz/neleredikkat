@@ -1,0 +1,14 @@
+{
+ "focus": "Anahtar ve uygulama üzerinden günlük kumanda",
+ "trial": "Akıllı ampul için odada ışığı kimlerin ve hangi yöntemlerle açtığını listele. Mevcut armatürün model bilgisinden duy tipini ve içine sığacak ampul boyutlarını öğren. Aday ampulün hangi köprü cihazına veya uygulamaya ihtiyaç duyduğunu kontrol et. Armatürle teknik uyum konusunda elektrik uzmanına danış.",
+ "scenario": "Evde herkes telefon kullanmıyorsa fiziksel kumanda seçeneğini ve misafirlerin ışığı nasıl yönetebileceğini mağazada gör. Çalışma odasında gün içinde farklı ışık tonları istiyorsan seçtiğin iki ayarı kaydedip aralarında geçiş yapmayı dene. Uygulamanın kullandığın telefonlarda desteklendiğini doğrula.",
+ "mistake": "Renkli aydınlatma görsellerine bakarak beyaz ışığın odana yeteceğini varsayma. Üreticinin ışık akısını hangi renk ayarında verdiğini öğren. Mağazada mümkünse aynı aydınlık ortamda ve benzer bir başlık içinde çalışan örnekleri karşılaştır.",
+ "cost": "Ortak köprü ve oda maliyeti",
+ "value": "Tek ampul fiyatının yanına gerekiyorsa köprü, kablosuz düğme ve uzaktan erişim için istenen üyeliği yaz. Diğer odalara genişlettiğinde hangi parçaların ortak kullanılabileceğini sor. Başlangıç paketini tekli alımlarla karşılaştır.",
+ "seller": "İnternet bağlantısı kesildiğinde uygulamadaki hangi kumandalar ve kaydettiğim zamanlamalar çalışmaya devam ediyor?",
+ "question": "Akşam ayarını ertesi gün yeniden seçmem gerekir mi?",
+ "answer": "Cihazın son seçilen parlaklığı ve ışık tonunu nasıl hatırladığını ürün kılavuzunda bul. Varsayılan açılış ayarını değiştirebiliyorsan mağaza görevlisinden ekranı göstermesini iste.",
+ "check1": "Duy kodunu armatürden doğruladım.",
+ "check2": "Oda kullanıcılarının kumanda ihtiyacını yazdım.",
+ "check3": "Köprü giderini hesaba ekledim."
+}

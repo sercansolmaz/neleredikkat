@@ -1,0 +1,14 @@
+{
+ "focus": "Hava çıkışlarının paylaşımı ve sesli ortam karşılaştırması",
+ "trial": "Akvaryum hava motoru alırken tankının ölçülerini ve kullanmayı planladığın aksesuarların kodlarını not et. Hangi aksesuarların aynı anda çalışacağını listele. Akvaryum uzmanından kurulumuna ve canlılarına uygun kapasiteyi değerlendirmesini iste. Üreticinin verdiği hava miktarının çıkış başına mı yoksa cihazın tamamına mı ait olduğunu doğrula.",
+ "scenario": "Salonda tek bir akvaryum için model arıyorsan mağazada çalışan örneğin sesini normal oturma mesafenden dinle. Birden fazla hava bağlantısı gereken bir düzende ise çıkışların bağımsız ayarlanıp ayarlanmadığını ve aynı anda kullanıldıklarında üreticinin hangi değerleri verdiğini sor. Ayrı ayar gerektiğini uzmana bildir.",
+ "mistake": "Kutunun önündeki büyük akvaryum fotoğrafından uygun boyu çıkarma. Üretici tablosundaki koşulları ve tank derinliğinin değerlendirmeye katılıp katılmadığını öğren. İki cihazın ses değerlerini ancak ölçüm koşulları açıklanmışsa yan yana koy.",
+ "cost": "Aksesuar paketi ve servis malzemeleri",
+ "value": "Üreticinin önerdiği bağlantı aksesuarlarından hangilerinin ayrıca satın alınacağını öğren. Yetkili bakım sırasında yenilenen parçaların tam kodunu ve servis bedelini sor. Ürünle verilen örnek hortumun uzunluğunu teklifte gör.",
+ "seller": "Bu sürümün iki çıkışı için ayrı değer gösteren bir tablo ve cihazın ses ölçüm koşulları var mı?",
+ "question": "Bir kayıttan sessizlik hakkında ne anlayabilirim?",
+ "answer": "Mikrofonun konumu ve çevre sesleri farklıysa kayıtlar yanıltabilir. Aynı mağazada aynı uzaklıktan art arda çalıştırılan iki cihazın örneğini istemek daha anlamlı olur.",
+ "check1": "Çıkış ihtiyacımı listeledim.",
+ "check2": "Kapasiteyi uzmanla değerlendirdim.",
+ "check3": "Servis parçalarını tekliften öğrendim."
+}

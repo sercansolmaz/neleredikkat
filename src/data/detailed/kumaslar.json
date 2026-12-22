@@ -1,0 +1,14 @@
+{
+ "focus": "Kalıp yerleşiminde kullanılabilir kumaş eni",
+ "trial": "Kumaşlar arasında karar vermeden önce seçtiğin kalıbın parçalarını aynı ölçekte kâğıda çiz. Satıcıdan kenar şeritleri dışında kalan kullanılabilir eni öğren. Kâğıt parçalarını bu genişliğe yerleştirirken kumaş yönünü, kat kesilecek bölümleri ve eş parçaları işaretle. Desen tekrarı varsa aralığını not et.",
+ "scenario": "Düz renkli bir etekte kumaşın dökümünü görmek için numuneyi yalnızca masada inceleme. Omuzdan veya elinin üzerinden sarkıtarak kıvrımlara bak. Ekose bir cekette ise ön kapanış ve cep kapaklarının desenini eşleştirmek için terzinle birlikte ek payı hesapla.",
+ "mistake": "Bir metre fiyatını gördüğünde sipariş kutusundaki tek adedin mutlaka bir metreye karşılık geldiğini düşünme. Kesim birimini ve birden fazla adet seçince kumaşın tek parça gönderileceğini doğrula. Numuneyle sevk edilecek topun renk partisini karşılaştır.",
+ "cost": "Ön bakım ve desen payı",
+ "value": "Bakım etiketine uygun işlemden sonra numunede boy ve en değişimini ayrı ölç. Kesim planını bu sonuçla güncelle. Astar, tela ve uyumlu ipliğin maliyetini kumaşa ekleyerek hazır ürünle karşılaştır.",
+ "seller": "Kumaşın net kullanılabilir eni, desen tekrarı ve tek parça olarak temin edilebilen en uzun boy nedir?",
+ "question": "Rengi başka bir giysiyle nasıl eşleştirebilirim?",
+ "answer": "Numuneyi giysinin üzerine hem tek kat hem planladığın astarla birlikte yerleştir. Gün ışığında ve giyeceğin ortama yakın aydınlatmada karşılaştır. Top değiştiyse yeni bir örnek iste.",
+ "check1": "Kalıbı net ene yerleştirdim.",
+ "check2": "Kesim birimini doğruladım.",
+ "check3": "Numunenin iki yönünü ölçtüm."
+}

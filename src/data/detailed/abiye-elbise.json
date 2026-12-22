@@ -1,0 +1,14 @@
+{
+ "focus": "Ayakkabıyla etek boyu ve otururken kumaşın duruşu",
+ "trial": "Abiye elbise provasına giymeyi planladığın ayakkabı ve çantayla git. Aynada sabit durduktan sonra birkaç adım yürü, oturup kalk ve kollarını öne uzat. Astarın etek altında görünüp görünmediğine ve çanta zincirinin işlemelere takılıp takılmadığına dikkat et. Etek tadilatı yapılacak noktaları terziyle işaretle.",
+ "scenario": "Uzun süre masada oturacağın bir davet için bel çevresinin ve arka fermuarın otururken verdiği hissi incele. Ayakta karşılanacak bir etkinlikte veya dans edeceğin bir gecede etek açıklığı ve omuz hareketi daha önemli olabilir. Salon ışığına benzer bir yerde kumaşın görünüşüne bak.",
+ "mistake": "Askıda benzer uzunlukta duran iki elbiseyi aynı kalıp sanma. Drapeler, katlı astarlar ve ön arka boy farkı hareket sırasında etek çizgisini değiştirebilir. Ölçüleri hem ön ortadan hem arka ortadan iste.",
+ "cost": "İşleme taşıma ve son prova",
+ "value": "Etek ucunda taş veya dantel varsa kısaltma sırasında desenin nasıl korunacağını sor. Astar, fermuar ve askı ayarını da kapsayan bir tadilat teklifi al. Son prova gününü etkinlik tarihinden önce takvime yaz.",
+ "seller": "Bu bedenin ön ve arka boyu, astarın bitiş noktası ve kısaltma için bırakılan pay nedir?",
+ "question": "Evdeki ayakkabının yerine başka bir çiftle prova olur mu?",
+ "answer": "Benzer topuk yüksekliği fikir verebilir. Ayakkabının ön taban kalınlığı ve duruşun değişebileceğinden son etek ölçüsünü etkinlikte giyeceğin çiftle doğrula.",
+ "check1": "Elbiseyle oturup yürüdüm.",
+ "check2": "Çanta zincirini kumaşla denedim.",
+ "check3": "Astar tadilatını teklife eklettim."
+}

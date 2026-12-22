@@ -1,0 +1,14 @@
+{
+ "focus": "Branşa göre kale açıklığı ve saha teslimi",
+ "trial": "Hokey kaleleri için teklif isterken hangi hokey branşında ve hangi yaş grubunun antrenmanında kullanılacağını açıkça belirt. Kulüp sorumlusundan kabul edilen ürün ölçülerini ve belgeleri al. Üretici çiziminde direklerin içindeki açıklıkla gövdenin zeminde kapladığı dış alanı ayrı incele. Uygunluğu tesis yönetimine doğrulat.",
+ "scenario": "Okul salonunda her ders sonunda alan boşaltılıyorsa yetkili ekip tarafından toplanan ürünün depodaki boyunu ve kapıdan geçişini öğren. Sabit bir antrenman alanında ise kurumun istediği profesyonel kurulum, kontroller ve yedek ağ tedariki teklifin daha önemli parçaları olabilir.",
+ "mistake": "İlan görselindeki oyuncu veya saha çizgilerinden kale boyu tahmin etme. Küçük hedef çalışmaları için satılan ürünle müsabaka için istenen ölçüyü karıştırmamak adına tam model kodunu kulüp listesiyle eşleştir. Birim fiyatın tek kale mi çift mi olduğunu sor.",
+ "cost": "Ağ seti ve taşıma gideri",
+ "value": "Teklifte gövdeyle birlikte gelen ağın kodunu ve tesis için gereken diğer parçaları işaretle. Spor salonuna kadar taşıma, uzman montajı ve teslim değerlendirmesini ayrı fiyatlandır. Yedek ağ için bekleme süresini öğren.",
+ "seller": "Kurumumuzun ölçü formuna karşılık gelen üretici çizimini ve sevkiyat sırasında en büyük parçanın boyutlarını gönderebilir misiniz?",
+ "question": "Kulüpler arası ortak alımda hangi ayrıntılar önemlidir?",
+ "answer": "Her tesisin branşını, giriş açıklığını ve saklama yerini bağımsız doğrula. Teslim noktası başına ücretle kontrol hizmetinin nasıl bölüneceğini firmadan yazılı iste.",
+ "check1": "Branş ölçülerini kulüpten aldım.",
+ "check2": "Depo açıklığını ölçtüm.",
+ "check3": "Kale ve ağ adetlerini doğruladım."
+}

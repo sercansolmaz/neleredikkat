@@ -1,0 +1,14 @@
+{
+ "focus": "Duvar boyunca çizgi görünürlüğü ve tutucu payı",
+ "trial": "Çapraz çizgi lazeri için satıcıya çalışacağın odanın yaklaşık uzunluğunu ve gün ışığının hangi yönden geldiğini söyle. Benzer aydınlıkta açık renkli duvar üzerine yansıtılmış çizginin merkezini ve iki ucunu aynı karede gösteren bir örnek iste. Köşelerde çizginin nerede kaybolduğunu incele.",
+ "scenario": "Aynı duvarda bir dizi tabloyu hizalatacaksan yatay çizginin tek konumdan kapsadığı genişliği öğren. Dolap yerleşiminde birbirine bitişik yüzeylere işaret taşınacaksa dikey çizginin tavana ne kadar yaklaştığını ve cihazın tutucuyla duvardan ne kadar uzak kaldığını satıcının uygulama görsellerinden değerlendir.",
+ "mistake": "Katalogdaki en uzun menzili çıplak gözle görülen çizgi mesafesi sanma. Alıcıyla ve alıcısız kullanım için verilen değerleri ayır. İlanın hangi ortam koşullarını esas aldığını ürün belgesinden kontrol et.",
+ "cost": "Ayarlı tutucu ve taşıma çantası",
+ "value": "Mevcut sehpanın bağlantı bilgisini satıcıya ilet. Kutudaki tutucunun ince yükseklik ayarı olup olmadığını öğren. Uyumlu ara parça, pil paketi ve şarj cihazı ayrı satılıyorsa set fiyatını yeniden hesapla.",
+ "seller": "Pencereli bir odada uzak duvara düşen çizgiyi ve tutucunun ayar aralığını gösteren kaydınız var mı?",
+ "question": "Taşıma kutusu bütün aksesuarları alır mı?",
+ "answer": "Köpük içliğin yerleşim fotoğrafını iste. Cihazın yanı sıra tutucu ve yedek pil için ayrılan bölümlerin boylarını kendi paketindeki parçalarla eşleştir.",
+ "check1": "Odanın uzunluğunu not ettim.",
+ "check2": "Alıcısız menzil bilgisini buldum.",
+ "check3": "Sehpa bağlantısını satıcıya ilettim."
+}

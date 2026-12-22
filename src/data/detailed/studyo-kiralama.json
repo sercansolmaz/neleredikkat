@@ -1,0 +1,14 @@
+{
+ "focus": "Deneme kaydında ortam sesi ve kullanılabilir çekim süresi",
+ "trial": "Stüdyo kiralama randevusundan önce çekimin kısa akışını yaz. Ekipmanın içeri alınması, fon değişimi, ses denemesi ve dosya kopyalama için süreleri ekle. Mekânı mümkünse çekim yapacağın saate yakın ziyaret et. İzin alarak kendi mikrofonunla kısa bir konuşma ve sessiz oda kaydı alıp kulaklıkla dinle.",
+ "scenario": "Ürün videosunda masayla fon arasında kalacak mesafeyi ve kamera tepeden bakacaksa kullanılabilecek alanı stüdyo sorumlusuyla incele. Müzisyen kaydında aynı anda kaç kanalın alınabileceğini, kulaklık dağılımını ve ses teknisyeninin hangi işlemleri üstleneceğini sor. Teslim edilecek dosyaların biçimini örnek üzerinden gör.",
+ "mistake": "İlandaki geniş açılı fotoğraftan gerçek çekim derinliğini tahmin etme. Kamerayı düşündüğün konumda tutup kadrajın iki kenarına bak. Odanın toplam alanından sabit dekoru, geçiş yolunu ve ekip masasına ayrılan bölümü çıkar.",
+ "cost": "Teknik ekip ve süre aşımı",
+ "value": "Fiyata dahil ışıkları, ayakları, fonları ve ses ekipmanını adetleriyle listele. Kâğıt fonun kullanım bedelini ve ekstra teknisyen saatini öğren. Toplanma süresinin rezervasyona dahil edilip edilmediğini doğrula.",
+ "seller": "Saat başlangıcı stüdyoya giriş mi yoksa çekime hazır olduğumuz an mı ve gecikmede hangi zaman dilimi üzerinden ek ücret alınıyor?",
+ "question": "Kiralamadan önce hangi örnek dosyayı istemeliyim?",
+ "answer": "Benzer sayıda konuşmacı veya müzisyenle aynı odada yapılmış kısa ve işlenmemiş bir örnek iste. Sonradan düzenlenmiş tanıtım videosuyla ortam sesini ayrı değerlendir.",
+ "check1": "Odayı kulaklıkla dinledim.",
+ "check2": "Kamera mesafesini yerinde denedim.",
+ "check3": "Kurulum ve toplamayı takvime ekledim."
+}

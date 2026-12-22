@@ -1,0 +1,14 @@
+{
+ "focus": "Tüketim saatlerine göre teklifleri karşılaştırma",
+ "trial": "Güneş enerjisi sistemi için fiyat almadan önce geçmiş elektrik faturalarındaki aylık tüketimleri tabloya geçir. Hafta içi evin ne zaman dolu olduğunu ve yoğun çalışan cihazların saatlerini not et. Firmalardan aynı tüketim verisi üzerinden yerinde keşif ve aylara ayrılmış üretim tahmini iste.",
+ "scenario": "Gündüz çalışan bir atölyede üretimle tüketimin hangi saatlerde kesiştiğini görmek yararlı olabilir. Akşam kullanımı ağır basan bir evde depolama seçeneğini değerlendiriyorsan ayrı bir maliyet tablosu iste. Proje ve bağlantı koşullarını yetkili uzman ve ilgili kurumlarla doğrula.",
+ "mistake": "Yıllık toplam üretim tahmininin tamamını doğrudan faturadan düşerek geri dönüş süresi hesaplama. Teklifte yerinde kullanılacağı varsayılan miktarı, kalan enerjinin nasıl değerlendirildiğini ve hesabın hangi koşullara dayandığını ayrı ayrı sor. Tahminlerin belirsizliklerini öğren.",
+ "cost": "Keşif, izleme ve sonraki servis",
+ "value": "Çatı değerlendirmesi, proje hizmeti, uzman montajı ve teslim sonrası izleme bedellerini ayır. Ekipman yenileme ihtiyacının maliyet hesabına dahil edilip edilmediğini sor. Farklı firmalardan aynı süre için bakım ve servis kapsamı iste.",
+ "seller": "Gölge, çatı yönü ve mevsim değişimlerini aylık tahmine nasıl yansıttığınızı ve kullandığınız varsayımları paylaşabilir misiniz?",
+ "question": "Teslimde hangi belgelerin örneğini isteyebilirim?",
+ "answer": "Teklif edilen ekipman listesi, uzman kontrol kayıtları, garanti belgeleri ve izleme ekranı için örnek teslim dosyasını incele. Sonraki destek taleplerini kimin karşılayacağını öğren.",
+ "check1": "Aylık tüketimlerimi tabloya aktardım.",
+ "check2": "Tahminlerdeki varsayımları sordum.",
+ "check3": "Bakım kapsamını tekliflerle eşleştirdim."
+}

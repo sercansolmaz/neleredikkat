@@ -1,0 +1,14 @@
+{
+ "focus": "Biberon gövdesiyle aynı seriyi bulma",
+ "trial": "Biberon iç astarları alırken mevcut gövdenin tabanında veya ambalajında yazan seri adını ve hacmi kaydet. Üreticinin parça çiziminde astarın hangi dış gövde ve halka ile birlikte gösterildiğine bak. Satış kutusundaki uyumlu model listesinin fotoğrafını iste. Adı benzer olan saklama poşetlerini ayrı değerlendir.",
+ "scenario": "Elindeki başlangıç setinin içinden çıkan örneği yenileyeceksen örnek ambalajın üzerindeki kodu yeni ilandaki kodla eşleştir. İlk kez tam bir sistem alıyorsan kutudaki dış gövdeleri, kapatma parçalarını ve iç astarları ayrı ayrı say. Bir sonraki alışverişte yalnızca astarı temin edebileceğin yerleri öğren.",
+ "mistake": "Aynı hacim ibaresi farklı serilerin birbirine uyduğunu göstermez. Ağız biçimini ve üst kenarın çizimini ürün kılavuzuyla karşılaştır. Tek kullanımlık olarak belirtilen parçaları, ayrıca satılan tekrar kullanılabilir bileşenlerle karıştırma. Kullanım koşulları için üreticinin ilgili seriye ait talimatlarını incele.",
+ "cost": "Yedek paket ve bağımsız ambalaj",
+ "value": "Farklı hacimler içeren karışık pakette elindeki biberona uygun kaç astar bulunduğunu hesapla. Dış kutuda ayrı paketlerin nasıl gruplandığını ve tarih bilgisinin nerede yazdığını öğren. Birim maliyeti uyumlu adet üzerinden çıkar.",
+ "seller": "Elimdeki gövde kodunu kapsayan ambalaj fotoğrafını ve paketteki her boyun adedini gönderebilir misiniz?",
+ "question": "Başlangıç takımındaki astarın adı değişmişse nasıl kontrol edebilirim?",
+ "answer": "Eski kutunun ürün koduyla üreticiye başvur. Yeni adın hangi seriyle eşleştiğini ve gövde parçasının değişip değişmediğini doğrulat.",
+ "check1": "Gövde kodunu kaydettim.",
+ "check2": "Uyumlu hacimleri ayırdım.",
+ "check3": "Paket içi adetleri doğruladım."
+}

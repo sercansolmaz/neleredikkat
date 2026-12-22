@@ -1,0 +1,14 @@
+{
+ "focus": "Ders repertuvarı, akort ve perde düzeni",
+ "trial": "Klarnetler arasından ilk çalgını seçerken öğretmeninden derslerde çalacağın birkaç eserin adını ve kullanacağınız klarnetin akordunu öğren. Sol ve si bemol seçeneklerini yalnızca görünüşleriyle ayırmaya çalışma. Adayın perde düzenini ve model kodunu öğretmenine göster. Denemede aynı kısa ezgiyi iki çalgıda da dinle.",
+ "scenario": "Bir toplulukta yer alacaksan eline verilecek partinin hangi çalgı için yazıldığını şefe sor. Bireysel derse başlıyorsan kullandığın nota yöntemiyle uyumu, başparmak dayanağının eline nasıl geldiğini ve parmaklarınla perdelere erişimini öğretmenle değerlendir. Derslere götüreceğin kutunun ağırlığını da dene.",
+ "mistake": "Tanıtım kaydında duyduğun sesi yalnızca gövde malzemesine bağlama. Ağızlık ve kamış seçimi karşılaştırmanı etkileyebilir. Mağazada uzman eşliğinde kişisel deneme malzemelerinle hangi örnekleri deneyebileceğini öğren. İkinci el ürünü bağımsız çalgı teknisyenine incelet.",
+ "cost": "Ağızlık seti ve atölye masrafı",
+ "value": "Kutu içindeki ağızlık, bilezik ve kapağın ayrı fiyatını sor. Ders döneminde gerekecek kamışlar için öğretmeninin önerdiği seçenekleri araştır. Satış sonrası ayarın hangi atölyede yapıldığını ve kargo bedelini öğren.",
+ "seller": "Deneme çalgısının akort ve perde sistemini, satılacak setin ağızlık koduyla birlikte yazabilir misiniz?",
+ "question": "Yeni başlayan biri mağazada hangi farkları not edebilir?",
+ "answer": "Kısa bir ezgiyi çalarken hangi noktalarda elini gereksiz yere kaydırdığını, çalgının dengesini ve eğitmenin dinlerken duyduğu farkları ayrı yaz. İlk günün izlenimlerini ikinci denemeyle karşılaştır.",
+ "check1": "Ders için akordu doğruladım.",
+ "check2": "Perdelere erişimi denedim.",
+ "check3": "Ağızlık takımını kontrol ettim."
+}

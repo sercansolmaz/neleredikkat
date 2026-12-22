@@ -1,0 +1,14 @@
+{
+ "focus": "Daralan taban ve raftan çıkarma payı",
+ "trial": "Sepetler için ayırdığın rafın ön açıklığını ve arka duvara kadar derinliğini ölç. Köşeleri yuvarlak veya aşağıya doğru daralan bir sepet düşünüyorsan hem ağız hem iç taban ölçüsünü iste. İçine koyacağın en büyük kutunun tabanını kâğıda çizip sepetin altında ne kadar yer kalacağını hesapla.",
+ "scenario": "Antrede her gün eldiven ve anahtar koyacağın bir sepet için kenar yüksekliği önemli olabilir. Yukarıdaki rafta duran bir sepette ise kulpun konumunu ve elini araya sokabileceğin boşluğu dene. Ağır eşyalar saklayacaksan tabanın doluyken aldığı biçimi mağaza örneğinde incele.",
+ "mistake": "Örgünün dış yüzeyine bakıp içini aynı dokuda sanma. İnce kumaşlar için iç tarafta çıkıntılı uç veya sert bir birleşim olup olmadığını kontrol et. Astar sökülüyorsa yeniden takıldığında köşelerde ne kadar alan kapladığını gör.",
+ "cost": "Astar ve uyumlu boylar",
+ "value": "İç içe geçen bir takımda yalnızca en büyük boy rafına uyuyorsa tekli seçeneğin fiyatını öğren. Yedek astar, kapak ve etiket yuvası ayrıca satılıyorsa kullanacaklarını sepete ekleyerek karşılaştır.",
+ "seller": "Kollar dik ve yatık durumdayken dış yüksekliği, ayrıca iç tabanın en dar yerini ölçebilir misiniz?",
+ "question": "Yan yana dizilen sepetlere nasıl yer açabilirim?",
+ "answer": "Dıştan en geniş noktaları kadar kâğıt kesip rafta yan yana koy. Ortadaki sepeti komşularını çekmeden alabilmek için gereken el payını ekle.",
+ "check1": "İç tabanı kutuyla eşleştirdim.",
+ "check2": "Örgü uçlarını inceledim.",
+ "check3": "Kulplara el payı bıraktım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Çalgı boyu, yay ve çalışma sandalyesi",
+ "trial": "Çelloları karşılaştırmak için öğretmeninle aynı yükseklikte bir sandalyede birkaç farklı boyu deneyeceğin bir randevu ayarla. Sol elinin tellere erişimini, dizlerinin yanında gövdenin duruşunu ve yayın hareketi için kalan alanı öğretmeninle değerlendir. Rahat ettiğin çalgının etiketini ve boy kodunu not et.",
+ "scenario": "Büyüme döneminde bir öğrenci için kiralama düşünüyorsan bir üst boya geçişte hangi parçaların değiştirildiğini sor. Yetişkin olarak her hafta provaya gideceksen kutunun sırt askılarını ve kılıfla toplam ağırlığı incele. Merdiven dönüşlerinde en geniş bölümün geçişini düşün.",
+ "mistake": "Mağazada iki çelloyu farklı yaylarla dinlerken duyduğun bütün farkı gövdeye bağlama. Öğretmenin uygun buluyorsa aynı kısa bölümü aynı yayla iki çalgıda da dinle. Ardından kutudan çıkacak yayla tekrar ederek setin bütününü değerlendir.",
+ "cost": "Atölye hazırlığı ve kılıf",
+ "value": "Çalgı yapımcısının teslim öncesi değerlendirmesini, tel takımını ve yay bakımını fiyat listesinde ayrı gör. Kutunun içindeki yay yuvasını, reçine bölmesini ve taşıma askılarını kontrol et. Kiralamada ilk ay hangi hizmetlerin karşılandığını öğren.",
+ "seller": "Denediğim çello ve yay aynı set olarak mı teslim edilecek, ilk atölye kontrolü fiyata dahil mi?",
+ "question": "Ses kaydı üzerinden alım yaparken ne isteyebilirim?",
+ "answer": "Gönderilecek çalgının açıkça belirtildiği bir kayıtta hem alt hem üst tellerden kısa bölümler dinle. Mikrofon ve oda etkisini hesaba katıp mümkünse öğretmeninle yerinde deneme ayarla.",
+ "check1": "Çalgı boyunu öğretmenle denedim.",
+ "check2": "Setteki yayı ayrıca dinledim.",
+ "check3": "Kılıfın askılarını kontrol ettim."
+}

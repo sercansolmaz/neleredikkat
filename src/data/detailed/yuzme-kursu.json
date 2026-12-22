@@ -1,0 +1,14 @@
+{
+ "focus": "Ders boyunca kişiye ayrılan sıra",
+ "trial": "Yüzme kursu seçerken kayıt yaptırmayı düşündüğün saatte izleyici alanından bir dersi takip etmek için izin iste. Bir grubun havuz kenarında açıklama dinlediği, sırada beklediği ve eğitmenden bireysel geri bildirim aldığı bölümleri birbirinden ayır. O günkü katılımı kayıt sınırıyla karşılaştır.",
+ "scenario": "İlk kez düzenli ders alacaksan seviye değerlendirmesinin nasıl yapıldığını ve başka gruba geçmen gerekirse uygun saat bulunup bulunmadığını sor. Belirli bir stili geliştirmek istiyorsan eğitmenin hareketlerini izleyip sana özel geri bildirim vereceği bir düzen ara.",
+ "mistake": "Havuzun toplam kulvar sayısından grubun kullanabileceği alanı tahmin etme. Aynı saatte serbest yüzme ve takım çalışmalarına ayrılan bölümleri haftalık program üzerinde gösterterek kendi grubuna düşen alanı öğren.",
+ "cost": "Katılabileceğin ders başına ücret",
+ "value": "Paket takvimine iş seyahatlerini ve tesisin planlı kapanışlarını işle. Telafisi gerçekten programına uyan oturumları geri ekle. Üyelik kartı ve zorunlu tesis girişleri dahil toplamı bu sayıya böl.",
+ "seller": "Grup dolduğunda aynı kulvarda kaç kursiyer bulunuyor ve her grubu kaç eğitmen takip ediyor?",
+ "question": "Deneme dersi normal grubu temsil eder mi?",
+ "answer": "Özel bir tanıtım oturumu günlük yoğunluğu göstermeyebilir. Deneme için aynı eğitmenin çalıştığı, seviyene uygun ve devam edebileceğin bir saati talep et.",
+ "check1": "Normal dersin akışını izledim.",
+ "check2": "Kulvar paylaşımını çizelgeden öğrendim.",
+ "check3": "Telafi saatlerini takvimimle eşleştirdim."
+}

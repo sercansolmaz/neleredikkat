@@ -1,0 +1,14 @@
+{
+ "focus": "Raporda ölçüm ile yorumun ayrılması",
+ "trial": "Oto ekspertiz firmasından kişisel bilgiler kapatılmış örnek bir rapor iste. Bir kaporta bulgusunu seç ve o satırda hangi parçanın incelendiğini, gözlemin nasıl kayda geçtiğini ve gerekçenin nerede yazdığını bul. Sonra inceleme yapılamayan bir bölümün raporda hangi ifadeyle gösterildiğini sor.",
+ "scenario": "Satın almayı düşündüğün araçta daha önce yapılmış bir onarım biliniyorsa bu bölgenin raporda nasıl ele alınacağını önceden öğren. Az rastlanan bir araç tipine bakıyorsan şubenin o model için sunabildiği kontrolleri doğrula. Marka zincirinin genel tanıtımında görünen her hizmet seçtiğin şubede aynı kapsamda olmayabilir.",
+ "mistake": "Paket adındaki kapsamlı ifadesini hiçbir bölümün dışarıda kalmadığı biçiminde yorumlama. Sonuç alınamayan bir kontrol ile tamamlanıp sorun bildirilmeyen bir kontrolün ayrı yazılması karar açısından önemlidir.",
+ "cost": "Ek inceleme ve tekrar ziyaret",
+ "value": "Temel paket ile geniş paketin satırlarını yan yana koy. Özellikle öğrenmek istediğin konunun her iki seçenekte nasıl incelendiğini sor. Başka bir servis değerlendirmesi gerekirse ek ücret çıkıp çıkmadığını ve ikinci randevuda aynı kalemlerin yeniden faturalanıp faturalanmayacağını öğren.",
+ "seller": "Seçtiğim şubede bu model için tamamlanamayan kontroller raporda nasıl gösteriliyor ve bunlar için nasıl bir ücret uyguluyorsunuz?",
+ "question": "Raporu teslim aldığımda hangi soruyla başlamalıyım?",
+ "answer": "Uzmana önce hangi bulguların doğrudan gözleme dayandığını ve hangilerinin ek inceleme gerektirdiğini sor. Açıklamayı araç üzerindeki ilgili bölümü göstererek yapmasını iste. Belirsiz kalan noktaları ayrı bir listeye alıp satın alma kararından önce yetkili uzmana danış.",
+ "check1": "Şubenin örnek raporunda inceleme kapsamını okudum.",
+ "check2": "Aracın tam modeline sunulabilen kontrolleri doğruladım.",
+ "check3": "Ek değerlendirme ve tekrar ziyaret bedellerini öğrendim."
+}

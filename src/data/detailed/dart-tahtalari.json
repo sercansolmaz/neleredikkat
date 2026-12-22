@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun yüzeyinin çapı ve skorun okunması",
+ "trial": "Dart tahtaları için ürün görselinde dış çemberi, puanların yazılı olduğu halkayı ve bölümlere ayrılmış oyun alanını ayrı ayrı işaretle. Satıcıdan cetvelle çekilmiş bir ön görünüş iste. İlan başlığındaki çapın hangi iki nokta arasından ölçüldüğünü bu fotoğraftan öğren.",
+ "scenario": "Ailece farklı oyunlar arasında geçiyorsanız elektronik modelin menüsünde sık oynadığınız türleri bulup oyuncu değişiminde ekranda kalan bilgileri inceleyin. Elle skor tutulan bir kulüp odasında ise puan halkasının okunaklılığını ve yanında ayrı yazı panosu için gereken duvar genişliğini değerlendirin.",
+ "mistake": "Kabinli setlerde yalnızca kapalı kutunun enini esas almak yanıltıcı olabilir. Açılmış kanatların üzerinde skor alanları bulunuyorsa kapaklar tam açıldığında gereken genişliği öğren. Yakındaki rafların görüntüyü bölüp bölmediğini plana işle.",
+ "cost": "Kabin ve skor aksesuarları",
+ "value": "Elektronik tabloda adaptörün pakete dahil olup olmadığını ve ekranın pil seçeneğini sor. Klasik kabinli takımda yazı yüzeyinin türüne bakıp uygun kalemleri, silgiyi ve yenilenebilir sayı halkasını toplam bedele kat.",
+ "seller": "Skor ekranının birden fazla oyuncuyu gösterdiği yakın çekimi ve kabin açık ölçülerini paylaşabilir misiniz?",
+ "question": "Sesli puan anonsu olmadan oyunu takip edebilir miyiz?",
+ "answer": "Ses ayarının menüde nerede olduğunu gösteren bir kayıt iste. Sıra değişimi ve kalan puanın yalnızca ekrandan ayırt edilip edilemediğine bak.",
+ "check1": "Oyun çapını dış çaptan ayırdım.",
+ "check2": "Kabin kanatlarının payını hesapladım.",
+ "check3": "Skor örneğini uzaktan inceledim."
+}

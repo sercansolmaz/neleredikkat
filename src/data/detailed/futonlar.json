@@ -1,0 +1,14 @@
+{
+ "focus": "Açılırken gereken boşluk ve kat yerinin konumu",
+ "trial": "Futonun kapalı durumdaki ayak izini zeminde kâğıt bantla işaretle. Ardından yatağa dönüşürken sırtlığın izlediği yolu gösteren videoyu izle. Son konumda duvara sığsa bile açılış sırasında sehpayı veya duvar önündeki lambayı taşıman gerekip gerekmediğini belirle.",
+ "scenario": "Her sabah yatağı kaldırıp odayı çalışma alanına çevireceksen dönüşümü mağazada baştan sona kendin yap. Misafir için ara sıra açacağın bir modelde ise kullanılmadığı günlerde oturma minderinin öne kayıp kaymadığını ve sırtlığın koltuk olarak rahatlığını daha uzun değerlendir.",
+ "mistake": "Kollar dahil dış genişliği yatılabilir alan sanma. Yüzey açıldığında yükseltilmiş kenarlar arasında kalan düz kısmı ölç. Koltuğun birleşme hattının uzandığında nereye denk geldiğini mağazada izin alarak dene.",
+ "cost": "Ayrı satılan iskelet ve minder",
+ "value": "Bazı futon ilanları yalnızca katlanan minderi kapsar. Seçtiğin ölçü için iskelet, minder ve yıkanabilir kılıfın toplamını çıkar. Eve taşınacak en uzun paketin merdivendeki dönüşe sığacağını teslimat ekibiyle görüş.",
+ "seller": "Yatağa çevirirken gövdeyi duvardan uzaklaştırmam gerekiyor mu ve açılma boyunca en fazla ne kadar yer kaplıyor?",
+ "question": "Mevcut çarşafımı futonda kullanabilir miyim?",
+ "answer": "Açık yüzeyin eni ve boyunun yanında köşe kalınlığını da ölç. Lastikli çarşafın kenarının tutunacağı boşluk sabit döşemeli modellerde sınırlı kalabilir.",
+ "check1": "Sırtlığın hareket alanını çizdim.",
+ "check2": "Düz yatma yüzeyini ölçtüm.",
+ "check3": "İskeletin fiyata dahil olduğunu kontrol ettim."
+}

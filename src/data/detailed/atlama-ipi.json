@@ -1,0 +1,14 @@
+{
+ "focus": "Sap hariç ip boyu ve ayar aralığı",
+ "trial": "Atlama ipi seçerken daha önce rahat kullandığın bir ipin iki sap arasındaki uzunluğunu ölç. Sapların kendi boyunu ve ipin saptan çıktığı noktayı ayrı kaydet. İlk ipin olacaksa eğitmeninle birlikte üreticinin boy çizelgesine bak. Mağazada tutamaçları kavrayıp bileğini çevirdiğinde bağlantı bölümünün hareketini incele.",
+ "scenario": "Ritmi yeni öğreniyorsan eğitmeninin önerdiği örneklerde ipin hareketini ne kadar rahat takip edebildiğine bak. Birden fazla kişinin kullandığı bir spor odasında ise uzunluk ayarının geri alınabilir olması işine yarayabilir. Her kullanıcı için gerekli aralığın aynı modelde bulunduğunu kontrol et.",
+ "mistake": "İlan başlığındaki toplam uzunluğa saplar dahilse kullanabileceğin ip daha kısa olabilir. Ayar mekanizması içinde kalan payı da sor. Kalıcı kısaltma gerektiren bir ürün düşünüyorsan satın almadan önce aynı uzunlukta ayarlı bir örnekle eğitmen eşliğinde deneme yap.",
+ "cost": "Yedek ip ve zemin seçimi",
+ "value": "Antrenman yaptığın zemini satıcıya bildir. Üreticinin önerdiği yüzeylerle karşılaştır. Dış kılıf aşındığında sadece ipin değişebildiği modeller için yedek bağlantı parçalarının ve uyumlu ip seçeneklerinin ücretini öğren. Taşıma kabındaki yerini incele.",
+ "seller": "Saplar hariç en kısa ve en uzun ayarı, ayrıca ayardan sonra artan ipin nerede kaldığını gösterebilir misiniz?",
+ "question": "Ağırlık bilgisi elime gelen hissi açıklar mı?",
+ "answer": "Toplam ağırlığın ne kadarının saplarda toplandığını sor. Benzer uzunlukta iki örneği sırayla tutarak kavrama çapını ve dönüş hissini karşılaştır.",
+ "check1": "Sapları ölçüden ayırdım.",
+ "check2": "Ayarın geri alınmasını denedim.",
+ "check3": "Zemin önerisini kontrol ettim."
+}

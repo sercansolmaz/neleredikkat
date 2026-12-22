@@ -1,0 +1,14 @@
+{
+ "focus": "Zincir boyu ve ucun yakaya göre konumu",
+ "trial": "Kolyeler için belirtilen zincir uzunluğunu ince bir ip üzerinde işaretle. İpin uçlarını boynunun arkasında buluşturup düşündüğün kolye ucunu kâğıttan keserek aynada konumunu kontrol et. Aynı denemeyi sık giydiğin bisiklet yaka ve açık yakalı üstlerle tekrarla.",
+ "scenario": "Her gün takacağın bir modelde kilit halkasını yardım almadan açıp kapatabilmek işine yarar. Birkaç kolyeyi üst üste kullanıyorsan en kısa zincirin en uzun ayarıyla ikinci zincirin başlangıç boyunu karşılaştır. Uçların hareket ettiğinde üst üste gelip gelmediğine bak.",
+ "mistake": "Ürün adındaki uzunluğa uzatma halkalarının dahil olduğunu varsayma. Zincirin en kısa ve en uzun kapalı halini ayrı iste. Sarkıtın boyuna bağlantı halkasının dahil edilip edilmediğini de öğren.",
+ "cost": "Zincir ve sarkıt bedeli",
+ "value": "Fotoğrafta zincirle sunulan bir kolye ucu tek başına satılabilir. Evdeki zinciri kullanacaksan ucun iç halkasından zincirin kilit bölümünün geçip geçmeyeceğini kontrol et. Yeni zincir veya kuyumcu işlemi gerekiyorsa bunu toplam fiyata ekle.",
+ "seller": "Zincirin, ucun ve kilidin malzemelerini ayrı belirterek uzatma parçası hariç uzunluğu paylaşabilir misiniz?",
+ "question": "Hediye için kolye uzunluğunu nasıl tahmin edebilirim?",
+ "answer": "Kişinin severek kullandığı bir kolyeyi ölçme imkânın varsa düz zeminde kilidiyle birlikte ölç. Emin değilsen ayarlanabilir aralığı ve değişim seçeneği olan bir modeli incele.",
+ "check1": "İple yaka hizasını denedim.",
+ "check2": "Uzatma bölümünü ayrı ölçtüm.",
+ "check3": "Zincirin fiyata dahil olduğunu sordum."
+}

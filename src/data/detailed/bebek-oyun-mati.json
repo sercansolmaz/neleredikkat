@@ -1,0 +1,14 @@
+{
+ "focus": "Açık ölçü, kat çizgileri ve temizlik talimatı",
+ "trial": "Bebek oyun matı için odada ayırdığın alanın en dar iki kenarını ölç. Kenarlıkları olan bir modelde dışarıdan dışarıya ölçüyle düz oyun yüzeyini ayrı iste. Üreticinin belirttiği kullanım alanını ve yaş grubunu incele. Mağazada açık örneğin kat yerlerine ve baskılı yüzeyine yakından bak.",
+ "scenario": "Her akşam salonu topluyorsan matın katlandıktan sonra oluşan kalınlığını koltuk yanındaki boşlukla karşılaştır. Sabit bir oyun köşesinde kalacaksa günlük temizlikte hangi parçaların ayrılabildiği ve iki yüzün bakım talimatının aynı olup olmadığı daha önemli olabilir.",
+ "mistake": "Katalogdaki bütün desenleri tek kutudan çıkacak parçalar gibi düşünme. Çift taraflı baskı, farklı renk seçeneği ve birden çok parçadan oluşan setin görselleri benzeyebilir. Seçili ürünün parça listesini iste.",
+ "cost": "Yedek kılıf ve saklama çantası",
+ "value": "Kumaş kaplı modelde kılıfın ayrı satılması yıkama günlerinde işine yarayabilir. Yedek kılıfı fiyata eklemeden önce makinede yıkama ve kurutma açıklamalarını oku. Sık taşınacaksa kapalı ölçüye uygun çantanın dahil olup olmadığına bak.",
+ "seller": "Ambalajdaki kullanım uyarılarını ve bu desen seçeneğine ait temizlik etiketini okunaklı biçimde gönderebilir misiniz?",
+ "question": "Parçalı bir matın serili ölçüsü nasıl hesaplanır?",
+ "answer": "Tek karenin enini parça sayısıyla çarpmak yanıltabilir. Birleşen bölümler ve dış kenar şeritleri dahil örnek dizilimin bitmiş ölçülerini üreticiden al.",
+ "check1": "Düz oyun yüzeyini ölçtüm.",
+ "check2": "Katlı haldeki kalınlığı öğrendim.",
+ "check3": "Seçili desenin etiketini okudum."
+}

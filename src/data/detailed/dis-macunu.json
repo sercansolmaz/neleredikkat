@@ -1,0 +1,14 @@
+{
+ "focus": "Seri adı, aroma ve tüpün kullanım kolaylığı",
+ "trial": "Diş macunu alırken daha önce rahat kullandığın tüpün tam ürün adını kaydet. Aynı rafta benzer kutuyla sunulan farklı çeşitlerin yaş grubu ve içerik açıklamalarını karşılaştır. Diş hekiminin sana önerdiği özellikleri güncel ambalajda bul. Etiket konusunda kararsız kalırsan kutuyu görüşmeye götür.",
+ "scenario": "Belirgin nane tadını sevmiyorsan yeni bir aromayı önce küçük tüpte değerlendirmek isteyebilirsin. Banyoda farklı kişilerin ayrı ürünleri varsa benzer renkli tüpleri nasıl ayıracağınızı düşün. Sık seyahat eden biriysen kapağın çantada kapladığı yeri ve kapanış biçimini incele.",
+ "mistake": "Kampanya görselinde büyük görünen iki kutunun net miktarlarının aynı olduğunu düşünme. Ana ürünle yanında gelen deneme boyunu ayır. İçerik veya kişisel uygunluk hakkında yalnızca tanıtım cümlesinden karar vermek yerine diş hekimine danış.",
+ "cost": "Tüp başına miktar ve yedek paket",
+ "value": "Farklı boyları aynı ölçü biriminde karşılaştır. Önceki tüpü ne kadar zamanda bitirdiğini not et. Çoklu pakette tercih etmediğin bir aroma varsa onu kullandığın ürünle aynı değerde saymadan toplam maliyete bak.",
+ "seller": "Bu seçenekte gönderilen tüplerin her biri hangi seriden ve ayrı ayrı net miktarları nedir?",
+ "question": "Kutu değiştiğinde içerik de değişmiş olabilir mi?",
+ "answer": "Ambalaj tasarımından kesin sonuca varamazsın. Üreticinin eski ve yeni seri bilgilerini karşılaştır. Özellikle takip ettiğin bir içerik varsa güncel etiketi kontrol et.",
+ "check1": "Ürün adını eski tüple eşleştirdim.",
+ "check2": "Yaş açıklamasını ambalajda buldum.",
+ "check3": "Kampanyadaki tüpleri ayrı hesapladım."
+}

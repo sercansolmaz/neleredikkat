@@ -1,0 +1,14 @@
+{
+  "focus": "motosiklete uygun bağlantı ve iki yanda kullanılabilir alan",
+  "trial": "Teşhirde boş çantaların kapaklarını açtır. Yolcunun ayaklık alanını, anahtarın dönüşünü ve çantayı sökmek için gereken boşluğu servisle birlikte kontrol et.",
+  "scenario": "Dar bir garajda motosiklet duvara yakın duruyor. Yandan açılan kapağı her gün kullanmak için motoru dışarı çıkarman gerekiyorsa üstten açılan veya tek hareketle çıkarılan bir model daha kullanışlı olabilir.",
+  "mistake": "İki çantanın toplam litresini tek büyük bölme gibi düşünmek. Egzoz tarafında girinti varsa aynı boydaki iki eşya farklı taraflara sığmayabilir.",
+  "cost": "model yılına uygun yan demir, bağlantı takımı ve iç çanta",
+  "value": "Sık konaklama değiştiriyorsan kolay çıkarılan iç çantalar her akşam kutuları sökme zahmetini azaltır. Haftada bir market alışverişi içinse açma yönü ve kilide erişim daha değerli olabilir.",
+  "seller": "Bu model yılı için üreticinin uyum tablosunu, her tarafın yük sınırını ve taşıyıcı dahil toplam fiyatı iletir misiniz?",
+  "question": "Üst çanta ile yan çantaları birlikte kullanabilir miyim?",
+  "answer": "İki taşıyıcı aynı bağlantı noktasını kullanabilir. Üreticinin birlikte montaj onayını, gerekli ek parçaları ve motosikletin toplam yük sınırını yetkili servisten doğrula.",
+  "check1": "Sağ ve sol kutunun ayrı iç ölçülerini aldım.",
+  "check2": "Taşıyıcı model kodunu ve motosikletimin yılını eşleştirdim.",
+  "check3": "Yan çantalar takılıyken toplam genişliği ve garaj açıklığını karşılaştırdım."
+}

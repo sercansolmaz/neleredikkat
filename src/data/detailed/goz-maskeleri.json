@@ -1,0 +1,14 @@
+{
+ "focus": "Uyku maskesinde iç kubbe ve yastıkla temas",
+ "trial": "Göz maskeleri arasında evde gece boyunca kullanacağın bir model arıyorsan yatağında en çok hangi yana döndüğünü düşün. Maskenin ayar parçasının o tarafta kalıp kalmadığını yandan çekilmiş fotoğrafta kontrol et. Burnun üzerine oturan alt kenarın ve göz çevresindeki iç boşluğun ölçülerini iste.",
+ "scenario": "Sırtüstü dinlenirken kalın bir arka toka yastığa denk gelebilir. Yan yatarken ise kabarık kenar maskeyi diğer tarafa itebilir. Kişisel bir deneme örneği bulabiliyorsan kendi yastığına yakın bir yüzeyde bu konumları karşılaştır. Kirpiklerinin kumaşa temas edip etmediğini de değerlendir.",
+ "mistake": "Ürün adındaki göz maskesi ifadesini her zaman uyku aksesuarı olarak okuma. Kozmetik bakım ürünü, jel içeren uygulama maskesi ve kumaş uyku maskesi aynı sonuçlarda görünebilir. Kullanım amacını ve üreticinin bakım açıklamalarını incele.",
+ "cost": "Değişebilir iç yüzey ve lastik",
+ "value": "Yıkanabilen dış kılıfla bütün maskenin temizlenmesini ayrı değerlendir. Lastiği gevşeyen bir üründe bandın değiştirilebilmesi için gereken parçaları ve bedelini sor. Yedek iç yüzeyin seri uyumunu kontrol et.",
+ "seller": "Baş bandının bağlantıları iki yanda mı ve ayar parçasını arka merkezin dışına taşıyabiliyor muyum?",
+ "question": "Gündüz dinlenirken ışık sızmasını nasıl kıyaslayabilirim?",
+ "answer": "Aynı odada aynı pencereye dönerek iki maskeyi sırayla dene. Başını hafifçe yana çevirdiğinde burun kenarında veya üst dikişte oluşan aydınlık çizgileri karşılaştır.",
+ "check1": "Toka yerini yastığımla karşılaştırdım.",
+ "check2": "İç kubbenin derinliğini sordum.",
+ "check3": "Kılıfın bakımını okudum."
+}

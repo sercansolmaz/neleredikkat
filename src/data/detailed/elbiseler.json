@@ -1,0 +1,14 @@
+{
+ "focus": "Bel dikişinin konumu ve günlük hareket payı",
+ "trial": "Elbiseler için beden karşılaştırırken sevdiğin bir elbiseyi düz zemine serip omuzun en yüksek noktasından bel dikişine kadar ölç. Aynı noktadan etek ucuna olan uzaklığı da yaz. Yeni modelde bel çizgisinin nerede duracağını bu iki uzunlukla değerlendir. Düğmeli bir modelde oturarak ön açıklığı kontrol et.",
+ "scenario": "Ofiste uzun süre oturuyorsan kumaşın kalça çevresinde nasıl toplandığına ve kalkınca eteğin yerine dönüp dönmediğine bak. Yaz tatili için düşünüyorsan gün ışığında astar boyunu, ceplerin içten görünüşünü ve çantayla birlikte omuzların duruşunu incele. Seyahat sonrası bakımını düşünerek etiketi oku.",
+ "mistake": "Fotoğraftaki kişinin boyuyla kendi boyun arasındaki farkı elbise uzunluğuna doğrudan uygulama. Gövde ve bacak oranları farklı olabilir. Omuzdan ölçümle birlikte yırtmaç yüksekliğini ve etekteki ön arka farkı iste.",
+ "cost": "Bel ayarı ve astar tadilatı",
+ "value": "Bol gelen bir elbiseyi daraltmayı düşünüyorsan yan fermuarın, ceplerin ve desenlerin işleme etkisini terziye sor. Astarın da değişmesi gerekiyorsa toplam fiyatı doğrudan istediğin kalıpla karşılaştır.",
+ "seller": "Bu bedenin omuzdan bele ölçüsünü ve otururken açıklığı etkileyen yırtmacın uzunluğunu verir misiniz?",
+ "question": "Lastikli belde ölçü tablosunu nasıl okumalıyım?",
+ "answer": "Satıcının lastik gevşekken ve esnetildiğinde verdiği değerleri ayrı bul. Kendi kıyafetini de aynı biçimde ölç. Sadece son esneme değerinden rahatlığa karar verme.",
+ "check1": "Bel çizgisini omuzdan ölçtüm.",
+ "check2": "Eteği otururken denedim.",
+ "check3": "Astarı gün ışığında gördüm."
+}

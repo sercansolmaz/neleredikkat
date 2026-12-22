@@ -1,0 +1,14 @@
+{
+ "focus": "Bina sistemi ve daire içi ünitenin eşleşmesi",
+ "trial": "Görüntülü interkomlar arasında seçim yapmadan önce bina yönetiminden giriş panelinin marka ve modelini, mevcut bakım firmasını ve varsa sistemin proje bilgisini iste. Daire içi ünitenin üzerinde görülebilen kodu kaydet. Yetkili servisle görüşerek hangi yeni modellerin ortak sistemle çalışabildiğini öğren.",
+ "scenario": "Yalnızca dairedeki eski ahizeyi değiştirmek istiyorsan mevcut çağrı ve konuşma işlevlerinin korunacağını yazılı doğrulat. Bütün apartman için teklif topluyorsan normal daireler, ek girişler ve görevli noktası için ayrı adetler çıkar. Her girişte hangi özelliklerin sunulacağını tabloya işle.",
+ "mistake": "Aynı markanın yeni ekranını görünüşüne göre seçme. Dış panel ve merkezi sistemin sürümlerine göre desteklenen işlevler değişebilir. Servisten aynı kurulumda çalışan bir örnekte sesin anlaşılırlığını ve ekran yazılarının boyutunu göstermesini iste.",
+ "cost": "Daire başına cihaz ve ortak işçilik",
+ "value": "Toplam teklifte ortak ekipmanı, daire içi parçaları ve uzman kurulumunu ayrı gör. Telefona çağrı yönlendirme düşünülüyorsa bunun hangi hesaba bağlı olduğunu, kullanıcı sınırını ve devam eden hizmet ücretini sor.",
+ "seller": "Mevcut giriş paneliyle çalışacağı belirtilen ünitenin tam kodunu ve teslimde kontrol edeceğiniz işlevleri listeleyebilir misiniz?",
+ "question": "İkinci bir iç ünite için hangi bilgileri istemeliyim?",
+ "answer": "Mevcut sistemin daire başına desteklediği ünite sayısını servisten öğren. Ek cihazda hangi çağrıların duyulacağını ve bu seçeneğin projeye ek maliyetini yazılı iste.",
+ "check1": "Bina panelinin modelini öğrendim.",
+ "check2": "Uyumlu üniteyi servise doğrulattım.",
+ "check3": "Ortak işçilik payını ayırdım."
+}

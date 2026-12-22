@@ -1,0 +1,14 @@
+{
+ "focus": "Kapıya uygunluk ve hesap yönetiminin devri",
+ "trial": "Akıllı kilit için evine özel ayrıntıları herkese açık bir ilanda paylaşmadan kapının marka ve model bilgilerini yetkili montaj uzmanına ilet. Üreticinin uyumluluk listesinde önerilen tam model kodunu sor. Keşif sırasında kapının açılma yönünün ve mevcut donanımın uygunluğunu değerlendirmesini iste. Montaj kapsamını teklif üzerinde gör.",
+ "scenario": "Evde birden fazla yetişkin kullanacaksa mağazadaki deneme hesabında ayrı kullanıcıların davet ekranını incele. Kirada oturuyorsan taşınma sırasında cihazın sökülmesi, kapının teslimi ve hesabın devri için sunulan desteği öğren. Kişisel kayıtların nereden yönetildiğini ürünün veri açıklamasında bul.",
+ "mistake": "Uygulamanın telefonunda açılmasını ihtiyaç duyduğun bütün hizmetlerin pakette olduğu şeklinde yorumlama. Ev dışından yönetim, ek kullanıcılar ve farklı telefonlarla uyumluluk için satıcıdan ayrı açıklama iste. Ek cihaz gerektiren özellikleri başlangıç teklifinde işaretle.",
+ "cost": "Montaj hizmeti ve üyelik",
+ "value": "Kurulum ziyaretinin bölgeni kapsayıp kapsamadığını, adaptör gibi gerekli parçaların fiyata dahil olup olmadığını öğren. Ücretli abonelik sonrasında hangi hizmetlerin devam edeceğini yazılı sor. Telefon değişikliğinde resmî müşteri desteğinin erişim saatlerini kontrol et.",
+ "seller": "Kapıma uygun gördüğünüz modelin kodunu ve iki kullanıcılı bir ev için gereken tüm ek ücretleri paylaşabilir misiniz?",
+ "question": "Uygulamayı satın almadan değerlendirebilir miyim?",
+ "answer": "Gerçek bir ev hesabına bağlanmadan örnek profil gösterimi iste. Metin boyunu, dil seçeneklerini ve üyelik bilgilerine erişimi incele.",
+ "check1": "Uyum değerlendirmesini uzmandan aldım.",
+ "check2": "İkinci kullanıcı ücretini öğrendim.",
+ "check3": "Hesap devri kapsamını inceledim."
+}

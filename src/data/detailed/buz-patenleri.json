@@ -1,0 +1,14 @@
+{
+ "focus": "Paten botunda topuk oturuşu ve parmak alanı",
+ "trial": "Buz patenleri için mağazaya pistte kullandığın çorapla git. Görevliden iki ayağının uzunluğunu ve genişliğini ölçmesini iste. Markanın kendi tablosundan seçilen botları görevli yardımıyla dene. Ayaklarının yan tarafında baskı hissettiğin noktaları ve topuğun hareketini ayrı ayrı tarif et.",
+ "scenario": "Hafta sonu keyif için piste gidiyorsan kiralık patende seni en çok rahatsız eden özelliği not alarak alternatifleri dene. Düzenli eğitim alıyorsan çalıştığın branşı ve seviyeni eğitmeninle konuş. Satın alacağın botun ve altında gelen parçaların ders planına uygunluğunu ona doğrulat.",
+ "mistake": "Kalın çorapla boşluğu doldurmayı planlayarak bol bir kalıp seçme. Aynı uzunlukta farklı genişlik sunan seçenekleri dene. Ayakkabı kutusundaki günlük numarayla patenin kendi ölçü kodunu mağaza görevlisine eşleştir.",
+ "cost": "İlk hazırlık ve pist hizmetleri",
+ "value": "Patenin tesliminde uzman başlangıç kontrolünün fiyata girip girmediğini öğren. Pistin sunduğu bakım hizmeti, taşıma çantası ve eğitmenin önerdiği aksesuarlarla birlikte dönem toplamını çıkar. Bunu aynı sayıdaki kiralama bedeliyle karşılaştır.",
+ "seller": "Bu çiftin hazır setinde hangi parçalar bulunuyor ve farklı bir kalıp genişliğini aynı numarada deneyebilir miyim?",
+ "question": "İlk pateni almadan önce kiralama deneyiminden nasıl yararlanırım?",
+ "answer": "Rahat ettiğin kiralık botun marka ve modelini kaydet. Farklı günlerde hangi bölgede boşluk veya sıkışma hissettiğini not ederek bu bilgileri mağazadaki denemede kullan.",
+ "check1": "Pist çorabımla ölçü verdim.",
+ "check2": "Kalıp genişliklerini karşılaştırdım.",
+ "check3": "Eğitmenimle seti değerlendirdim."
+}

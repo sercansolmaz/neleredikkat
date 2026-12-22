@@ -1,0 +1,14 @@
+{
+ "focus": "Şanzıman sürümünü bakım belgeleriyle eşleştirme",
+ "trial": "İkinci el otomatik araba ilanında aynı model yılına ait farklı motor ve şanzıman birleşimleri görebilirsin. Satıcıdan tam donanım sürümünü ve geçmiş servis kayıtlarını iste. Araç kimliğini yetkili servisle özel olarak doğrula. Üreticinin bu sürüm için verdiği bakım çizelgesiyle kayıtlardaki tarih ve kilometreleri uzmana karşılaştır.",
+ "scenario": "Trafikte sık durduğun bir güzergâhın varsa satın alma öncesi uzman değerlendirmesinde şehir içi kullanım gözlemlerinin de yer almasını iste. Uzun yolda kullanacaksan sürücü koltuğu, görüş ve kabin sesini günlük beklentilerinle birlikte değerlendir. Aynı araçta diğer sürücülerin oturma ayarlarını da dene.",
+ "mistake": "Bakım yapıldı ifadesinden hangi parçaya işlem uygulandığını tahmin etme. Faturada geçen işlem kodunu ve açıklamayı servise sor. Satıcının seçtiği kısa bir denemeyle yetinmeden bağımsız ekspertizde şanzıman incelemesinin kapsamını netleştir.",
+ "cost": "Yaklaşan servis ve ekspertiz",
+ "value": "Benzer iki aracın satış bedeline önümüzdeki dönemde beklenen bakımlar için aldığın servis tekliflerini ekle. Ekspertizin hangi ek incelemeleri ayrıca ücretlendirdiğini öğren. Belirsiz teknik durumlar için sadece sözlü maliyet tahminine dayanma.",
+ "seller": "Şanzımanla ilgili önceki servis işlemlerini kişisel bilgiler kapalı şekilde gösterebilir misiniz ve bağımsız inceleme için hangi tarih uygun?",
+ "question": "Aynı kilometrede iki otomobilin bakım bütçesi neden değişir?",
+ "answer": "Üretim sürümü, önceki bakım tarihleri ve belgelenmiş işlemler farklı olabilir. Her otomobil için kendi üretici çizelgesi ve bağımsız değerlendirme sonucuyla ayrı bir gider listesi oluştur.",
+ "check1": "Sürümü servise doğrulattım.",
+ "check2": "Bakım tarihlerini kilometrelerle eşleştirdim.",
+ "check3": "Ekspertiz kapsamını yazılı aldım."
+}

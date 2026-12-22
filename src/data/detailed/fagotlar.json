@@ -1,0 +1,14 @@
+{
+ "focus": "Perde düzeni ve çalgının bakım geçmişi",
+ "trial": "Fagotlar arasında seçim yaparken öğretmeninle kısa bir deneme programı hazırla. Tanıdığın bir gamı, bağlarla ilerleyen yavaş bir cümleyi ve sık parmak değişimi içeren bir pasajı sırayla çal. Her çalgıda kullandığın kamışı ve es borusunu not al. Hangi geçişlerde el konumunu değiştirdiğini işaretle.",
+ "scenario": "İlk kişisel çalgını alıyorsan sağ el desteğinin ayarını ve küçük parmakların tuşlara erişimini ders süresine yakın bir denemede değerlendir. Orkestrada kullandığın fagotu değiştireceksen sık çaldığın bir solo ile toplu pasajı ayrı ayrı kaydet. Salonda uzaktan dinleyen bir meslektaşının yorumunu da al.",
+ "mistake": "Birbirinden farklı iki kamışla yaptığın denemede duyduğun farkı tamamen çalgıya bağlama. Mümkünse öğretmeninle uyumlu bir kamış seçip denemeyi tekrarla. İkinci el çalgıda mekanizmanın durumunu bağımsız bir ahşap üflemeli çalgı ustasına incelet.",
+ "cost": "Atölye sırası ve kutu içeriği",
+ "value": "Es borularının sayısını ve işaretlerini satış belgesine yazdır. Son bakımda değişen güderileri ve yapılan ayarları gösteren kaydı iste. Bulunduğun şehirde bakım yapılamıyorsa korumalı gönderi ve bekleme süresini planına ekle.",
+ "seller": "Denediğim es borularından hangileri fiyata dahil ve çalgıyı teslim öncesinde hangi atölye kontrol ediyor?",
+ "question": "Okulda kullandığım fagottan farklı tuşlar görürsem ne yapmalıyım?",
+ "answer": "Parmak tablosuyla birlikte ek perdelerin fotoğrafını öğretmenine göster. Ders repertuvarındaki geçişlerden birkaçını bu düzende deneyerek alışma sürecini değerlendir.",
+ "check1": "Geçişleri aynı pasajda denedim.",
+ "check2": "Es borusu işaretlerini kaydettim.",
+ "check3": "Atölye geçmişini inceledim."
+}

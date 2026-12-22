@@ -1,0 +1,14 @@
+{
+ "focus": "Tür etiketi ve paketin tüketim süresi",
+ "trial": "Küçük hayvan yemleri rafında paket önündeki çizimler yerine arka etikette adı geçen hayvan türünü ve yaşam evresini bul. Veterinerinin önerdiği ürünle tam adını karşılaştır. Aynı serideki ana yem, tamamlayıcı ürün ve ödül paketlerini alışveriş listende ayrı satırlara yaz.",
+ "scenario": "Tek hayvan için seyrek aldığın bir tamamlayıcı üründe küçük ambalajı zamanında bitirmek daha kolay olabilir. Aynı yemi kullanan birkaç hayvanın varsa son paketin açıldığı ve bittiği günleri not ederek büyük boyun gerçekten nasıl bir süreye karşılık geleceğini hesaplayabilirsin.",
+ "mistake": "Satış başlığında yazan karışım adının güncel içeriği tarif ettiğini varsayma. Üretici ambalajı yenilediyse önceki paketinle karşılaştırmak için sevk edilecek partinin okunaklı etiket fotoğrafını iste.",
+ "cost": "Açıldıktan sonra kullanılabilen miktar",
+ "value": "Büyük paketin birim fiyatını hesaplarken daha önce elde kalan miktarı toplam ağırlıktan çıkar. Üreticinin açıldıktan sonraki saklama ve tüketim açıklamalarını kendi alışveriş aralığınla karşılaştır.",
+ "seller": "Göndereceğiniz orijinal kapalı paketin parti kodunu ve tarih bilgisini fotoğrafta gösterebilir misiniz?",
+ "question": "Aynı markanın benzer adlı yemleri birbirinin yerine geçer mi?",
+ "answer": "Benzer adlar farklı türlere veya beslenme amaçlarına ait olabilir. İki paketin içerik ve kullanım açıklamalarını birlikte göstererek değişikliğin uygunluğunu hayvanını takip eden veterinere danış.",
+ "check1": "Tür adını etiketten okudum.",
+ "check2": "Paketin kullanım amacını ayırt ettim.",
+ "check3": "Önceki ambalajın bitiş tarihini buldum."
+}

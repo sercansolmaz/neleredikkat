@@ -1,0 +1,14 @@
+{
+ "focus": "İç saksı, dış kap ve tabak ölçüleri",
+ "trial": "Saksı seçerken mevcut bitkinin kabını üst ağızdan, tabandan ve yükseklikten ölç. Yeni ürünü yalnızca dekoratif dış kap olarak kullanacaksan iç saksının en geniş kenarını ve alttaki tabağı da hesaba kat. Üstten geniş görünen konik bir modelin dip bölümünde ne kadar yer kaldığını öğren.",
+ "scenario": "Pencere önüne birkaç küçük saksı dizeceksen tabakların dıştan dışa genişliğini ve pencere açıldığında kalan yüksekliği ölç. Büyük bir salon bitkisini zaman zaman yerinden oynatacaksan saksının boş ağırlığını ve uygun taşıyıcı altlık seçeneklerini incele. Yeni dikim için bitkinin türüne uygun boyu fidanlığa danış.",
+ "mistake": "Ürün sayfasındaki tek çap değerini iç ağız ölçüsü sanma. Kalın kenar genişliğin bir bölümünü kaplayabilir. Tabanın delikli olup olmadığını, iç haznenin ayrılmasını ve suyun biriktiği bölümün nasıl boşaltıldığını ürün çiziminden doğrula.",
+ "cost": "Tabak ve iç hazne",
+ "value": "Dış kapla beraber gösterilen tabak veya iç saksının ayrı satılması toplamı değiştirebilir. Renk uyumu arıyorsan aynı seriden doğru boy tabağı bul. Kırılabilir büyük bir ürün için teslimat ve paketleme koşullarını öğren.",
+ "seller": "İç taban çapını, üst kenarın iç açıklığını ve tabak takılı halde toplam yüksekliği ölçebilir misiniz?",
+ "question": "Dış kabın içinden eski saksıyı çıkarmak kolay olur mu?",
+ "answer": "İki üst kenar arasındaki boşluğu ve iç saksının aşağıda kalacağı mesafeyi hesapla. Tutabileceğin yer olup olmadığını boş bir kapla mağazada dene.",
+ "check1": "İç saksının kenarını ölçtüm.",
+ "check2": "Drenaj bölümünü çizimde gördüm.",
+ "check3": "Tabağı raf hesabına ekledim."
+}

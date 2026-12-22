@@ -1,0 +1,14 @@
+{
+ "focus": "En küçük cam bölmesi ve kenar erişimi",
+ "trial": "Cam silme robotunu kullanmayı düşündüğün pencereleri ayrı ayrı listele. Pencerenin tamamını ölçmekle kalma, çıtalarla ayrılan her camın net enini ve boyunu yaz. Üreticinin desteklediği yüzey ve en küçük çalışma alanı bilgileriyle bunları eşleştir. Uygun olmayan bölmeleri listeden çıkardığında gerçekte kaç cam kaldığını say.",
+ "scenario": "Büyük ve tek parçalı vitrinlerde aynı yüzeyde uzun süre çalışabilmek fayda sağlayabilir. Çok bölmeli pencereleri olan bir evde ise her bölme arasında cihazı yeniden hazırlama süresi artabilir. Satıcıdan kendi cam biçimine benzeyen bir yüzeyde hazırlıktan bez değişimine kadar süren bir gösterim iste. Dış cepheye ilişkin koşulları üretici ve uzmanla ayrıca doğrula.",
+ "mistake": "Sadece orta alanın temizlendiği hızlandırılmış videoya bakmak köşe ve çerçeve yakınındaki sonucu gizler. Temizlik bittikten sonra yan ışıkta çekilmiş, özellikle alt kenarı gösteren bir örnek iste.",
+ "cost": "Yedek silme bezleri ve bakım malzemesi",
+ "value": "Bir temizlik gününde kaç bölmeye geçeceğini ve kaç temiz bez gerekeceğini planla. Bezlerin yıkama ve kurutma koşullarını incele. Kutudaki takımla işi bitiremiyorsan yedek paket fiyatını ekle. Üreticinin uygun gördüğü sarf malzemelerini bulabildiğinden emin ol.",
+ "seller": "Benim pencere ölçülerimde hangi bölmeler kılavuzdaki kapsamın dışında kalıyor ve köşe sonucunu gösteren kesintisiz kayıt var mı?",
+ "question": "Yuvarlak ve köşeli gövdeleri nasıl kıyaslayabilirim?",
+ "answer": "Gövdenin dış biçiminin yanında temizleme bezinin cama temas eden kısmını incele. Aynı çerçeve tipinde iki örnek iste. Elle tamamlanacak kenarların miktarını gördüğünde günlük iş yükünü daha gerçekçi değerlendirebilirsin.",
+ "check1": "Çıtalar arasındaki net cam ölçülerini yazdım.",
+ "check2": "Desteklenen yüzeyleri ürün kılavuzundan doğruladım.",
+ "check3": "Bir temizlik günü için gerekli bez sayısını hesapladım."
+}

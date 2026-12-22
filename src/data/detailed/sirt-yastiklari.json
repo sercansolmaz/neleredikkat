@@ -1,0 +1,14 @@
+{
+ "focus": "Sırt yastığı yerleşince kalan oturma alanı",
+ "trial": "Sırt yastıkları için seçim yapmadan önce sandalyende sırtlıktan ön kenara kadar kullanılabilir derinliği ölç. Düşündüğün yastığın kalınlığını yaklaşık olarak katlanmış bir havluyla canlandır. Oturup masaya yaklaştığında kollarının ve bacaklarının konumunun nasıl değiştiğine bak. Gerçek ürünün oturunca farklı miktarda sıkışabileceğini hesaba kat.",
+ "scenario": "Ofis sandalyesinde yastığın sabit kalmasını istiyorsan sırtlığın en geniş yerini ve arkasındaki çıkıntıları ölç. Koltukta kitap okumak için düşünüyorsan farklı açılarda kullanabileceğin bir biçimi dene. Yanında bir kol yastığı varsa iki parçanın birlikte kapladığı alanı kontrol et.",
+ "mistake": "Fotoğraftaki kavisleri kendi sırtına uygunluk göstergesi kabul etme. Sergi örneğini normalde oturduğun süreye yakın bir denemeyle değerlendir. Belirli bir sağlık gereksinimi için seçim yapıyorsan ilgili uzmana danış.",
+ "cost": "Çıkarılabilir kılıf ve sabitleme bandı",
+ "value": "Kılıfın tamamının dolguya zarar vermeden çıkarılıp çıkarılamadığını bakım etiketinden öğren. Yedek kılıf bulunmasına ve bandın ayrı değiştirilebilmesine bak. İki sandalye arasında taşıyacaksan bant ayarını her seferinde değiştirme ihtiyacını değerlendir.",
+ "seller": "Yastığın en kalın yeriyle üst kenarını ayrı ölçüp sabitleme bandının desteklediği sırtlık genişliğini paylaşabilir misiniz?",
+ "question": "Hareketli bir sırtlıkta neyi denemeliyim?",
+ "answer": "Sandalyeni günlük kullandığın eğimlere getir. Yastığın aşağı kayıp kaymadığını ve ayar koluna erişimi gözle. Bandın sandalye üreticisinin izin verdiği yerleşime uygun olduğunu doğrula.",
+ "check1": "Oturma derinliğini yastıkla denedim.",
+ "check2": "Sırtlığın en geniş yerini ölçtüm.",
+ "check3": "Kılıfın fermuarını inceledim."
+}

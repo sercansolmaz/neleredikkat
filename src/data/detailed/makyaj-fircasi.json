@@ -1,0 +1,14 @@
+{
+ "focus": "Kıl demetinin şekli ve bıraktığı iz",
+ "trial": "Makyaj fırçası seçerken en çok kullandığın ürünün krem, sıvı veya pudra dokusunu belirle. Markanın bu doku için önerdiği başlıkları yan yana getir. Önden yuvarlak görünen fırçanın yandan ne kadar yassı olduğunu ve kıl uçlarının hangi açıyla kesildiğini incele. Kendi numunenle temiz bir deneme yüzeyinde bıraktığı izi gör.",
+ "scenario": "Allığı dar bir alana yerleştirmek istiyorsan tek dokunuşun kapladığı genişliği kendi alıştığın fırçayla karşılaştır. Geniş bir alana hafif pudra dağıtacaksan kıl demetinin açılmasına ve ilk temas noktasında ne kadar ürün bıraktığına bak. İki denemede de benzer miktarda ürün kullan.",
+ "mistake": "Yoğunluğu sadece toplam başlık büyüklüğünden tahmin etme. Dipteki metal bileziğin sıkıştırdığı bölümle serbest kalan kılların uzunluğunu birlikte incele. Ortak mağaza fırçasını yüzüne sürmeden kişisel deneme veya mağazanın sunduğu temiz örnek seçeneğini sor.",
+ "cost": "Tekli fırça ve saklama kılıfı",
+ "value": "Sette birbirine çok benzeyen uçları ayırıp günlük rutininde gerçekten kullanacağın başlıkları say. Korumalı bir çantaya ihtiyacın varsa en uzun sapın boyunu ölç. Markanın bakım ve kurutma önerilerine uygun saklama alanını düşün.",
+ "seller": "Bu fırçanın kıl uzunluğunu ve başlığını hem önden hem yandan doğal hâliyle gösterebilir misiniz?",
+ "question": "Seyahat boyunda başlık da küçülür mü?",
+ "answer": "Aynı serinin kısa ve uzun saplı modellerindeki kıl demeti genişliğini karşılaştır. Kısalan bölümün metal bilezikten önce mi sonra mı olduğunu öğren.",
+ "check1": "Kullandığım ürün dokusunu belirledim.",
+ "check2": "Başlığın yan kesitini inceledim.",
+ "check3": "Tek dokunuşun yayılımına baktım."
+}

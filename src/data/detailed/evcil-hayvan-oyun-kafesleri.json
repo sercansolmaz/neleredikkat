@@ -1,0 +1,14 @@
+{
+ "focus": "Kurulu taban ölçüsü ve panellerin birleşimi",
+ "trial": "Evcil hayvan oyun kafesleri arasında seçim yaparken hayvanının türünü, boyutlarını ve kullanmayı düşündüğün alanı veteriner hekimle değerlendir. Önerilen taban ölçüsünü zeminde işaretle. Taşıma çantası, su kabı ve oyun aksesuarlarını plana yerleştir. Eşyaların dışında kalan kesintisiz hareket alanını ölç. Panel aralığının uygunluğunu uzmanla kontrol et.",
+ "scenario": "Salonda geçici bir oyun bölümü düşünüyorsan katlanan panellerin hangi sırayla toplandığını ve alt örtünün nasıl ayrıldığını gösteren bir kayıt iste. Sabit bir köşeye kuracaksan kapının açıldığı yönü, dışarı taşan ayakları ve temizliğe erişimini değerlendir. Köşelerdeki birleşimlerin fotoğrafına bak.",
+ "mistake": "İlandaki en büyük çapı kare bir tabanın eni gibi yorumlama. Çokgen bir düzenin karşılıklı iki düz kenarı arasındaki mesafeyi öğren. Panelleri farklı bir biçime getirdiğinde taban örtüsüyle kapının aynı düzende kullanılabildiğini doğrula.",
+ "cost": "Ek panel ve taban örtüsü",
+ "value": "İleride alanı genişletmeyi planlıyorsan aynı serinin bağlantı parçalarını ve izin verilen yerleşimleri incele. Yeni ölçüde bir altlık gerekip gerekmediğini sor. Temizlik için ikinci örtü alacaksan paket fiyatını karşılaştır.",
+ "seller": "Kapılı panelin açıklığını, parmaklıklar arasındaki net boşluğu ve kurulu tabanın iç ölçülerini gönderebilir misiniz?",
+ "question": "Kumaş tabanlı bir modelin temizliğini nasıl değerlendiririm?",
+ "answer": "Tabanın kenarlardan nasıl ayrıldığını gösteren bir görüntü iste. Yıkama etiketine, kurutma biçimine ve yedek örtü bulunabilirliğine bak.",
+ "check1": "Kullanılabilir tabanı işaretledim.",
+ "check2": "Panel aralıklarını uzmana gösterdim.",
+ "check3": "Altlığın sökülüşünü inceledim."
+}

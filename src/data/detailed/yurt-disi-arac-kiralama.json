@@ -1,0 +1,14 @@
+{
+ "focus": "Teslim ofisi, sürücü belgeleri ve kart koşulları",
+ "trial": "Yurt dışı araç kiralama teklifinde teslim ofisinin adını ve adresini rezervasyon haritasında bul. Havalimanındaki masayla servis aracıyla gidilen dış ofisi ayır. Uçuşunun varış saatine pasaport ve bagaj için zaman ekleyip ofisin o saatte açık olduğunu yazılı doğrula.",
+ "scenario": "Tek bir şehirde kalacaksan otel otoparkının giriş ölçülerini ve günlük ücretini incele. Birkaç ülkeye uzanan bir gezi planlıyorsan güzergâhındaki sınır geçişlerini ve farklı yerde teslim isteğini şirkete bildir. İzinleri, belgeleri ve ülke koşullarını ilgili resmî kaynaklardan ayrıca teyit et.",
+ "mistake": "Aracı teslim alacak kişinin adına hangi kart türünün kabul edildiğini öğrenmeden ön ödeme yapma. Rezervasyon platformunun ödeme seçenekleriyle yerel ofisin depozito koşulları farklı olabilir. Kendi kart bilgilerini göndermeden kart türünü ve gerekli limit koşulunu sor.",
+ "cost": "Ek sürücü ve dönüş ücreti",
+ "value": "İkinci sürücü, çocuk koltuğu, mesai dışı teslim ve tek yön ücretlerini aynı para biriminde listele. Yakıt teslim politikasını ve varsa kilometre sınırını rotanla karşılaştır. Kartta geçici olarak ayrılacak tutarı seyahat harcamalarından ayrı değerlendir.",
+ "seller": "Uçuş gecikirse rezervasyonu ne kadar süre tutuyorsunuz ve kapalı ofise dönüşte teslim kaydını nasıl alabilirim?",
+ "question": "Fotoğraftaki araç yerine başka model verilirse neye bakmalıyım?",
+ "answer": "Rezervasyonda garanti edilen araç sınıfını, vites türünü, koltuk sayısını ve bagaj açıklamasını bul. Valizlerinin gerçek ölçülerini bildirerek hangi özelliklerin teyit edildiğini öğren.",
+ "check1": "Ofisin konumunu haritada buldum.",
+ "check2": "Ana sürücünün kart koşullarını okudum.",
+ "check3": "Sınır geçişlerini firmaya bildirdim."
+}

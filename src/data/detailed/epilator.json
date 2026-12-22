@@ -1,0 +1,14 @@
+{
+ "focus": "Başlık genişliği ve kutudaki gerçek işlevler",
+ "trial": "Epilatör için paket görselindeki başlıkları tek tek incele. Ana gövdeye takılan bağımsız bir başlıkla mevcut başlığın üzerine geçen kapağı ayır. Kullanmayı düşündüğün bölge için üreticinin desteklediği seçeneği ve uyarıları oku. Kişisel cilt durumunla ilgili bir tereddüdün varsa dermatoloğa danış.",
+ "scenario": "Elde rahat kavranan bir ürün arıyorsan mağazadaki kapalı gövdeyi sağ ve sol elinde tutarak düğmelerin konumuna bak. Yolculukta yanında taşıyacaksan şarj ünitesi ve koruyucu kapakla birlikte oluşan paket boyunu ölç. Başlıkların kesede birbirinden ayrılıp ayrılmadığını gör.",
+ "mistake": "Setteki toplam aksesuar sayısını farklı işlem seçeneği sayma. Temizlik fırçası, küçük kese ve adaptör de sayılmış olabilir. Seçili kutu kodunu üreticinin karşılaştırma tablosunda bul. Yıkama açıklamasının hangi parçaları kapsadığını kılavuzdan kontrol et.",
+ "cost": "Yedek başlık ve pil hizmeti",
+ "value": "Ana başlığın ayrı satılıp satılmadığını ve hangi seriyle uyumlu olduğunu öğren. Dahili pilli seçenekte servis kanalını ve tahmini yenileme bedelini sor. İhtiyaç duymadığın aksesuarları eklemeyen sade sürümle maliyeti karşılaştır.",
+ "seller": "Seçtiğim sürümde hangi başlıklar bağımsız parçalar ve ana başlığın yedek sipariş kodu nedir?",
+ "question": "Mağazada kutu açmadan tutuşu nasıl değerlendirebilirim?",
+ "answer": "Aynı gövdenin teşhir örneğini iste. Ağırlığın hangi uçta toplandığına ve ayar düğmesinin parmak hizasına bak. Kendi alacağın sürümün ölçüleriyle eşleştir.",
+ "check1": "Kapakları bağımsız başlıklardan ayırdım.",
+ "check2": "Gövdenin tutuşunu denedim.",
+ "check3": "Yedek parça kodunu buldum."
+}

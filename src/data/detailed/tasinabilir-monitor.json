@@ -1,0 +1,14 @@
+{
+ "focus": "Tek kabloyla görüntü ve güç aktarımı",
+ "trial": "Taşınabilir monitöre bağlayacağın dizüstü bilgisayarın tam modelini bul. Kullanacağın bağlantı noktasının görüntü çıkışı destekleyip desteklemediğini üretici belgesinden kontrol et. Ekranın kılavuzunda tek kablolu bağlantı çizimini ara. Kutudan çıkan kabloyla, bilgisayarın şarj adaptörü takılı değilken yapılmış bir gösterim iste. Ek güç kablosu gereken durumları ayrıca kaydet.",
+ "scenario": "Trende kısa süreli çalışıyorsan ekranın ayağı açıldığında masada kalan klavye alanı ve bilgisayarın pilinden çekilen güç önem kazanabilir. Otelde her akşam aynı masayı kuruyorsan ikinci bir kabloyu tolere edebilir, dikey kullanım ve metin okunaklılığına daha çok önem verebilirsin. Kendi elektronik tablonu ekranda açarak alıştığın yazı boyutunda kaç sütun gördüğünü karşılaştır.",
+ "mistake": "İki uçta da aynı biçimde bir bağlantı görmek görüntü aktarımını garanti etmez. Özellikle yanında taşıdığın şarj kablosunu kullanmayı planlıyorsan kablonun desteklediği işlevleri ayrıca doğrula.",
+ "cost": "Görüntü kablosu ve destek ayağı",
+ "value": "Kılıf aynı zamanda stand görevi görüyorsa istediğin açıda ne kadar masa derinliği gerektirdiğini ölç. Dikey konum için ayrı ayak gerekiyorsa onun ağırlığını da çantana ekle. Harici güç isteyen bir modelde seyahat adaptörünün dolu çıkışlarını yeniden say.",
+ "seller": "Bu dizüstü bilgisayarın belirttiğim portuyla kutudaki kabloyu kullanırken hangi durumda ayrı güç bağlantısı gerekiyor?",
+ "question": "Ekranı dik çevirince görüntü kendiliğinden döner mi?",
+ "answer": "Standın dönebilmesiyle görüntünün yön değiştirmesi iki ayrı özelliktir. Kullanacağın işletim sisteminde ekran yönünü nasıl seçeceğini kontrol et. Dikey konumda altta kalacak kablonun masa yüzeyine dayanıp dayanmadığına da bak.",
+ "check1": "Bilgisayarın görüntü veren portunu doğruladım.",
+ "check2": "Ekranı çantama girecek kablolarla değerlendirdim.",
+ "check3": "Dikey konumda ayak ve kablo payını ölçtüm."
+}

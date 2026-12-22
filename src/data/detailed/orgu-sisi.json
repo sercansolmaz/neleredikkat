@@ -1,0 +1,14 @@
+{
+ "focus": "Uçlarla birlikte toplam uzunluk ve misina geçişi",
+ "trial": "Örgü şişi seçerken yarım kalmış bir işinden küçük bir örnek ve kullandığın ipliği götür. Birkaç ilmeği uçtan misinaya ve tekrar uca kaydır. Birleşim noktasında ince liflerin takılıp takılmadığını izle. Uçları normal tutuşunda avucunun neresine kadar geldiğini görmek için kısa bir sıra ör.",
+ "scenario": "Dar çevreli bir bere veya kol öreceksen tarifteki tur çevresini şişin iki uç dahil toplam boyuyla karşılaştır. Geniş bir şal hazırlıyorsan ilmekler arttığında misinanın ağırlığı nasıl dağıttığına bak. İşi çantada bekletirken uçlara takabileceğin durdurucuların pakette bulunup bulunmadığını öğren.",
+ "mistake": "Misina paketindeki uzunluğun yalnızca kabloyu mu yoksa belirli bir uç çiftiyle oluşan toplamı mı anlattığını sor. Aynı markanın kısa ve uzun uçlarıyla sonuç değişebilir. Değiştirilebilir bir takımda bağlantı serisiyle elindeki uçların çap grubunu eşleştir.",
+ "cost": "Tek uç çifti ve ilave kablolar",
+ "value": "En sık ördüğün tariflerde geçen kalınlıkları say. Büyük sette kullanmayacağın numaraları ayırıp ihtiyaç duyduğun uç çiftlerini ve iki ayrı işi bekletecek kabloları tek tek fiyatlandır. Bağlantı anahtarını da kontrol et.",
+ "seller": "Bu misinanın kendi uzunluğunu ve seçtiğim kısa uçlarla oluşan toplam şiş boyunu yazabilir misiniz?",
+ "question": "Ahşap ve metal arasında karar verirken hangi örneği öreyim?",
+ "answer": "Aynı iplikle hem düz örgü hem birkaç ilmek eksiltme dene. İlmeklerin kayışını, ip katlarının ayrılmasını ve parmaklarının tuttuğu yüzeyi karşılaştır.",
+ "check1": "İlmekleri birleşimden geçirdim.",
+ "check2": "Uçlarla toplam boyu hesapladım.",
+ "check3": "Sık kullandığım kalınlıkları listeledim."
+}

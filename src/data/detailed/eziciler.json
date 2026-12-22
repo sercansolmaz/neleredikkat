@@ -1,0 +1,14 @@
+{
+ "focus": "Ezme yüzeyinin tencereye erişimi ve sonuç dokusu",
+ "trial": "Patates ve sebze eziciler için mutfakta sık kullandığın tencerenin iç taban çapını ölç. Adayın bastırma plakasını kâğıda çizip kenarlardaki kıvrıma kadar yaklaşabildiğini kontrol et. Sapın tencere kenarının ne kadar üzerinde kalacağını ve iki elin için yeterli kavrama alanı olup olmadığını incele.",
+ "scenario": "İri parçalı bir patates salatası hazırlıyorsan tel biçimli bir ezicinin bıraktığı parçaları gösteren bir örnek iste. Daha ince bir püre hedefliyorsan delikli hazneli presin tek seferde aldığı miktarı ve çıkan dokuyu gör. Büyük bir tencere için kaç dolum gerekeceğini kendi porsiyonunla karşılaştır.",
+ "mistake": "Sadece deliklerin çapına bakmak temizleme zahmetini göstermez. Plakanın sapla birleştiği yerdeki girintileri ve presin menteşe bölümünü yakından incele. Çıkarılabilir disklerin her iki yüzüne ulaşılabildiğini satıcıya gösterterek kontrol et.",
+ "cost": "Ek diskler ve çekmece alanı",
+ "value": "Farklı incelikteki disklerin paket içeriğinde kaç adet bulunduğunu öğren. Ayrı satılan bir diskin model kodunu ve maliyetini sor. Ezicinin kapalı yüksekliğini çekmece içi ölçünle karşılaştır. Askıda tutacaksan sapın ucundaki açıklığı da ölç.",
+ "seller": "Plakanın en geniş yerini ve sap bağlantısının alttan görünüşünü bir cetvelle birlikte paylaşabilir misiniz?",
+ "question": "Küçük tencere için başlık seçerken nelere bakılır?",
+ "answer": "Tabanla duvar arasındaki yuvarlatılmış bölümü ölçüye dahil etmeden düz yüzeyi belirle. Aday başlığın bu alanda farklı yönlere dönebildiğine bak.",
+ "check1": "Tencerenin düz tabanını ölçtüm.",
+ "check2": "Püre örneğinde dokuyu inceledim.",
+ "check3": "Disklerin çıkarılma biçimini gördüm."
+}

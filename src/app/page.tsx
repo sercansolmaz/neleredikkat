@@ -1,7 +1,10 @@
+import rows from '@/data/shortIndex.json';
 import type { Metadata } from 'next';
+import { BlogLinks } from '@/components/BlogCards';
 import React from 'react';
 import Link from 'next/link';
-import SearchBar from '@/components/SearchBar';
+import ShoppingHero from '@/components/ShoppingHero';
+import Discover from '@/components/Discover';
 import GuideCard from '@/components/GuideCard';
 import ProductShelf from '@/components/ProductShelf';
 import { PRODUCTS } from '@/data/products';
@@ -9,11 +12,13 @@ import JourneyCard from '@/components/JourneyCard';
 import HookCarousel from '@/components/HookCarousel';
 import SeasonalPicks from '@/components/SeasonalPicks';
 import { GUIDES, getLatestGuides } from '@/data/guides';
-import { CATEGORIES, getCategoryBySlug } from '@/data/categories';
+import { groupCount, departments } from '@/data/departments';
+import DepartmentGrid from '@/components/DepartmentGrid';
+import { getCategoryBySlug } from '@/data/categories';
 import { HOOK_CARDS, SEASONS, getSeasonForMonth } from '@/data/homeHighlights';
 import type { SeasonKey } from '@/data/homeHighlights';
 import { DECISION_JOURNEYS } from '@/data/journeys';
-import { ShieldCheck, Compass, Plus, ArrowRight, Calculator } from 'lucide-react';
+import { Compass, ArrowRight, Calculator } from 'lucide-react';
 import { DECISION_HUBS } from '@/data/hubs';
 
 export const metadata: Metadata = {
@@ -30,7 +35,7 @@ export default function HomePage() {
     if (!guide) throw new Error('Ürün rehberi bulunamadı: ' + item.slug);
     const checks = [...guide.checklistItems].sort((a,b) => Number(b.importance === 'critical') - Number(a.importance === 'critical'));
     const preview = checks.slice(0, 3).map(({ id, text }) => ({ id, text }));
-    return { ...item, href: guideHref(guide), count: checks.length, preview, risk: guide.redFlags[0]?.title };
+    return { ...item, href: guideHref(guide), minutes: guide.estimatedReadTimeMinutes, count: checks.length, preview, risk: guide.redFlags[0]?.title };
   });
   const latestGuides = getLatestGuides(6);
 
@@ -86,53 +91,33 @@ export default function HomePage() {
     <div className="space-y-9 pb-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />
       
-      <section className="shop-hero">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.18fr_1fr] gap-4 items-center py-8 sm:py-11 lg:py-10">
-          <div className="relative z-10">
-            <p className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-4">
-              <ShieldCheck size={18} /> {GUIDES.filter(g => g.status === 'published').length} rehber · {CATEGORIES.length} kategori
-            </p>
-            <h1 className="text-[clamp(2rem,5vw,3.8rem)] font-extrabold leading-[1.08] tracking-[-0.052em]">
-              Almadan önce<br/><span className="text-emerald-700 dark:text-emerald-400">nelere dikkat etmeli?</span>
-            </h1>
-            <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300 mt-4 mb-6 max-w-lg">
-              Önemli ayrıntıları öğren, riskleri gör ve alışverişte kendi kontrol listeni kullan.
-            </p>
-            <SearchBar size="large" placeholder="Telefon, klima, araba…" />
-            <Link href="/ne-almaliyim/" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-300 mt-5 hover:underline">
-              <Compass size={18}/> 3 soruda sana uygun rehberi bul <ArrowRight size={16}/>
-            </Link>
-          </div>
-          <div className="hero-display hidden lg:block">
-            <div className="orbit" />
-            <div className="hero-products" />
-            {[
-              ['Telefon', '/teknoloji/akilli-telefon-alirken/', 'pin-phone'],
-              ['Laptop', '/teknoloji/laptop-alirken/', 'pin-laptop'],
-              ['Kulaklık', '/ses-muzik-creator/kulaklik-alirken/', 'pin-audio']
-            ].map(([name, href, cls]) =>
-              <Link key={name} href={href} className={'hero-pin ' + cls}>
-                <Plus size={17} strokeWidth={2.5}/>{name}
-              </Link>)}
-          </div>
-        </div>
-      </section>
+      <ShoppingHero
+        count={GUIDES.filter(g=>g.status==='published').length+rows.length}
+        categories={groupCount}
+        products={products.map(({slug,href,tile})=>({slug,href,tile}))}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+        <section className="nd-grid" aria-label="Alışveriş kütüphanesi">
+          <Link href="/rehberler/" className="nd-panel"><strong>5.000 rehberi keşfet →</strong><p className="text-sm font-normal mt-1">Seçim ölçütleri, kontrol listeleri ve maliyet hesabı</p></Link>
+          <Link href="/karsilastir/" className="nd-panel"><strong>İki seçeneği karşılaştır →</strong><p className="text-sm font-normal mt-1">Maliyet ve önceliklerini yan yana gör.</p></Link>
+          <Link href="/hediye-rehberi/" className="nd-panel"><strong>Hediye bul →</strong><p className="text-sm font-normal mt-1">İlgi alanına göre seçim yap.</p></Link>
+        </section>
         <ProductShelf items={products} />
-        <nav aria-label="Tüm kategoriler" className="space-y-4 scroll-mt-24" id="kategoriler">
-          <h2 className="text-2xl font-bold tracking-tight">Tüm kategoriler</h2>
-          <div className="flex flex-wrap gap-2.5">
-            {CATEGORIES.map(c => <Link key={c.slug} href={`/${c.slug}/`} className="inline-flex items-center gap-2 rounded-xl bg-white dark:bg-slate-800 px-4 py-3 border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:border-emerald-600">
-              {c.name} <span className="text-slate-500 dark:text-slate-400">{GUIDES.filter(g => g.categorySlug === c.slug && g.status === 'published').length}</span>
-            </Link>)}
+        <section className="space-y-5 scroll-mt-24" id="kategoriler">
+          <div className="flex flex-wrap justify-between gap-2 items-center">
+            <h2 className="text-2xl font-bold tracking-tight">{departments.length} bölümde alışveriş rehberleri</h2>
+            <Link className="text-sm font-semibold text-emerald-700 dark:text-emerald-300" href="/kategoriler/">Tüm kategoriler ({groupCount}) →</Link>
           </div>
-        </nav>
-        {/* Almadan önce bil: kırmızı bayrak kartları */}
+          <DepartmentGrid/>
+        </section>
+        <Discover/>
+        <BlogLinks/>
+        {/* Satın alırken sık yapılan hatalar: kırmızı bayrak kartları */}
         <section id="almadan-once-bil" className="space-y-6 scroll-mt-24">
           <div className="space-y-1">
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              Almadan önce bil
+              Satın alırken sık yapılan hatalar
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Rehberlerimizdeki en sık atlanan kırmızı bayraklar.

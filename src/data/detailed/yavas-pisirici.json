@@ -1,0 +1,14 @@
+{
+ "focus": "Haznenin günlük tarifle uyumu",
+ "trial": "Yavaş pişirici seçerken en sık hazırladığın yemeğin malzemelerini pişirmeden önce hangi büyüklükte bir tencerede topladığını hatırla. Aynı hacmi bir ölçü kabıyla belirleyip aday cihazın kılavuzundaki önerilen dolum aralığıyla karşılaştır. Büyük sebzeler kullandığın tariflerde haznenin iç uzunluğunu da incele.",
+ "scenario": "Sabah hazırlanıp akşam servis edilecek bir yemek planlıyorsan örnek tarifin program süresine ve program sonunda ekranda hangi moda geçildiğine bak. Hafta sonu birkaç öğün hazırlıyorsan çıkarılabilir kabın boş ağırlığını öğren. Porsiyon kaplarını dizdiğin tezgâhta kapağı koyacak yer bırak.",
+ "mistake": "İlanlardaki toplam litre değerini her tarifte kullanılabilecek miktar olarak okumak yanıltıcıdır. Üreticinin kendi tarif kitapçığında seninkine benzer bir yemek bul. Verilen malzeme miktarı ve porsiyon sayısını evde kullandığın kepçe ölçüsüyle birlikte değerlendir.",
+ "cost": "İç kap yenileme ve temizlik",
+ "value": "Seramik veya metal kabın tek başına sipariş kodunu iste. Kapağın ve iç kabın bakım talimatlarını ayrı oku. Bulaşık makinesinde yıkanabilen parçalar için sepetindeki kullanılabilir derinliği ve genişliği kontrol et.",
+ "seller": "Bu modelin iç taban uzunluğu ve üreticinin örnek tarifte kullandığı hazne doluluğu nedir?",
+ "question": "Ön kavurma için ayrı bir tava gerekir mi?",
+ "answer": "Cihazın kendi program listesinde kavurma adımını ara. Çıkarılabilen bir haznenin ocakta kullanıma uygunluğunu yalnızca ilgili modelin üretici talimatından doğrula.",
+ "check1": "Günlük tarifin hacmini çıkardım.",
+ "check2": "Program sonu davranışını öğrendim.",
+ "check3": "İç kabın yedek kodunu buldum."
+}

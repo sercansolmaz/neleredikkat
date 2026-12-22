@@ -1,0 +1,14 @@
+{
+ "focus": "Paket içindeki boylar ve kanat biçimi",
+ "trial": "Kadın pedleri için daha önce rahat kullandığın bir paketin tam seri adını ve boy bilgisini not et. Aday ürünün arka yüzünde varsa uzunluk çizimini incele. Ön, orta ve arka bölümün biçimini ve kanatların yerini karşılaştır. Tekli ambalajın boyuna bakarak açılmış ürün ölçüsünü tahmin etme.",
+ "scenario": "Gün içinde yanında taşıyacağın yedekler için tek tek sarılmış ürünlerin çantandaki göze sığıp sığmadığını düşünebilirsin. Birden fazla boy kullandığın bir düzenin varsa karma kutudaki dağılımı kontrol et. Farklı boyların ambalaj üzerinden ayırt edilmesi seçim yapmayı kolaylaştırabilir.",
+ "mistake": "Benzer renkli ambalajları doğrudan aynı çeşit sayma. Günlük kullanım ve regl dönemi için sunulan ürünlerin etiketlerini ayır. Malzeme veya koku konusunda özel bir tercihin varsa üreticinin açıklamasını incele. Hassasiyetle ilgili sorularını bir sağlık uzmanına yönelt.",
+ "cost": "Kullanılan boy başına adet bedeli",
+ "value": "İki karma paketi kıyaslarken gerçekten kullandığın her boyun adetini ayrı yaz. Büyük paketin bedelini bu adede bölüp tekli serilerle karşılaştır. İlk kez deneyeceğin bir ürün için küçük paketin maliyetini de gör.",
+ "seller": "Gönderilecek paketin kanat biçimini ve her boydan kaç adet içerdiğini arka etiket üzerinden gösterebilir misiniz?",
+ "question": "Yeni seri eski ürünümün karşılığı mı?",
+ "answer": "Üretici eski ve yeni ambalajları eşleştiren bir açıklama yayımlamışsa tam ürün adını karşılaştır. Bilgi yoksa boyu, yüzey malzemesini ve kanat tasarımını ayrı sor.",
+ "check1": "Kullandığım serinin adını buldum.",
+ "check2": "Karma paketin boylarını saydım.",
+ "check3": "Yüzey açıklamasını okudum."
+}

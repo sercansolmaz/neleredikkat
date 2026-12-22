@@ -1,0 +1,14 @@
+{
+ "focus": "İç şort boyu ve ön panelin hareketi",
+ "trial": "Şort etekler için beden belirlerken rahat ettiğin bir şortun iç bacak uzunluğunu ve paça genişliğini ölç. Beğendiğin modelde dış eteğin boyuyla içerideki şortun ölçülerini ayrı iste. Kabinde birkaç adım atıp otur ve tekrar kalk. Ön panelin yerine dönüp dönmediğini ve iç şortun paçasının toplanıp toplanmadığını aynada kontrol et.",
+ "scenario": "Hareketli bir gün için alıyorsan yan cebe kendi telefonunu yerleştirip ağırlığın bel bandını nasıl etkilediğine bak. Daha resmi bir ortamda kullanacaksan otururken çapraz kapanan ön parçanın ne kadar açıldığına dikkat et. Kumaş katlarının önden ve yandan görünümünü farklı ışıklarda incele.",
+ "mistake": "Dış kumaşta esneklik bulunması iç şortun da aynı ölçüde esneyeceği anlamına gelmez. Etikette iki bölümün bileşimini ayrı oku. Bele oturan bir modelde kalça ve üst bacak ölçülerinin beden tablosunda hangi aralığa düştüğünü kontrol et.",
+ "cost": "Astar düzenlemesi ve bakım",
+ "value": "Dış etek ucunu kısaltmak istiyorsan altında kalan şortun boyunu ve iki parçanın birleştiği dikişleri terziye göster. Fermuar veya düğme değişikliği gerekiyorsa fiyat al. Pileli kumaşın ütü ve yıkama koşullarını incele.",
+ "seller": "İç şortun paça açıklığıyla ön panelin bindirme genişliğini seçtiğim beden için yazabilir misiniz?",
+ "question": "İnce kumaşta iç dikişler görünür mü?",
+ "answer": "Gün ışığında çekilmiş bir yan görünüş iste. Cep torbalarının, paça dikişlerinin ve katlanan kenarların yüzeyde oluşturduğu izlere bak.",
+ "check1": "İç bacak boyunu karşılaştırdım.",
+ "check2": "Oturunca ön paneli kontrol ettim.",
+ "check3": "Telefonla cep dengesini denedim."
+}

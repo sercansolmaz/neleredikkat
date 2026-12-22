@@ -1,0 +1,14 @@
+{
+ "focus": "Damga yüzeyine göre keçe alanı ve baskı izi",
+ "trial": "Istampaları karşılaştırırken kullandığın en geniş damganın baskı yapan kısmını ölç. Kutunun dış ölçüsü yerine mürekkep taşıyan yüzeyin net enini ve boyunu sor. Damgayı kutu kenarına değdirmeden tek seferde yüzeye oturtabileceğin bir model ara.",
+ "scenario": "Davetiye kâğıdına ince yazı basacaksan aynı kâğıttan küçük bir örnek götür. Harflerin ortasındaki boşlukların belirgin kalıp kalmadığına bak. Paketlerin üzerine geniş bir logo basıyorsan düz renk alanlarda silik noktalar veya koyu kenarlar oluşup oluşmadığını incele.",
+ "mistake": "Kapaktaki renk örneğinin kraft kâğıtta da aynı görüneceğini düşünme. İzin verilen deneme baskısını hem beyaz kâğıtta hem kullanacağın zeminde yap. Kuruduktan sonra ikisini aynı gün ışığında yan yana incele.",
+ "cost": "Yedek mürekkep ve renk değişimi",
+ "value": "Sık kullandığın renk için üreticinin önerdiği yedek mürekkebin kodunu ve şişe miktarını öğren. Birden çok renkle çalışıyorsan her biri için ayrı ıstampa almanın toplamını değiştirilebilir pedli seçeneklerle karşılaştır.",
+ "seller": "Bu ıstampanın kullanılabilir yüzeyi kaç santimetre ve önerilen mürekkep benim damga malzememe uygun mu?",
+ "question": "Kendinden mürekkepli kaşeye masa tipi ıstampa gerekir mi?",
+ "answer": "Kaşenin modelini ve kendi içindeki pedin parça numarasını kontrol et. İhtiyacın yalnızca iç pedin yenilenmesiyse masa tipi kutu yerine uyumlu yedek parçayı araştır.",
+ "check1": "Baskı alanını keçeyle karşılaştırdım.",
+ "check2": "Kendi kâğıdımda renk örneği aldım.",
+ "check3": "Yedek mürekkep kodunu buldum."
+}

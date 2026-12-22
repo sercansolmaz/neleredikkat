@@ -1,0 +1,14 @@
+{
+ "focus": "Kâselerin etrafında kalan dökülme alanı",
+ "trial": "Evcil hayvan mama altlığı için ölçü alırken mama ve su kâselerini günlük yerlerine koy. Kâselerin birbirine en uzak iki kenarını ve önden arkaya kapladıkları mesafeyi ölç. Yemekten sonra su damlalarının veya mama tanelerinin en çok hangi tarafta biriktiğine bak. Altlık sınırını o yönde genişlet.",
+ "scenario": "Su kabını gün içinde sık çıkarıyorsan altlığın kenarında parmaklarını geçirmek için yeterli pay bırak. Yükseltilmiş bir mama istasyonunda ise ölçüyü kâselerden çok standın ayaklarına göre al. Ayakların tamamının yükseltilmiş kenara basmadan düz bölgede kalabildiğini çizim üzerinde kontrol et.",
+ "mistake": "İlandaki dış boyutlar kullanılabilir taban alanını olduğundan geniş gösterebilir. Yuvarlatılmış köşeleri ve kalın çevre dudaklarını hesaba kat. Altlığın altında birikebilecek suyu kontrol etmek için dolap ayağına takılmadan kaldırabileceğin bir yer seç.",
+ "cost": "Temizleme kolaylığı ve yedek altlık",
+ "value": "Lavaboya düz biçimde sığan bir örnekle katlanabilen bir modeli karşılaştır. Üreticinin yıkama ve kurutma açıklamasını oku. İki beslenme noktasına tek büyük altlık mı ayrı küçükler mi alacağını her birinin temizlik süresine göre değerlendir.",
+ "seller": "Kenar çıkıntıları hariç içteki düz yüzeyin ölçülerini ve köşelerin yakın çekimini paylaşabilir misiniz?",
+ "question": "Otomatik mama kabı aynı altlığa sığar mı?",
+ "answer": "Hazne kapağının ve çıkarılabilir tabağın açılma yolunu kontrol et. Cihazın üreticisinin zeminle ilgili yerleşim şartlarını da incele.",
+ "check1": "Kapların toplam açıklığını ölçtüm.",
+ "check2": "Damlaların ulaştığı yeri işaretledim.",
+ "check3": "Düz tabanın ölçülerini doğruladım."
+}

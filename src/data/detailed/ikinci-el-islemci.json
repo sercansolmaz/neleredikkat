@@ -1,0 +1,14 @@
+{
+ "focus": "Tam model kodu ve anakartın destek listesi",
+ "trial": "İkinci el işlemci ilanındaki tam model adını sonundaki harflerle birlikte yaz. Anakartının modelini ve kart sürümünü doğrula. Üreticinin o karta ait işlemci destek tablosunda doğru satırı bul. Listede belirtilen asgari yazılım sürümünü bilgisayarında mevcut olanla karşılaştırmak için gerekirse teknik servise danış.",
+ "scenario": "Harici ekran kartı bulunmayan bir ofis bilgisayarını yeniliyorsan aday işlemcinin görüntü özelliklerini ve mevcut anakartla nasıl kullanılacağını doğrulat. Eski bir oyun sistemini güncelliyorsan elindeki soğutucunun yeni modelle uyumluluğunu ve kasa için gereken ek parçaları hesaba kat.",
+ "mistake": "Satıcının paylaştığı performans ekranında yalnızca puana odaklanma. Görünen modelin ilanla aynı olduğuna ve kaydın hangi sistemden alındığına bak. Mümkünse ürünü teslim almadan bağımsız bir bilgisayar servisinde çalışır durumda incelet.",
+ "cost": "Soğutucu ve teknik servis",
+ "value": "Kutudan orijinal soğutucunun çıkıp çıkmadığını sor. Gerekli olabilecek yazılım güncellemesi ve montaj için fiyat al. Mevcut parçalarını koruyabildiğin yükseltmenin toplamını farklı bir anakart gerektiren seçenekle karşılaştır.",
+ "seller": "İşlemcinin üzerindeki model işaretlerini ve kişisel bilgiler kapatılmış satın alma belgesini gösterebilir misiniz?",
+ "question": "Kutulu ürün fotoğrafı hangi bilgiyi verir?",
+ "answer": "Kutu üzerindeki kodları işlemcinin kendi işaretleriyle karşılaştırabilirsin. Kutunun bulunması parçanın çalışma geçmişini göstermez. Satıcıdan kullanım geçmişini ve varsa servis kayıtlarını ayrıca iste.",
+ "check1": "Modelin son harflerini doğruladım.",
+ "check2": "Anakart destek satırını buldum.",
+ "check3": "Servis ve soğutucu masrafını hesapladım."
+}

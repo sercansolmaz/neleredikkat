@@ -1,0 +1,14 @@
+{
+ "focus": "Yatak üstü pedle birlikte köşe derinliği",
+ "trial": "Çarşaflar için yatak ölçüsünü etiketten almakla kalma. Sürekli kullandığın alezi ve üst pedi yerleştirip yatak tabanından en yüksek noktaya kadar kalınlığı ölç. Lastikli modelde cebe ayrılan derinlikle yatağın altına dönen kumaş payını satıcıya ayrı sor. Dört köşenin biçimini mevcut çarşafınla karşılaştır.",
+ "scenario": "Her hafta yatağı tek başına hazırlıyorsan kısa kenarı işaretli ve çevresi tamamen lastikli bir örneği incele. Düz çarşaf kullanıyorsan en ve boy ölçüsünden yatağın iki yanını örtecek payı çıkar. Ayak ucunu yatağın altına soktuğunda ne kadar kumaş kalacağını kontrol et.",
+ "mistake": "Bir takımın üzerinde yazan çift kişilik ölçü bazen yalnızca nevresimi anlatır. Kutuda çarşafın bulunup bulunmadığını, modelini ve ölçülerini ayrı doğrula. Pamuklu kumaşta üreticinin yıkama sonrası ölçü açıklaması varsa bunu kendi yatağınla karşılaştır.",
+ "cost": "Tekli çarşaf ve yedek takım",
+ "value": "Evde yeterli yastık kılıfı varsa iki tekli çarşafın bedelini tam setle karşılaştır. Yedek çarşafın kuruması için gereken alanı, bakım etiketindeki koşulları ve dolaptaki katlı hacmi düşün.",
+ "seller": "Verdiğiniz köşe derinliğine yatağın altına geçecek bölüm dahil mi ve lastik tüm çevreyi dolaşıyor mu?",
+ "question": "Köşelerin çıkması neden yalnızca yatak enine bağlı olmayabilir?",
+ "answer": "Yatak üstü katmanlar çarşafın yanlarda kullanacağı kumaşı artırabilir. Yıkanmış çarşafın gerçek köşe derinliğiyle toplam yüksekliği ve alt payı birlikte incele.",
+ "check1": "Yatağı pediyle ölçtüm.",
+ "check2": "Lastik çevresini kontrol ettim.",
+ "check3": "Takımdaki parçaları ayırdım."
+}

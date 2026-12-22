@@ -1,0 +1,14 @@
+{
+ "focus": "Kuruyan rengin kâğıt ve çizgiyle ilişkisi",
+ "trial": "Sanat mürekkebi seçerken kullandığın defterden bir yaprakla mağazadaki numune masasına git. İzin verilen örnekte ince çizgi, dolu leke ve geniş fırça izi içeren küçük bir renk kartı hazırla. Kuruyunca arka sayfaya geçen miktarı ve çizginin kenarındaki dağılmayı incele.",
+ "scenario": "Çini tarzı çizimlerinde üzerine suluboya geleceği için üreticinin kuruma süresinden sonra örneğin küçük bir bölümündeki renk hareketine bak. Tek renk illüstrasyonda farklı tonlar elde etmek istiyorsan markanın önerdiği incelticiyle hazırlanmış ton skalasını iste. En açık basamağın kâğıt üzerinde seçilip seçilmediğini gör.",
+ "mistake": "Şişedeki yoğun renge bakarak ince uçtan çıkacak tonu tahmin etmek zor. Seçtiğin kalem veya fırça tipinin uyumluluğunu etiketten doğrula. Özellikle hazneli kalemlerde hem mürekkep hem kalem üreticisinin açıklamasını oku.",
+ "cost": "Deneme şişesi ve yardımcı malzemeler",
+ "value": "Renk setinin her şişesinde bulunan miktarı öğren. Sürekli kullandığın koyu tonu tek başına yenileyebiliyor musun araştır. Markanın ayrıca önerdiği temizleyici ve incelticinin küçük boylarını da başlangıç hesabına ekle.",
+ "seller": "Aynı mürekkebin pürüzsüz ve dokulu kâğıtta kurumuş renk örneklerini gün ışığında görebilir miyim?",
+ "question": "Taramadan sonra çizimimdeki tonlar birbirine yaklaşıyorsa neye bakmalıyım?",
+ "answer": "Ton kartını otomatik kontrast düzeltmesi kapalıyken tara. Ekranda kaybolan açık basamakların asıl çizimde birbirinden ne kadar ayrıldığını kontrol et.",
+ "check1": "Defter kâğıdında leke örneği hazırladım.",
+ "check2": "Kurumuş çizginin kenarlarına baktım.",
+ "check3": "Kalem uyumluluğunu etiketten doğruladım."
+}

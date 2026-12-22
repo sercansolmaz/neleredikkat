@@ -1,0 +1,14 @@
+{
+ "focus": "Klavye kavisi ve teller arasında eşit temas",
+ "trial": "Kapolar arasında seçim yaparken gitarının modelini, tel türünü ve en sık çaldığın perde konumlarını not et. Mağazaya kendi gitarını götürebiliyorsan önce açık telleri akort et. Aday kapoyu görevliyle birlikte alıştığın konuma yerleştir. Her teli tek tek dinleyip ardından tanıdığın bir akoru çal. Akort cihazındaki değişimleri karşılaştır.",
+ "scenario": "Sahnede parçalar arasında hızla ton değiştiriyorsan kapoyu bir elinle taşıyıp yeni konuma almayı dene. Kayıtta aynı pozisyonda uzun süre çalıyorsan basınç ayarının küçük değişikliklere nasıl karşılık verdiğini incele. İlk perdeye yakın akorlarda kolun işaret parmağına denk gelip gelmediğini kontrol et.",
+ "mistake": "Sadece gitarın klasik, akustik veya elektrikli diye adlandırılmasına göre sipariş verme. Üreticinin klavye kavisi bilgisini ve kaponun temas yüzeyi çizimini karşılaştır. Sapın genişlediği üst perdelerde dış tellerin de ped üzerinde kaldığını gör.",
+ "cost": "Yedek ped ve ikinci gitar",
+ "value": "İki farklı gitarda kullanacaksan her birini aynı kapoyla dene. Temas lastiğinin ve arka desteğin ayrı satılıp satılmadığını öğren. Farklı kavisler için değişebilir parçası olan bir setle iki ayrı modelin fiyatlarını karşılaştır.",
+ "seller": "Bu kaponun temas yüzeyi hangi klavye kavislerine uygun ve dış teller arasında desteklediği genişlik nedir?",
+ "question": "Bir telde cızırtı duyarsam nasıl karşılaştırabilirim?",
+ "answer": "Aynı sesi kapo olmadan ve başka bir kapoyla mağazada görevliye dinlet. Gitarın ayarıyla ilgili olasılıkları çalgı ustasıyla değerlendir.",
+ "check1": "Klavye kavsini üreticiden öğrendim.",
+ "check2": "Dış telleri tek tek dinledim.",
+ "check3": "Akor değişiminde el payını denedim."
+}

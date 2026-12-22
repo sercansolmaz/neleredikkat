@@ -1,0 +1,14 @@
+{
+ "focus": "Günün farklı saatlerinde oturma alanı",
+ "trial": "Kamp gölgeliği seçmek için masanı ve sandalyelerini normal kullandığın biçimde diz. Herkes oturduğunda en dış noktaları işaretle. Ölçtüğün alanı gölgeliğin üstten görünüşüyle karşılaştır. Direklerin veya eğimli kenarların sandalyeyi geriye çektiğinde denk geleceği yerleri ayrıca belirle.",
+ "scenario": "Öğle molalarında yemek hazırlayacağın bir alan arıyorsan masayla birlikte malzeme kutularının kapladığı yeri düşün. Akşamüstü oturmayı seviyorsan alçalan güneşin hangi taraftan geldiğini kamp fotoğraflarından incele. Gölgeliğin uyumlu bir yan panel seçeneği olup olmadığını ve pencere konumunu öğren.",
+ "mistake": "Üst kumaşın ölçüsü her saatte altında kalacak gölgeli alanı vermez. Benzer bir kurulumun sabah ve öğleden sonra çekilmiş görüntülerini iste. Kamp yerinin izin verdiği alanla üreticinin belirttiği toplam kurulum alanını dış bağlantı payları dahil karşılaştır.",
+ "cost": "Yan duvarlar ve taşıma hacmi",
+ "value": "Kumaş, direk ve kurulum aksesuarlarının hangilerinin ana kutuya girdiğini listele. Taşıma çantasının en uzun kenarını bagaj girişinle karşılaştır. Ek yan panellerin ayrı çanta gerektirip gerektirmediğini ve yedek parça fiyatlarını sor.",
+ "seller": "Direklerin yerlerini ve tüm bağlantılar dahil kaplanan alanı gösteren ölçülü bir çiziminiz var mı?",
+ "question": "Tavan yüksekliğini karşılaştırırken hangi noktaya bakmalıyım?",
+ "answer": "Orta noktadaki yüksekliğin yanında giriş kenarını ve masa çevresindeki eğimi de öğren. Sık yürüdüğün hattı çizimde işaretle.",
+ "check1": "Sandalyeler açıkken alanı ölçtüm.",
+ "check2": "Güneşin geliş yönünü kaydettim.",
+ "check3": "Taşıma çantasını bagajla karşılaştırdım."
+}

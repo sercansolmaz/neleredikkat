@@ -1,0 +1,14 @@
+{
+ "focus": "Beyazlatma beklentisini diş hekimiyle değerlendirme",
+ "trial": "Diş beyazlatıcılar için ürün araştırmasına başlamadan önce renginden rahatsız olduğun bölgeyi ve nasıl bir sonuç beklediğini diş hekimine anlat. İngiltere Ulusal Sağlık Hizmeti, beyazlatma öncesinde dişlerin ve diş etlerinin değerlendirilmesini öneriyor. Görüşmeye daha önce yaptırdığın işlemlerin bilgilerini ve merak ettiğin ürünün tam etiketini götür.",
+ "scenario": "Ön dişlerinde kaplama varsa yanındaki doğal dişlerle oluşabilecek renk farkını hekime sor. Bir etkinlik öncesi sonuç bekliyorsan tarihini ilk görüşmede belirt. Hekimin değerlendirme için ayırdığı zamanı, planlanan kontrolleri ve sonuçların nasıl karşılaştırılacağını öğren. Beklentinin gerçekçi olup olmadığını birlikte konuşun.",
+ "mistake": "Farklı ışıkta çekilen önce ve sonra fotoğraflarını bir renk ölçümü gibi okuma. Görsellerde kullanılan ışık, kamera ayarı ve başlangıç tonu sonucu etkileyebilir. İnternet ilanındaki bir vaade dayanarak evde uygulama kararı verme.",
+ "cost": "Muayene ve takip kapsamı",
+ "value": "Hekimin uygun bulduğu seçenekler için muayene, gerekli kontroller ve varsa kişiye özel hazırlanan parçaların bedellerini ayrı öğren. Sonraki değerlendirmede hangi hizmetlerin ilk teklife dahil olduğunu ve soruların için kime başvurabileceğini kaydet.",
+ "seller": "Ürünün ambalajındaki tam içerik beyanını ve üretici uyarılarını diş hekimime göstermek üzere paylaşabilir misiniz?",
+ "question": "Dişimdeki kaplamanın rengi de değişir mi?",
+ "answer": "NHS bilgisine göre beyazlatma doğal dişlerin rengini açar. Kaplamaların mevcut tonunu ve bunun görünümüne etkisini muayenede diş hekimine sor.",
+ "check1": "Renk beklentimi hekimle konuştum.",
+ "check2": "Mevcut kaplamalarımı belirttim.",
+ "check3": "Kontrol görüşmelerinin kapsamını öğrendim."
+}

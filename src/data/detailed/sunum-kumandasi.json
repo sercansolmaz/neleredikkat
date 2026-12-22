@@ -1,0 +1,14 @@
+{
+ "focus": "Slayt geçişleri ve sunucu görünümünde kontrol",
+ "trial": "Sunum kumandası için prova dosyana art arda beliren maddeler, gömülü bir video ve sonunda soru slaydı ekle. Kendi bilgisayarını ikinci ekrana bağlayıp konuşmacı görünümünü aç. Bir madde ilerletmeyi, önceki sayfaya dönmeyi ve gösteriyi geçici olarak karartmayı dene. Hangi tuşların ek yazılım gerektirdiğini kaydet.",
+ "scenario": "Farklı salonlarda ortak bilgisayar kullanıyorsan alıcıyı takınca kurulum izni istemeden çalışan işlevleri görevliyle kontrol et. Çevrimiçi eğitim veriyorsan uzaktaki katılımcının ekranında işaretçinin görünüp görünmediğini ikinci cihazdan izle. Paylaşılan pencereyle tüm ekran seçeneklerini ayrı ayrı dene.",
+ "mistake": "Mağazadaki işletim sistemi logosunu her sunum uygulaması için tam destek sayma. Tarayıcıda açtığın sunu ile masaüstü programında aynı düğme farklı davranabilir. Özellikle tam ekrana geçişi ve video oynadıktan sonra ileri tuşunun hangi pencereye komut gönderdiğini incele.",
+ "cost": "Alıcı yenileme ve port dönüştürücü",
+ "value": "Alıcının kumanda gövdesinde saklanabildiğini ve kaybolduğunda eşleşen yenisinin bulunabildiğini sor. Dizüstündeki boş girişe göre adaptör gerekebilir. Şarj kablosu veya yedek pil için taşıma çantandaki alanı da düşün.",
+ "seller": "Kullandığım sunum uygulamasında ek program kurmadan çalışan düğmeleri bir gösterimde izleyebilir miyim?",
+ "question": "Karanlık bir salonda tuşları nasıl ayırt edebilirim?",
+ "answer": "Kumandaya bakmadan başparmağını ileri ve geri tuşları arasında gezdir. Düğmelerin biçim farkını ve sunum sırasında duyulan tıklama sesini değerlendir.",
+ "check1": "Animasyon adımlarını kumandayla ilerlettim.",
+ "check2": "Video sonrasında geçişi denedim.",
+ "check3": "Alıcının saklama yuvasını buldum."
+}

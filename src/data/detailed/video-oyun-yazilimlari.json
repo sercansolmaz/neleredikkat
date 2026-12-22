@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun sürümü, hesap bölgesi ve arkadaşlarla erişim",
+ "trial": "Video oyun yazılımları satın alırken mağaza sayfasındaki tam adı, yayıncının sürüm karşılaştırma tablosundaki satırla eşleştir. Temel oyun, genişleme ve yalnızca kozmetik eşya içeren paketleri ayrı yaz. Kullandığın cihazın neslini ve mağaza hesabının ülkesini seçip ödeme ekranındaki ürün adını tekrar oku.",
+ "scenario": "Arkadaşlarınla oynamayı planlıyorsan herkesin cihazını ve kullanmak istediğiniz oyun modunu listele. Yayıncının platformlar arası oyun açıklamasında tam bu birleşimi ara. Tek başına hikâyeyi sürdüreceksen daha önceki sürümde tuttuğun kayıtların yeni pakete aktarılıp aktarılmadığını ve çevrimdışı erişim koşullarını öğren.",
+ "mistake": "Tanıtım videosundaki Türkçe altyazıyı satın alacağın sürümün dil desteği olarak kabul etme. Mağazadaki arayüz, seslendirme ve altyazı sütunlarını ayrı incele. Fiziksel kutuda ek içerik kodu varsa ikinci el alışverişte kodun durumunu ayrıca sor.",
+ "cost": "Ek içerik ve çevrimiçi üyelik",
+ "value": "Oynamak istediğin bölümleri tek tek işaretleyip temel oyunla ayrı ek paketlerin toplamını kapsamlı sürümle karşılaştır. Arkadaş grubunun seçtiği mod için gerekli olabilecek platform üyeliğini ve depolama alanını hesaba kat.",
+ "seller": "Bu kutuda temel oyun hangi ortamda geliyor ve ek bölümlerden hangileri tek kullanımlık kodla açılıyor?",
+ "question": "Aynı oyunu başka bir cihazda yeniden almam gerekir mi?",
+ "answer": "Oyun hakkının bağlı olduğu mağazayı ve yayıncının cihazlar arası sahiplik açıklamasını kontrol et. Kayıt aktarımıyla oyuna erişim koşullarını ayrı değerlendir.",
+ "check1": "Cihaz neslini sürümle eşleştirdim.",
+ "check2": "Arkadaş grubunun oyun modunu doğruladım.",
+ "check3": "Türkçe dil seçeneklerini ayırdım."
+}

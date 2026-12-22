@@ -1,0 +1,14 @@
+{
+ "focus": "Tek yıkamada sığan giysiler ve boşaltma koşulları",
+ "trial": "Seyahat tipi çamaşır makinesi için bir yolculuk gününde yıkamayı planladığın giysileri kuru halde tart. Aday makinenin kuru tekstil kapasitesiyle karşılaştır. Satıcıdan tambur veya hazne ağzının ölçüsünü ve kılavuzdaki örnek yük dağılımını iste. Kalın giysilerin desteklenip desteklenmediğini özellikle kontrol et.",
+ "scenario": "Karavanda kullanacaksan ayrılan alanla birlikte su temini ve boşaltma koşullarını yetkili uzmana değerlendir. Uzun süreli konaklamada cihazı her kullanımdan sonra kaldırmayı planlıyorsan tam kuruma için üreticinin önerdiği süreyi ve açık halde bırakacağın alanı düşün. Konaklama yerinin kurallarını öğren.",
+ "mistake": "Videoda sepetin dönmesini tam bir yıkama, durulama ve sıkma programı sanma. Hangi aşamalarda su değişimi veya elle işlem gerektiğini kılavuzda bul. Sıkma sepeti küçükse aynı yükün kaç defada tamamlanacağını hesapla.",
+ "cost": "Bagaj ağırlığı ve çamaşırhane bedeli",
+ "value": "Kablo, hortum, sepet ve taşıma çantası dahil toplam ağırlığı iste. Yolculuk boyunca yapacağın yıkamaların yerel çamaşırhane bedelini hesapla. Ek bagaj ücreti varsa satın alma maliyetine dahil et.",
+ "seller": "İlanda verilen kapasite kuru giysiye mi ait ve sıkma sepeti takılıyken kullanılabilen miktar nedir?",
+ "question": "Katlanabilir gövde tek başına yer tasarrufunu gösterir mi?",
+ "answer": "Katlanmayan parçaların nereye konduğunu incele. Hortum ve ayrı sepet içeri sığmıyorsa paketin yanına ikinci bir saklama alanı ekleyerek valiz ölçünü değerlendir.",
+ "check1": "Günlük giysileri kuru tarttım.",
+ "check2": "Programdaki elle işlemleri ayırdım.",
+ "check3": "Tüm parçaların hacmini hesapladım."
+}

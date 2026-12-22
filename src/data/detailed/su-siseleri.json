@@ -1,0 +1,14 @@
+{
+ "focus": "Dolu şişenin çanta cebine ve bardaklığa sığması",
+ "trial": "Su şişeleri için günlük çantandaki yan cebin ağzını ve derinliğini ölç. Bisiklet veya araç bardaklığın varsa en dar çapı da listeye ekle. Şişenin yalnızca tabanını değil, tutma bandı ve yuvarlatılmış omuz kısmı dahil en geniş yerini öğren. Doluyken taşıyacağın ağırlığı düşün.",
+ "scenario": "Masada çalışırken sık su içiyorsan kapağı tamamen ayırmadan açabileceğin bir model işini kolaylaştırabilir. Hareketli bir günde ise kapalıyken taşıma halkasının çantaya takılıp takılmadığını ve kilidin durumunu gözle ayırt edip edemediğini incele. Buz eklemek istiyorsan ağız açıklığını kendi kalıbınla karşılaştır.",
+ "mistake": "Şişenin gövdesi için verilen temizlik bilgisini bütün kapak mekanizmasına uygulama. Üreticinin çıkarılabilir conta, pipet ve kapağın içi için önerdiği temizlik yöntemini oku. Tekrar takılacak küçük parçaların yedeğini bulup bulamayacağını kontrol et.",
+ "cost": "Yedek kapak ve pipet",
+ "value": "Aynı markanın farklı boylarında kapakların ortak kullanılabildiğini satıcıya doğrulat. Kapak tek başına satılıyorsa fiyatını öğren. Pipet fırçası gereken bir modelde aksesuarın pakette olup olmadığını sor.",
+ "seller": "Şişenin en geniş dış çapını ve halkası katlandığında kapağın üstüne kadar toplam boyunu paylaşabilir misiniz?",
+ "question": "İki hacim arasında kaldığımda nasıl seçebilirim?",
+ "answer": "Bir gün boyunca nerede su yenileyebildiğini ve iki dolum arasında kullandığın miktarı kaydet. Büyük boyun taşıma yükünü daha sık dolum yapmanın kolaylığıyla birlikte değerlendir.",
+ "check1": "Çantanın yan cebini ölçtüm.",
+ "check2": "Kapak parçalarını saydım.",
+ "check3": "İki dolum arasındaki miktarı not ettim."
+}

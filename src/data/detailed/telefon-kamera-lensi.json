@@ -1,0 +1,14 @@
+{
+ "focus": "Klipsin oturduğu kamera ve köşe netliği",
+ "trial": "Telefon kamera lensini satın almadan önce kendi telefonunla kareli bir sayfayı karşıdan çek. Telefonun konumunu koruyup ek lensi takarak tekrar çekim yap. Ortadaki çizgiler kadar köşelerdeki küçük işaretlere de bak. Bir köşe diğerlerinden koyu veya bulanıksa klipsi yeniden ortalayıp sonucu karşılaştır.",
+ "scenario": "Takıların yüzeyindeki ayrıntıları göstermek için makro lens arıyorsan net görüntü aldığın mesafede telefonun gölgesinin ürüne düşüp düşmediğini dene. Dar odada video çekmek istiyorsan geniş açı örneğini fotoğraf moduyla sınırlama. Kullandığın video uygulamasında gerçek kadrajı ayrıca gör.",
+ "mistake": "Birden çok kamerası olan telefonda klipsin denk geldiği kameranın her modda kullanıldığını varsayma. Normalde çekim yaptığın ışıkta ve yakınlaştırma ayarında görüntünün ek lensten geldiğini mağaza görevlisiyle doğrula.",
+ "cost": "Özel kılıf ve bağlantı halkası",
+ "value": "Vidalı bir sistemde lens gövdesinin yanında telefonu çevreleyen kılıfı ve gerekli halkayı da fiyatlandır. Telefon değiştirmeyi planlıyorsan lensi koruyarak yalnızca kılıfı yenilemenin mümkün olduğu modelleri araştır.",
+ "seller": "Bu telefonun tam modelinde kılıfla çekilmiş, kenarları kırpılmamış bir örnek paylaşabilir misiniz?",
+ "question": "Elde çekimde lensin kaydığını nasıl anlarım?",
+ "answer": "Yatay kadrajdan dikeye geçip tekrar aynı nesneye dön. Köşelerde yeni bir gölge beliriyorsa klipsin yerini ve kılıf kenarına oturuşunu kontrol et.",
+ "check1": "Kendi kamera uygulamamı kullandım.",
+ "check2": "Kareli sayfanın köşelerini büyüttüm.",
+ "check3": "Kılıflı bağlantının maliyetini çıkardım."
+}

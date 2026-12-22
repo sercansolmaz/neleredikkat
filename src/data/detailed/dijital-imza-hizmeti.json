@@ -1,0 +1,14 @@
+{
+ "focus": "İşlem yapılacak uygulama ve cihaz desteği",
+ "trial": "Dijital imza hizmeti seçmeden önce imzalamak istediğin işlemlerin listesini çıkar. Her kurum veya platformun desteklediği yöntemi kendi açıklamasından kontrol et. Sağlayıcıya kullandığın işletim sistemini, işlemci türünü ve çalışacağın uygulamayı belirt. Tanıtımda gerçek bir belge paylaşmadan boş örnekle süreci gör.",
+ "scenario": "Tek bilgisayarda ara sıra belge imzalıyorsan ilk kurulum için sunulan yardım saatlerini öğren. Aynı dosyayı sırayla imzalayan bir ekipte çalışıyorsan her katılımcının hangi hesaba, araca veya ayrı üyeliğe ihtiyaç duyduğunu sor. Dosyanın tüm işlemler bitince hangi biçimde indirildiğini incele.",
+ "mistake": "Tanıtım ekranında bir imza görüntüsü görünmesini kullanacağın kurumun o yöntemi kabul ettiğinin kanıtı sayma. İşlem türünü ilgili kuruma açıkça bildirerek gereken hizmetin adını doğrula. Teklifin tam olarak hangi bileşenleri içerdiğini öğren.",
+ "cost": "İlk başvuru ve devam eden ücretler",
+ "value": "Cihaz, teslimat, kurulum desteği ve dönem yenileme kalemlerini ayrı iste. Mevcut donanımını yeniden kullanmayı planlıyorsan uyum teyidi al. Belge başına işlem hakkı içeren bir pakette kullanılmayan hakkın dönem sonunda ne olduğunu sor.",
+ "seller": "Kullandığım uygulamada örnek bir dosyanın imzalanıp geri yüklenmesini gösterebilir misiniz ve bu işlem teklifte hangi pakette yer alıyor?",
+ "question": "Hizmetin başlama tarihini neden öğrenmeliyim?",
+ "answer": "Başvuru, teslim ve hesabın kullanıma açılması ayrı günlerde olabilir. Sürenin hangi olayla başladığını ve ilk işlemin için tahmini hazırlık zamanını yazılı iste.",
+ "check1": "İşlem yöntemini kurumdan doğruladım.",
+ "check2": "Örnek dosya akışını izledim.",
+ "check3": "Yenileme giderini ayırdım."
+}

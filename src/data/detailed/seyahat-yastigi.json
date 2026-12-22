@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuk başlığıyla birlikte arka kalınlık",
+ "trial": "Seyahat yastığını denerken yüksek sırtlı bir koltuğa otur ve sırtını normal yolculuktaki gibi yasla. Başının arkasında biriken dolguyu fark etmek için önce yastıksız oturup sonra yastığı tak. Karşıya bakmak için oturuşunu değiştirmen gerekiyorsa arkası daha ince bir kesimi karşılaştır.",
+ "scenario": "Pencere tarafında uyurken genellikle tek yana yaslanıyorsan o yandaki dolgunun ezilince nasıl hissettirdiğine bak. Koridor koltuğunda ise iki yanın da destek vermesini ve kulaklık taktığında üst kenarın kulaklık yastıklarına çarpmamasını isteyebilirsin.",
+ "mistake": "Avuç içinde yumuşak gelen kumaşa hemen karar verme. Çenenin denk geldiği dikişi, fermuar ucunu ve ayar tokasını otururken kontrol et. Kapüşonlu giysiyle yolculuk ediyorsan denemeyi o giysiyle tekrarla.",
+ "cost": "Kılıf ve taşıma hacmi",
+ "value": "Sık uçuyorsan kılıfın çıkarılıp yıkanabilmesi için ödeyeceğin farkı düşün. Ürünü kendi taşıma kesesine sen yerleştir ve kesenin küçük çantanda ne kadar yer kapladığını gör.",
+ "seller": "Kılıfı çıkarmak için dolguya bağlı bir parçayı sökmek gerekiyor mu?",
+ "question": "Şişme yastık mı dolgulu yastık mı daha kolay taşınır?",
+ "answer": "Katlandığında valfiyle birlikte oluşan paketi ölç. Dolgulu seçenekte ise sıkıştırma kesesinin kapanmış boyuna bak. Yolculuk boyunca aktarma yapacaksan her seferinde toplamak için gereken süre de kararını etkileyebilir.",
+ "check1": "Başlıkla birlikte arka kalınlığı denedim.",
+ "check2": "Kulaklığımı takarak kenarları kontrol ettim.",
+ "check3": "Keseyi günlük çantama yerleştirdim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Gerçek takvimde yer bulma ve telafi hakkı",
+ "trial": "Canlı ders üyeliği için haftalık uygun saatlerini boş bir takvime yaz. Platformdaki aynı seviye ve eğitmen seçeneklerini bu saatlerle eşleştir. Şu anda kayıt alabilen derslerle bekleme listesinde kalanları ayır. Rezervasyon ekranında derslerin hangi gün ve saatte açıldığını kontrol et.",
+ "scenario": "Düzenli bir grupta ilerlemek istiyorsan aynı eğitmenin bir sonraki dönemde de o saatte bulunup bulunmadığını öğren. Vardiyalı çalışıyorsan son anda saat değiştirmenin kaç hak götürdüğünü ve aynı hafta farklı bir gruba geçiş koşullarını incele. Ders kaydı sunuluyorsa erişim süresini not et.",
+ "mistake": "Sınırsız katılım duyurusunu istediğin her oturuma yer garantisi olarak değerlendirme. Aynı anda yapılabilecek rezervasyon sayısıyla günlük katılım sınırını sor. Ders başına ortalama katılımcı yerine alabileceğin en kalabalık grubun sayısını da öğren.",
+ "cost": "İptal ve dondurma gideri",
+ "value": "Bir ay içindeki olası seyahat günlerini takvimden çıkar. Gerçekte girebileceğin oturum sayısıyla aylık tutarı karşılaştır. Üyelik dondurma sırasında ödeme ve kullanılmamış hakların nasıl değiştiğini yazılı al. Bireysel telafi dersini ayrıca fiyatlandır.",
+ "seller": "Bekleme listesinden derse kabul edildiğimde ne kadar önce haber veriliyor ve katılamazsam hakkım azalıyor mu?",
+ "question": "Deneme dersinde etkileşimi nasıl ölçebilirim?",
+ "answer": "Soru sormaya ayrılan zamanı, eğitmenin kaç farklı kişiye dönüş yaptığını ve dersin sonunda yanıtlanmamış soruların nereye iletildiğini gözle. Katıldığın denemenin normal grup düzeninde olduğunu doğrula.",
+ "check1": "Saatleri takvimimle eşleştirdim.",
+ "check2": "Dolu dersleri listeden ayırdım.",
+ "check3": "Telafi hakkının süresini öğrendim."
+}

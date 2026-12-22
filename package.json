@@ -8,7 +8,10 @@
     "affiliate:check": "node --experimental-strip-types scripts/audit-affiliate.mjs",
     "affiliate:report": "npm run affiliate:check -- --report",
     "build": "next build",
-    "postbuild": "node --experimental-strip-types scripts/check-affiliate-output.mjs",
+    "postbuild": "node --experimental-strip-types scripts/check-affiliate-output.mjs && npm run seo:check && node scripts/check-library.mjs && node scripts/audit-growth.mjs",
+    "release:checked": "node scripts/release-checked.mjs",
+    "seo:check": "node --experimental-strip-types scripts/check-seo.mjs",
+    "blog:cards": "node --experimental-strip-types scripts/blog-cards.mjs",
     "start": "next start",
     "lint": "eslint",
     "share-cards": "python3 scripts/gen-share-cards.py"

@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeve tipi ve pencere hareketi",
+ "trial": "Kedi pencere filesi için teklif isterken yalnız camın eniyle boyunu yazma. Pencereyi içeriden gösteren fotoğrafta açılan ve sabit bölmeleri, kolun yerini ve varsa panjuru işaretle. Sağlayıcıya ölçüsünü istediği sınırları çizimde tarif ettir. Nihai ölçü ve bağlantı uygunluğunu yerinde uzman incelemesine bırak.",
+ "scenario": "Tek kanatlı bir pencerede çerçevenin günlük açılmayı nasıl etkileyeceğini merak edebilirsin. Sürgülü bir balkonda ise hareketli bölmelerin yan yana geldiği noktalar, temizlik erişimi ve panjur hareketi ayrı ayrı değerlendirilmelidir. Aynı evde iki farklı pencere tipi varsa birinde alınan ölçüyle bütün daireye sipariş verme.",
+ "mistake": "Sineklik başlığıyla satılan bir ürünü görünüşü nedeniyle kedi için uygun kabul etme. Üreticinin açık kullanım amacı, sistemin bütününe ilişkin belge ve kurulum sorumluluğu netleşmeden koruma iddiasına dayanma.",
+ "cost": "Yerinde ölçü, kurulum ve sonraki kontrol",
+ "value": "Metrekare fiyatı kadar çerçeve, kenar bitişleri, ulaşım ve işçiliğin dahil olup olmadığını sor. Kirada oturuyorsan taşınma halinde söküm hizmeti ve yeniden ölçülendirme koşulları da maliyetini etkileyebilir. Bir bölüm hasar gördüğünde tek panelin yenilenip yenilenemediğini öğren.",
+ "seller": "Benim pencere tipimde çerçeve dahil hangi sistemi öneriyorsunuz ve teslimden sonraki kontrolü kim üstleniyor?",
+ "question": "Pencere temizliği için sökülebilen bir model seçmeli miyim?",
+ "answer": "Temizliğin nereden yapılabildiğini ve yeniden takma sonrasında uygunluğun nasıl doğrulanacağını firma ile baştan konuş. Sürekli söküm gerektiren bir tasarımın günlük düzenine etkisini değerlendir. Canlı bir hayvanla dayanım denemesi yapma.",
+ "check1": "Her pencerenin açılma yönünü ayrı kaydettim.",
+ "check2": "Ürünün hangi amaçla üretildiğini belge üzerinden kontrol ettim.",
+ "check3": "Kurulum sonrası kontrol ve panel yenileme kapsamını öğrendim."
+}

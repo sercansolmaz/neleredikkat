@@ -1,0 +1,14 @@
+{
+ "focus": "Yoğun saatlerdeki talep ve tesisat keşfi",
+ "trial": "Sıcak su kazanları için keşif istemeden önce kullanım noktalarını bir plana yerleştir. Günün hangi saatlerinde birden fazla noktada sıcak su gerektiğini örnek bir hafta üzerinden kaydet. Mevcut sistemin cihaz etiketlerini ve servis geçmişini tesisat uzmanına ilet. Önerilen kapasitenin hangi tüketim ve sıcaklık varsayımlarına dayandığını sor.",
+ "scenario": "Küçük bir konaklama işletmesinde sabah yoğunluğuna ek olarak çamaşır ve mutfak hizmetlerinin saatlerini belirt. Daireler için ortak bir çözümde farklı katlardan gelen kullanım taleplerini yöneticiyle paylaş. Firmadan yoğun dönem sonrasında sistemin yeniden hazır olacağı süreyi kendi koşulların için hesaplamasını iste.",
+ "mistake": "Yalnızca depo hacmine bakıp iki sistemin aynı hizmeti vereceğini düşünme. Isı kaynağı, kullanım düzeni ve dağıtım hattı hesaba katılarak hazırlanan proje tekliflerini karşılaştır. Tesisatın uygunluğu ve kurulum yerinin gereksinimleri için yetkili uzman değerlendirmesi al.",
+ "cost": "Ekipman, kurulum ve düzenli servis",
+ "value": "Yalıtım, kontrol ünitesi ve bağlantı ekipmanlarından hangilerinin teklifte olduğunu işaretle. Montaj, ilk çalıştırma ve planlı bakım ziyaretlerinin ücretlerini ayrı yazdır. Yerel servis bulunabilirliğini ve sistem kullanım dışı kaldığında işletmene sunulan desteği öğren.",
+ "seller": "Önerilen kapasitenin hesabını ve aynı anda kullanım için kabul ettiğiniz koşulları teklifin ekinde paylaşabilir misiniz?",
+ "question": "Yerleşim çiziminde cihazın dış ölçüleri dışında ne aramalıyım?",
+ "answer": "Kapılardan geçişi ve uzmanların bakım için ayırdığı erişim alanlarını sor. İleride parça değişimi gerektiğinde hangi bölümlere ulaşılacağını çizimde gösterterek kontrol et.",
+ "check1": "Yoğun saatleri çizelgeye aktardım.",
+ "check2": "Kapasite hesabını firmadan istedim.",
+ "check3": "Servis alanını planda gördüm."
+}

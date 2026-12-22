@@ -1,0 +1,14 @@
+{
+ "focus": "Probun eriştiği nokta ve ekran açısı",
+ "trial": "Mutfak termometresini en çok kullanacağın kapları tezgaha çıkar. Derin tencerenin kenarından ölçmek istediğin noktaya kadar olan mesafeyi not et. Kısa bir probda ekranın nerede kaldığını, uzun bir probda küçük kap içinde ne kadar hareket alanı olduğunu ürün çiziminden değerlendir. Algılama bölgesinin yeri için üreticinin şemasına bak.",
+ "scenario": "Küçük bir süt potunda ölçüm yapıyorsan eğilebilen ekran ve kısa gövde işine yarayabilir. Büyük bir karıştırma kabında ise kenara tutturulabilen bir model okumayı kolaylaştırabilir. Anlık ölçüm için üretilen modellerle süreç boyunca sabit kalması amaçlanan ürünleri ayır. Seçtiğin kullanım biçiminin kılavuzda yer aldığını kontrol et.",
+ "mistake": "Ekranın ondalık basamak göstermesini cihazın o kadar küçük farkları doğru ölçtüğü biçiminde yorumlama. Belirtilen doğruluk değerini, ölçüm aralığını ve yanıt süresini aynı tabloda ara.",
+ "cost": "Yedek prob ve ölçüm doğrulama hizmeti",
+ "value": "Kablolu bir modelde prob ayrı satılıyorsa bağlantı tipini ve yenisinin fiyatını kaydet. Düzenli kayıt tutman gereken bir iş için alıyorsan ölçüm doğrulamasının kim tarafından ve hangi bedelle yapılabildiğini öğren. Evde ara sıra kullanacağın bir modelde okunaklı ekran daha değerli olabilir.",
+ "seller": "Belirttiğim kap derinliğinde probun algılama bölgesi nerede kalıyor ve ekranı çevirmek mümkün mü?",
+ "question": "Kızılötesi termometre aynı ihtiyacı karşılar mı?",
+ "answer": "Bir yüzeyin sıcaklığını okumakla karışımın içinden ölçüm almak farklı ihtiyaçlardır. Önce tarif veya çalışma sürecinin hangi noktadaki değeri istediğini belirle. Ardından cihaz açıklamasında tam o ölçüm biçiminin desteklendiğini doğrula.",
+ "check1": "En derin kabımla probun kullanılabilir boyunu karşılaştırdım.",
+ "check2": "Ekran çözünürlüğünü ölçüm doğruluğundan ayırdım.",
+ "check3": "Probun ayrıca satın alınabildiğini kontrol ettim."
+}

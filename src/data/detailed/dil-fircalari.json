@@ -1,0 +1,14 @@
+{
+ "focus": "Başlık biçimi ve günlük saklama düzeni",
+ "trial": "Dil fırçaları arasında seçim yaparken ürünü daha önce kullandıysan rahat ettiğin başlığın enini, kalınlığını ve sap boyunu ölç. Yeni modelin üstten ve yandan görünüşünü incele. Ağız bakımında hangi ürünün sana uygun olduğunu belirlemek için diş hekimine danış. Üreticinin hangi yaş grubu için sunduğunu etiketten kontrol et.",
+ "scenario": "Evde dik bir bardakta saklayacaksan sapın kalınlığını ve başlığın ağırlık dağılımını düşün. Seyahatte taşıyacaksan koruyucu kapağın kapalı boyuyla çanta içini karşılaştır. Kapağın ayrı temizlenebildiğini ve bakım açıklamasında kurutma için neler belirtildiğini incele.",
+ "mistake": "Dil temizleyici adıyla listelenen her üründe fırça yüzeyi olmayabilir. Yüzeyin yakın çekimini iste. İki tarafı farklı olan bir modelde her bölümün amacını kutudaki açıklamadan öğren. Tereddütte kaldığın noktaları diş hekimine sor.",
+ "cost": "Başlık yenileme ve taşıma kabı",
+ "value": "Değişen başlıklı sürümde yalnızca başlık paketinin fiyatını ve sapın hangi seriyle uyumlu olduğunu öğren. Çoklu paketteki parçalar aynı renkteyse birbirinden nasıl ayırt edileceğine bak. Kılıfın ürünle birlikte gelip gelmediğini kontrol et.",
+ "seller": "Başlığın gerçek enini ve toplam kalınlığını, kapağıyla birlikte uzunluğunu gösterebilir misiniz?",
+ "question": "Ambalajdaki bakım talimatında neyi karşılaştırabilirim?",
+ "answer": "Ürünün tek parça mı sökülebilir mi olduğunu, hangi parçaların ayrı temizlenebildiğini ve üreticinin yenileme hakkında hangi bilgiyi verdiğini incele.",
+ "check1": "Başlık ölçülerini karşılaştırdım.",
+ "check2": "Kılıfın uzunluğunu öğrendim.",
+ "check3": "Bakım açıklamasını okudum."
+}

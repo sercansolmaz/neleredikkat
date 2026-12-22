@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı aralığı, asansör dönüşü ve iki koltuğun hareketi",
+ "trial": "İkiz bebek arabası için evden sokağa çıkan rotada en dar kapının net genişliğini ölç. Asansör kabininin enini, derinliğini ve kapı önündeki dönüş alanını ayrı yaz. Beğendiğin arabanın açık ölçüsünde karton bir tabanla geçiş yolunu canlandır. Ölçüye arka tekerlekler ve sapın dahil olduğunu doğrula.",
+ "scenario": "Yan yana koltuklarda iki oturağın tek tek iç genişliğini ve yan ceplerin kapladığı yeri karşılaştır. Ön arkaya dizilen bir modelde ön koltuğun konumu değiştiğinde arka koltuğa erişimi mağazada boş örnekle incele. İki bebeğin aynı anda kullanacağı düzenin üretici onayını ve sınırlarını kontrol et.",
+ "mistake": "İki koltuk görünen bir görselde bütün adaptörlerin ve iki taşıma bölümünün fiyata girdiğini varsayma. Her koltuğun ayrı kullanım koşullarını öğren. Katlandığında çıkarılan parçaların otomobil bagajına şasiyle birlikte sığıp sığmadığını ölç.",
+ "cost": "İkinci ünite ve eş aksesuarlar",
+ "value": "Paket listesindeki adaptörleri, tenteleri ve yağmurlukları adetleriyle yaz. Bir üst yaş döneminde ihtiyaç duyulacak parçaları ayrıca fiyatlandır. Servisin tek koltuk döşemesi veya tekerlek için parça desteğini sor.",
+ "seller": "İki koltuk takılıyken açık dış ölçüler ve bagaja en ağır haliyle kaldırılacak parçanın ağırlığı nedir?",
+ "question": "Mağaza denemesinde hangi hareketleri izleyebilirim?",
+ "answer": "Görevliden iki oturma bölümünün birbirinden bağımsız ayarlarını göstermesini iste. Birini ayarlarken diğer koltuğun, sepetin veya sapın erişimi nasıl etkilediğine bak.",
+ "check1": "Asansör dönüşünü kartonla denedim.",
+ "check2": "İki koltuğun sınırlarını okudum.",
+ "check3": "Çift gereken parçaları saydım."
+}

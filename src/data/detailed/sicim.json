@@ -1,0 +1,14 @@
+{
+ "focus": "Makara metrajı ve örgüdeki kalınlık farkları",
+ "trial": "Sicim alırken kullanacağın bir paket, etiket veya dekoratif işten örnek hazırla. Eldeki bir iple aynı işi tamamladıktan sonra ipi açıp boyunu ölç. Uçlarda kalan fazlalıkları ve bağlama için harcadığın kısmı dahil et. Bir makaranın yaklaşık kaç örneğe yeteceğini bu ölçü üzerinden hesapla.",
+ "scenario": "Küçük ürün etiketlerini bağlayacaksan ucun delikten kolayca geçmesini ve kâğıt üzerinde lif bırakıp bırakmadığını numunede gör. Bahçe düzeninde bitki adlarını taşıyan kartları asacaksan üreticinin açık hava kullanımına dair açıklamalarını ve renk örneklerini incele. Depoda makarayı hangi yöne açarak kullanacağını düşün.",
+ "mistake": "Aynı ağırlıktaki iki rulo farklı lif ve örgü yapısı nedeniyle farklı uzunlukta olabilir. İlan gramajı veriyorsa bunun masura hariç olup olmadığını sor. İp kalınlığını cetvel yanında tek kat ve birkaç yan yana sarımla gösteren fotoğrafları karşılaştır.",
+ "cost": "Kesim kaybı ve makara tutucu",
+ "value": "Uzun bir işi tek parçada yapmak istiyorsan makaranın içinde ek yeri olup olmadığını öğren. Kullandığın dağıtıcının mil çapıyla göbeğin iç açıklığını karşılaştır. Farklı renklerden kalan kısa uçların işine yarayıp yaramayacağını maliyet hesabına kat.",
+ "seller": "Bu makaranın net uzunluğunu, ip kalınlığını ve göbek iç çapını ambalaj üzerinde gösterebilir misiniz?",
+ "question": "Bir etkinlikte kaç rulo gerektiğini nasıl tahmin ederim?",
+ "answer": "Hazırladığın birkaç örnekte kullanılan boyları toplayıp örnek sayısına böl. Davetli sayısıyla çarpıp hatalı kesimler için ayrıca pay ayır.",
+ "check1": "Numune bağının boyunu ölçtüm.",
+ "check2": "Etiket deliğiyle uyumu denedim.",
+ "check3": "Makaranın iç çapını öğrendim."
+}

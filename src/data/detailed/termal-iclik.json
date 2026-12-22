@@ -1,0 +1,14 @@
+{
+ "focus": "Dikişlerin üst katmanlarla buluştuğu yerler",
+ "trial": "Termal içliği sık giydiğin ara katmanla birlikte dene. Montun fermuarını kapatıp kollarını öne uzat. Belin arkasında açılan bir boşluk veya dirsekte biriken kumaş var mı bak. Sırt çantası kullanıyorsan omuz dikişlerinin askıların altında kaldığı noktaları aynada incele. Etiketin yeri de uzun kullanımda fark yaratabilir.",
+ "scenario": "Sabah soğukta yürüyüp günün çoğunu kapalı bir mekanda geçireceksen üstüne giydiğin kazağı çıkardığında içliğin tek başına nasıl durduğunu değerlendir. Günlerce yolda olacaksan yıkama sonrası kuruma koşulları önem kazanır. Konakladığın yerde bakım etiketinin istediği koşulları sağlayamıyorsan daha kolay temizlenen bir seçenek çantanda yer açabilir.",
+ "mistake": "Düz zeminde aynı boyda görünen iki ürünün hareket sırasında da aynı kalacağını varsayma. Kumaşın esneme yönü ve kalıbın arka uzunluğu özellikle otururken fark yaratır.",
+ "cost": "Yedek takım ve özel yıkama",
+ "value": "Üst ve alt parçaları gerçekten aynı sıklıkta giyip giymeyeceğini düşün. Sadece üst parçayı sık değiştiriyorsan ikinci bir tam takım yerine ayrı üst almanın bedelini karşılaştır. Alt ve üstte farklı beden seçebilmek de set fiyatından daha değerli olabilir.",
+ "seller": "Ürünün arka etek boyunu ve omuz dikişinin konumunu gösteren düz ölçü fotoğrafı gönderebilir misiniz?",
+ "question": "Alt içliği botla birlikte nasıl değerlendirebilirim?",
+ "answer": "Paçanın gün içinde kullandığın çorap ve botla nerede birleştiğine bak. Bilekte üst üste gelen kalın dikişler fark yaratabilir. Paça boylarını kendi bacak ölçün ve üstüne giyeceğin pantolonla birlikte değerlendir.",
+ "check1": "Çantamın omuz askısıyla içlik dikişinin yerini karşılaştırdım.",
+ "check2": "Kollarımı uzattığımda bel kısmının konumunu kontrol ettim.",
+ "check3": "Alt ve üst parçaları ayrı almanın maliyetini öğrendim."
+}

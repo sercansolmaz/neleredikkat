@@ -1,0 +1,14 @@
+{
+ "focus": "Pompanın verdiği miktar ve durulama hissi",
+ "trial": "Yüz temizleme jeli seçerken kullandığın ürünün tam adını ve etiketindeki kullanım açıklamasını not et. Beğendiğin adayın aynı kullanım bölgesine yönelik olup olmadığını kontrol et. Mağaza tek kullanımlık deneme boyu sunuyorsa üreticinin tarif ettiği biçimde değerlendirmeyi düşün. Kişisel cilt sorunların için dermatoloğun önerisini esas al.",
+ "scenario": "Sabah hızlı bir hazırlık yapıyorsan kapağı tek elle açabilmek ve pompayı kontrol edebilmek önemli olabilir. Spor sonrası yanında taşıyacaksan pompanın kilitlenmesini ve çantanda yatay durmaya uygun bir ambalaj sunulup sunulmadığını incele. Kendi alışkanlığınla ürünün durulama talimatını karşılaştır.",
+ "mistake": "Köpük miktarından ürünün sana uygunluğu hakkında sonuç çıkarma. Kokunun, dokunun ve kullanım sonrasındaki hissin senin için nasıl olduğunu ayrı değerlendir. İçeriği yenilenmiş bir ürünle karşılaşırsan eski paketin listesiyle güncel etiketi yan yana oku.",
+ "cost": "Yeniden dolum ve şişe ömrü",
+ "value": "Bir önceki şişenin kaç gün yettiğini hatırla. Yeni ambalajın pompası bir seferde beklediğinden fazla veriyorsa hacim farkını tek başına tasarruf sayma. Dolum paketinin hangi gövdeyle kullanılacağını ve ikisinin fiyatını öğren.",
+ "seller": "Bu boyun pompasında kilit var mı ve yedek dolum aynı serinin hangi şişesine uygun?",
+ "question": "Küçük bir tüp ile büyük şişeyi karşılaştırırken neyi ayırmalıyım?",
+ "answer": "Önce iki ambalajın aynı ürün içeriğine ve kullanım biçimine ait olduğunu doğrula. Seyahat için tüpe ayıracağın yeri ve büyük şişenin açıldıktan sonraki kullanım açıklamasını değerlendir.",
+ "check1": "Yeni etiketi eski paketle karşılaştırdım.",
+ "check2": "Pompa kilidini inceledim.",
+ "check3": "Önceki şişenin süresini kaydettim."
+}

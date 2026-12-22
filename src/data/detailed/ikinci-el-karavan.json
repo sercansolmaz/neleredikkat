@@ -1,0 +1,14 @@
+{
+ "focus": "Yaşam kabininde nem geçmişi ve tadilat kayıtları",
+ "trial": "İkinci el karavan ilanına bakarken dışarıdaki pencere, tavan açıklığı ve servis kapaklarının yerlerini iç mekân fotoğraflarında bul. Satıcıdan son nem incelemesinin tarihini ve ölçüm noktalarını gösteren raporu iste. Daha önce yenilenen bir panel varsa işlem öncesi fotoğraflarıyla faturadaki parça listesini eşleştir. Randevuda bağımsız karavan uzmanına göstereceğin yerleri kaydet.",
+ "scenario": "Motokaravanda aracın mekanik incelemesini yaşam kabini incelemesinden ayrı planla. Dönüşümde kullanılan malzemeleri ve sonradan eklenen sabit eşyaları öğren. Çekme karavanda ise belgelerdeki ağırlıklarla güncel tartım kaydını karşılaştırıp planladığın yükü ve çekici aracın uygunluğunu uzmanla değerlendir.",
+ "mistake": "Yeni döşeme veya boya görülmesi alttaki bölümün durumunu açıklamaz. Satıcının izniyle dolap içlerini ve yatak altlarını uzmana incelet. Eski bir nem raporundaki tek değere bakıp bugünkü durum hakkında karar verme. Tarihli bulgularla güncel incelemeyi karşılaştır.",
+ "cost": "İlk bakım ve eksik kamp donanımı",
+ "value": "İlk gezi öncesinde uzman tarafından önerilen işlerin bedelini, sezonluk parkı ve eksik kamp aksesuarlarını listele. Satışta kalacak akü, soğutucu ve tente gibi parçaların modelini tutanağa yazdır. Kişisel eşyaları bütçeden ayır.",
+ "seller": "Yaşam kabini için son nem raporunu, onarım kayıtlarını ve mevcut donanımla tartım bilgisini paylaşabilir misiniz?",
+ "question": "İlandaki yatak sayısının bize yeteceğini nasıl anlarım?",
+ "answer": "Gece düzeninde bütün yatakların aynı anda açılmasını iste. Kullanılabilir boyları ve yatağa dönüşen masanın parçalarının nereye kaldırıldığını kontrol et.",
+ "check1": "Nem raporunun tarihini öğrendim.",
+ "check2": "Yenilenen panelleri not aldım.",
+ "check3": "Gece yerleşimini yerinde gördüm."
+}

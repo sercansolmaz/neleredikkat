@@ -1,0 +1,14 @@
+{
+ "focus": "Çember biçimi ve ıslak taşıma çantası",
+ "trial": "Livarlar için verilen toplam uzunluğun yanında ağız çemberinin iç ölçüsünü ve katlı paketin dış boyunu iste. Ürünü kaldıracağın ekipman çantasının fermuar açıklığını ölç. Sert çemberin en geniş noktası çantanın içine sığsa bile girişten geçemeyebilir.",
+ "scenario": "Kıyıya yürüyerek gidiyorsan çemberlerin kapalı halde nasıl bir arada tutulduğunu ve taşıma sapının yerini incele. Teknede sınırlı bir saklama bölmen varsa yuvarlak ve köşeli modellerin kapladığı alanı kâğıt üzerinde karşılaştır. Kullanacağın yerde livara izin verildiğini önceden ilgili işletmeden öğren.",
+ "mistake": "İlan görselindeki uzunluğu kullanılabilir hacimle eşleştirme. Aşağı doğru daralan bir ağla baştan sona aynı kesitte kalan modelin şekli farklıdır. Üst ve alt çember ölçülerini ve ağın tamamını gösteren açık ürün fotoğrafını iste.",
+ "cost": "Ayrı taşıma kılıfı ve bağlantı aparatı",
+ "value": "Islak ekipmanı diğer eşyalarından ayırmak için uygun bir çanta gerekebilir. Pakette yalnızca ince bir saklama torbası varsa istediğin taşıma kılıfının fiyatını ekle. Mevcut ekipmanla eşleşen aparatın kutuda olup olmadığını doğrula.",
+ "seller": "Katlanmış çemberlerin toplam kalınlığı nedir ve taşıma kılıfının iç yüzeyi nasıl temizleniyor?",
+ "question": "Ürün fotoğrafında ağ dokusunu nasıl değerlendirebilirim?",
+ "answer": "Satıcıdan ağın çembere birleştiği bölümü ve alt dikişi cetvel yanında yakından göstermesini iste. Ağ gözlerinin biçimini ve birleşim yerlerindeki işçiliği bu görüntüler üzerinden karşılaştır.",
+ "check1": "Katlı çember ölçülerini aldım.",
+ "check2": "Çantamın giriş açıklığını ölçtüm.",
+ "check3": "Kılıfın paket içeriğini doğruladım."
+}

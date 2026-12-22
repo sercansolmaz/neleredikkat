@@ -1,0 +1,14 @@
+{
+ "focus": "Okuyucu cihazına aktarım ve sayfa düzeni",
+ "trial": "E-kitaplar için alışveriş yaparken istediğin kitabın yayınevini, çevirmenini ve baskı bilgilerini satış sayfasından kontrol et. Aynı mağazadan bir örnek bölümü kendi cihazına gönder. Türkçe karakterleri, paragraf girintilerini ve içindekiler bağlantılarını dene. Yazıyı büyüttüğünde satırların ekrana göre yeniden yerleşip yerleşmediğine bak.",
+ "scenario": "Yolculukta roman okuyacaksan kitap bölümlerine çevrimdışı erişimi ve sayfa işaretlerinin ikinci cihazına aktarılmasını incele. Ders kitabında tabloların, formüllerin ve dipnotların okunabilirliğine öncelik ver. Bir dipnota geçip geri döndüğünde okuduğun yeri bulmanın kaç dokunuş sürdüğünü say.",
+ "mistake": "Dosya biçiminin cihaz listesinde görünmesini kitabı kolayca aktarabileceğin şeklinde yorumlama. Mağazanın okuma uygulaması, hesap doğrulaması ve dosya indirme seçeneklerini seçtiğin kitap için incele. Örnek bölümün tam kitapla aynı erişim koşullarına sahip olup olmadığını öğren.",
+ "cost": "Abonelik ve tek kitap erişimi",
+ "value": "Aylık listendeki kitapları abonelik kataloğunda tam baskı adlarıyla ara. Ayrıca satın alınması gerekenleri işaretle. Üyelik bitince kitaplığa, aldığın notlara ve dışa aktardığın vurgulara hangi koşullarda erişilebildiğini sor.",
+ "seller": "Bu baskıyı kendi e-kitap okuyucumda açabilir miyim ve aktarım için hangi uygulamayı kullanmam gerekir?",
+ "question": "Basılı nüshadaki sayfa numaralarıyla takip yapabilir miyim?",
+ "answer": "Kitabın örneğinde basılı sayfa eşlemesi olup olmadığını incele. Derslerde ortak bir bölüm bulmak için başlık ve metin aramasını da dene.",
+ "check1": "Çevirmenle baskı bilgilerini doğruladım.",
+ "check2": "Örnek bölümü okuyucuma aktardım.",
+ "check3": "Dipnottan metne geri döndüm."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Filtrenin dibe uzaklığı ve elde edilen içecek miktarı",
+ "trial": "Soğuk demleme sürahisi alırken süzgecin altıyla sürahinin tabanı arasında kalan mesafeyi sor. Mağazada izin alarak temiz bir örneğe normalde hazırlayacağın miktarda su koy. Filtrenin ne kadarının suyla buluştuğuna bak. Üreticinin küçük porsiyon için önerdiği en düşük dolum çizgisini kontrol et.",
+ "scenario": "Sabah tek bardak hazırlamayı seviyorsan büyük sürahinin filtresi alt seviyede yeterince suya ulaşmayabilir. Birkaç kişilik servis içinse filtreyi çıkardıktan sonra kullanılabilecek kapağı ve dolu sürahinin kulpunu incele. Buzdolabında kapı rafını kapatan çıkıntıları da ölç.",
+ "mistake": "Camın üzerinde yazan kapasiteyi fincanlara aktaracağın miktar kabul etme. Kahvenin tuttuğu su ve filtreye ayrılan hacim servis miktarını etkileyebilir. Satıcıdan örnek tarifin başlangıç suyuyla süzülen içecek miktarını ayrı vermesini iste.",
+ "cost": "Yedek süzgeç ve conta",
+ "value": "Filtrenin altının açılıp açılmadığını kontrol et. Tel veya kumaş bölümün tek başına satılmasıyla bütün kapağın yenilenmesi arasındaki maliyeti karşılaştır. Ölçüye uygun temizleme fırçası paketten çıkıyor mu sor.",
+ "seller": "Filtre çıkarıldığında kapak tek başına kapanıyor mu ve kulp dahil en geniş ölçü nedir?",
+ "question": "Sürahinin temizliğini satın almadan nasıl değerlendirebilirim?",
+ "answer": "Boş örnekte ağız açıklığını ve filtrenin köşelerini gör. Üreticinin hangi parçaları makinede yıkamaya uygun bulduğunu incele. Kahve kalıntısının birikebileceği birleşimlerin erişilebilir olmasına bak.",
+ "check1": "Küçük porsiyon çizgisini buldum.",
+ "check2": "Kulp dahil genişliği ölçtüm.",
+ "check3": "Yedek filtre fiyatı aldım."
+}

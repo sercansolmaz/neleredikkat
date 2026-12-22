@@ -1,0 +1,14 @@
+{
+ "focus": "Motor kodu ve üreticinin istediği onay",
+ "trial": "Araç motor yağı satın almadan önce aracının model yılıyla motor seçeneğini ruhsat ve servis kayıtlarından doğrula. Araca ait bakım kitapçığında ilgili motor için belirtilen yağ şartnamesini bul. Viskozite sınıfını ve istenen üretici onayını ayrı satırlara kaydet. Ambalajın arka etiketini ürünün teknik bilgi formuyla karşılaştır.",
+ "scenario": "Aynı modelin farklı motorlarını kullanan iki araç için alışveriş yapıyorsan her birinden sorumlu servise ayrı ürün kodu sor. Periyodik bakım paketini değerlendiriyorsan teklifte kullanılan yağın tam ticari adını ve miktarını öğren. Teslim belgesinde bu bilgilerin nasıl gösterileceğini gör.",
+ "mistake": "Ön yüzdeki büyük harf ve rakamların aynı olmasıyla karar verme. Aynı viskozite sınıfında farklı şartnameler taşıyan seçenekler bulunabilir. Üreticinin onay listesiyle ambalajdaki ifadeyi karşılaştırması için servise başvur. Seri adının sonundaki ekleri atlama.",
+ "cost": "Bakım miktarı ve ambalaj seçimi",
+ "value": "Planlanan işlem için gereken miktarı servis teklifinden al. Büyük kutu ile küçük tamamlayıcı ambalajların toplam bedelini hesapla. İşçilik ve yağ filtresinin hangi fiyata dahil olduğunu sor. Artan ürünün teslim biçimini netleştir.",
+ "seller": "Kapalı ambalajın tam ürün kodunu, parti bilgisini ve ilgili üretici onayının geçtiği teknik belgeyi paylaşabilir misiniz?",
+ "question": "Geçen bakımda kullanılan ürünün adı değişmişse ne yapmalıyım?",
+ "answer": "Önceki faturadaki kodu üreticiye veya servise ilet. Yeni isimle satılan ürünün güncel şartname karşılığını ve aracına uygunluğunu doğrulat.",
+ "check1": "Motor seçeneğini kayıttan doğruladım.",
+ "check2": "Onay kodunu kitapçıktan aldım.",
+ "check3": "Paketin içindeki miktarı öğrendim."
+}

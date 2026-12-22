@@ -1,0 +1,14 @@
+{
+ "focus": "Düğümden sonra görünen desen ve uç uzunluğu",
+ "trial": "Fularlar için beğendiğin ölçüyü evdeki ince bir kumaşa aktar. Kumaşı kullanmayı düşündüğün biçimde katla ve gevşek bir düğüm yap. Düğüm dışında kalan iki ucun uzunluğunu aynada kontrol et. Ürün görselinde ortadaki desenin mi yoksa kenar bordürünün mü görünür kalacağını düşün.",
+ "scenario": "Gömlek yakasında küçük bir renk ayrıntısı istiyorsan birkaç kat kumaşın yaka altında kaplayacağı kalınlığı incele. Çanta sapını sarmayı planlıyorsan sap uzunluğunu ve ucunda bırakmak istediğin payı deneme kumaşıyla belirle. İki yüzün desen yoğunluğuna da bak.",
+ "mistake": "Kare bir fuların kenar boyuyla çapraz katlandığında oluşan boyunu aynı kabul etme. Ürünün ölçüleri püskülleri içeriyorsa kullanılabilir bölüm kısalabilir. Kenarın elde kıvrıldığı veya makineyle dikildiği örnekleri yakın çekimde karşılaştır.",
+ "cost": "Kumaş bileşimi ve bakım gideri",
+ "value": "İpeksi ifadesinden malzeme türü çıkarma. İçerik etiketindeki lifleri ve bakım simgelerini oku. Özel temizleme gerektiren bir modeli sık kullanacaksan dönemlik bakım tutarını düşün. Hediye için kutunun fiyata dahil olup olmadığını sor.",
+ "seller": "Bitmiş kenarlar arasındaki net ölçüleri ve fuların arka yüzünü gün ışığında gösterebilir misiniz?",
+ "question": "Kaygan kumaşta düğümün duruşunu nasıl kontrol ederim?",
+ "answer": "Mağaza örneğini kullanacağın şekilde bağlayıp birkaç dakika bekle. Uçlar farklı uzunluğa kayıyor mu ve kat izleri baskıyı nasıl etkiliyor incele.",
+ "check1": "Kullanacağım düğümü denedim.",
+ "check2": "Bordürün nerede kaldığını gördüm.",
+ "check3": "Lif bilgisini etiketten okudum."
+}

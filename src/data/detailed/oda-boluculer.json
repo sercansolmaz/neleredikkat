@@ -1,0 +1,14 @@
+{
+ "focus": "Paravanın zikzak yerleşiminde kapanan genişlik",
+ "trial": "Oda bölücüler için kapatmak istediğin görüş hattını belirle. Örneğin masanda otururken arka planda görünen kitaplığı gizlemek istiyorsan kameranı açıp ekran görüntüsünde iki sınır noktası seç. Bu noktaların zemindeki karşılıklarını işaretle. Panel genişliğinde kartonları birbirine açılı tutarak gereken toplam eni ve derinliği ölç.",
+ "scenario": "Gündüzleri açık duran bir salonu akşam çalışma alanına çevireceksen paravanın katlandığında kapladığı kalınlığı ve hangi yönde toplandığını incele. Sabit bir okuma köşesi içinse oturduğun yükseklikten paneller arasındaki boşluklara bak. Işık arkadan geldiğinde siluetlerin ne kadar belirginleştiğini mağaza örneğinde değerlendir.",
+ "mistake": "Her panelin enini panel sayısıyla çarpmak yalnızca düz haldeki uzunluğu verir. Üreticinin önerdiği açık konumdaki ayak izini iste. Ayaklar, tekerlekler ve son kanadın hareketi için bırakacağın payı geçiş yolundan düş.",
+ "cost": "Ek kanat ve kaplama yenileme",
+ "value": "Tek tek panel eklenebiliyorsa uyumlu menteşe takımını ve kaplama kodunu sor. Kumaş bölümlerin sökülme ve temizlenme yöntemini öğren. Uzun paketlerde taşıma ve kurulumun teslim bedeline dahil olup olmadığını karşılaştır.",
+ "seller": "Önerilen yerleşimde paravanın üstten görünüşünü ve iki dış kenar arasında kalan gerçek genişliği paylaşabilir misiniz?",
+ "question": "Görüntülü görüşmede desenli yüzey nasıl görünür?",
+ "answer": "Deneme görüntüsünü toplantıda kullandığın kamera ve çözünürlükle aç. Küçük tekrarlı desenlerin hareket ederken ekranda dalgalanıp dalgalanmadığına bak.",
+ "check1": "Görüş sınırlarını zeminde işaretledim.",
+ "check2": "Kanatların derinlik payını ölçtüm.",
+ "check3": "Katlı paravan için yer buldum."
+}

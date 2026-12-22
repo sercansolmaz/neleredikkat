@@ -1,3 +1,4 @@
+import GuideEvents from '@/components/GuideEvents';
 import type { Metadata } from 'next';
 import type { Viewport } from 'next';
 import Script from 'next/script';
@@ -49,8 +50,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr" className={inter.variable}>
+    <html suppressHydrationWarning lang="tr" className={inter.variable}>
       <body className="font-sans bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen flex flex-col antialiased selection:bg-emerald-500 selection:text-white">
+        <Script id="color-mode" strategy="beforeInteractive">
+          {`try { document.documentElement.dataset.theme = localStorage.getItem('nd-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}`}
+        </Script>
+        <GuideEvents />
         <Navbar />
         <main className="flex-grow">
           {children}

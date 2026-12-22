@@ -1,0 +1,14 @@
+{
+ "focus": "Yaka yüzeyi ve gömlekle birlikte ön görünüm",
+ "trial": "Smokin provasına giymeyi planladığın gömlek, papyon ve ayakkabıyı götür. Ceketi kapatıp yakanın gömlek yakasıyla birleştiği yere bak. Aynı gömlekle şal yaka ve sivri yaka örneklerini karşılaştır. Papyonun genişliğini her iki yakayla birlikte gör. Omuz hattını önden ve yandan incele.",
+ "scenario": "Uzun bir ödül töreninde oturup kalkacaksan pantolon belinin ve gömleğin otururken nasıl göründüğünü değerlendir. Fotoğraf ağırlıklı bir gecede ceket yakasıyla pantolon şeridinin ışığı nasıl yansıttığına bak. Mağazadan izin alıp sahne ışığına benzer bir ortamda deneme fotoğrafı çek.",
+ "mistake": "Kiralık setin görselindeki kol düğmeleri, kuşak ve ayakkabının ana fiyata girdiğini varsayma. Gömleğin manşetini seçtiğin aksesuarlarla eşleştir. Paça boyunu ölçtürürken hangi ayakkabıyla kullanacağını terziye göster.",
+ "cost": "Prova değişikliği ve aksesuar kiralama",
+ "value": "Kiralama takvimine son provayı, teslim alma saatini ve geri verme gününü ekle. Boy ayarının fiyata dahil olup olmadığını sor. Satın alırsan sonraki davetler için aynı kumaşta pantolon bulunabilirliğini öğren.",
+ "seller": "Gömlek ve aksesuarların tam listesini, son prova tarihini ve geri teslim koşullarını yazabilir misiniz?",
+ "question": "Ödünç alınmış bir papyonu nasıl eşleştirebilirim?",
+ "answer": "Papyonu ceketin yakasının yanında aynı ışıkta incele. Doku ve parlaklık farkını kontrol et. Gömlek yakası kapalıyken bandın rahat ayarlanabildiğini dene.",
+ "check1": "İki yaka biçimini denedim.",
+ "check2": "Manşetle düğmeyi eşleştirdim.",
+ "check3": "Teslim saatini kaydettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuk genişliği ve kılıfın çıkarılma biçimi",
+ "trial": "Emzirme yastıkları için kullandığın koltuğun iki kolçağı arasını ölç. Aday yastığın dıştan dışa enini ve ortadaki açıklığı ayrı iste. Mağazada örnek yastığı tek başına kucağına alıp oturduğunda kolçaklara sıkışıp sıkışmadığını incele. Kişisel kullanım için gerekirse emzirme danışmanına başvur.",
+ "scenario": "Gün içinde farklı odalarda oturuyorsan koltuk derinlikleri arasındaki farkı ve yastığı taşımak için ne kadar yer gerektiğini düşün. Hep aynı koltukta kullanacaksan kılıfın fermuarı, çıkarılabilir iç katmanın konumu ve yakında temiz bir saklama alanı bulunması daha önemli olabilir.",
+ "mistake": "Tanıtım fotoğraflarında gösterilen her kullanım biçimini üreticinin önerisi sayma. Yastığın hangi amaç için tasarlandığını ve kullanım uyarılarını kılavuzdan oku. Yalnızca dış kılıfın satıldığı ilanları iç dolgulu ürünlerden ayır.",
+ "cost": "Yedek kılıf ve yıkama süresi",
+ "value": "Dolguyla dış kılıfın bakım koşullarını ayrı kontrol et. Kılıf kururken kullanmak için ikinci bir tane gerekiyorsa aynı modelin fermuar yönünü ve kalıbını doğrula. Takım fiyatını tekli alım toplamıyla karşılaştır.",
+ "seller": "Kılıf çıkarıldığında iç dolgunun ayrı bir astarı var mı ve iki parçanın bakım etiketlerini gösterebilir misiniz?",
+ "question": "Paketli ölçüyle açık ölçü farklıysa hangisini kullanmalıyım?",
+ "answer": "Koltukta yer hesabı yaparken üreticinin verdiği kullanıma hazır dış ölçüyü esas al. Taşıma çantasına yerleştirildiğinde oluşan hacmi ayrıca öğren.",
+ "check1": "Kolçakların arasını ölçtüm.",
+ "check2": "Kılıfın açılışını inceledim.",
+ "check3": "Dolgunun pakete dahil olduğunu doğruladım."
+}

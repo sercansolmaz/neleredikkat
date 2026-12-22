@@ -1,0 +1,14 @@
+{
+ "focus": "Farklı şişelerle kullanılabilen raf sayısı",
+ "trial": "Şarap dolabında saklamak istediğin şişeleri benzer biçimlerine göre ayır. En geniş gövdenin çapını ve en uzun şişenin tabandan ağza kadar boyunu ölç. Satıcıdan raf aralığını ve kapı kapalıyken kullanılabilen iç derinliği iste. Geniş şişeyi yerleştirmek için bir rafın çıkması gerekiyorsa kalan yuvaları yeniden say.",
+ "scenario": "Sık değişen küçük bir koleksiyonda şişeyi arkadakileri oynatmadan çıkarabilmek önem kazanır. Aynı tip şişeleri topluca saklıyorsan bir rafta kaç tanesinin yan yana durduğu daha anlamlı olabilir. İki bölmeli bir modelde toplam şişe sayısının bölmelere nasıl dağıldığına da bak. Daha çok kullandığın bölüm diğerinden küçükse toplam hacim seni yanıltabilir.",
+ "mistake": "Dolabın kapağını açacak kadar boşluk bırakıp hareketli rafın tam çıkması için gereken açıyı gözden kaçırma. Duvar kenarına yerleştireceksen menteşe tarafıyla rafın izlediği yolu çizimde kontrol et.",
+ "cost": "Farklı raf takımı ve yerleştirme",
+ "value": "Tezgah altındaki bir nişe yerleşim planlıyorsan üreticinin o modele tanımladığı kurulum biçimini doğrula. Mobilyayı değiştirmek veya ayrı raf almak gerekecekse maliyeti dolap fiyatına ekle. Kullanmayacağın bölme özellikleri yerine mevcut şişelerine uygun raf düzenine bütçe ayırabilirsin.",
+ "seller": "İlan edilen kapasite hangi şişe biçimine göre hesaplandı ve daha geniş şişeler için önerdiğiniz raf düzenini gösterebilir misiniz?",
+ "question": "Oturma alanına yakın bir dolapta sesi nasıl değerlendirebilirim?",
+ "answer": "Mağazadaki müzik ve konuşmalar çalışma sesini örtebilir. Mümkünse sessiz bir teşhir alanında birkaç çalışma evresini dinle. Sadece ilk açılışı kaydeden kısa bir videonun günlük kullanımı temsil etmeyebileceğini hesaba kat.",
+ "check1": "Elimdeki en geniş ve en uzun şişeyi ölçtüm.",
+ "check2": "Raf düzenini değiştirince kalan kapasiteyi saydım.",
+ "check3": "Kapak ve rafın birlikte açılabildiği mesafeyi doğruladım."
+}

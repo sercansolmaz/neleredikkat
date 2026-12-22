@@ -1,0 +1,14 @@
+{
+ "focus": "Kasa derinliği ve çalımda duyulan tepki",
+ "trial": "Trampetler için deneme randevusuna sürekli kullandığın bagetleri götür. Her çalgıda önce hafif vuruşlarla sonra alıştığın bir ritimle kısa bir örnek çal. Aynı odada bir arkadaşından dinlemesini rica et. Kenara yakın seslerle merkezdeki sesin ve vuruş sonrası uzayan tınının nasıl değiştiğini not et.",
+ "scenario": "Kayıt için seçiyorsan kuru bir davul kanalını dinlemek iste. Ses üzerinde yapılan işlemleri öğrendikten sonra parçanın içinde yeniden dinle. Prova salonunda kullanacaksan sehpanın en düşük konumunda yeni gövdenin üst kenarının oturma yüksekliğine uyup uymadığını kontrol et.",
+ "mistake": "İki trampetin farklı tınlamasını yalnızca kasa malzemesiyle açıklama. Üzerlerindeki derileri, akort düzenini ve kullanılan tel grubunu mağaza görevlisine sor. Aynı çapta farklı derinlikteki modelleri olabildiğince benzer koşullarda karşılaştır.",
+ "cost": "Yedek deri ve taşıma kutusu",
+ "value": "Çapla birlikte gövde derinliğini de kullanarak uygun kılıf fiyatını öğren. Üst ve alt derinin, tel grubunun ve varsa özel yedek parçaların yerel stok durumuna bak. Sehpanın paketle birlikte verilip verilmediğini sor.",
+ "seller": "Teşhirde duyduğum deri ve tel takımı satılacak pakette de var mı, tam ölçülerini öğrenebilir miyim?",
+ "question": "Kalabalık bir mağazada karar vermekte zorlanırsam ne yapabilirim?",
+ "answer": "Daha sakin bir saatte aynı kısa ritmi kaydetmek için izin iste. Mikrofon konumunu ve dinleme düzeyini sabit tutarak adayları sırayla karşılaştır.",
+ "check1": "Kendi bagetlerimle denedim.",
+ "check2": "Sehpa yüksekliğini kontrol ettim.",
+ "check3": "Deri ve tel kodlarını öğrendim."
+}

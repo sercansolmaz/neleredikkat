@@ -1,0 +1,14 @@
+{
+ "focus": "Ekran gecikmesini kendi sunum akışında görme",
+ "trial": "Kablosuz görüntü aktarıcı için deneme dosyana hızla kayan bir tablo, kısa bir konuşma kaydı ve fareyle işaretleyeceğin bir şema koy. Kaynak ekranla televizyonu aynı anda görebileceğin bir gösterim iste. İmleci küçük hücreler arasında taşırken durduğun noktanın karşı ekrana ne zaman geldiğini gözlemle.",
+ "scenario": "Toplantıda sırayla birkaç kişi sunum yapacaksa ilk bilgisayarı ayırıp başka bir işletim sisteminden bağlanmayı dene. Evde film izleyeceksen kullandığın içerik hizmetinin seçtiğin aktarım biçimini desteklediğini sağlayıcıdan doğrula. Kendi çektiğin bir videoda konuşma ile dudak hareketlerini karşılaştır.",
+ "mistake": "Ürünün kutusundaki yüksek çözünürlük ifadesinin hangi aşamayı anlattığını öğren. Alıcının kabul ettiği sinyal ile karşı ekrana gönderdiği görüntü farklı olabilir. İstediğin kare hızında ulaşılabilen çıkış seçeneğini teknik tablodan kontrol et.",
+ "cost": "Ek vericiler ve görüntü adaptörleri",
+ "value": "Ortak toplantı masasında verici başına bağlanabilecek bilgisayar sayısını öğren. Her dizüstü için gereken port dönüştürücülerini, alıcı tarafındaki güç kaynağını ve varsa yönetim yazılımının lisansını listele. Mevcut ekranın arkasındaki boşluğu da ölç.",
+ "seller": "Ofis ağına bağlanmadan iki farklı bilgisayardan sırayla görüntü paylaşmayı gösteren bir kaydınız var mı?",
+ "question": "Sunucu notlarım televizyonda da görünür mü?",
+ "answer": "Cihazın genişletilmiş masaüstü desteğini kontrol et. Örnek bir sunuda konuşmacı görünümünü açıp alıcı ekranında yalnızca slaytın kaldığını doğrula.",
+ "check1": "İmleç tepkisini iki ekranda izledim.",
+ "check2": "İkinci bilgisayarla geçişi denedim.",
+ "check3": "Çıkış çözünürlüğünü tablodan buldum."
+}

@@ -1,4 +1,5 @@
 'use client';
+import TopicDiscovery from '@/components/TopicDiscovery';
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -35,7 +36,7 @@ export default function AdminMissingSearchesPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       
-      {/* Admin Header */}
+      <TopicDiscovery/>
       <div className="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 space-y-4 shadow-xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1">

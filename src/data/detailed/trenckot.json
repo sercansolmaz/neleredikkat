@@ -1,0 +1,14 @@
+{
+ "focus": "Kuşak yeri ve arka yırtmacın oturuşu",
+ "trial": "Trençkot denerken içine sonbaharda en çok giydiğin ceketi veya kazağı giy. Ön düğmeleri kapat, kuşağı her zamanki sıkılığında bağla ve yandan aynaya bak. Kemer köprülerinin bel kıvrımına nerede denk geldiğini incele. Kollarını öne uzatınca sırttaki parçanın ve astarın nasıl hareket ettiğini izle.",
+ "scenario": "Toplu taşımada kullanacaksan oturduğunda eteklerin nereye kadar açıldığını ve ceplere erişebildiğini dene. Uzun yürüyüşler için alıyorsan normalden geniş adımlar atıp arka yırtmacın hareketine bak. Omuz çantası kullanıyorsan apolet düğmesinin askı altında kaldığında yarattığı hissi değerlendir.",
+ "mistake": "İnternette kol boyunu başka bir kesimle doğrudan kıyaslama. Reglan kollu bir trençkotta ölçünün enseden mi yoksa yakaya yakın bir dikişten mi başladığını sor. Manşet kayışının yerini ve kol ucundan uzaklığını da öğren.",
+ "cost": "Kuşak tokası ve kol tadilatı",
+ "value": "Kol kısaltılması gerekiyorsa kayış ve köprülerin yer değiştirmesini terziyle konuş. Yedek düğme, çıkarılabilir astar ve toka için parça seçeneklerini incele. Kumaşın bakım etiketini kontrol edip temizlik giderini tahmin et.",
+ "seller": "Seçtiğim bedende enseden kemer köprüsüne ve köprüden etek ucuna kadar ölçüleri verebilir misiniz?",
+ "question": "Açık kullanıldığında kuşak nasıl durur?",
+ "answer": "Kuşağı arkada topladığında uçların boyuna ve kumaşın belde birikmesine bak. Düğmeleri açıp cep kapaklarının rahat hareket ettiğini kontrol et.",
+ "check1": "Kuşağı ceket üzerinde bağladım.",
+ "check2": "Arka yırtmacı yürürken denedim.",
+ "check3": "Manşet kayışının konumunu ölçtüm."
+}

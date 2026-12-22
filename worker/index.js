@@ -1,3 +1,11 @@
+import quickList from '../src/data/shortIndex.json' with {type:'json'};
+import routes from './published.json' with {type:'json'};
+import siteRoutes from './siteRoutes.json' with {type:'json'};
+const sitePaths=new Set(siteRoutes);
+const knownRoutes=new Set([...routes,...quickList.map(([slug])=>'/rehberler/'+slug+'/')]);
+import { discover } from './amazon.js';
+import { PRODUCTS } from '../src/data/products.ts';
+
 // NelerDikkat — Cloudflare Worker
 // Statik site (Workers Static Assets) + KV-backed /api/log-search endpoint.
 // KV: ND_LOGS — "log:<query>" → {count,lastFound,lastMissing,lastSearched}
@@ -153,6 +161,66 @@ const worker = {
     const url = new URL(request.url);
     const origin = request.headers.get('Origin');
 
+    if (url.pathname === '/api/amazon-categories') {
+      if (request.method !== 'GET') return json([],405,origin);
+      const params=url.searchParams;
+      const result=await discover(params.get('guide')||'',env,{
+        index:params.get('index')||'',variant:Number(params.get('variant')||0),
+        path:params.get('path')?.split(',')||[]
+      });
+      if(params.get('v')!=='2')return json(result.nodes,200,origin);
+      const {state,...data}=result;
+      return json({...data,state:['empty','leaf','ok','busy','invalid'].includes(state)?state:'unavailable'},state==='invalid'?400:200,origin);
+    }
+
+    if(url.pathname==='/api/popular'){
+      const date=new Date(Date.now()+10800000);
+      date.setUTCDate(date.getUTCDate()-(date.getUTCDay()+6)%7);
+      const prefix='picked:'+date.toISOString().slice(0,10)+':';
+      if(request.method==='POST'){
+        if(origin!==url.origin)return json([],403,origin);
+        const body=await request.json().catch(()=>null);
+        if(!knownRoutes.has(body?.route))return json([],400,origin);
+        const key=prefix+body.route;
+        const n=Number(await env.ND_LOGS.get(key))||0;
+        await env.ND_LOGS.put(key,String(n+1),{expirationTtl:691200,metadata:{n:n+1}});
+        return new Response(null,{status:204});
+      }
+      if(request.method!=='GET')return json([],405,origin);
+      const top=[];
+      let cursor;
+      do{
+        const page=await env.ND_LOGS.list({prefix,cursor});
+        for(const key of page.keys){
+          const path=key.name.slice(prefix.length);
+          if(knownRoutes.has(path)&&key.metadata?.n>=3)top.push([path,key.metadata.n]);
+        }
+        cursor=page.list_complete?undefined:page.cursor;
+      }while(cursor);
+      return json(top.sort((a,b)=>b[1]-a[1]).slice(0,15).map(x=>x[0]),200,origin);
+    }
+    // Featured guide views since Monday, Istanbul time. No visitor identifiers.
+    if (url.pathname === '/api/weekly') {
+      const day = new Date(Date.now() + 3 * 3600000);
+      day.setUTCDate(day.getUTCDate() - (day.getUTCDay()+6)%7);
+      const prefix = 'views:' + day.toISOString().slice(0,10) + ':';
+      const keys = PRODUCTS.map(p => prefix + p.slug);
+      if (request.method === 'POST') {
+        const slug = url.searchParams.get('guide');
+        if (origin !== url.origin || !keys.includes(prefix+slug)) return json([],403,origin);
+        // KV counts are approximate under concurrent writes.
+        const count = Number(await env.ND_LOGS.get(prefix+slug)) || 0;
+        await env.ND_LOGS.put(prefix+slug,String(count+1),{expirationTtl: 8*86400});
+        return new Response(null,{status:204});
+      }
+      if (request.method !== 'GET') return json([],405,origin);
+      const counts = await env.ND_LOGS.get(keys,{type:'text',cacheTtl:300});
+      const ranking = keys.filter(k=>Number(counts.get(k))>=3)
+        .sort((a,b)=>Number(counts.get(b))-Number(counts.get(a))).slice(0,3)
+        .map(k=>k.slice(prefix.length));
+      return json(ranking,200,origin);
+    }
+
     // ----- Admin kapısı -----
     if (url.pathname === '/admin/login' && request.method === 'POST') {
       const form = await request.formData();
@@ -206,25 +274,8 @@ const worker = {
         return new Response(null, { status: 204, headers: corsHeaders(origin) });
       }
 
-      if (request.method === 'POST') {
-        try {
-          const body = await request.json();
-          const query = typeof body.query === 'string' ? body.query.trim().toLowerCase() : '';
-          if (!query) return json({ error: 'Query is required' }, 400, origin);
-
-          const resultFound = Boolean(body.resultFound);
-          const kvKey = `log:${query}`;
-
-          const existing = await env.ND_LOGS.get(kvKey, 'json');
-          const entry = updateSearchStats(existing, resultFound);
-
-          await env.ND_LOGS.put(kvKey, JSON.stringify(entry));
-
-          return json({ success: true, entry }, 200, origin);
-        } catch {
-          return json({ error: 'Internal Server Error' }, 500, origin);
-        }
-      }
+      // Keep historical summaries accessible to the admin. Do not collect raw queries.
+      if (request.method === 'POST') return json([],410,origin);
 
       if (request.method === 'GET') {
         // Arama talebi verileri gizli → yalnızca admin
@@ -243,6 +294,13 @@ const worker = {
       }
 
       return json({ error: 'Method Not Allowed' }, 405, origin);
+    }
+
+    // Only redirect known static directories. Leave API, admin and missing paths alone.
+    if (['GET','HEAD'].includes(request.method) && !url.pathname.endsWith('/') &&
+        /^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(url.pathname) &&
+        (knownRoutes.has(url.pathname+'/') || sitePaths.has(url.pathname+'/'))) {
+      return Response.redirect('https://neleredikkat.com'+url.pathname+'/'+url.search,301);
     }
 
     // www -> apex redirect

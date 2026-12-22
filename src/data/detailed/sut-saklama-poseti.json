@@ -1,0 +1,14 @@
+{
+ "focus": "Yazı alanı ve doldurulmuş poşetin yerleşimi",
+ "trial": "Anne sütü saklama poşeti seçerken kullanacağın saklama bölümünün iç enini, derinliğini ve yüksekliğini ölç. Aday poşetin üretici çiziminde dolum sınırını, kapatma şeridini ve tarih alanını bul. Aynı dış ölçüde bir kâğıt şablon hazırlayıp sepete yerleştir. Etiketin hangi yönden okunacağını kontrol et.",
+ "scenario": "Pompadan doğrudan poşete aktarım düşünüyorsan pompanın tam serisini ve varsa gereken adaptörü üreticinin listesinde ara. Başka bir kaptan aktarım planlıyorsan poşetin kendi kendine durabildiği tabanı ve tutma kenarlarını tanıtım görüntüsünde incele. Kapağı veya ağzı açık örnekte el payını gözlemle.",
+ "mistake": "Kutunun önündeki en büyük hacimle kullanım talimatında gösterilen dolum çizgisini karıştırma. Saklama ve kullanım şekli için ürünün kendi açıklamasını oku. Yazı bölümünün kapatma çizgisini örtüp örtmediğine bak. Tarih ve saat yanında ihtiyaç duyduğun başka bilgiler varsa örnek bir etiket hazırla.",
+ "cost": "Paket adedi ve uyumlu aparat",
+ "value": "Kutunun içinde kaç bağımsız poşet ve kaç bağlantı parçası bulunduğunu say. Adaptör ayrıysa fiyatını toplam maliyete ekle. Saklama düzenleyicisi düşünüyorsan boş poşet yerine üreticinin verdiği dolu ürün ölçüsünü esas al.",
+ "seller": "Bu pakette tarih yazma bölümünü ve seçtiğim pompayla uyumlu adaptör kodunu gösterebilir misiniz?",
+ "question": "İki farklı boyu aynı çekmecede nasıl ayırabilirim?",
+ "answer": "Boylarına göre ayrı bölmeler oluşturup örnek etiketleri üstten görünür biçimde yerleştir. Çekmece kısmen açıkken hacim işaretlerinin seçilebildiğine bak.",
+ "check1": "Etikete örnek tarih yazdım.",
+ "check2": "Pompa bağlantısını listede buldum.",
+ "check3": "Poşet boyunu bölmeyle karşılaştırdım."
+}

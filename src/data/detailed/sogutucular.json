@@ -1,0 +1,14 @@
+{
+ "focus": "Soğutucu kutuda buz aküsü sonrası kalan hacim",
+ "trial": "Piknik için soğutucular arasında seçim yaparken yanına alacağın en yüksek şişeyi kapağıyla ölç. Yemek kaplarını ve kullanacağın soğutucu aküleri boş bir karton kutuya yerleştir. Oluşan düzenin enini, boyunu ve yüksekliğini aday ürünün iç ölçüleriyle karşılaştır. Kapak içindeki çıkıntıya dikkat et.",
+ "scenario": "Arabayla sahile gideceksen bagaj kapağı altında kutunun açılabilmesi ve tekerleklerin zeminde kapladığı alan önem kazanır. Toplu taşımayla kısa bir gezi planlıyorsan boş ağırlığa içeceklerini ve kaplarını ekleyerek taşıyacağın toplamı düşün. Sapı dolu örnekte denemek için izin iste.",
+ "mistake": "Tanıtımdaki uzun soğuk tutma süresini kendi piknik koşullarına birebir taşıma. Denemedeki ortamı, buz miktarını ve kapağın açılma sıklığını öğren. Bu açıklamaların bulunmadığı ürünlerde süre iddiasını karşılaştırmanın merkezine koyma.",
+ "cost": "Akü seti ve yedek kapak",
+ "value": "İç hacimden kaybettirmeyen özel aküler kapağa takılıyorsa kutudan çıkıp çıkmadığını sor. Yedek setin dondurucunda kaplayacağı alanı ölç. Kapak mandalı ve taşıma sapının ayrıca satılabilmesi uzun süreli maliyeti etkileyebilir.",
+ "seller": "İç taban ölçüsüyle birlikte kapak kapalıyken şişe için kalan net yüksekliği iletebilir misiniz?",
+ "question": "Yumuşak çanta mı sert kutu mu daha pratik?",
+ "answer": "Boş dönüşte çantayı küçültebilmek değerliyse katlı halini incele. Üst üste kap taşıyorsan sert kutuda kapların yer değiştirmeden nasıl dizileceğini önceden dene.",
+ "check1": "Şişeyi kapağıyla ölçtüm.",
+ "check2": "Buz akülerine yer ayırdım.",
+ "check3": "Dolu taşıma ağırlığını hesapladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Eski sayıların erişim koşulları",
+ "trial": "Düzenli okuduğun iki dergiyle geçmişte yayımlanmış ve tekrar okumak istediğin bir dosya konusu seç. Dijital dergi aboneliğinin deneme ekranında dergi adını, sayı tarihini ve makale başlığını ayrı ayrı ara. Arama sonucuna dokunduğunda yalnızca kapak mı, özet mi, yoksa yazının tamamı mı açılıyor kontrol et.",
+ "scenario": "Uzun yolculukta okuyorsan çevrimdışı indirdiğin bir sayıyı bağlantı yokken yeniden açabilmek önemlidir. Araştırma için dergi tarıyorsan eski sayılar arasında anahtar kelimeyle arama, yer imi ekleme ve notlarını geri bulma daha fazla zaman kazandırır. İki kullanım biçimini de telefonda ve varsa tabletinde aynı sayıda dene.",
+ "mistake": "Derginin katalogda yer almasını bütün eklerinin ve özel sayılarının pakette bulunduğu şeklinde yorumlama. En son özel sayının kilitli görünüp görünmediğini ve ek ücret istenip istenmediğini incele.",
+ "cost": "Arşiv paketi ve tekil sayı bedeli",
+ "value": "Sadece bir derginin eski dosyaları için bütün kataloğa abone olmayı düşünüyorsan önce ayrı sayı satın alma seçeneğini araştır. İhtiyacın olan sayıları tek tek alma maliyetini, araştırmanın süreceği dönem boyunca arşiv erişimine ödeyeceğin toplamla kıyasla.",
+ "seller": "Üyeliğim sona erdiğinde indirdiğim sayılara, okuma listeme ve aldığım notlara erişimim nasıl değişiyor?",
+ "question": "Telefonda küçük yazılar için yakınlaştırma yeterli olur mu?",
+ "answer": "Çok sütunlu bir yazıyı baştan sona okumayı dene. Her sütunda sayfayı sağa sola sürüklemek zor geliyorsa metni ekran genişliğine göre düzenleyen okuma görünümünü ara. Bu görünümün seçtiğin dergilerde de bulunduğunu kontrol et.",
+ "check1": "Belirli bir eski sayıda yazının tamamını açtım.",
+ "check2": "Çevrimdışı erişim koşullarını öğrendim.",
+ "check3": "Üyelik sonrasında notlarımın durumunu doğruladım."
+}

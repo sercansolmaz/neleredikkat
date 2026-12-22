@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanım takvimine göre sahiplik gideri ve kayıtlar",
+ "trial": "Hava taşıtları için satış ilanlarını karşılaştırmaya başlamadan önce yıl içinde hangi şehirlerde, ne sıklıkla ve kaç kişiyle seyahat etmeyi planladığını yaz. Bu listeyi yetkili bir havacılık işletmesiyle değerlendir. İhtiyacına uygun seçenekler için satın alma ve hizmet kiralama tekliflerini aynı takvimle iste.",
+ "scenario": "Yılın birkaç haftasında yoğunlaşan seyahatlerde kiralama hizmetinin yoğun dönemlerdeki müsaitliği öncelikli olabilir. Düzenli kullanım düşünüyorsan hava taşıtının bulunduğun meydana erişimi, hangar yeri ve bölgede hizmet veren yetkili bakım kuruluşları hakkında önceden bilgi al. Planlı hizmet dışı dönemleri takvimde ayrıca göster.",
+ "mistake": "Yakın zamanda yenilenmiş bir kabini teknik durum göstergesi kabul etme. İlan bilgilerini kayıtlarla eşleştirmesi için satıcıdan bağımsız, ilgili tipte yetkin bir havacılık uzmanından satın alma öncesi inceleme iste. Eksik kayıtların değerlendirilmesini uzmanına bırak.",
+ "cost": "Hangar, sigorta ve planlı bakım",
+ "value": "Yıllık sabit masrafları kullanımla değişen giderlerden ayır. Uzmanın belirlediği yaklaşan bakım kalemlerini tarihleriyle tabloya ekle. Kullanım tahminin azalırsa seyahat başına maliyetin nasıl değiştiğine bak. Teklif kapsamındaki profesyonel hizmetleri ayrı listele.",
+ "seller": "Bağımsız uzmanın incelemesi için hangi bakım ve sahiplik kayıtlarını sunabiliyorsunuz, satışa dahil donanım listesi var mı?",
+ "question": "Benzer yaştaki iki teklif nasıl karşılaştırılır?",
+ "answer": "İki aday için aynı kuruluşlardan hangar, bakım ve sigorta teklifi al. Uzman raporlarındaki yakın dönem masraflarını ve tahmini hizmet dışı sürelerini satın alma fiyatının yanında göster.",
+ "check1": "Seyahat takvimimi hazırladım.",
+ "check2": "Kayıtları bağımsız uzmana ilettim.",
+ "check3": "Sabit giderleri ayrıca hesapladım."
+}

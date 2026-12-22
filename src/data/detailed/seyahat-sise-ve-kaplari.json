@@ -1,0 +1,14 @@
+{
+ "focus": "Kozmetik setinde şişe, kavanoz ve etiket eşleşmesi",
+ "trial": "Seyahat şişe ve kapları için banyoda yanında götürmeyi düşündüğün ürünleri sırala. Her birinin mevcut ambalajına bakarak akışkan sıvı, koyu krem veya pompalı ürün şeklinde gruplandır. Başka kaba aktarılmasına üreticinin izin vermediği ürünleri ayır. Kalan her ürünün karşısına uygun kap tipini ve hacmini yaz.",
+ "scenario": "Kısa bir gezide yalnızca birkaç bakım ürünü taşıyorsan küçük kavanozların kapağıyla çantada kapladığı alanı karşılaştır. Uzun bir yolculukta benzer renkli çok sayıda şişe için kapakları karıştırmadan ayırt edebileceğin etiketler yararlı olabilir. Türkçe yazı yazabileceğin boş etiket sayısını kontrol et.",
+ "mistake": "Parça sayısını sıvı taşıyan kapların sayısı sanma. Huni, spatula, kese ve çıkartma aynı toplama dahil edilmiş olabilir. Kutu listesini tek tek oku. Uçak yolculuğunda kullanacağın havalimanlarının güncel ambalaj ve sıvı koşullarını ayrıca doğrula.",
+ "cost": "İşine yarayan kap başına bedel",
+ "value": "Sadece kullandığın hacimlerdeki şişe ve kavanozları say. Fazla kapakla boş etiketlerin ayrı bedellerine bakarak tekli parçalarla kendi setini hazırlamanın maliyetini hesapla. Eksik bir pompa varsa fiyatını ekle.",
+ "seller": "Sette hangi kapasiteden kaç adet var ve kavanozların iç kapaklarıyla yedek tıpaları dahil mi?",
+ "question": "Çantaya yerleşimi satın almadan nasıl canlandırırım?",
+ "answer": "Her kap için kâğıttan bir taban şekli kes. Bunları çantanın içine dizip en uzun pompanın fermuara kadar kalan mesafesini kontrol et.",
+ "check1": "Aktarılabilecek ürünleri ayırdım.",
+ "check2": "Kap tiplerini listemle eşleştirdim.",
+ "check3": "Aksesuarları adet hesabından çıkardım."
+}

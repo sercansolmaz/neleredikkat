@@ -1,0 +1,14 @@
+{
+ "focus": "Kapalı kalınlık ve açıkken dizlere kalan yer",
+ "trial": "Katlanır masa için önce saklayacağın dar bölümü ölç. Duvarla dolap arasında bir boşluk kullanacaksan süpürgelik seviyesini ayrıca kontrol et. Satıcıdan ayaklar toplanmışken kilitler, bağlantılar ve varsa taşıma sapı dahil en kalın noktayı ölçmesini iste. Masayı oraya götürürken döneceğin köşeleri belirle.",
+ "scenario": "Misafir sofrasında kullanacaksan dört kenara oturmak istediğin sandalyeleri yerleştir. Katlanan çapraz parçaların kimin dizine denk geldiğine ve kısa kenarda yer olup olmadığına bak. Hobi masası düşünüyorsan tabla ortasındaki birleşme çizgisini incele. Büyük bir kâğıt serip çalışacağın alanın düzlüğünü değerlendir.",
+ "mistake": "Masanın açık uzunluğunun tam yarısına katlanacağını varsayma. Bazı tasarımlarda yalnızca ayaklar toplanır. Ürün görselinde tablanın altını bulup kapalı ölçülerle eşleştir. Kurulu teşhir örneğinde üreticinin belirttiği kullanım alanını ve yük bilgilerini oku.",
+ "cost": "Taşıma kılıfı ve değişebilir pabuçlar",
+ "value": "Sık yer değiştirecek bir masada sapın eldeki dengesini ve tek kişinin kaldıracağı ağırlığı dene. Çanta, zemin pabuçları ve taşıma aparatı için tek tek fiyat al. Depolama sırasında gereken örtünün boyunu hesapla.",
+ "seller": "Masanın katlanmış yan profilini ve kısa kenarında iki ayak arasında kalan oturma genişliğini gösterebilir misiniz?",
+ "question": "Sandalyeler masanın altına tamamen girer mi?",
+ "answer": "Oturma bölümünün ve kolçakların yerden yüksekliğini ölç. Tabla altındaki yatay kayıtların en düşük noktasını ve ayakların iç açıklığını bu ölçülerle karşılaştır.",
+ "check1": "Kapalı kalınlığa kilitleri ekledim.",
+ "check2": "Kısa kenarda oturmayı denedim.",
+ "check3": "Saklama yolundaki dönüşleri ölçtüm."
+}

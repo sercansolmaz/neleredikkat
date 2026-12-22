@@ -1,0 +1,14 @@
+{
+ "focus": "Gövde boyu ve ters yönde okuma karşılaştırması",
+ "trial": "Su terazisi seçerken mağazada izin alarak temiz ve sabit bir yüzeyde gövdenin iki ucunu kâğıt bantla işaretle. Kabarcığın çizgilere göre yerini göz hizasında incele. Aynı temas yüzeyi altta kalacak biçimde uçları yer değiştirip işaretli alanda yeniden oku. Fark görürsen mağaza görevlisinden kontrol iste.",
+ "scenario": "Kısa raflarla dolap içlerinde çalışıyorsan gövdenin iki yan panel arasına girebildiğini ölç. Daha geniş bir tezgâhı kontrol etmek için düşünüyorsan elinin göstergeleri kapatmadan tutabildiği daha uzun bir gövdeyi dene. Taşıma çantasının iç boyunu da karşılaştır.",
+ "mistake": "Kabarcığı uzaktan rahat görmen tek başına ölçüm doğruluğunu göstermez. Üreticinin hangi çalışma konumu için nasıl bir doğruluk değeri verdiğini incele. Hassas ölçüm gereken işlerde uygunluğu proje sorumlusuna doğrulat.",
+ "cost": "Koruyucu kılıf ve ölçüm kontrolü",
+ "value": "Sık taşıyacaksan uç koruyucuları dahil toplam uzunluğu öğren. İki farklı gövde boyunu ayrı almanın bedelini takım fiyatıyla karşılaştır. İşin doğrulama belgesi gerektiriyorsa hizmetin bedelini ve hangi gövde için verildiğini sor.",
+ "seller": "Bu modelin ters konumdaki ölçümler için açıklanan doğruluk bilgisi ve uçlar dahil tam uzunluğu nedir?",
+ "question": "Dikey göstergeyi alışverişte nasıl değerlendirebilirim?",
+ "answer": "Gövdeyi boş bir raf kenarı yanında görevliye gösterterek okuma açısına bak. Sağdan ve soldan yaklaşırken penceredeki işaretleri tutuşunu değiştirmeden görebildiğini kontrol et.",
+ "check1": "Aynı noktada iki yönü karşılaştırdım.",
+ "check2": "Dar raf açıklığını ölçtüm.",
+ "check3": "Göstergeyi yandan okudum."
+}

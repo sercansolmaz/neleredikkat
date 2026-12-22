@@ -1,0 +1,14 @@
+{
+ "focus": "Hasat dönemi, dolum tarihi ve mutfaktaki tüketim",
+ "trial": "Zeytinyağı seçerken şişede yazan hasat dönemini, dolum tarihini ve tavsiye edilen tüketim tarihini ayrı satırlara geçir. Tarihlerden biri görünmüyorsa üreticiye ürünün parti koduyla sor. Karşılaştırdığın şişelerin etiketlerindeki ürün sınıfını ve net miktarı da aynı tabloya ekle.",
+ "scenario": "Kahvaltıda ekmekle veya sade bir salatada kullanmak için küçük bir tadım şişesi almak damak zevkini anlamanı kolaylaştırabilir. Evde sık yemek pişiriyorsan bitirdiğin son ambalajın kaç hafta dayandığını hesapla. Büyük tenekenin mutfağında duracağı alanı ve dökme ağzını ayrıca incele.",
+ "mistake": "Şişenin rengine ve ön etiketteki bahçe resmine bakarak üretim yerini çıkarma. Arka etiketteki açıklamayı oku. Zeytinin yetiştiği yer, sıkım yeri ve paketleme adresi senin için önemliyse bunları ayrı ayrı sor.",
+ "cost": "Deneme boyu ve sevkiyat",
+ "value": "Aynı partinin küçük ve büyük ambalaj fiyatlarını eşit hacme çevir. Gönderim ücretini ekle. Büyük paket almadan önce tadım için aldığın örnekle sonraki siparişin parti bilgisinin eşleşip eşleşmediğini kontrol et.",
+ "seller": "Gönderilecek şişenin hasat dönemini ve parti kodunu gösteren etiket fotoğrafıyla üreticinin saklama önerilerini paylaşabilir misiniz?",
+ "question": "Evde iki yağı tadarken farkı nasıl kaydedebilirim?",
+ "answer": "Her iki yağı aynı sade yiyecekle dene. Önce kokuyu, sonra ağızda kalan tadı kendi kelimelerinle yaz. Tercihini hangi yemekte kullanacağına göre değerlendir.",
+ "check1": "Hasat ve dolum tarihlerini ayırdım.",
+ "check2": "Son şişenin bitiş süresini hesapladım.",
+ "check3": "Tadım örneğinin partisini sordum."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Ayakkabının içinde dikiş ve topuk yerleşimi",
+ "trial": "Koşu çorabı denerken sık giydiğin koşu ayakkabısını ve alışık olduğun bir çift çorabı yanında götür. Yeni çorabın topuk bölümünün nereye denk geldiğini kontrol et. Ayakkabıyı bağladığında parmakların üzerinde toplanan kumaş veya yan tarafta belirginleşen dikiş olup olmadığına bak.",
+ "scenario": "Kısa parkurlarda bilek hizasında bir çorap seviyorsan arka kenarın ayakkabı yakasının üstünde kalıp kalmadığını gözle. Uzun bir etkinlikte yedek çift taşımayı düşünüyorsan iki çiftin de aynı kalınlıkta ve aynı kesimde olduğunu doğrula. Tabanı dolgulu modelde ayakkabı içinde kalan hacmi karşılaştır.",
+ "mistake": "Beden aralığının sonundaysan doğrudan bir büyük paketi seçmek yerine iki kalıbı da incele. Varsa sağ ve sol işaretlerini kontrol et. Yalnızca taban bölgesine bakıp ayağın üstündeki örgü ve bilek lastiğinin hissini gözden kaçırma.",
+ "cost": "Tek çift denemesi ve tekrar alım",
+ "value": "Çoklu pakete geçmeden önce tek çiftin yıkama sonrası boyunu ilk haliyle karşılaştır. Pakette aynı seri adı altında farklı yükseklikler veriliyorsa gerçekten kullanacağın çiftleri sayarak maliyeti hesapla.",
+ "seller": "Seçtiğim bedende topuktan üst kenara kadar ölçü nedir ve ayak parmağı dikişini içeriden gösterebilir misiniz?",
+ "question": "İnce ve dolgulu modelleri nasıl kıyaslayabilirim?",
+ "answer": "Aynı ayakkabıyla kısa bir mağaza yürüyüşü yap. Bağcık ayarını, topuk hareketini ve parmaklara kalan boşluğu iki çift için ayrı kaydet.",
+ "check1": "Topuk hizasını kontrol ettim.",
+ "check2": "Ayakkabıyla iki kalıbı denedim.",
+ "check3": "Paketin çift sayısını doğruladım."
+}

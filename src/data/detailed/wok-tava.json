@@ -1,0 +1,14 @@
+{
+ "focus": "Ağız çapından bağımsız düz taban ölçüsü",
+ "trial": "Wok tava alırken mutfaktaki ocağın kullanım kılavuzunda belirtilen kap özelliklerini bul. Aday tavanın üst çapını, ocakla temas eden düz bölümünü ve yan duvar yüksekliğini ayrı ayrı kaydet. İndüksiyonlu bir ocak kullanıyorsan tam ürün kodu için üreticinin uyumluluk açıklamasını kontrol et.",
+ "scenario": "Tek kişilik erişte hazırlarken uzun saplı küçük bir tavayı kaldırmak ve masaya taşımak kolay gelebilir. Birkaç kişilik sebze yemeğinde ise yüksek kenarlar kadar ikinci tutamağın konumu önem kazanır. Mağazada boş tavayı iki tutamağından kavrayıp ağırlık dağılımını hisset.",
+ "mistake": "Aynı ağız çapındaki iki tavayı eşit hacimli kabul etme. Birinin yanları geniş bir açıyla açılırken diğerinin tabanı daha yayvan olabilir. Üstten ve yandan fotoğraf isteyerek düz bölümde malzemelere ne kadar yer kaldığını değerlendir.",
+ "cost": "Kapak ve bakım malzemeleri",
+ "value": "Kullanacağın tarifler kapak gerektiriyorsa kenar biçimiyle uyumlu kapağın sete dahil olup olmadığını öğren. Üreticinin yüzey için önerdiği gereçleri incele. Mevcut mutfak aletlerinden hangilerini kullanabileceğini belirleyip eksikleri bütçele.",
+ "seller": "Sap ve karşı kulp dahil toplam uzunluğu, boş ağırlığı ve düz taban çapını paylaşabilir misiniz?",
+ "question": "Derin bir wok tavayı dolaba nasıl sığdırabilirim?",
+ "answer": "Dolabın raf açıklığını tavanın en yüksek noktasıyla karşılaştır. Yukarı eğimli sap kenardan daha yükseğe çıkabilir. Kapak ters konulabiliyorsa kulpun içeride ne kadar yer tuttuğunu da ölç.",
+ "check1": "Düz tabanı ocakla eşleştirdim.",
+ "check2": "Boş tavanın dengesini denedim.",
+ "check3": "Sap dahil saklama alanını ölçtüm."
+}

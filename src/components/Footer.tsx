@@ -1,6 +1,7 @@
 import React from 'react';
+import {library} from '@/lib/catalog';
 import Link from 'next/link';
-import { ShieldCheck, Info, Mail } from 'lucide-react';
+import { ShieldCheck, Info, Mail, ArrowUpRight } from 'lucide-react';
 import { CATEGORIES } from '@/data/categories';
 
 export default function Footer() {
@@ -91,6 +92,8 @@ export default function Footer() {
                 </a>
               </p>
               <div className="pt-1 space-y-1.5">
+                <Link href="/kategoriler/" className="block text-xs text-emerald-300">Tüm alışveriş kategorileri</Link>
+                <Link href="/blog/" className="block text-xs font-semibold text-emerald-300">Alışveriş blogu</Link>
                 <Link href="/#karar-merkezleri" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Karar Merkezleri</Link>
                 <Link href="/araclar/" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Karar Araçları</Link>
                 <Link href="/yolculuklar/" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Karar Yolculukları</Link>
@@ -98,20 +101,25 @@ export default function Footer() {
                 <Link href="/metodoloji/" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Metodoloji — Rehberler Nasıl Yazılır?</Link>
                 <Link href="/editorial-ekip/" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Editoryal Ekip ve Uzmanlık Alanları</Link>
                 <Link href="/baglanti-aciklamasi/" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Bağlantı Açıklaması</Link>
+                <Link href="/sitemap.xml" className="block text-[11px] text-slate-400 hover:text-emerald-400 transition-colors">Site haritası</Link>
               </div>
             </div>
           </div>
 
         </div>
 
+        <nav aria-label="Kütüphane" className="flex flex-wrap gap-x-5 gap-y-3 py-5 text-sm">
+          {library.map(([slug,title])=><Link key={slug} prefetch={false} className="hover:underline" href={'/'+slug+'/'}>{title}</Link>)}
+        </nav>
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} Nelere Dikkat. Tüm hakları saklıdır.</p>
-          <div className="flex items-center gap-6">
-            <Link href="/sitemap.xml" className="hover:text-slate-400 transition-colors">
-              Sitemap
-            </Link>
-          </div>
+        <div className="grid items-center justify-items-center gap-4 border-t border-slate-700 pt-8 text-center text-xs text-slate-400 md:grid-cols-[1fr_2.5fr_1fr]">
+          <p className="md:justify-self-start">© {new Date().getFullYear()} Nelere Dikkat</p>
+          <p>Rehberler bilgilendirme amaçlıdır. Satın almadan önce güncel koşulları kontrol et.</p>
+          <a href="https://ondanolsun.com/" target="_blank" rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 py-2 text-slate-300 transition-colors hover:text-emerald-300 md:justify-self-end">
+            by <strong>OndanOlsun</strong><ArrowUpRight size={14} aria-hidden="true" />
+            <span className="sr-only"> (yeni sekmede açılır)</span>
+          </a>
         </div>
 
       </div>

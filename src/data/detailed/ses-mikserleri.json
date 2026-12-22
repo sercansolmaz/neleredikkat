@@ -1,0 +1,14 @@
+{
+ "focus": "Eşzamanlı mikrofonlar ve bağımsız kulaklık miksleri",
+ "trial": "Ses mikserleri için bir prova listesi hazırla. Vokal mikrofonlarını, gitarın ses kaynağını, klavyenin sağ ve sol çıkışlarını ve fonda çalacak müziği ayrı satırlara yaz. Her satırı aday mikserin kanal çizimindeki bir girişle eşleştir. Aynı kanala ait iki farklı soketi iki ayrı kaynak için saymadığını doğrula.",
+ "scenario": "Canlı performansta vokalist ve davulcu farklı şeyler duymak istiyorsa mağaza görevlisinden iki ayrı monitör karışımı hazırlamasını iste. Evde çok kanallı kayıt yapacaksan bilgisayarındaki yazılımın giriş listesine bak. Her mikrofonu bağımsız bir kanala kaydedip kaydedemediğini kısa bir örnek projeyle gör.",
+ "mistake": "USB bağlantısının bulunması bütün kanalları ayrı dosyalara alabileceğini göstermez. Bilgisayara giden kanal sayısını ve geri dönebilen sesleri teknik tabloda ayır. Bir efekt kullandığında monitör için ayrılan gönderimlerden birinin meşgul olup olmadığını kontrol et.",
+ "cost": "Harici efekt ve sahne bağlantıları",
+ "value": "Mikser dışında gereken kulaklık dağıtıcılarını ve bağlantı kablolarını listele. Taşıma çantasına karar verirken sürgülerin yüksekliğini ve adaptör yuvasını ölç. Dijital sistemde uzaktan kontrol için ek cihaz veya yazılım gereksinimini sor.",
+ "seller": "Tüm vokaller kayıt olurken iki farklı monitör karışımını aynı anda yönetebildiğinizi gösterebilir misiniz?",
+ "question": "Kendi mikrofonumla mağazada nasıl bir deneme yapabilirim?",
+ "answer": "Görevlinin kurduğu düzende birkaç cümleyi yumuşak ve güçlü söyle. Ana karışımla kulaklık sesini ayrı dinleyip kendi sesini bulmanın kolaylığını değerlendir.",
+ "check1": "Mikrofonları tek tek eşleştirdim.",
+ "check2": "Monitör karışımlarını ayrı dinledim.",
+ "check3": "Kayıt girişlerini bilgisayarda gördüm."
+}

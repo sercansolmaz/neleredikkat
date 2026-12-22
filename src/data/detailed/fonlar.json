@@ -1,0 +1,14 @@
+{
+ "focus": "Kadrajın kenarları ve yüzeydeki ışık yansıması",
+ "trial": "Fotoğraf çekiminde kullanacağın fonlar için önce kamerayı olağan konumuna getir. En geniş kadrajda görüntünün duvarda başladığı ve bittiği yerleri kâğıt bantla işaretle. Zemine doğru dönen bir bölüm istiyorsan duvar yüksekliğine ek olarak kıvrım ve ön plan için gereken uzunluğu esnek bir metreyle al.",
+ "scenario": "Takı veya seramik çekiminde küçük bir yüzey örneğini ışığın yönünü değiştirerek dene. Koyu ve açık nesnelerin altında beliren parlak lekeleri incele. Video konuşmalarında ise örneği konuşmacının arkasına koyup ince dokunun ekranda dalgalanma yapıp yapmadığını normal kayıt çözünürlüğünde izle.",
+ "mistake": "Satış görselindeki tekdüze rengi kendi çekiminde aynen bekleme. Işığın rengi ve kameranın beyaz ayarı sonucu etkiler. Aynı aydınlatmada nötr bir referansla birlikte çekilmiş numune iste. Kat izlerinin görüldüğü yakın planı da incele.",
+ "cost": "Rulo taşıma ve yenileme",
+ "value": "Kâğıt bir fonda zemine serilen bölümün sık yenileneceğini düşünerek kullanılabilir rulo boyunu hesapla. Kumaşta bakım ve kırışıklık giderme talimatlarını oku. Askı borusunun uyumu, taşıma çantası ve uzun paket gönderimi için fiyat al.",
+ "seller": "Kullanılabilir net genişliği ve yüzeyin yandan ışık aldığında doğal hâlini düzenleme yapılmamış bir karede gösterebilir misiniz?",
+ "question": "Dikey video için seçtiğim en yatay çekime de yeter mi?",
+ "answer": "Aynı kamera uzaklığında iki kadrajı sırayla aç. Öznenin hareket edeceği alanı dahil edip fon dışında kalan köşeleri işaretle.",
+ "check1": "Kadrajın iki kenarını ölçtüm.",
+ "check2": "Numuneyi yandan aydınlattım.",
+ "check3": "Rulonun taşıma boyunu öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Üreticinin beden tablosunu okuma",
+ "trial": "Bebek uyku tulumunun etiketindeki beden adını ve üreticinin ölçü şemasını yan yana aç. Bir sütunda bebeğin boyu, diğerinde tulumun düz zemindeki uzunluğu veriliyorsa hangisinin seçim için kullanıldığını açıklamadan doğrula. Sadece ay aralığı bulunan bir ilanda satıcıdan üreticinin kendi tablosunu iste.",
+ "scenario": "Gece bakımında ürünü sık açıp kapatman gerekecekse fermuarın hangi yönde açıldığını, iç patın ve uç kapamasının nasıl göründüğünü yakın çekimde incele. Yıkama sonrasında yeniden kullanıma hazır olması daha önemliyse bakım etiketine ve evindeki kurutma imkanına bak. Aynı koleksiyonun farklı kumaşlarında bakım talimatları değişebilir.",
+ "mistake": "Büyüdükçe kullanır düşüncesiyle üreticinin belirttiği beden aralığının dışına çıkma. Beden ve uykuya uygunluk konusunda çelişkili bilgi varsa satıcının yaş tahminine dayanmak yerine üreticiye ve çocuk sağlığı uzmanına danış.",
+ "cost": "Yedek tulum ve bakım gideri",
+ "value": "Birden fazla ürün almayı düşünüyorsan her birinin aynı bedende ve aynı kumaşta olduğunu kontrol et. Yedek almanın sana sağlayacağı faydayı evdeki yıkama sıklığına göre değerlendir. Henüz uygunluğunu doğrulamadığın bir bedende toplu paket almak değişimi zorlaştırabilir.",
+ "seller": "Bu ürün koduna ait beden şemasını, fermuarın her iki ucunu ve dikili bakım etiketini aynı ürün üzerinden gösterebilir misiniz?",
+ "question": "Benzer görünen iki tulumun etiketleri farklıysa neye bakmalıyım?",
+ "answer": "Ürün kodunu, dış kumaşı, astarı ve varsa dolgu bilgisini karşılaştır. İlanın başlığında geçen mevsim tanımı tek başına tercih yapmak için yeterli ayrıntı vermeyebilir. Bebeğin uyku koşullarına ilişkin seçim için sağlık uzmanının yönlendirmesini iste.",
+ "check1": "Bebek boyu ve tulum uzunluğunu ayrı okudum.",
+ "check2": "İlanın tam koduyla üreticinin beden tablosunu eşleştirdim.",
+ "check3": "Fermuar ve bakım etiketinin fotoğraflarını inceledim."
+}

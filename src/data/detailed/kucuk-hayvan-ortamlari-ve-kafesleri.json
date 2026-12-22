@@ -1,0 +1,14 @@
+{
+ "focus": "Kesintisiz taban alanı ve bakım erişimi",
+ "trial": "Küçük hayvan ortamları ve kafesleri için alışverişe hayvanının türüne özgü yaşam gereksinimlerini veterinerle konuşarak başla. Önerilen alanı, gövde malzemesini ve açıklık ölçülerini not et. Aday ürünlerin iç tabanını ölçekli bir çizimde göster. Sabit bölmelerin tabanda kapladığı yeri ayrı işaretle.",
+ "scenario": "Bir hayvanın mevcut yaşam alanını yeniliyorsan kullandığı saklanma ve dinlenme bölümlerini yeni plana yerleştir. Birden fazla hayvan için düzen düşünüyorsan birlikte yaşam uygunluğunu ve ayrı ihtiyaçlarını uzmana sor. Ek katların kullanım amacını ve alt kattaki erişimi incele.",
+ "mistake": "Kafesin toplam hacmiyle kesintisiz taban alanını birbirine karıştırma. Üst katların ölçülerini alt tabana doğrudan eklemeden önce ürün çizimine bak. Tel aralığı, kapı birleşimleri ve yüzeyler hakkında üreticinin verdiği ölçüleri uzmanla değerlendir.",
+ "cost": "Taban haznesi ve ayrı aksesuarlar",
+ "value": "Örnek kurulumdaki suluk, tünel ve dinlenme bölümlerini parça listesinde bul. Alt haznenin tek başına değiştirilip değiştirilemediğini öğren. Kafesin duracağı yerde temizlik için çekilecek parçaların açılma mesafesini ölç.",
+ "seller": "Alt bölümün içten içe ölçülerini ve en büyük kapıdan geçebilecek aksesuar genişliğini paylaşabilir misiniz?",
+ "question": "Kapak konumunu seçerken neyi denemeliyim?",
+ "answer": "Boş teşhir örneğinde temizlemek isteyeceğin uzak köşelere erişimi incele. Raf veya duvarın açılan parçaları engelleyip engellemeyeceğini evdeki plana göre değerlendir.",
+ "check1": "Tür gereksinimlerini veterinerime sordum.",
+ "check2": "Kesintisiz tabanı çizdim.",
+ "check3": "Haznenin hareket payını ölçtüm."
+}

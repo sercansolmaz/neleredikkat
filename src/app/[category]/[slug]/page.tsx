@@ -1,4 +1,8 @@
+import BuyingQuestions from '@/components/BuyingQuestions';
+import DecisionPad from '@/components/DecisionPad';
+import Correction from '@/components/Correction';
 import { SaveGuide } from '@/components/ReadingList';
+import { BlogLinks } from '@/components/BlogCards';
 import React from 'react';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -290,6 +294,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </div>}
         </div>
 
+        <BuyingQuestions slug={guide.slug}/>
         {/* Güven bandı (E-E-A-T): gözden geçiren + uzmanlık kaynağı */}
         {(guide.reviewedBy || guide.expertiseArea) && (
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl px-3.5 py-2">
@@ -473,6 +478,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </aside>
       )}
 
+      <div className="nd-library !p-0"><DecisionPad key={guide.slug} slug={guide.slug} name={guide.shortTitle} focus={guide.importanceItems[0]?.title||guide.shortTitle} cost="aksesuar, teslimat veya hizmet bedeli" questions={[...(guide.questions??[]).filter(q=>q.target!=='self').map(q=>q.question),'Hangi ek ücretleri ayrıca ödemem gerekiyor?','Teklifi yazılı paylaşabilir misiniz?'].slice(0,3)}/></div>
+      <Correction title={guide.title} url={`https://neleredikkat.com/${guide.categorySlug}/${guide.slug}/`}/>
       {/* Bölüm 7: İhtiyaç Zinciri */}
       {chainGroups.length > 0 && (
         <section className="space-y-7 pt-6 border-t border-slate-200 dark:border-slate-800">
@@ -504,6 +511,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </section>
       )}
 
+      <BlogLinks guide={guide.slug}/>
     </article>
   );
 }

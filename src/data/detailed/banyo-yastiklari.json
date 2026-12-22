@@ -1,0 +1,14 @@
+{
+ "focus": "Küvet kıvrımı ve sırt desteğinin temas noktaları",
+ "trial": "Banyo yastıkları için küvetin baş kısmını yandan incele. Üst kenarın düz genişliğini, iç duvarın eğimini ve köşelerin yuvarlandığı noktaları ölç. Yastığın arka yüzünü gösteren bir fotoğrafta tutunma noktalarını bul. Kâğıttan bir örnek hazırlayıp bu noktaların küvette hangi yüzeylere denk geldiğini işaretle.",
+ "scenario": "Yalnız başını destekleyen küçük bir model istiyorsan kenardan aşağıya sarkan kalınlığı ve baş bölümünün öne ne kadar geldiğini kontrol et. Omuzlara kadar uzanan bir tasarım için küvet içindeki kullanılabilir eni ve alt parçanın kıvrıldığı yeri incele. Kuru teşhir örneğinde dış kumaşın dikişlerini değerlendir.",
+ "mistake": "İlandaki tam genişlik her bağlantı noktasının temas edeceği alanı göstermez. Vantuzların merkezleri arasındaki mesafeyi iste. Kabartmalı bir yüzeyin veya taşma kapağının yerini satıcıya bildirip modelin üretici tarafından belirtilen yüzey koşullarıyla karşılaştır.",
+ "cost": "Kılıf bakımı ve kurutma yeri",
+ "value": "Ürünün kılıfı ayrılıyorsa iç dolgu ve kılıf için ayrı bakım açıklamalarını oku. Suyu boşaltmaya yarayan dokuya ve asma halkasının konumuna bak. Vantuz ve kılıfın tek başına yenilenmesinin maliyetini sor.",
+ "seller": "Vantuzlar arasındaki yatay ve dikey mesafeyi, ayrıca baş bölümünün en kalın noktasını ölçebilir misiniz?",
+ "question": "Kullanımdan sonra yastığı nereye kaldıracağımı nasıl planlarım?",
+ "answer": "Kurutma için üreticinin önerdiği konumdaki boyu ölç. Banyo askısına yerleştirdiğinde alt ucun zemine veya diğer tekstillere değip değmediğini kontrol et.",
+ "check1": "Küvet eğimini fotoğrafladım.",
+ "check2": "Tutunma noktalarını şablonda gösterdim.",
+ "check3": "Kurutma halkasının yerini öğrendim."
+}

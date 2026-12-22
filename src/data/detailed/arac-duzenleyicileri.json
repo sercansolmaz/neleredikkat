@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuk arkasında cep yüksekliği ve diz mesafesi",
+ "trial": "Araç düzenleyicileri için önce ön koltuğu her zamanki konumuna getir. Arka yolcunun dizlerine kadar boşluğu ölç. Düşündüğün düzenleyicinin içi dolduğunda ne kadar öne çıkacağını, sık taşıdığın matara ve kitapların kalınlığıyla hesapla. Araç üreticisinin aksesuar kullanımına ilişkin açıklamalarını kontrol et.",
+ "scenario": "Uzun aile yolculuklarında arka koltukta oturan kişinin en sık aldığı eşyaları listele. Erişilebilir cep yüksekliklerini araç park halindeyken değerlendir. Bagaj düzeni arıyorsan alışveriş çantaları için gereken taban alanına ve arka koltuklar katlanınca ürünü kaldırmanın kolaylığına bak.",
+ "mistake": "İlan başlığındaki evrensel uyum ifadesini aracına verilen onay gibi görme. Koltuk modeli ve üreticinin öngördüğü bağlantı biçimi için yetkili servise danış. Mevcut koltuk işlevlerinin ve gerekli boşlukların korunabildiğini doğrulat.",
+ "cost": "Çıkarılabilir cepler ve temizleme",
+ "value": "Islak şişe taşınacaksa cep içinin nasıl temizlendiğini ve astarın ayrılıp ayrılmadığını incele. Fotoğrafta bulunan küçük çanta ve bölücüleri paket listesiyle karşılaştır. Çift koltuk için tekli ve ikili paket fiyatlarını ayır.",
+ "seller": "Matara cebi doluyken yandan derinlik ne kadar ve bu ürün aracımın koltuk tipiyle uyumlu mu?",
+ "question": "Bagajdaki bir kutuyu sipariş etmeden nasıl canlandırabilirim?",
+ "answer": "Boyutlarına yakın boş bir koliyle bagaj kapağının kapanmasını ve zemin altı saklama gözüne erişimi kontrol et. Katlanmış düzenleyicinin kalınlığını da öğren.",
+ "check1": "Dolu cep derinliğini hesapladım.",
+ "check2": "Koltuk uyumunu servise sordum.",
+ "check3": "Çift paket içeriğini inceledim."
+}

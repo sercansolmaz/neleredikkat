@@ -1,0 +1,14 @@
+{
+ "focus": "Kalın kumaşta kanca açıklığı ve duvar mesafesi",
+ "trial": "Bornoz askıları için en kalın bornozunu askı halkasından tutup doğal halde kapladığı genişliği ölç. Halkası yoksa kumaşın asılan bölümündeki kalınlığa bak. Kancanın gövdeden ne kadar öne çıktığını ve uçla duvar arasında kalan açıklığı satıcıdan iste. Kapı arkasında kolun hareketini de hesaba kat.",
+ "scenario": "Dar bir banyoda üst üste kancalar düşünüyorsan uzun bornozun alt sıradaki havluları kapatıp kapatmadığını ölç. Birkaç kişinin kullandığı banyoda yan yana iki kancaya asılan kalın kumaşların ne kadar örtüştüğünü dene. Ayrı askılar aralığı kendin belirlemene imkân verebilir.",
+ "mistake": "İlanda çok sayıda kanca bulunmasını aynı sayıda bornoz asabileceğin anlamına getirme. Üreticinin bütün askı için verdiği taşıma sınırını ve yüzey gereksinimini incele. Nemli ortamda kullanılacak bağlantının duvarına uygunluğunu uzman montajcıya doğrulat.",
+ "cost": "Kaplama ve bağlantı seti",
+ "value": "Banyodaki diğer aksesuarlarla aynı kaplama adını ve renk kodunu ara. Pakette gereken bağlantıların bulunmasını kontrol et. Kapı üstü bir modelle duvara takılan sürümün toplam bedelini profesyonel kurulum dahil karşılaştır.",
+ "seller": "Kancalar arası merkez uzaklığı ve bornoz halkasının geçtiği uçtaki en geniş ölçü nedir?",
+ "question": "Kapı üstü askıda hangi ölçüyü unutmamalıyım?",
+ "answer": "Kapının kalınlığı yanında üst kenarla kasa arasındaki payı da ölç. Askı gövdesinin kapının kapanmasını etkileyip etkilemeyeceğini üretici ölçü çiziminden kontrol ettir.",
+ "check1": "Kalın bornozun enini ölçtüm.",
+ "check2": "Kanca açıklığını halkayla karşılaştırdım.",
+ "check3": "Kapı hareketini kontrol ettim."
+}

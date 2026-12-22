@@ -1,0 +1,14 @@
+{
+ "focus": "Modüllerin yerleşimi ve sökülebilir yüzeyler",
+ "trial": "Kedi tırmanma duvarı için düşündüğün alanın karşıdan bir fotoğrafını çek. Rafları, köprüleri ve yatakları gerçek ölçülerine göre kâğıttan kesip duvar planına yerleştir. Kapıların açıldığı bölgeleri ve mobilyaların yerini işaretle. Duvarın ve bağlantı sisteminin uygunluğunu uzman montaj ekibine yerinde doğrulat.",
+ "scenario": "Kedin geniş bir alana kıvrılmadan uzanmayı seviyorsa en sık yattığı minderi ölçerek dinlenme rafının kullanılabilir yüzeyiyle karşılaştır. Evde birkaç kedi varsa aynı yolu paylaşmak zorunda kalmadan farklı dinlenme noktalarına ulaşabilecekleri bir planı üreticiyle değerlendir.",
+ "mistake": "Tanıtım görselindeki düzenin tek paketle kurulduğunu düşünme. Plandaki her basamağa bir işaret koy ve kutu listesinden karşılığını bul. Görseldeki köprü bazen ayrı bir genişletme setinin parçası olabilir.",
+ "cost": "Keşif ve yenilenebilir kaplamalar",
+ "value": "Duvarın yapısına uygun profesyonel montaj bedelini teklif aşamasında öğren. En sık aşınabilecek tırmalama yüzeyi veya raf kumaşı için tekli yedek fiyatı iste. Yıkama talimatını ve değişim hizmetini de karşılaştır.",
+ "seller": "Planımdaki modüllerin iç ölçülerini, üreticinin kullanım sınırlarını ve yerinde keşif kapsamını gönderebilir misiniz?",
+ "question": "Küçük bir setle başlayıp sonra genişletebilir miyim?",
+ "answer": "Aynı serinin tekli parçalarının düzenli satılıp satılmadığını kontrol et. İlk plan sırasında ileride eklenecek bölümün duvarda kaplayacağı alanı montaj ekibiyle birlikte değerlendir.",
+ "check1": "Dinlenme minderini rafla kıyasladım.",
+ "check2": "Görseldeki parçaları kutu listesinde buldum.",
+ "check3": "Duvar için uzman görüşü aldım."
+}

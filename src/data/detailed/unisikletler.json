@@ -1,0 +1,14 @@
+{
+ "focus": "Sele ayar aralığı ve ders ekipmanı",
+ "trial": "Unisikletler için alışverişe başlamadan önce katılacağın eğitimin sorumlusundan derslerde kullanılan modelin ölçülerini iste. Tekerlek çapı, sele biçimi ve üreticinin verdiği bacak uzunluğu aralığını ayrı kaydet. Eğitmeninle denediğin örnekteki ayarın satıştaki sürümde de mümkün olduğunu mağazaya doğrulat.",
+ "scenario": "İlk dersler için okuldan ödünç ekipman alabiliyorsan birkaç modelin taşıma ve ayar farklarını gözlemleyebilirsin. Kendi ekipmanını derslere götüreceksen toplam yüksekliği ve en geniş noktayı ölç. Toplu taşımada kullanacağın kılıfın içine sığıp sığmadığını değerlendir.",
+ "mistake": "Tekerlek çapını tek başına beden ölçüsü gibi kullanma. Aynı çapta farklı sele borusu veya pedal kolu seçenekleri bulunabilir. Katalogdaki ayar aralığının hangi parçalarla elde edildiğini ve hangi ölçüm yönteminin kullanıldığını uzman satıcıya sor.",
+ "cost": "İlk teslim ve yedek parça",
+ "value": "Mağazanın uzman montajı ve teslim kontrolü için aldığı ücreti öğren. Eğitim merkezinin önerdiği kişisel ekipmanları da bütçele. Lastik ve sele gibi parçaların yerelde bulunmasını tam ürün kodlarıyla kontrol et.",
+ "seller": "Denediğim ders modeliyle bu kutudaki sele ve pedal kolu arasında ölçü farkı var mı?",
+ "question": "İkinci el bir seçenekte hangi kaydı isteyebilirim?",
+ "answer": "Değiştirilen parçaların kodlarını ve son uzman servis değerlendirmesini iste. Üretici çizimindeki ilk donanımla bugünkü parçaları karşılaştırıp uygunluğu eğitmenine ve yetkili servise sor.",
+ "check1": "Ders modelinin ölçülerini yazdım.",
+ "check2": "Ayar aralığını mağazaya doğrulattım.",
+ "check3": "Kılıfın iç boyunu ölçtüm."
+}

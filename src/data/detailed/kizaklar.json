@@ -1,0 +1,14 @@
+{
+ "focus": "Taşıma ölçüsü ve pistin kabul ettiği model",
+ "trial": "Kızaklar için alışverişe gitmeden önce ziyaret edeceğin kış sporları tesisinden izin verilen kızak türlerinin listesini iste. Aday ürünün tam modelini ve fotoğrafını işletmeye göster. Üreticinin kullanım sınırlarını incele ve tesiste aynı modelin kiralanıp kiralanmadığını öğren.",
+ "scenario": "Kış boyunca birkaç kez aynı merkeze gideceksen ekipmanı nerede saklayacağını ve araçta ne kadar yer ayırabileceğini ölç. Tek günlük bir gezide ise tesisteki kiralama sırası, rezervasyon imkânı ve ekipmanın hangi saatte geri verilmesi gerektiği satın alma kararını değiştirebilir.",
+ "mistake": "Geniş bir oturma yüzeyini birden fazla kişilik kullanım onayı gibi yorumlama. Modelin açıklamasındaki kullanıcı sayısını, yaş grubunu ve diğer sınırları üretici belgesinden kontrol et. Tanıtım fotoğrafı ile yazılı bilgi farklıysa üreticiden açıklama iste.",
+ "cost": "Kiralama süresi ve bagaj masrafı",
+ "value": "Kiralama fiyatının bütün günü mü yoksa belirli bir zaman aralığını mı karşıladığını sor. Ulaşım firmasının büyük ekipman tarifesini öğren. Satın alma, taşıma ve sezon dışında saklama giderlerini planladığın gezi sayısıyla birlikte değerlendir.",
+ "seller": "Taşımaya hazır halde ürünün en uzun ve en geniş noktalarını, ambalaj dahil ağırlığını paylaşabilir misiniz?",
+ "question": "Aynı tesiste denedikleri kızaktan satın almak isteyenler hangi bilgiyi istemeli?",
+ "answer": "Kiralama görevlisinden ürünün marka, model ve boy bilgisini iste. Benzer renkteki başka bir seriyle karışmaması için ürün kodunu mağaza ilanıyla karşılaştır.",
+ "check1": "Tesisin kabul ettiği türleri öğrendim.",
+ "check2": "Kullanıcı sınırlarını belgeden okudum.",
+ "check3": "Bagaj açıklığını ürünle karşılaştırdım."
+}

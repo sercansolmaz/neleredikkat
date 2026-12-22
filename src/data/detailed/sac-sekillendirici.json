@@ -1,0 +1,14 @@
+{
+ "focus": "Fırça başlığının çapı ve sap üzerindeki yön düğmesi",
+ "trial": "Saç şekillendirici setlerinin görsellerinde benzer görünen iki fırçanın gövde çapıyla kıllar dahil toplam çapını ayrı öğren. Kuaförüne istediğin saç biçimini gösterip uzunluğuna uygun başlıkları sor. Mağazada cihaz kapalıyken sık kullanacağın başlık takılı halde sapı kavra. Düğmelerin parmaklarının neresine denk geldiğine dikkat et.",
+ "scenario": "Saçının iki yanında benzer görünüm istiyorsan yön değişiminin aynı başlıkta mı yoksa farklı parçayla mı yapıldığını incele. Seyahatte tek başlık götüreceksen onu gövdeden ayırdığında oluşan paket boyuna bak. Üreticinin hangi kullanım koşullarını desteklediğini kendi rutinine göre kontrol et.",
+ "mistake": "Paket sayfasındaki tüm örnek saç modellerinin seçtiğin kutuyla hazırlandığını düşünme. Görüntüdeki aparatı parça çizelgesinde bul. Isı ve hava ayarlarının birbirinden bağımsız olup olmadığını, tanıtımdaki başlık için hangi ayarların geçerli olduğunu sor.",
+ "cost": "Başlık yenileme ve saklama",
+ "value": "En sık kullanacağın fırça bölümünün tek satıldığı fiyatı öğren. Temizliğe ayrılan parçalar ve saklama çantası kutuya dahilse boylarını kontrol et. Gelecekte yeni başlık almayı planlıyorsan seri uyumluluğunu üretici listesinden doğrula.",
+ "seller": "Küçük fırçanın kıllar dahil çapı ve gövdeye takıldığında cihazın toplam ağırlığı nedir?",
+ "question": "Dar bir çekmece için neyi ölçmeliyim?",
+ "answer": "En uzun başlığı gövdeden ayrı ölç. Sapın kablo çıkışını da hesaba kat. Hazır çanta çekmeceye girmiyorsa üreticinin önerdiği saklama biçimini incele.",
+ "check1": "Fırça çaplarını karşılaştırdım.",
+ "check2": "Yön düğmesine erişimi denedim.",
+ "check3": "Yedek başlık fiyatını öğrendim."
+}

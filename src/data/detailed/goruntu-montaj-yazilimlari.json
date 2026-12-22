@@ -1,0 +1,14 @@
+{
+ "focus": "Kameranın gerçek dosyasıyla kurgu ve çıktı denemesi",
+ "trial": "Görüntü montaj yazılımları için kendi kamerandan kısa bir hareketli plan, konuşmalı bir çekim ve telefon videosu seç. Özgün dosyaları deneme projesine al. Zaman çizelgesinde ileri geri gezinirken görüntünün tepkisine bak. Bir renk düzeltmesi ve Türkçe altyazı ekleyip teslim edeceğin ayarlarda kısa bir bölüm dışarı aktar.",
+ "scenario": "Uzun bir röportaj düzenliyorsan ayrı ses kaydını görüntüyle eşleştir. Kurgunun başında ve sonunda dudak hareketlerinin hâlâ uyumlu olduğunu kontrol et. Sosyal medya için aynı videoyu dikey ve yatay hazırlıyorsan başlıkların iki kadrajda nasıl taşındığını ve yeniden konumlandırmanın ne kadar sürdüğünü dene.",
+ "mistake": "Dosya uzantısının destek listesinde bulunması kamerandaki bütün kayıt modlarının akıcı açılacağını göstermez. Örneğin kullandığı kodlayıcıyı, renk derinliğini ve kare hızını öğren. Düşük çözünürlüklü çalışma kopyası oluşturup son çıktıda asıl dosyanın kullanıldığını ayrıntılı bir kare üzerinden doğrula.",
+ "cost": "Depolama, efekt ve dışa aktarma",
+ "value": "Deneme projesi öncesinde ve sonrasında boş disk alanını kaydet. Ara dosyalarla önizlemelerin boyunu hesapla. Ücretli efektler, yazı tipleri ve ihtiyaç duyduğun çıktı biçimi için hangi planın gerektiğini öğren. Ekipteki diğer editörün sürümünü sor.",
+ "seller": "Kendi kameramın örnek dosyasını içe alıp filigransız hangi çözünürlüklerde çıktı verebileceğimi gösterebilir misiniz?",
+ "question": "Eski projeleri taşırken neyi denemeliyim?",
+ "answer": "Kısa bir sekansı kopyalayıp yeni programda aç. Geçişleri, kesim sırasını ve ses seviyelerini eski programdan alınmış referans videoyla karşılaştır.",
+ "check1": "Kamera dosyasını doğrudan açtım.",
+ "check2": "İki kadrajda başlıkları kontrol ettim.",
+ "check3": "Ara dosya boyunu ölçtüm."
+}

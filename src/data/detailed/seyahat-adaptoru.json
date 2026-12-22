@@ -1,0 +1,14 @@
+{
+ "focus": "Gidilecek ülkeler ve fiş biçimleri",
+ "trial": "Yolculuğunun her durağı için konaklama yerinden priz fotoğrafı veya priz tipi iste. Yanına alacağın şarj cihazlarının fişlerini de bir araya getir. Adaptörün bir yüzündeki uçları ve diğer yüzündeki kabul ettiği fiş biçimlerini ayrı ayrı gör. Fotoğrafta yalnızca duvara giren taraf gösteriliyorsa diğer yüzü de sor.",
+ "scenario": "Tek telefonla hafta sonu seyahatinde küçük bir dönüştürücü çantada daha az yer tutabilir. Dizüstü bilgisayar, fotoğraf makinesi ve telefonla dolaşıyorsan gece aynı anda kaç cihazı şarj etmek istediğini belirle. Birden fazla çıkışın yan yana dizildiği ürünlerde geniş adaptör gövdelerinin komşu yuvayı kapatıp kapatmadığını ölç.",
+ "mistake": "Fişin fiziksel olarak yuvaya girmesini bütün elektriksel koşulların sağlandığı şeklinde yorumlama. Cihazın giriş bilgileri ile gideceğin yerdeki koşulları üreticiye doğrulat. Belirsizlik varsa bağlantı denemesi yapma.",
+ "cost": "Ayrı uç takımı ve taşıma kutusu",
+ "value": "Sık gittiğin duraklarda hep aynı uç kullanılıyorsa kullanmayacağın modülleri taşımak istemeyebilirsin. Çok parçalı bir takım alacaksan tek bir uç kaybolduğunda yedeğinin ayrıca satılıp satılmadığını öğren. Tekrar yola çıkmadan önce eksik parçayı tamamlama kolaylığını da kıyasla.",
+ "seller": "Kutudan çıkan uçları ve birlikte kullanıldığında her çıkışın sunduğu özellikleri kılavuzda gösterebilir misiniz?",
+ "question": "Otelde USB çıkışı varsa kendi şarj cihazımı götürmeli miyim?",
+ "answer": "Konaklama yerinde hangi bağlantıların bulunduğunu ve bunların odanda erişilebilir olduğunu önceden sor. Özel bir kablo veya şarj profili gereken cihazın varsa odadaki bağlantının bunu desteklediğini varsayarak çantanı hazırlama.",
+ "check1": "Her durağın priz biçimini ayrı kaydettim.",
+ "check2": "Kendi cihazlarımın fişlerini adaptörün girişleriyle eşleştirdim.",
+ "check3": "Eşzamanlı kullanım tablosunu üreticiden doğruladım."
+}

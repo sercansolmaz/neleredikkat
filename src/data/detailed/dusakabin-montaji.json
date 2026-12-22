@@ -1,0 +1,14 @@
+{
+ "focus": "Son ölçüyü kimin aldığı ve teslim kapsamı",
+ "trial": "Duşakabin montajı için teklif almadan önce banyonun hangi işlerinin tamamlandığını firmaya bildir. Seramik, tekne veya diğer yüzeyler değişecekse üretime esas ölçünün hangi aşamada alınacağını sor. Yetkili ekibin kaydettiği son ölçü ve kapı yönünü sipariş çiziminde görmeden üretim takvimini kesinleştirme.",
+ "scenario": "Eski kabinin yenilendiği banyoda söküm, taşıma ve geride kalabilecek izlerin değerlendirilmesini teklifin başına ekle. Yeni banyoda ise diğer ustaların çıkış günüyle camların teslimini eşleştir. Kurulum sonrasında kullanım ve kontrol için üreticinin belirttiği süreyi programına kat.",
+ "mistake": "İlanda toplam cephe genişliğini görüp net geçiş açıklığını tahmin etme. Sabit bölüm, hareketli kanat ve kulp yerini çizimde işaretlet. Kapının lavabo, havlupan veya çamaşır makinesiyle ilişkisini keşif sırasında ekibe göster.",
+ "cost": "Nakliye ve ikinci ziyaret",
+ "value": "Camların kata taşınması, montaj işçiliği ve uzman teslim kontrolünü ayrı fiyatlandır. Ölçüye göre yapılan ürünlerde uyumsuzluk ortaya çıkarsa yeniden üretim ve ek ziyaretin nasıl ele alınacağını yazılı iste.",
+ "seller": "Ölçüyü ekibiniz mi alacak ve teslim sonrası ayar veya sızdırmazlık kontrolü için verilen hizmetin kapsamı nedir?",
+ "question": "İş bitiminde neyi kayda geçirebilirim?",
+ "answer": "Ekipten kapı hareketini ve bakım açıklamalarını göstermesini iste. Teslim edilen cam, profil ve kulp seçimini sipariş formuyla karşılaştır. Varsa tamamlanacak işleri ve ziyaret gününü forma eklet.",
+ "check1": "Son ölçü tarihini belirledim.",
+ "check2": "Kapı yönünü çizimde onayladım.",
+ "check3": "Eski kabinin taşıma ücretini sordum."
+}

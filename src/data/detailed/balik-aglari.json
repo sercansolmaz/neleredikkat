@@ -1,0 +1,14 @@
+{
+ "focus": "Ağ gözü ölçüm biçimi ve teslim boyu",
+ "trial": "Balık ağları için ilanları karşılaştırmadan önce kullanmayı düşündüğün bölgede ve faaliyet türünde hangi araçlara izin verildiğini ilgili resmî birimden öğren. Geçerli koşullar netleşmeden sipariş verme. Üreticinin boyut çiziminde ağ gözünün hangi noktalar arasından ölçüldüğünü bul. Satıcının aynı ölçüm biçimini kullandığını yazılı olarak doğrula.",
+ "scenario": "Mevcut bir takım için yedek ağ bezi arıyorsan elindeki ürünün etiketini ve lif bilgisini uzman tedarikçiye göster. Hazır bir takım teklifi alıyorsan teslimde verilecek parçaların dökümünü iste. Karşılaştırma yaparken yalnızca ağ bezini içeren ilanları farklı bir sütunda tut.",
+ "mistake": "İki ürünün katalog boyu eşit görünse bile biri gerilmiş malzemenin, diğeri bitmiş takımın uzunluğunu verebilir. Satıcıdan ölçüm koşullarını açıklayan bir örnek çizim iste. İplik kalınlığı, malzeme cinsi ve kenar işçiliği için de aynı birimleri kullan.",
+ "cost": "Teslim ağırlığı ve bakım hizmeti",
+ "value": "Katlanmış paketin ölçülerini ve kuru ağırlığını öğren. Uzun malzemenin kargo ücretini, saklama çantasını ve profesyonel onarım hizmetinin nasıl fiyatlandığını sor. Siparişe özel kesimlerde ölçü teyidinin hangi aşamada alınacağını belirle.",
+ "seller": "Ağ gözü değerini nasıl ölçtüğünüzü ve fiyatın bitmiş takım mı ağ bezi mi için verildiğini gösterebilir misiniz?",
+ "question": "Farklı ölçü birimleriyle yazılmış iki teklifi nasıl karşılaştırırım?",
+ "answer": "Önce iki satıcının aynı mesafeyi tarif ettiğini doğrula. Ardından tek bir uzunluk birimine dönüştürüp miktarla birim fiyatı yan yana yaz.",
+ "check1": "Bölgesel koşulları araştırdım.",
+ "check2": "Ölçüm çizimlerini karşılaştırdım.",
+ "check3": "Teslim kapsamını ayırdım."
+}

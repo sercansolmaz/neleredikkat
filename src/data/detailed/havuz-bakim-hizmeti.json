@@ -1,0 +1,14 @@
+{
+ "focus": "Ziyaret başına işler ve bakım kayıtları",
+ "trial": "Havuz bakım hizmeti için teklif isterken havuzun ölçülerini, açık veya kapalı oluşunu ve kullanım dönemini bildir. Makine dairesindeki ekipman listesini bakım firmasına ilet. Örnek bir ziyaret formu iste. Yapılan işler, ölçüm kayıtları, sarf malzemeleri ve takip gerektiren konuların nasıl raporlandığını incele.",
+ "scenario": "Yazlık evde yılın yalnızca bir bölümünde bulunuyorsan sezon açılışıyla kapanışının hangi günlerde yapılacağını ve uzaktayken kimden bilgi alacağını öğren. Ortak bir sitede ise ziyaret saatlerinin kullanım takvimiyle örtüşmesini, yöneticiye sunulan aylık özeti ve ek ziyaret talebinin nasıl kaydedildiğini sor.",
+ "mistake": "Haftalık bakım ifadesini bütün tekliflerde eşit hizmet gibi değerlendirme. Ay içindeki planlı ziyaret sayısını, tatil günlerinin karşılığını ve hava koşulları nedeniyle ertelenen işlerin tarihini belirle. Havuz çevresinin temizliğiyle teknik ekipman kontrolünü ayrı satırlarda gör.",
+ "cost": "Sarf bedeli ve servis çağrıları",
+ "value": "Aylık sabit ücretin kapsadığı malzemeleri listelet. Ek ürün gerektiğinde onayı kimin vereceğini ve faturaya hangi birimle yansıyacağını öğren. Arıza çağrısında ulaşım, işçilik ve yedek parça bedellerini ayrı karşılaştır.",
+ "seller": "Geçmiş bir aya ait kişisel bilgilerden arındırılmış ziyaret raporunu ve pakete dahil işlerin listesini görebilir miyim?",
+ "question": "İki firmanın sezon teklifini nasıl karşılaştırırım?",
+ "answer": "Aynı başlangıç ve bitiş tarihlerini kullanarak toplam ziyaretleri say. Açılış, kapanış ve tahmini ek çağrıları ekleyip benzer hizmet kapsamındaki bedelleri karşılaştır.",
+ "check1": "Sezon tarihlerini belirledim.",
+ "check2": "Örnek bakım raporunu okudum.",
+ "check3": "Ek çağrı ücretini öğrendim."
+}

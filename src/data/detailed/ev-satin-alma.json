@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük yaşam için kullanılabilir alan",
+ "trial": "İkinci ziyarete en büyük üç eşyanın ölçüleriyle git. Salonda iki duvar arasını ölçerken radyatör, kolon ve balkon kapısının kapladığı kısmı çizime işle. Yatak odasında gardırop kapaklarını açmak için kalacak geçişi de göster. İlandaki yüzölçümünden bağımsız olarak bir gün içinde hangi alanlarda rahat hareket edeceğini gör.",
+ "scenario": "Evden çalışıyorsan ilan fotoğrafında ferah görünen odada günün hangi saatinde doğrudan ışık olduğunu ve pencereler açıkken sokağın sesini değerlendir. Evden sabah erken çıkıyorsan toplu taşıma durağına gerçek yürüyüş süresini ve binanın girişindeki merdivenleri önemseyebilirsin. Eve bir kez de hafta içi kullanacağın saatlerde git.",
+ "mistake": "Aynı binada satılan başka dairenin planını gördüğün daireyle eşleştirme. Katı, cepheyi ve bağımsız bölüm bilgisini yetkili bir uzmana resmi belgeler üzerinden doğrulat.",
+ "cost": "Ortak giderler ve planlanan bina işleri",
+ "value": "Yönetimden son dönem gider dökümünü ve gündemdeki ortak işleri iste. Düzenli aidatı bir defalık büyük harcamalardan ayrı yaz. Tadilat düşündüğün odalar için ölçüye dayalı teklif almadan birbirine yakın iki ev arasındaki masraf farkını kesinleştirme.",
+ "seller": "Gezdiğim dairenin ölçülü planını ve bina yönetiminin paylaşabildiği son gider dökümünü görebilir miyim?",
+ "question": "Yeni boyanmış bir dairede ikinci kez neye bakabilirim?",
+ "answer": "Pencerelerin çevresini, dolap arkalarını ve kapıların kapanışını gözlemle. Yeni boyanın hangi işlerin ardından yapıldığını ve varsa servis kayıtlarını sor. Gözle yapılan inceleme teknik değerlendirmenin yerini tutmaz. Şüpheli bulduğun noktaları uzman incelemesi için listele.",
+ "check1": "Büyük eşyalarımı yerleştirdiğim ölçülü bir plan çıkardım.",
+ "check2": "Sokağı günlük kullanım saatlerimde yeniden ziyaret ettim.",
+ "check3": "Ortak giderlerle daire içi yenileme işlerini ayrı listeledim."
+}

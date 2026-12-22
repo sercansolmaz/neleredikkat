@@ -1,0 +1,14 @@
+{
+ "focus": "Zemin kesiti ve ışığın görüldüğü açı",
+ "trial": "Yer içi lambaları için aydınlatılacak duvarı, bitkiyi veya yürüyüş alanını planda işaretle. Ürünün dekoratif üst çerçevesinin çapını ve zemin altında kalan gövdenin ölçülerini ayrı iste. Yetkili elektrik ve yapı uzmanlarından mevcut zemin, su tahliyesi ve kullanım koşulları için uygunluk değerlendirmesi al.",
+ "scenario": "Bir duvarın dokusunu vurgulamak istiyorsan benzer cephede yapılmış aydınlatmanın hem yakından hem karşıdan fotoğrafını incele. Bahçe yolunda kullanılacaksa göz hizasına gelen parlamayı ve iki armatür arasında kalan bölümü aydınlatma tasarımcısıyla değerlendir. Yoldan geçen araç veya yaya yükünü proje sorumlusuna bildir.",
+ "mistake": "Üst kapağın metal olmasından yola çıkarak ürünü her zemin için uygun sayma. Tam modele ait teknik belgelerde kullanım ortamının nasıl tanımlandığını incelet. Alanın hazırlığı ve uygulama için teklifleri aynı proje çizimi üzerinden karşılaştır.",
+ "cost": "Montaj kasası ve zemin onarımı",
+ "value": "Fiyata gömme kasası, gerekli besleme birimi ve profesyonel kurulumun girip girmediğini öğren. Zemin kaplamasını eski durumuna getirme işini kimin yaptığını sor. İleride yetkili bakım gerektiğinde hangi parçaların ayrı yenilenebildiğini not et.",
+ "seller": "Teklif ettiğiniz modelin kesit çizimini ve belirttiğimiz kullanım alanına ilişkin üretici belgelerini paylaşabilir misiniz?",
+ "question": "Gündüz görünüşünü nasıl değerlendirebilirim?",
+ "answer": "Çerçevenin görünen yüzeyini zemin malzemesinin yanına koyarak renk ve doku farkına bak. Bitmiş uygulamada kenarın nasıl göründüğünü yakın çekim örnekte incele.",
+ "check1": "Görünen çerçeveyi zeminde karşılaştırdım.",
+ "check2": "Proje uygunluğunu uzmana sordum.",
+ "check3": "Zemin onarımını fiyatlandırdım."
+}

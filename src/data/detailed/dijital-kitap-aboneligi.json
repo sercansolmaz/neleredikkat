@@ -1,0 +1,14 @@
+{
+ "focus": "Okuma listesindeki kitapların tam sürümleri",
+ "trial": "Dijital kitap aboneliği için okumayı ertelediğin birkaç kitabı listele. Uygulamada her başlığı yazar, çevirmen ve yayıneviyle ara. Sonucun tam kitap mı kısa bir örnek mi olduğunu açıp kontrol et. Sesli kitapla metin sürümünün ayrı paketlere bağlı olup olmadığını not et.",
+ "scenario": "Servis yolunda okuyorsan bir kitabı indirip internet bağlantısı olmadan açmayı dene. Akşamları farklı bir cihazdan devam ediyorsan son sayfanın ve altını çizdiğin satırların hangi hesaba kaydedildiğini kontrol et. Ortak kullanılan tablette birden fazla okur profiline ihtiyaç duyabilirsin.",
+ "mistake": "Katalogdaki yüksek başlık sayısını kendi okuma listene erişimle eş tutma. Bir serinin ilk kitabını bulduğunda sonraki ciltleri de ara. Sonuçlarda ek satın alma düğmesi çıkan kitapları abonelik hesabından ayrı tut.",
+ "cost": "Okunan kitap başına maliyet",
+ "value": "Bir ayda gerçekten bitirdiğin kitapları düşün. Aylık bedeli bu sayı üzerinden değerlendir. Sesli kitap da dinliyorsan paketin dinleme süresi sınırını ve yarım kalan bir kitabın sonraki dönemde nasıl devam ettiğini incele.",
+ "seller": "Üyeliğimi sonlandırırsam okuma listeme ve dışarı aktardığım kişisel notlara hangi biçimde erişebilirim?",
+ "question": "Elektronik kitap okuyucumla kullanabilir miyim?",
+ "answer": "Cihazının tam modelini hizmetin destek listesinde ara. Uygulamanın kurulabildiğini ve abonelikle sunulan kitabın cihazda açıldığını doğrula. Yalnızca tarayıcıda katalog görüntüleyebilmek yeterli olmayabilir.",
+ "check1": "Çevirmenleri ve baskıları eşleştirdim.",
+ "check2": "İndirdiğim kitabı çevrimdışı açtım.",
+ "check3": "Notların diğer cihaza geldiğini gördüm."
+}

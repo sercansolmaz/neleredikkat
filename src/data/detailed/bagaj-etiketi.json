@@ -1,0 +1,14 @@
+{
+ "focus": "Dışarıdan görünen bilgi ve kayış uzunluğu",
+ "trial": "Bagaj etiketi için valizinin üst taşıma sapının en kalın yerini bir iple çevrele. İpi açıp ölçüyü kayışın kullanılabilir boyuyla karşılaştır. Kayışı kapatmak için gereken payı hesaba kat. Etiket takıldığında çekçek sapının önüne düşüp düşmediğini kâğıttan bir örnekle gör.",
+ "scenario": "Sık aktarma yapıyorsan uzaktan ayırt edebileceğin bir renk ve okunaklı bir işaret işine yarayabilir. İş seyahatinde kişisel bilgilerini açıkta bırakmak istemiyorsan kapaklı kart yuvasını incele. Kapak kapandığında kartın hangi satırlarının göründüğünü örnek bir kartla dene.",
+ "mistake": "Tanıtım fotoğrafındaki geniş yüzeyi yazı alanının tamamı sanma. Dikişler ve şeffaf pencerenin çerçevesi kenarları kapatabilir. Gerçek bilgiler yerine örnek bir iletişim satırı yazıp okunabilirliğini kontrol et. İhtiyacın olmayan özel ayrıntıları karttan çıkar.",
+ "cost": "Yedek kart ve bağlantı kayışı",
+ "value": "Karton ekin yenilenebildiği modellerde standart bir kartı kendin kesip kesemeyeceğine bak. Özel ölçülü baskı gerekiyorsa yeni kart ve yedek kayış bedelini öğren. Birden fazla valiz için farklı renk kombinasyonlarını karşılaştır.",
+ "seller": "Kapak kapalıyken ve açıkken kartın ne kadarı görünüyor, kayışın en geniş ayarı nedir?",
+ "question": "Bagaj bandında etiketi daha kolay nasıl ayırt edebilirim?",
+ "answer": "Valizin ana renginden ayrılan büyük bir desen seç. Etiketi çantaya asıp birkaç adım uzaklaş. Döndüğünde iki tarafın da kolayca tanınabildiğine bak.",
+ "check1": "Sap çevresini iple ölçtüm.",
+ "check2": "Bilgi kapağını örnek kartla denedim.",
+ "check3": "Deseni uzaktan kontrol ettim."
+}

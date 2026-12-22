@@ -1,0 +1,14 @@
+{
+ "focus": "Eğitim listesindeki model ve taşıma kılıfı",
+ "trial": "Çığ çubuğu seçimine katılacağın uygulamalı eğitimin sorumlusundan güncel ekipman listesini alarak başla. Listedeki ürün tanımını, eğitmenin istediği özellikleri ve satıştaki model kodunu yan yana yaz. Üreticinin o sürüm için yayımladığı teknik belgeyi eğitim sorumlusuna göster. Uygunluk kararını yetkin bir dağ güvenliği eğitmeniyle birlikte ver.",
+ "scenario": "İlk eğitim için merkezden ekipman temin edebiliyorsan hangi ürünleri ders süresince ödünç alabileceğini öğren. Kendi ekipmanını farklı merkezlere götüreceksen katlı durumdaki boyu ve kılıfın kapladığı alanı çantanın ilgili bölmesiyle karşılaştır. Ulaşım işletmesine paketli ekipmanın taşıma koşullarını sor.",
+ "mistake": "Başka bir sezonun görselini güncel sürümün kanıtı olarak kullanma. Ürün etiketindeki tam kodu ve kılavuz sürümünü kontrol et. İkinci el üründe kullanım geçmişi veya teknik durum belirsizse uzman incelemesi olmadan seçim yapma.",
+ "cost": "Kiralama ve üretici desteği",
+ "value": "Ders ücretine dahil ekipmanla ayrıca kiralanan parçaları ayır. Satın alma seçeneğinde üretici desteğinin hangi ülkede verildiğini, yetkili inceleme için kargo ve hizmet bedellerini öğren. Kılıfın sete dahil olduğunu doğrula.",
+ "seller": "Göndereceğiniz sürümün teknik belgesini, paketli boyunu ve üreticinin inceleme hizmeti için başvuru kanalını paylaşabilir misiniz?",
+ "question": "Paket halinde satılan ürünleri nasıl karşılaştırabilirim?",
+ "answer": "İçerikteki her parçanın modelini eğitim merkezinin listesinde ayrı işaretle. Eğitmenin onayladığı seçeneklerin tekli bedellerini toplayarak aynı kapsamdaki set fiyatıyla kıyasla.",
+ "check1": "Eğitim listesini güncelledim.",
+ "check2": "Ürün kodunu eğitmene doğrulattım.",
+ "check3": "Katlı boyu çantamla karşılaştırdım."
+}

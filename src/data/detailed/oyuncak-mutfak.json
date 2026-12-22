@@ -1,0 +1,14 @@
+{
+ "focus": "Tezgâh yüksekliği ve açılan kapakların alanı",
+ "trial": "Oyuncak mutfak için kurulacağı duvar boyunca boşluğu ölç. Modelin tezgâh seviyesini kâğıt bantla işaretle. Çocuğun rahatça oynadığı bir masanın yüksekliğiyle karşılaştır. Buzdolabı ve fırın kapaklarının öne doğru açıldığı mesafeyi zeminde göster. Üreticinin yaş grubunu ve yerleşim açıklamasını incele.",
+ "scenario": "İki çocuğun birlikte oynayacağı bir köşede yan yana kullanılabilen çalışma noktalarını say. Dar bir odada ise yan paneldeki askıların ve çıkıntılı düğmelerin kapladığı toplam genişliğe bak. Oyun bitince tencerelerle yiyecek parçalarının dolaplara sığıp sığmadığını gör.",
+ "mistake": "Fotoğraftaki oyuncak tabakların ve bütün sebzelerin standart pakette olduğunu varsayma. Kutudaki aksesuar çizimini ön yüzle karşılaştır. Ek setlerin yaş işaretlerini de ayrı kontrol et. Sabitleme ve kurulum gereksinimlerini üreticiye doğrulatıp gerekiyorsa uzman hizmeti al.",
+ "cost": "Aksesuar ve kurulum gideri",
+ "value": "Paketin tam kurulum hizmetiyle mi yoksa demonte mi geldiğini öğren. Ses ve ışık özellikleri için hangi parçaların gerektiğini listede bul. Aynı oyunları sunan daha sade sürümle ek aksesuarların toplam fiyatını karşılaştır.",
+ "seller": "Tezgâhın yerden yüksekliğiyle kapaklar açık durumdaki toplam derinliği ve ürünün montaj kapsamını paylaşabilir misiniz?",
+ "question": "Çocuk oyuncağı toplarken iç raflara uzanabilir mi?",
+ "answer": "Rafların yüksekliklerini ve dolap iç derinliğini öğren. Mağaza örneğinde sık kullanılan bir tencerenin tutamağı dışarı taşmadan yerine konabildiğine bak.",
+ "check1": "Tezgâh hizasını duvarda işaretledim.",
+ "check2": "Kapak açıklığını ölçtüm.",
+ "check3": "Aksesuar listesini kutudan doğruladım."
+}

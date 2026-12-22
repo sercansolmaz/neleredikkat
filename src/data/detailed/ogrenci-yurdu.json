@@ -1,0 +1,14 @@
+{
+ "focus": "Odada kişiye ayrılan çalışma ve depolama alanı",
+ "trial": "Öğrenci yurdunu gezerken örnek odada her yatak için bir masa, sandalye ve dolap bölmesi olup olmadığını say. Oturup bilgisayarını açtığında defterin için ne kadar yer kaldığını kontrol et. Oda arkadaşının sandalyesi gerideyken kapıdan yatağına giden yolu da dene.",
+ "scenario": "Sabah staja yetişmen gerekiyorsa ortak banyonun yoğun olduğu saatleri ve ilk ulaşım seçeneğini araştır. Gece proje hazırlıyorsan odadaki ışığın başkalarını etkilemeden ayarlanabilmesi veya geç saate kadar açık bir etüt odası daha önemli olabilir. Etüt alanını tanıtım turunda boş görmek yerine sınav haftasında nasıl yer ayrıldığını öğren.",
+ "mistake": "Aynı binada aynı kişi sayısıyla sunulan odaların birbirinin aynısı olduğunu düşünme. Çatı eğimi, ranzalı düzen, banyonun konumu ve pencerenin açıldığı cephe kullanım alanını değiştirebilir. Teklifin hangi oda tipine ait olduğunu yazdır.",
+ "cost": "Çamaşır, yemek ve ara dönem konaklaması",
+ "value": "Yıllık toplamı karşılaştırırken çamaşır yıkama ve kurutmayı ayrı hesapla. Hafta sonu öğünlerinin kapsamını, tatilde odada kalmanın ücretini ve yazın eşya bırakmak istiyorsan depolama koşullarını sor. İade edilebilir depozitoyu düzenli giderlerinden ayrı tut.",
+ "seller": "Bana sunulan oda tipindeki dolap içini, masaları ve banyo düzenini gösteren güncel bir yerleşim planı var mı?",
+ "question": "Kampüse yakınlığı nasıl değerlendirebilirim?",
+ "answer": "Yurdun çıkışından ders gördüğün binaya kadar olan yolu ilk ders saatinde dene. Kampüs kapısından sonra kalan yürüyüşü ve aktarma bekleyişini ekle. Akşam kütüphaneden çıkınca aynı güzergâhta dönüş bulup bulamayacağını kontrol et.",
+ "check1": "Kişi başına düşen masa ve dolap alanını gördüm.",
+ "check2": "Ortak alanların yoğun saatlerini öğrendim.",
+ "check3": "Tatiller dahil kalacağım dönemin giderlerini topladım."
+}

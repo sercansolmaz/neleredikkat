@@ -1,0 +1,14 @@
+{
+ "focus": "Tek küpenin ağırlığı ve kilidin kapladığı alan",
+ "trial": "Küpeler için verilen gram bilgisinin çifte mi yoksa tek parçaya mı ait olduğunu sor. Evde uzun süre rahatça taktığın benzer bir küpeyi arkasıyla birlikte tart. Yeni modelin askı noktasından en alt ucuna kadar olan uzunluğunu bir kâğıt şeritle canlandır.",
+ "scenario": "Gün boyu kulak üstü kulaklık takıyorsan arkadaki kilidin ne kadar dışarı taştığını yandan çekilmiş fotoğrafta incele. Özel bir davette yüksek yakalı kıyafet giyeceksen sallantılı ucun yakaya denk gelip gelmeyeceğini kâğıt örnekle aynada kontrol et.",
+ "mistake": "Halka küpenin dış çapına bakarak kulağının altında ne kadar boşluk kalacağını hesaplama. Kalın bir gövdede iç çap belirgin biçimde azalabilir. Aynı biçimdeki mevcut halkanın içten içe ölçüsünü satıcının verdiği değerle karşılaştır.",
+ "cost": "Tek satış ve yedek arka parça",
+ "value": "Modelin tek kulak için listelenip listelenmediğine bak. Bir çift oluşturmak için ikinci parça gerekiyorsa sağ ve sol yönlerinin farklı olup olmadığını öğren. Özel kilidin yedeğini edinme maliyetini de sor.",
+ "seller": "Gövde, kulaktan geçen bölüm ve arka kilit hangi malzemelerden yapılmış, kaplama bilgilerini ayrı ayrı verebilir misiniz?",
+ "question": "Küçük bir taşlı küpenin fotoğraftaki boyutunu nasıl tahmin ederim?",
+ "answer": "Taş çapıyla tüm ön yüzün genişliğini ayrı iste. Taşı çevreleyen çerçeve görüntüyü büyütebilir. Ölçek için cetvel yanında önden çekilmiş yakın plan bir fotoğraf yararlı olur.",
+ "check1": "Tek küpenin ağırlığını karşılaştırdım.",
+ "check2": "Kilidin yandan görünüşünü inceledim.",
+ "check3": "Sepetteki parça sayısını doğruladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Yatak yuvasının derinliği ve bitmiş oturma yüksekliği",
+ "trial": "Karyola ölçüsü alırken dış çerçeveyle yatağın oturacağı iç alanı ayrı çiz. Mevcut yatağının enini, boyunu ve kalınlığını ölç. Yatağın dayanacağı yüzeyin yerden yüksekliğine bu kalınlığı ekle. Ortaya çıkan yüksekliği evde rahat oturduğun bir yüzeyle karşılaştır.",
+ "scenario": "Küçük odada yatağın iki yanından da geçmek istiyorsan başlığın dışarı taşan kanatlarını ve ayak ucundaki çıkıntıyı plana dahil et. Karyola altına saklama kutusu koyacaksan kutunun gireceği en dar noktayı ölç. Ortadaki destek ayağının konumunu da öğren.",
+ "mistake": "Yatakla aynı ölçüde listelenen ürünün odaya tam o ölçüyle sığacağını varsayma. Döşemeli yan paneller toplam genişliği artırabilir. Satıcıdan monte edilmiş dış ölçüyle birlikte gardırop çekmecesine en yakın köşenin çizimini iste.",
+ "cost": "Yatak tabanı ve kurulum",
+ "value": "Fiyata taşıyıcı çıtalar, orta destek ve başlığın dahil olup olmadığını kontrol et. Yatak üreticisinin istediği taban özelliklerini mağazaya göster. Kata çıkarma ve kurulum bedelini toplam teklife eklet.",
+ "seller": "Yatağın yerleştiği yüzey kenar çerçevesinin kaç santimetre altında kalıyor ve iç yuvanın net ölçüleri nedir?",
+ "question": "Başlığın ne kadarının görüneceğini nasıl hesaplarım?",
+ "answer": "Başlığın üst seviyesinden yatağın bitmiş üst seviyesini çıkar. Yastıklarını normalde dik koyuyorsan onların yüksekliğini de işaretleyip kumaşın veya desenin görünür bölümünü tahmin et.",
+ "check1": "Yatak yuvasının ölçülerini aldım.",
+ "check2": "Bitmiş oturma yüksekliğini hesapladım.",
+ "check3": "Çekmecenin açılacağı boşluğu kontrol ettim."
+}

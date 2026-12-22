@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçevenin köprü oturuşu ve sap uzunluğu",
+ "trial": "Gözlükler arasında seçim yaparken rahat kullandığın çerçeveyi yanına al. Sapın içinde yazan ölçüleri optisyenle birlikte oku. Aday çerçeveleri masada önden yan yana koyup toplam genişliğe, köprünün biçimine ve sap kıvrımının nerede başladığına bak. Ardından yüzündeki duruşlarını karşılaştır.",
+ "scenario": "Çalışırken sık kulaklık takıyorsan kalın sapın kulaklığın yastığı altında nasıl hissettirdiğini dene. Gün içinde okuma ve uzak görüş için farklı gözlükler arasında geçiş yapıyorsan sık açılıp kapanan sapların hareketini ve kutuyu tek elle açmanın kolaylığını incele.",
+ "mistake": "Yalnızca cam genişliği eşleştiği için aynı oturuşu bekleme. Köprünün biçimi değiştiğinde çerçevenin yüzünde durduğu yükseklik de değişebilir. Gülümseyince alt kenarın yanağına değip değmediğini ve aşağı baktığında kayıp kaymadığını optisyene göster.",
+ "cost": "Cam dahil teklif ve ayar hizmeti",
+ "value": "Vitrindeki çerçeve bedeline hangi camların dahil olduğunu yazılı öğren. Optisyenin uygun bulduğu aynı cam özellikleri üzerinden iki teklif al. Sonraki çerçeve ayarlarının ve değişebilen burun pedlerinin maliyetini ayrıca sor.",
+ "seller": "Bu çerçevenin farklı köprü seçenekleri var mı ve sipariş edeceğim camlarla uyumunu kontrol edebilir misiniz?",
+ "question": "İnternetteki sanal denemede nelere bakabilirim?",
+ "answer": "Renk ve genel biçim hakkında fikir edinebilirsin. Sap baskısını, ağırlık dağılımını ve köprünün oturuşunu anlamak için gerçek çerçeveyi mağazada denemeye zaman ayır.",
+ "check1": "Eski sap ölçülerimi kaydettim.",
+ "check2": "Kulaklığımla birlikte çerçeveyi denedim.",
+ "check3": "Cam dahil teklifleri karşılaştırdım."
+}

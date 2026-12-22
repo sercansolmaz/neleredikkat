@@ -1,0 +1,14 @@
+{
+ "focus": "Arşivi taşıma ve uzun kayıtta yerini bulma",
+ "trial": "Taşınabilir müzik çalarlar için deneme listene Türkçe karakterli bir albüm, birden fazla diske ayrılmış bir konser kaydı ve uzun bir söyleşi ekle. Mağazada kendi kulaklığınla dinlerken sanatçı sıralamasını incele. Albüm kapaklarının ve parça numaralarının bilgisayarındaki gibi görünüp görünmediğine bak.",
+ "scenario": "Yolda sesli kitap dinliyorsan bir bölümün ortasında durup başka bir dosya aç. İlk kayda döndüğünde kaldığın saniyeyi bulmanın kaç işlem sürdüğünü dene. Spor sırasında müzik dinliyorsan ekran kapalıyken ses ve parça düğmelerini dokunarak ayırt edebilmek daha önemli olabilir.",
+ "mistake": "Kutudaki şarkı sayısı tahminini kendi arşivine doğrudan uygulama. Sık dinlediğin albümlerin dosya boyutlarını topla. Kart desteği olan cihazlarda kitaplıkta gösterilebilen toplam dosya sayısını ve klasör derinliği sınırını kılavuzdan araştır.",
+ "cost": "Bellek kartı ve aktarım kablosu",
+ "value": "Dahili alana sığmayan kayıtlar için desteklenen kapasitede kart fiyatına bak. Bilgisayarından müzik kopyalamak için özel yazılım gerekip gerekmediğini ve kutudaki kablonun veri aktarımına uygunluğunu sor.",
+ "seller": "Bellek kartındaki bir albümü dahili bellekteki şarkılarla aynı çalma listesine ekleyebilir miyim?",
+ "question": "Konser kayıtlarında parçalar arası geçişi nasıl değerlendiririm?",
+ "answer": "Alkışın kesilmeden devam ettiği iki ardışık dosyayı kendi arşivinden seç. Otomatik geçişte duyulan sessizliğe ve üst üste binen seslere kulak ver.",
+ "check1": "Türkçe albüm adlarını inceledim.",
+ "check2": "Söyleşide kaldığım yere döndüm.",
+ "check3": "Arşiv boyutunu kartla karşılaştırdım."
+}

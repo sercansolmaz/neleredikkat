@@ -1,0 +1,14 @@
+{
+ "focus": "Dalın farklı noktalarındaki çap ve kafeste kalan yer",
+ "trial": "Kuş tüneği için mevcut kafesin iç ölçülerini ve tellerinin yönünü kaydet. Veteriner hekimden kuşunun türü ve ayak yapısına uygun yüzey ile çap aralığını öğren. Satıcıdan doğal dalın en ince, orta ve en kalın noktalarını cetvelle göstermesini iste. Dalın kıvrımını da içeren bir üst görünüş edin.",
+ "scenario": "Mevcut düz bir tüneği değiştireceksen yeni dalın kafes içinde uzandığı mesafeyi ve bağlantı ucunun dışarıda bıraktığı payı ölç. Birden fazla oturma noktası planlıyorsan yemlik, suluk ve kapının açıldığı bölgeleri karton bir çizimde göster. Yerleşimi kuşun hareket alanı açısından uzmanla değerlendir.",
+ "mistake": "Doğal ahşap adı dalın hangi ağaçtan geldiğini açıklamaz. Ağaç türü, yüzeyde kullanılan işlemler ve üreticinin temizlik açıklamaları için belge iste. Kökeni belirsiz bir üründe yalnızca fotoğrafa bakarak uygunluk kararı verme. Özellikle kemirme alışkanlığını veteriner hekimle konuş.",
+ "cost": "Bağlantı parçaları ve yedek tünek",
+ "value": "Kutudaki bağlantı elemanlarının sayısını ve mevcut kafesle uyumunu satıcıya bildirerek teyit al. Aynı modelin tekli yenileme bedelini öğren. Temizlik sırasında kullanmayı düşündüğün ikinci tünek için gerçek boyları ayrıca sor.",
+ "seller": "Gönderilecek dalın türünü, üç farklı noktadaki çapını ve bağlantı hariç uzunluğunu paylaşabilir misiniz?",
+ "question": "Doğal dallar farklı biçimlerdeyse seçimimi nasıl doğrularım?",
+ "answer": "Stoktan ayrılan parçanın ölçekli fotoğrafını iste. Kafes çiziminde yanlara taşan küçük dalları da gösterip kapı ve kaplarla arasındaki açıklığı kontrol et.",
+ "check1": "Çap aralığını hekime danıştım.",
+ "check2": "Dalın türünü öğrendim.",
+ "check3": "Kıvrımları kafes planına ekledim."
+}

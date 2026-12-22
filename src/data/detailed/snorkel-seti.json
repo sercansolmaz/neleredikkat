@@ -1,0 +1,14 @@
+{
+ "focus": "Set içindeki maske ve paletin ayrı bedenleri",
+ "trial": "Şnorkel seti seçerken maskenin yüz kalıbıyla paletin ayak numarasını ayrı satırlara yaz. Satıcıdan paket seçeneklerinin hangi iki boyu eşleştirdiğini gösteren çizelgeyi iste. Uzman mağazada eğitmen veya görevli eşliğinde her parçanın sana uygunluğunu değerlendir. Etkinliği düzenleyen merkezin ekipman koşullarını öğren.",
+ "scenario": "Tatilde birkaç kez rehberli bir etkinliğe katılacaksan merkezin sağladığı malzemeleri ve hangi bedenlerin kiralanabildiğini önceden sor. Kendi takımını düzenli taşıyacaksan paletin topuktan uca toplam uzunluğunu ölç. Taşıma çantasıyla birlikte valizine sığıp sığmayacağını kontrol et.",
+ "mistake": "Renk seçiminin yanında görünen tek beden harfini bütün parçalar için yeterli sayma. Kapalı topuklu veya ayarlanabilir sürümlerde üreticinin ölçü tablosuna bak. Kullanım deneyimine uygun modeli su sporları eğitmeninle seç.",
+ "cost": "Tek tek alım ve kiralama",
+ "value": "Maske ayrı bir boy gerektiriyorsa hazır setten çıkan parçanın değiştirilebilme koşullarını öğren. İhtiyacına uygun tekli ürünlerin fiyatını topla. Yolculukta ek bagaj gerekecekse aynı dönem için merkezden kiralama teklifi al.",
+ "seller": "Maske ve paleti farklı bedenlerde sipariş edebilir miyim, sete dahil taşıma çantasının dış ölçüleri nedir?",
+ "question": "Numaralı gözlük kullanan biri hangi bilgiyi sormalı?",
+ "answer": "Görüş ihtiyacını göz sağlığı uzmanıyla değerlendir. Uygun görülen seçeneğin maske modeliyle uyumunu uzman satıcıdan doğrula. Özel parça siparişinin teslim süresini ve değişim koşullarını öğren.",
+ "check1": "Bedenleri ayrı ayrı kontrol ettim.",
+ "check2": "Eğitmene set içeriğini gösterdim.",
+ "check3": "Paletin paketli boyunu ölçtüm."
+}

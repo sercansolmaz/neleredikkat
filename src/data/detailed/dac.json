@@ -1,0 +1,14 @@
+{
+ "focus": "Kaynak ile dinleme cihazı arasındaki bağlantı",
+ "trial": "Önce müziği nereden çaldığını ve sesi nereden dinlediğini bir kağıda yaz. Bilgisayar ile aktif hoparlör arasında çalışacak bir masaüstü DAC arıyorsan hoparlörün girişlerini fotoğraflamayı unutma. Telefona takacağın küçük bir dönüştürücüde ise kablonun kılıf takılıyken yuvaya tam oturduğunu ve telefonun cihazı tanıdığını kontrol et.",
+ "scenario": "Masanda gündüz hoparlör, akşam kulaklık kullanıyorsan iki çıkış arasında kablo sökmeden geçebilmek işini kolaylaştırır. Kulaklığı takınca hoparlörün sessize geçip geçmediğini özellikle sor. Yolculukta yalnızca kablolu kulaklıkla müzik dinliyorsan büyük bir ses düğmesi ve fazladan girişler çantada yer kaplayabilir. Bu durumda kablonun büküldüğü nokta ve telefonun pil tüketimi daha anlamlı karşılaştırmalardır.",
+ "mistake": "İki cihazı farklı ses seviyelerinde dinleyip daha yüksek sesli olanı daha ayrıntılı sanmak kolaydır. Bildiğin bir parçanın aynı bölümünü birbirine yakın ses düzeylerinde tekrar dinle.",
+ "cost": "Bağlantı kabloları ve varsa kulaklık amfisi",
+ "value": "Sadece hat çıkışı bulunan bir modeli seçersen kulaklık için ayrıca bir amfi gerekebilir. Kulaklığı doğrudan bağlayacağın bir seçenekle kıyaslarken masandaki ek cihazın kaplayacağı alanı ve ara bağlantı kablosunu da hesaba kat. Elindeki amfiyi kullanmayı düşünüyorsan bu masrafı ikinci kez yazma.",
+ "seller": "Kulaklık takılıyken arka çıkışları ayrı olarak susturabiliyor muyum, ses düğmesi hangi çıkışları etkiliyor?",
+ "question": "Yalnızca Bluetooth kulaklıkla dinliyorsam masaüstü DAC işime yarar mı?",
+ "answer": "Telefonundan doğrudan Bluetooth kulaklığına ses gönderdiğinde masadaki kablolu dönüştürücü bu bağlantının dışında kalır. Bir gün kablolu sisteme geçme düşüncen varsa önce o sistemin girişlerini netleştir. Bugünkü kablosuz dinleme düzenin için sırf örnekleme hızı yüksek diye ek bir cihaz almak gereksiz olabilir.",
+ "check1": "Kaynak cihazımla kullanacağım kablonun iki ucunu doğruladım.",
+ "check2": "Kulaklık ve hoparlör çıkışlarının ayrı ayrı nasıl seçildiğini gördüm.",
+ "check3": "Aynı kayıtla ses düzeylerini eşleştirerek karşılaştırma yaptım."
+}

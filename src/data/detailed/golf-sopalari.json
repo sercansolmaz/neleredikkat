@@ -1,0 +1,14 @@
+{
+ "focus": "Deneme setinde mesafe aralıkları ve sap hissi",
+ "trial": "Golf sopaları için bir uyum randevusu alırken yanında mevcut takımından rahat kullandığın bir sopayı götür. Eğitmeninden aynı koşullarda birkaç adayı karşılaştırmasını iste. Her seçenek için yalnızca en uzağa giden topu değil, vuruşların çoğunun indiği bölgeyi ve dağılımını kaydet. Sapın elindeki hissini not et.",
+ "scenario": "İlk derslerine başlıyorsan kulübün sağladığı farklı uzunluk ve tutuş seçeneklerini deneme avantajını kullan. Mevcut takımındaki bir boşluğu doldurmak istiyorsan o boşluğun iki yanındaki sopalarla elde ettiğin mesafeleri karşılaştır. Yeni adayın aynı görevi tekrar edip etmediğine bak.",
+ "mistake": "Bir arkadaşının rahat ettiği sap sertliğini veya uzunluğu kendine ölçü alma. Üreticilerin adlandırmaları farklı olabilir. Denediğin başlık, sap ve kavrama parçasının tam birleşimini yazılı iste. Satış paketinin aynı özelliklerle geldiğini kontrol et.",
+ "cost": "Ölçü uyarlaması ve set içeriği",
+ "value": "Tam takım fiyatını incelerken çantayı ve koruyucu başlıkları ayrı say. İhtiyaç duyduğun sopaları tek tek fiyatlandır. Ölçüye göre siparişte değişiklik ücretini, deneme bedelinin satıştan düşülmesini ve teslim süresini sor.",
+ "seller": "Deneme sonunda kullanılan sap kodunu, ölçüleri ve vuruşların dağılımını gösteren sonuç sayfasını alabilir miyim?",
+ "question": "Kapalı alandaki sonuçları nasıl değerlendirebilirim?",
+ "answer": "Her modelde benzer sayıda deneme ve aynı top türü kullanılıp kullanılmadığını öğren. Eğitmeninle açık alanda karşılaştırma olanağını sor. Tek bir sıra dışı sonucu ayrı işaretle.",
+ "check1": "Mevcut sopamı denemeye götürdüm.",
+ "check2": "Mesafe aralıklarını karşılaştırdım.",
+ "check3": "Denediğim sap kodunu kaydettim."
+}

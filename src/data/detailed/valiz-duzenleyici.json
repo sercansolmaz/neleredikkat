@@ -1,0 +1,14 @@
+{
+ "focus": "Dolu çantaların çekçek raylarına oturuşu",
+ "trial": "Valiz düzenleyici setini seçmeden önce bavulun her iki yarısının iç derinliğini ayrı ölç. Çekçek raylarının yükseldiği bölümleri kâğıda çiz. Alacağın düzenleyicilerin tabanlarını aynı ölçekte keserek yan yana yerleştir. Tekerlek yuvalarının olduğu köşelerde kullanamayacağın alanı işaretle.",
+ "scenario": "Her gece farklı otelde kalacaksan kıyafetleri günlere göre ayıran küçük çantalarla tüm valizi açmadan hazırlanabilirsin. Tek yerde uzun süre kalacaksan çekmeceye doğrudan taşınan geniş gözler daha kullanışlı olabilir. Bu durumda üst kapağın tamamen açılabildiğini kontrol et.",
+ "mistake": "Sıkıştırma fermuarının kapandığı kenar yüksekliğini dolu paketin en kalın yeri sanma. Ortada kabaran giysiler karşı kapaktaki ayakkabı bölmesine denk gelebilir. Ürünün katlanmış kazaklarla dolu yan görünüşünü iste.",
+ "cost": "Setin boş ağırlığı ve kullanılmayan parçalar",
+ "value": "Sadece kabin bagajıyla uçuyorsan götüreceğin düzenleyicilerin boş ağırlıklarını topla. Büyük sette bavuluna hiç sığmayan çantaları çıkarıp kalanları tek tek almanın fiyatıyla karşılaştır. Özellikle aynı boydan birkaç tane gerekiyorsa tekli satışa bak.",
+ "seller": "Her boyun doluyken ölçüleriyle boş ağırlığını ve sıkıştırma fermuarı olan parçaları listeleyebilir misiniz?",
+ "question": "Fileli kapak mı kapalı kumaş mı daha pratik?",
+ "answer": "Birbirine benzeyen çantalarda file içeriği görmeyi kolaylaştırır. Ortak odada kişisel eşyaların görünmesini istemiyorsan kapalı kumaşa renkli fermuar etiketi ekleyerek çantaları ayırt edebilirsin.",
+ "check1": "Çekçek raylarını yerleşime dahil ettim.",
+ "check2": "Dolu paketin orta yüksekliğini sordum.",
+ "check3": "Kullanacağım çantaların ağırlığını topladım."
+}

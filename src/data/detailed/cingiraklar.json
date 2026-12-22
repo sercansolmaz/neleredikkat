@@ -1,0 +1,14 @@
+{
+ "focus": "Tutma halkası ve duyulan sesin karakteri",
+ "trial": "Çıngıraklar arasında karşılaştırma yaparken ambalajdaki yaş bilgisini ve ürünün elde tutulmak için mi yoksa başka bir amaçla mı tasarlandığını oku. Teşhir örneğinin farklı açılardan fotoğrafını iste. Tutma bölümünün iç açıklığını ve oyuncak gövdesinin toplam ağırlığını katalogdan bul.",
+ "scenario": "Evde sakin bir oyun köşesi için seçim yapıyorsan satıcıdan arka planda müzik olmayan kısa bir ses örneği iste. Sık seyahat ediyorsan kapalı bir çantada ne kadar yer kaplayacağına ve kumaş kısımların temizlendikten sonra kuruma talimatına bak. Ses kaydından gerçek ses düzeyi çıkarmaya çalışma.",
+ "mistake": "Set içindeki tüm oyuncakların aynı yaş grubu için verildiğini varsayma. Her parçanın kendi açıklamasını kontrol et. Fotoğrafta görülen askı veya bağlantı halkasının pakete dahil ve o model için üretici tarafından onaylı olup olmadığını öğren.",
+ "cost": "Tekli oyuncak ve farklı dokulu set",
+ "value": "Setin kaç farklı tutuş biçimi sunduğunu incele. Yalnızca rengi değişen parçaları ayır. Çoklu paket fiyatını evde gerçekten kullanmayı düşündüğün oyuncakların tekli fiyatlarıyla karşılaştır. Bakım talimatları farklıysa bunları da dikkate al.",
+ "seller": "Kutu üzerindeki yaş işaretini, malzeme listesini ve her parçaya ait bakım açıklamasını paylaşabilir misiniz?",
+ "question": "Hediye alırken kutunun hangi bölümünü kontrol etmeliyim?",
+ "answer": "Ürün adıyla model kodunu, üretici bilgisini ve kullanım uyarılarını birlikte gösteren bölümü bul. Hediyeyi verirken bu bilgilerin ailede kalacağı şekilde ambalajı koru.",
+ "check1": "Her parçanın yaş bilgisini okudum.",
+ "check2": "Tutma halkasının ölçüsünü öğrendim.",
+ "check3": "Müziksiz ses örneğini dinledim."
+}

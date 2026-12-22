@@ -1,0 +1,14 @@
+{
+ "focus": "Malzemeye uygun uç ve makine bağlantısının doğrulanması",
+ "trial": "Karıştırıcı uçlar için sipariş vermeden makinenin tam model kodunu ve karıştırmayı düşündüğün ürünün teknik açıklamasını atölye sorumlusuna ilet. Üreticinin bu malzeme için desteklediği aksesuar grubunu öğren. Bağlantı biçimini, çalışma başlığının dış çapını ve toplam boyu sipariş çiziminden ayrı ayrı bul.",
+ "scenario": "Düzenli olarak aynı malzemeyi hazırlayan bir atölyede kullanılan mevcut ucun koduyla aynı parçayı bulmak öncelik kazanabilir. Birkaç ürün grubuyla çalışıyorsan üreticinin her birine özel tavsiyelerini yetkili uzmana doğrulat. Yedek uçların saklama uzunluğunu ve ayrı etiketlenmesini değerlendir.",
+ "mistake": "Satıcının uyumlu makineler listesindeki marka adını tek başına yeterli görme. Aynı markada farklı bağlantılar bulunabilir. Görseldeki mil biçimini teknik çizimle eşleştir. Uyum ve uygulama koşulları konusunda makine ve malzeme üreticilerinin açıklamalarını esas al.",
+ "cost": "Mil ve değişen başlık",
+ "value": "Kutunun yalnızca uç bölümünü mü yoksa millerle birlikte tam takımı mı içerdiğini öğren. Değişebilir bir parçanın yenileme fiyatıyla tek parça ürünü karşılaştır. Paket başına adet ve uzun yük sevkiyatını hesaba kat.",
+ "seller": "Bu ürünün tam makine kodumla uyumunu gösteren aksesuar tablosunu ve paket içeriğini gönderebilir misiniz?",
+ "question": "Teknik çizimdeki iki farklı çap neyi ifade edebilir?",
+ "answer": "Biri bağlantı bölümüne diğeri karıştırma başlığına ait olabilir. Çizimde iki okun hangi yüzeyleri gösterdiğini satıcıya işaretlet. Uzman onayı için her iki değeri de kaydet.",
+ "check1": "Makine kodunu uzmana ilettim.",
+ "check2": "Bağlantı biçimini doğrulattım.",
+ "check3": "Başlıkla milin kapsamını öğrendim."
+}

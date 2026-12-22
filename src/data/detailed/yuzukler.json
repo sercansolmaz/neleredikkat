@@ -1,0 +1,14 @@
+{
+ "focus": "İç çap, bant genişliği ve eldeki duruş",
+ "trial": "Yüzükler arasında karar verirken takmayı düşündüğün parmakta rahat olan bir yüzüğü seç. Kuyumcudan iç çapını ve bant genişliğini ölçmesini iste. Yeni modelin ölçü tablosunda çapla iç çevrenin hangi sütunlarda olduğunu bul. Geniş bantlı bir aday için benzer genişlikte ölçü halkası dene.",
+ "scenario": "Günlük takmayı düşündüğün yüzükte parmaklarını kapatıp açarken yan parmaklara değen kenarları hisset. Başka bir yüzükle birlikte kullanacaksan ikisini üst üste dene. Taş yuvasının ikinci halkaya dayandığı yerde aralık kalabilir. Eldiven veya örgü kıyafet kullanıyorsan yükseltilmiş ayrıntıları incele.",
+ "mistake": "Eski yüzüğün dış çapını ölçerek yeni beden belirleme. Kalın metalin payı ölçüyü değiştirir. Yurt dışından sipariş verirken numaralandırma sistemini satıcıya doğrulat. Yarım bedenler ve özel üretim için teslim süresini öğren.",
+ "cost": "Ölçü değişimi ve gravür",
+ "value": "Yüzüğün çevresindeki taş diziliminin veya desenin beden ayarına etkisini kuyumcuya sor. İlk ölçü düzeltmesi ve kişisel yazının yenilenmesi için ücret alınıp alınmadığını öğren. Hediye seçeneğinde gravür öncesi deneme imkânını değerlendir.",
+ "seller": "Seçtiğim bedenin iç çapı, bant eni ve taşın parmak üstünde kalan yüksekliği ne kadar?",
+ "question": "İnce yüzükleri birlikte takacaksam neye dikkat etmeliyim?",
+ "answer": "Ayrı ayrı rahat duran halkaların toplam genişliğini ölç. Aynı parmakta birlikteyken dönme, kayma ve eklemden çıkarma rahatlığını mağazada kontrol et.",
+ "check1": "İç çapı kuyumcuda ölçtürdüm.",
+ "check2": "Bantları birlikte denedim.",
+ "check3": "Gravür sonrası değişimi sordum."
+}

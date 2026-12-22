@@ -1,0 +1,14 @@
+{
+ "focus": "İç çap, kullanılabilir uzunluk ve malzeme belgesi",
+ "trial": "Vücut takıları arasında seçim yaparken kullandığın takının ölçülerini profesyonel bir uygulayıcıdan öğren. Halka biçiminde iç çapı, düz bir parçada süsler arasındaki kullanılabilir uzunluğu ve gövdenin kalınlığını ayrı not et. Satıcının çiziminde hangi ölçünün hangi yönden alındığını bul. Ölçüleri yalnızca ürün fotoğrafındaki oranlarla tahmin etme.",
+ "scenario": "Mevcut bir gövdeye başka bir süs ucu arıyorsan bağlantı türünü ve ait olduğu seriyi doğrulat. Tam bir takım alacaksan tenle temas eden bütün parçaların malzeme açıklamalarını ayrı incele. Taşlı bir modelde süsün gövde dışına ne kadar taştığını yandan gösteren görüntü iste.",
+ "mistake": "Altın rengi veya çelik görünümlü gibi ifadeleri malzeme tanımı olarak kabul etme. Ana malzemeyi, varsa kaplamayı ve üreticinin belgelediği bileşimi öğren. Kişisel uygunluk konusunda uygulayıcıya danış. Daha önce bir malzemeyle sorun yaşadıysan sağlık uzmanından görüş almadan seçim yapma.",
+ "cost": "Tek parça ve değişebilir uçlar",
+ "value": "İlanda görünen fiyatın yalnızca uca mı yoksa gövdeyle birlikte tüm takıya mı ait olduğunu sor. Aynı üründen çift gerekiyor mu belirle. Kişisel ürünlerin ambalajı açılmadan önce ölçü kontrolü ve değişim seçeneklerini öğren.",
+ "seller": "Bu modelin gövde kalınlığını, süs hariç uzunluğunu ve farklı parçaların malzeme belgelerini paylaşabilir misiniz?",
+ "question": "İki uç aynı göründüğünde bağlantıyı nasıl karşılaştırabilirim?",
+ "answer": "Üretici kodlarını ve bağlantı çizimlerini profesyonel uygulayıcıya göster. Mevcut parçayla uyumu doğrulanamıyorsa yalnızca görsel benzerliğe dayanarak sipariş verme.",
+ "check1": "Kullanılabilir ölçüleri ayrı kaydettim.",
+ "check2": "Malzeme belgesini sordum.",
+ "check3": "Paketin hangi parçaları kapsadığını öğrendim."
+}

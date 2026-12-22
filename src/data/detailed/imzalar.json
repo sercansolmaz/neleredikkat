@@ -1,0 +1,14 @@
+{
+ "focus": "İmzanın kaynağı ve belgenin parçayla eşleşmesi",
+ "trial": "Koleksiyonluk imzalar arasından bir parça seçmeden önce satıcıdan eserin tamamını, imzanın yakın planını ve varsa doğrulama belgesini gösteren ayrı fotoğraflar iste. Belgede geçen nesne türü, ölçüler ve ayırt edici işaretler ilandaki parçayla örtüşüyor mu kontrol et.",
+ "scenario": "Bir müzisyenin imzalı albümünü arıyorsan imzanın kapakta mı, iç kitapçıkta mı yoksa sonradan eklenen bir kartta mı bulunduğunu öğren. Belirli bir etkinliğe ait hatıra topluyorsan tarihli bilet, program ve parçanın önceki sahiplerine ilişkin kayıtlar senin için özellikle değerli olabilir.",
+ "mistake": "Sertifika fotoğrafını tek başına özgünlük kanıtı olarak değerlendirme. Belgeyi düzenleyen kuruluşun kayıtlarında ilgili numarayı bağımsız olarak araştır. Yüksek bedelli alımda satıcıyla bağlantısı olmayan bir uzmandan görüş iste.",
+ "cost": "Uzman değerlendirmesi ve koruyucu çerçeve",
+ "value": "Farklı satışları karşılaştırırken ithaflı ve ithafsız örnekleri ayır. Açık artırma komisyonu, gönderim, bağımsız inceleme ve uygun saklama giderini en yüksek teklifini belirlemeden önce hesapla.",
+ "seller": "İmzanın ne zaman ve nasıl edinildiğini, el yazısı mı yoksa baskı çoğaltması mı olarak satıldığını yazılı belirtebilir misiniz?",
+ "question": "Çerçeveli bir örnekte hangi ek görüntüler yararlı olur?",
+ "answer": "Çerçeveleme öncesine ait fotoğraflar varsa kenarları ve arka yüzü incele. Görünmeyen bölümlerdeki bant, kat izi veya kesilmiş alanlarla ilgili durum raporu iste.",
+ "check1": "Belgedeki tanımı parçayla eşleştirdim.",
+ "check2": "Edinilme hikâyesinin kayıtlarını sordum.",
+ "check3": "Komisyonu teklif sınırıma dahil ettim."
+}

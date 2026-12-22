@@ -1,0 +1,14 @@
+{
+ "focus": "Kabin girişi ve bagaja kaldırma hareketi",
+ "trial": "Köpek taşıma arabası seçmeden önce köpeğinin rahat durduğu sırada kapladığı alanı ve doğal yatış uzunluğunu not et. Kabin dış ölçüsü yerine iç tabanı, giriş eşiğini ve tavan yüksekliğini öğren. Üreticinin ağırlık sınırını ayrıca kontrol et. Hareket kısıtlılığı varsa veterinerinden uygun model hakkında görüş al.",
+ "scenario": "Günlük rotanda apartman kapısıyla asansör arasında dar bir dönüş varsa boş teşhir arabasını benzer bir alanda çevir. Otomobille geziyorsan kabini ayırmadan katlanıp katlanmadığını incele. Katlanan şasiyi aracın bagaj eşiğine kaldıracağın yüksekliği düşünerek boş ağırlığı değerlendir.",
+ "mistake": "Tanıtımda küçük bir köpeğin yanında kalan alanı kendi köpeğine uyarlama. Yumuşak minderin kalınlığı ve eğimli ön bölüm kullanılabilir alanı değiştirebilir. Minder takılı durumdaki ölçüleri ve açıklıkların yerini iste.",
+ "cost": "Çıkarılabilir astar ve tekerlek",
+ "value": "Kirlenen iç astarın hangi bölümlerinin ayrılıp yıkanabildiğini öğren. Sık kullandığın zemin için üreticinin önerdiği tekerlek seçeneğini ve yedeğinin fiyatını araştır. Yağmurluk ayrı satılıyorsa model kodunu kontrol et.",
+ "seller": "Kabin takılı ve çıkarılmış halde katlı ölçülerle tek başına kaldıracağım en ağır parçanın ağırlığını paylaşabilir misiniz?",
+ "question": "İtme sapını iki kişi kullanacaksa neye bakmalıyız?",
+ "answer": "İkiniz de boş modeli kısa bir mesafe itin. Sapın ayar kademelerini ve arka tekerleklere adım sırasında kalan mesafeyi kendi yürüyüşünüze göre inceleyin.",
+ "check1": "Kabin girişinin yüksekliğini ölçtüm.",
+ "check2": "Asansör dönüşünü denedim.",
+ "check3": "Katlı şasiyi bagajla karşılaştırdım."
+}

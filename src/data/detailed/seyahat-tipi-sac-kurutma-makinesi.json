@@ -1,0 +1,14 @@
+{
+ "focus": "Katlı sapla birlikte çantaya giren gerçek hacim",
+ "trial": "Seyahat tipi saç kurutma makinesi ararken elindeki bakım çantasının fermuar açıklığını ve dolu halde kalan derinliğini ölç. Satıcıdan sapı katlı makinenin başlığı çıkarılmış ve takılmış iki görünümünü iste. Kablonun gövdeye girdiği çıkıntıyı ve fişin kapladığı alanı ölçüye kat.",
+ "scenario": "Kısa iş gezilerinde sabah aynı saç biçimini elde etmek istiyorsan kendi fırçanı ve kullandığın dar başlığın ölçüsünü düşün. Uzun tatilde valiz alanın sınırlıysa kaldığın yerde sunulan cihazın özelliklerini sor. Taşımaya değer bulduğun ek özellikleri listele.",
+ "mistake": "Katlanan her modelin her ülkede çalışacağını düşünme. Ürünün elektrik etiketini gideceğin ülkedeki kullanım koşullarıyla karşılaştırması için üretici desteğine ilet. Yalnızca fişin şekline bakarak uyumluluğa karar verme.",
+ "cost": "Başlık seti ve bagaj ağırlığı",
+ "value": "İstediğin dağıtıcı başlığın tam modelle uyumunu doğrula. Ayrı alınıyorsa kılıf ve başlık dahil fiyatı setle karşılaştır. Katalogda ağırlığın kabloyla birlikte mi verildiğini öğrenip toplam taşıma yükünü hesapla.",
+ "seller": "Sapı katlanmış ürünün fiş ve başlıkla birlikte çanta ölçüsü nedir, kutuda hangi aksesuarlar var?",
+ "question": "Ayar sayısını karşılaştırırken neye bakmalıyım?",
+ "answer": "Hava akışı ile sıcaklığın ayrı seçilip seçilmediğini incele. Mağazada çalışmayan örneği tutarak katlanır sapın üstündeki düğmelere doğal kavrayışında ulaşıp ulaşamadığını kontrol et.",
+ "check1": "Çanta ağzını ölçtüm.",
+ "check2": "Başlık sürümünü doğruladım.",
+ "check3": "Ülke uyumunu üreticiye sordum."
+}

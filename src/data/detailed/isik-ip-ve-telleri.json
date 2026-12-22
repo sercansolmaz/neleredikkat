@@ -1,0 +1,14 @@
+{
+ "focus": "Aydınlatılan bölüm ve boş bağlantı payı",
+ "trial": "Işık ip ve telleri alırken süsleyeceğin rafın, pencerenin veya panonun çevresini esnek bir iple takip et. Düz gitmek yerine sarkıtarak yerleştireceksen istediğin kıvrımları da bu örnekte oluştur. İpi düzleştirip ölç. İlk ışık noktasından önce gereken bağlantı mesafesini ayrı yaz.",
+ "scenario": "Kitaplık rafları boyunca kesintisiz bir çizgi hedefliyorsan iki ışık noktası arasındaki uzaklığı ve köşelerde nerede boşluk kalacağını incele. Cam önünde perde biçiminde bir düzen istiyorsan üst hattın uzunluğuyla aşağı inen her dizinin boyunu ayır. Gün ışığında tel renginin ne kadar seçildiğine bak.",
+ "mistake": "Paket üzerindeki toplam uzunluğu ışık veren bölümün boyu kabul etme. Ürünün başlangıç kablosunu, son boşluğunu ve kontrol kutusunun konumunu çizimden bul. Dışarıda kullanmayı düşünüyorsan paketteki bütün parçalar için üreticinin belirttiği ortam koşullarını kontrol et.",
+ "cost": "Kontrol kutusu ve güç kaynağı",
+ "value": "Satış paketinde gerekli güç kaynağının bulunup bulunmadığını öğren. Pilli bir üründe pil bölmesinin erişilebilir kalacağı yeri planla. Birkaç ayrı set alacaksan her birinde kumanda ve zamanlayıcı için ne ödediğini karşılaştır.",
+ "seller": "İlk ve son ışık arasındaki gerçek uzunluğu, ayrıca başlangıçtaki boş kablo payını paylaşabilir misiniz?",
+ "question": "Sürekli yanan bir görünümü nasıl doğrulayabilirim?",
+ "answer": "Satıcıdan sabit ışık seçeneğini ve ürün yeniden açıldığında hangi ayarla başladığını gösteren bir kayıt iste. Renk tonunu odandaki lambayla karşılaştır.",
+ "check1": "Kıvrımları iple ölçtüm.",
+ "check2": "Boş bağlantı payını ayırdım.",
+ "check3": "Sabit ışık seçeneğini gördüm."
+}

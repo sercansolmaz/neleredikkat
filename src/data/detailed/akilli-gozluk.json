@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeve uyumu ve telefonsuz kullanılabilen özellikler",
+ "trial": "Akıllı gözlük denemesinde gözlüğü birkaç dakika normal duruşunda tak. Sapların şakak ve kulak çevresindeki baskısını, aşağı baktığında burnunda kayıp kaymadığını değerlendir. Kendi telefonunun tam modeliyle uygulamanın uyumunu incele. Tanıtımdaki işlevlerden hangilerinin kullandığın dilde sunulduğunu görevliye sor.",
+ "scenario": "Numaralı cam kullanıyorsan seçtiğin çerçeveye uygunluğu bir optisyene doğrulat. Sesli içerik dinlemek için düşünüyorsan mağazada normal konuşma sesinde bir kayıt dinle. Yanındaki kişiden dışarıya ne kadar ses duyulduğunu söylemesini iste. Görüntü kaydı içeren işlevlerde çevrendekilerin mahremiyetini gözet.",
+ "mistake": "Tanıtımdaki bütün özelliklerin kutudan çıktığı gün kullanılabilir olduğunu varsayma. Kendi bölgendeki hesapla açılan menüleri gör. Bir işlemin tamamlanması için telefon bağlantısı veya ek hizmet gerekip gerekmediğini ayrı ayrı not et.",
+ "cost": "Cam, şarj kutusu ve üyelik",
+ "value": "Optisyen teklifinde çerçeve, cam ve uygulama hizmetlerini ayır. Yedek şarj kutusunun bulunabilirliğini ve varsa ücretli özelliklerin yenileme bedelini öğren. Pil servisinde camların nasıl teslim edileceğini sor.",
+ "seller": "Bu çerçeve boyunun burun köprüsü ve sap ölçülerini, telefonumla desteklenen özelliklerin güncel listesini paylaşabilir misiniz?",
+ "question": "Günlük pil süresini nasıl karşılaştırabilirim?",
+ "answer": "Kendi günündeki müzik, arama ve bekleme sürelerini listele. Üreticinin verdiği örnek kullanım dağılımını incele. Kutudan alınan ek şarjı tek kullanım süresinden ayrı yaz.",
+ "check1": "Sapları bir süre takarak denedim.",
+ "check2": "Telefon ve dil desteğini sordum.",
+ "check3": "Cam dahil teklif aldım."
+}

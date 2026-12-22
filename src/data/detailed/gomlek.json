@@ -1,0 +1,14 @@
+{
+ "focus": "Omuz çizgisi ve düğmeler arasındaki hareket payı",
+ "trial": "Gömlek alışverişine sevdiğin bir gömleği düğmeleyip düz zemine sererek başla. İki koltuk altı arasındaki eni, omuz dikişlerinin aralığını ve yaka altından arka eteğe kadar uzunluğu ölç. İlan tablosundaki göğüs bilgisinin giysi eni mi vücut çevresi mi olduğunu öğren.",
+ "scenario": "Takım elbise altında giyeceksen ceketinle dene. Masada otururken manşetin nereye geldiğine ve kolunu uzattığında gömleğin belden çıkıp çıkmadığına bak. Dışarıda bırakacağın günlük bir gömlekte ön ve arka etek farkıyla yan yırtmaçların duruşu daha önemli olabilir.",
+ "mistake": "Aynanın karşısında kollarını aşağı sarkıtarak kalıba karar verme. Oturup önüne uzan ve bir çantayı omzuna alıyormuş gibi hareket et. Düğme araları açılıyorsa bir beden büyütmeden önce daha geniş gövdeli kesimi dene.",
+ "cost": "Kol kısaltma ve bakım",
+ "value": "Kolu uzun gelen gömlekte manşet, kol yırtmacı ve varsa desenin tadilattan nasıl etkileneceğini terziye sor. Bakım etiketi özel temizlik istiyorsa haftalık giyim sıklığını düşünerek maliyetini hesapla.",
+ "seller": "Yıkama öncesi bitmiş ürünün omuz enini, arka uzunluğunu ve manşet dahil kol boyunu paylaşabilir misiniz?",
+ "question": "Yaka ölçüsünü mevcut gömleğimden nasıl alabilirim?",
+ "answer": "Yakayı açıp germeden düzleştir. Satıcının ölçüm çiziminde düğme ve ilik üzerinde hangi noktaları kullandığına bak. Aynı noktalar arasında mezurayla ölçüp karşılaştır.",
+ "check1": "Omuz dikişleri arasını ölçtüm.",
+ "check2": "Otururken düğme aralarını kontrol ettim.",
+ "check3": "Manşeti ceketimle denedim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak açıkken gereken duvar payı ve iç hacim",
+ "trial": "Sandıklı puf için saklamayı planladığın battaniyeyi normalde katladığın biçimde ölç. Ürünün iç taban ölçülerini, kapak altındaki çıkıntıları ve menteşelerin kapladığı bölümü satıcıdan iste. Aynı boyda bir kolide battaniyeyi sıkıştırmadan yerleştirmeyi dene. Kapağın açıkken öne veya arkaya ne kadar taştığını öğren.",
+ "scenario": "Antrede ayakkabı giyerken kullanacaksan oturma yüksekliğini mevcut bir sandalyeyle karşılaştır ve üreticinin oturma için verdiği kullanım sınırına bak. Salonda sık erişilen eşyaları saklayacaksan pufu yerinden çekmeden kapağı açabilmek ve iç astarı temizleyebilmek daha önemli olabilir.",
+ "mistake": "İlandaki uzunluk ve genişliği doğrudan iç hacim hesabında kullanma. Kalın süngerli yan duvarlar, ahşap karkas ve gizli ayaklar kullanılabilir alanı azaltabilir. Kapağı ayrılan modelde kapağı geçici olarak koyacak yer de ayır.",
+ "cost": "Döşeme farkı ve kapak mekanizması",
+ "value": "Kumaş kartelasındaki fiyatın teşhirde gördüğün seçenekle eşleştiğini doğrula. Menteşe veya açma parçası için yedek hizmetini ve teslim ücretini sor. Ayrı kılıf istersen kapağın çalışmasını engellemeyen uygun modeli araştır.",
+ "seller": "İçten içe en, boy ve derinlikle kapak tamamen açıkken gereken toplam yüksekliği verebilir misiniz?",
+ "question": "Yatağın ucuna koymak için hangi ölçü önemli?",
+ "answer": "Pufla dolap arasındaki net geçişi ölç. Çekmeceyi açtığında ve pufun kapağını kaldırdığında iki parçanın yolunun kesişip kesişmediğini çizimde kontrol et.",
+ "check1": "Battaniyeyi katlı halde ölçtüm.",
+ "check2": "Açık kapak payını işaretledim.",
+ "check3": "Kumaş seçeneğini doğruladım."
+}

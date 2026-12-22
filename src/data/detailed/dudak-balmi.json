@@ -1,0 +1,14 @@
+{
+ "focus": "Uygulama biçimi ve renksiz görünen ürünün bitişi",
+ "trial": "Dudak balmı alırken gün içinde ürünü nerede yenilediğini düşün. Mağazada boş bir teşhir ambalajı varsa kapağı tek elle açmayı, çubuk mekanizmasını geri çevirmeyi ve kapağın oturduğunu anlamayı dene. Tüp tercih ediyorsan aplikatörün biçimine ve kapak içinde ürün toplanabilecek girintilere bak.",
+ "scenario": "Ruj altına süreceksen kişisel bir deneme numunesiyle kendi rujunun balm üzerinde nasıl kaydığını incele. Tek başına kullanacaksan pencere yanında dudakta bıraktığı parlaklığa ve doğal dudak rengini ne kadar değiştirdiğine bak. Kokulu seçeneklerde aromanın bir süre sonra hâlâ fark edilip edilmediğini değerlendir.",
+ "mistake": "Şeffaf ambalajdaki rengi bitişin birebir göstergesi kabul etme. Aynı seride sedefli, renkli ve renksiz seçeneklerin adları birbirine benzeyebilir. Alt etiketteki ton kodunu ve güncel içerik listesini siparişteki varyantla karşılaştır.",
+ "cost": "Net miktar ve çoklu paket",
+ "value": "Kavanoz, tüp ve çubukları ortak birimde verilen miktarlar üzerinden karşılaştır. Farklı aromalı bir pakette sadece kullanacaklarını işaretle. Açıldıktan sonraki süreyi ambalajdan okuyup önceki balmını hangi sürede bitirdiğini düşün.",
+ "seller": "Seçtiğim tonun ambalaj altındaki kodunu ve gün ışığında tek kat sürülmüş renk örneğini görebilir miyim?",
+ "question": "Küçük bir çantada hangi ölçüleri karşılaştırayım?",
+ "answer": "Kapağı takılı ürünün en geniş yerini ve toplam uzunluğunu öğren. Çantanın dar kalem gözünde kapağın kenara takılmadan çıkacağını kontrol et.",
+ "check1": "Kapağın oturuşunu denedim.",
+ "check2": "Bitişi gün ışığında gördüm.",
+ "check3": "Ton kodunu etiketle eşleştirdim."
+}

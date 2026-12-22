@@ -1,0 +1,14 @@
+{
+ "focus": "İki cihazın tam koduyla aparat doğrulaması",
+ "trial": "Çamaşır makinesi kurutucu ara aparatı sipariş etmeden önce iki makinenin model kodlarını faturadan veya ürün etiketinden ayrı ayrı kaydet. Üretici servisine hangi cihazların birlikte değerlendirileceğini yaz. Bu eşleşme için onaylanan aparatın eksiksiz parça numarasını ve geçerli olduğu sürümleri iste.",
+ "scenario": "Mevcut çamaşır makinenin üzerine yeni bir kurutucu almayı planlıyorsan kurutucuyu sipariş etmeden önce uyumluluk teyidini edin. İki cihazı aynı anda yeniliyorsan mağazanın paket teklifinde aparatın ve yetkili kurulumun ayrı satırlarda gösterilmesini iste. Randevuların aynı gün yapılabildiğini öğren.",
+ "mistake": "Cihazların ön genişliği aynı diye bağlantının uygun olduğunu varsayma. Derinlik, gövde biçimi ve seri ayrıntılarını servis değerlendirsin. Farklı marka eşleşmesinde üretici onayı belirsizse ürünü satın almadan açıklama talep et.",
+ "cost": "Kurulum ve sürgülü raf seçeneği",
+ "value": "Sabit aparatla çekilebilir raflı sürümün toplam yüksekliğe etkisini sor. Kabin içinde kurulacaksa yetkili ekibe alanın ölçülerini ilet. Keşif, taşıma ve montajın hangi aşamada ücretlendirileceğini yazılı netleştir.",
+ "seller": "İki model kodunu ve önerdiğiniz aparat numarasını aynı uygunluk kaydında gösterip kurulum dahil fiyat verebilir misiniz?",
+ "question": "Makine değiştiğinde eski aparatı kullanabilir miyim?",
+ "answer": "Eski aparatın parça kodunu yeni cihazların tam model kodlarıyla yeniden servise sorgulat. Mevcut parçanın durumunun ve yeniden kullanım uygunluğunun uzman tarafından değerlendirilmesini iste.",
+ "check1": "İki cihaz kodunu kaydettim.",
+ "check2": "Aparat numarasını servise doğrulattım.",
+ "check3": "Montaj dahil teklif aldım."
+}

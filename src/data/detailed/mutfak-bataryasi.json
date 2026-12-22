@@ -1,0 +1,14 @@
+{
+ "focus": "Su çıkışının evye tabanında denk geldiği nokta",
+ "trial": "Mutfak bataryası için evyenin arkasındaki bağlantı merkezinden sık kullandığın gözün ortasına kadar yatay uzaklığı ölç. Ürün çizimindeki su çıkışının erişimini bu mesafeyle karşılaştır. Kâğıt üzerinde çıkış noktasını işaretle. Kumanda kolunun geriye hareketinde duvara veya pencere pervazına kalacak boşluğu da kontrol et.",
+ "scenario": "Derin tencere dolduruyorsan evyenin tabanıyla çıkış arasında kalan yüksekliği tencerenle karşılaştır. İki göz arasında sık geçiş yapıyorsan mağaza örneğinde başlığın dönüşünü dene. Çekilebilir modelde dolap içindeki çöp kovası ve çekmecelerin yerini montaj ekibine göster.",
+ "mistake": "Katalogda gövdenin en üst noktasına verilen yüksekliği su ağzının yüksekliği sanma. Özellikle kemerli modellerde iki değer farklı olabilir. Evyenin montaj yüzeyini ve mevcut tesisatla uyumu yetkili ustaya doğrulat.",
+ "cost": "Montaj ve yedek başlık",
+ "value": "Kutudaki bağlantı parçalarını ustanın ihtiyaç listesiyle karşılaştır. Eski bataryanın alınması, ek parçalar ve işçiliği ayrı fiyatlandır. Hareketli başlık seçiyorsan aynı seri için hortum ve başlığın tekli sipariş kodlarını sor.",
+ "seller": "Su çıkış merkezinin yatay uzaklığını ve kol sonuna kadar açıkken gereken arka boşluğu gösteren çizimi paylaşabilir misiniz?",
+ "question": "Evye önündeki pencerenin açılması etkilenir mi?",
+ "answer": "Açılan pencere kanadının tezgâhtan yüksekliğini ve izlediği yayı ölç. Bataryanın en yüksek noktasını bu çizime ekleyip montaj ekibinden çakışmayı kontrol etmesini iste.",
+ "check1": "Çıkış noktasını evyede işaretledim.",
+ "check2": "Pencere hareketini ölçtüm.",
+ "check3": "Montaj kapsamını ustayla doğruladım."
+}

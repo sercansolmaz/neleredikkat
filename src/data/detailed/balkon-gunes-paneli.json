@@ -1,0 +1,14 @@
+{
+ "focus": "Balkona özel gölge ve üretim tahmini",
+ "trial": "Balkon güneş paneli için firmaya sadece balkonun toplam enini iletme. Gün içinde aynı noktadan çekilmiş fotoğraflarla üst balkonun, yan duvarın ve çevredeki binaların gölgelerini göster. Kapının ve varsa açılır camların hareket alanını da çiz. Satıcıdan bu görüntülerin teklifindeki tahmini nasıl etkilediğini açıklamasını iste.",
+ "scenario": "Gündüz evde çalışan birinin elektrik kullanımı ile akşam eve dönen birinin tüketimi farklı saatlere yayılabilir. Aynı üretim tahmini bu iki hanede aynı gider azalmasını sağlamayabilir. Elinde saatlik tüketim dökümü varsa kişisel bilgileri çıkardıktan sonra gündüz kullandığın miktarı ayrı incele. Firmadan üretilen enerjinin ne kadarını evde kullanacağını hangi varsayımla hesapladığını sor.",
+ "mistake": "Tanıtımdaki en yüksek güç değerini her gün elde edilecek enerji miktarı sanma. Yön, gölge ve mevsimleri hesaba katan bir aylık dağılım iste. Yerinde inceleme yapılmadan kesin tasarruf sözüne göre karar verme.",
+ "cost": "Uzman keşfi ve uygulama kapsamı",
+ "value": "Panelin tek başına fiyatıyla gerekli ekipmanları ve yetkili kurulumu içeren bir teklifi aynı satıra koyma. Uygunluk incelemesi, taşıma, bakım ve olası söküm hizmetlerini ayrı öğren. Binaya ve konuma özgü koşulları ilgili kurumlar ve yetkili uzmanlarla teyit et.",
+ "seller": "Teklifte balkondaki gölgelenmenin en fazla olduğu dönem hangisi ve bu varsayımı değiştirince üretim tahmini nasıl değişiyor?",
+ "question": "İki firma aynı balkon için farklı sonuç verdiyse ne isteyebilirim?",
+ "answer": "İki teklifin kabul ettiği kullanılabilir alanı, gölge sürelerini ve ev içi tüketim payını aynı tabloda iste. Aradaki farkın hangi varsayımdan kaynaklandığını açıklamayan toplam yerine dayanaklarını görebildiğin hesapla ilerle.",
+ "check1": "Balkon gölgelerini farklı saatlerde kaydettim.",
+ "check2": "Aylık tahminleri aynı tüketim profiliyle karşılaştırdım.",
+ "check3": "Yerinde inceleme ve kurulum kapsamını yazılı aldım."
+}

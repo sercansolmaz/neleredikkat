@@ -1,0 +1,14 @@
+{
+ "focus": "Seri kodu ve çerçeve dahil takım içeriği",
+ "trial": "Duvar prizleri için alışveriş listesi hazırlarken her odadaki yenileme ihtiyacını yetkili elektrik uzmanıyla birlikte belirle. Uzmandan gerekli teknik özellikleri ve uygun seri kodlarını yazılı iste. Satış ilanını bu listeyle karşılaştırırken mekanizma, ön kapak ve dış çerçevenin tek kalem mi ayrı ürünler mi olduğuna bak.",
+ "scenario": "Bir odada yalnızca görünüş bütünlüğü arıyorsan mevcut anahtarlarla aynı serinin renk numunesini gün ışığında incele. Bütün daireyi yeniliyorsan yan yana yer alacak grupları oda bazında saydır. Çerçevelerin yönünü ve uygunluğunu yerinde değerlendiren elektrik uzmanına doğrulat.",
+ "mistake": "Fotoğrafta birden fazla ürünün aynı çerçevede görünmesini paket adedi gibi yorumlama. İlan bir adet mekanizma için açılmış olabilir. Üreticinin uyum tablosuyla satış kodunu kontrol ettir. Teknik değerlendirmeyi ve montajı yetkili kişiye bırak.",
+ "cost": "Çerçeve takımı ve işçilik",
+ "value": "Eksiksiz bir örnek grubun parça bedelini çıkarıp toplam oda listesine uygula. Söküm, uzman montajı ve teslim kontrolünün fiyata dahil olup olmadığını sor. Siparişle gelen özel renkler için teslim süresini takvimine ekle.",
+ "seller": "Bu ürün koduna hangi çerçeve ve kapaklar dahil, uzmanımın verdiği listedeki eksik kalemleri ayrıca fiyatlandırabilir misiniz?",
+ "question": "Beyaz tonları arasında farkı nasıl anlayabilirim?",
+ "answer": "Renk adının yanında üreticinin seri ve yüzey kodunu iste. Örnekleri duvar boyasıyla yan yana hem gün ışığında hem akşam aydınlatmasında incele.",
+ "check1": "Uzmandan oda listesini aldım.",
+ "check2": "Çerçeve adetlerini ayrı saydım.",
+ "check3": "Yüzey kodunu anahtarla karşılaştırdım."
+}

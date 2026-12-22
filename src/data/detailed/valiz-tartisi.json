@@ -1,0 +1,14 @@
+{
+ "focus": "Valiz sapına oturan askı ve okunabilir sonuç",
+ "trial": "Valiz tartısının askı açıklığını en kalın bavul sapının çevresiyle karşılaştır. Kayış tokasının sapın arkasından geri dönebilmesi için kalan payı düşün. Satıcıdan ekranın sonuç sabitlendikten sonra nasıl göründüğünü gösteren bir kayıt iste. Bavulu yere bıraktıktan sonra rakamı okuyabilecek kadar süre kalıp kalmadığına bak.",
+ "scenario": "Tek başına yolculuk ediyorsan sonucu hafızada tutan bir ekran ikinci bir kişiye ihtiyaç duymadan okumayı kolaylaştırır. Birden fazla bavul hazırlayan bir ailede ise her yeni tartım öncesinde göstergenin başlangıç durumuna döndüğünü görmek ve birimin yanlışlıkla değişmemesi daha önemli olabilir. Çekçekli sap yerine üreticinin tartım için belirttiği taşıma noktasının biçimini esas al.",
+ "mistake": "Ekranda çok sayıda basamak görülmesini hassasiyet kanıtı sanma. Üreticinin açıkladığı hata payını ve geçerli ölçüm aralığını ayrı kontrol et. Bagajını taşıyıcının üst sınırına tam denk getirmek yerine farklar için pay bırak.",
+ "cost": "Yedek pil ve askı kayışı",
+ "value": "Yılda seyrek kullandığın bir tartıda pilin hangi tip olduğunu hatırlamak zor olabilir. Pil kapağındaki bilgiyi ve varış noktasında yedeğinin kolay bulunup bulunmadığını incele. Kayış değiştirilemiyorsa tokasının taşıma sırasında nasıl korunduğunu da sor.",
+ "seller": "Ölçüm tamamlandığında değer ekranda ne kadar kalıyor ve tartı kapatılıp açıldığında son seçtiğim birimi hatırlıyor mu?",
+ "question": "İki bavulu tartıp toplamını bilmek yeterli mi?",
+ "answer": "Rezervasyonunda bagaj hakkının parça başına mı, toplam ağırlık üzerinden mi yazıldığını kontrol et. Her bavulun sonucunu ayrı kaydetmek, eşyaları yeniden dağıtman gerektiğinde hangi çantada yer olduğunu görmeni sağlar.",
+ "check1": "Kayış açıklığını en kalın valiz sapımla karşılaştırdım.",
+ "check2": "Sonuç sabitleme özelliğini ekranda gördüm.",
+ "check3": "Tartım birimini ve pil tipini kontrol ettim."
+}

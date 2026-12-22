@@ -1,0 +1,14 @@
+{
+ "focus": "Tek partinin miktarı ve iki kavrum arasındaki süre",
+ "trial": "Kahve kavurma makinesi için bir haftada tükettiğin kavrulmuş çekirdek miktarını ölç. Satıcıdan örnek bir partinin başlangıçtaki yeşil çekirdek ağırlığını ve işlem sonundaki ağırlığını birlikte öğren. Haftalık ihtiyacını örnekteki son miktara bölüp kaç parti hazırlayacağını hesapla. Küçük parti için önerilen alt sınırı da not et.",
+ "scenario": "Farklı çekirdekleri tadımlık miktarlarda karşılaştırmak istiyorsan küçük partilerin kayıtlarına bak. Bir iş yerinde peş peşe üretim planlıyorsan görevlinin gösteriminde ön hazırlıktan soğutma ve temizliğe kadar geçen süreyi izle. Yeni partiye hangi koşullarda geçilebildiğini üretici açıklamasından öğren.",
+ "mistake": "Hazne kapasitesiyle kullanılması önerilen parti boyunu karıştırma. İlanda gösterilen üst sınırın hangi uygulama koşullarına ait olduğunu sor. Kurulum yeri, havalandırma ve enerji gereksinimlerini satın almadan önce üretici ve yetkili uygulayıcıyla yerinde doğrula.",
+ "cost": "Kurulum ve kayıt yazılımı",
+ "value": "Kavrumları izlemek istiyorsan örnek bir işlem kaydını kendi bilgisayarında açmayı dene. Ek algılayıcı, bağlantı aparatı veya yazılım üyeliği gerekiyorsa fiyatını sor. Kurulum, planlı servis ve sarf parçalarının maliyetlerini ayrı hesapla.",
+ "seller": "Küçük bir partinin tartım sonuçlarını ve makinenin yeniden hazır olmasına kadar geçen süreyi gösteren bir kayıt paylaşabilir misiniz?",
+ "question": "Deneme kavrumlarını daha sonra nasıl karşılaştırırım?",
+ "answer": "Aynı parti çekirdekten alınmış örnekleri etiketle. Kayıtların başlangıç miktarıyla bitiş zamanını eşleştirip aynı demleme yöntemiyle yaptığın tadım notlarını sakla.",
+ "check1": "Haftalık çekirdek tüketimimi tarttım.",
+ "check2": "Örnek partinin çıktısını öğrendim.",
+ "check3": "Kurulum şartlarını uzmanla görüştüm."
+}

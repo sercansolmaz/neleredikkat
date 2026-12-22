@@ -1,0 +1,14 @@
+{
+ "focus": "Mercek görünümü, kumanda eşleşmesi ve hesap devri",
+ "trial": "İkinci el VR gözlüğü için satıcıdan cihazın tam modelini ve depolama seçeneğini gösteren ekranı iste. Üreticinin temizlik ve kullanım talimatlarına uygun hazırlanmış bir örnekte her iki mercekten aynı menü yazısına bak. Görüntüde fark ettiğin kalıcı izleri not et. Kendi gözlüğünle kullanım gereksinimini önceden araştır.",
+ "scenario": "Kabloyla bilgisayara bağlanacağın bir set düşünüyorsan üreticinin sistem gereksinimlerini bilgisayarınla eşleştir. Bağımsız gözlükte ise satıcıdan her iki kumandanın aynı oturumda tanındığını ve menü seçimlerinin kaydedildiğini göstermesini iste. Cihazın şarj ve yüz temas parçalarının durumunu incele.",
+ "mistake": "Yüklü oyun sayısını doğrudan ikinci el cihazın değerine ekleme. Kendi hesabında erişebileceğin içerikleri hizmetin koşullarından doğrula. Önceki sahibin kişisel hesabını teslim almadan cihazın yeni kullanıcı için hazırlanabildiğini satıcıdan göstermesini iste.",
+ "cost": "Yüz pedi ve kumanda yenilemesi",
+ "value": "Değiştirmeyi düşündüğün yüz pedini, kayışları ve eksik kabloyu tek tek fiyatlandır. Aynı sürümle eşleşen tek kumandanın bulunabilirliğini araştır. Batarya durumu belirsizse yetkili servis değerlendirmesinin ücretini sor.",
+ "seller": "Kutuya dahil olan parçaların listesini ve iki kumandanın bağlı göründüğü kişisel bilgiler kapalı menü ekranını paylaşabilir misiniz?",
+ "question": "Kısa denemede sesi de nasıl kıyaslayabilirim?",
+ "answer": "Kendi seçtiğin sade bir tanıtım içeriğini dinle. İki taraftaki ses dengesini ve ses düzeyi düğmelerinin tepkisini gözle. Uyumsuzluk görürsen servis görüşü al.",
+ "check1": "İki merceği ayrı inceledim.",
+ "check2": "Kumandaları aynı oturumda gördüm.",
+ "check3": "Yeni yüz pedini fiyatlandırdım."
+}

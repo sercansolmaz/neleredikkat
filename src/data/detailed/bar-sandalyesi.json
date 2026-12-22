@@ -1,0 +1,14 @@
+{
+ "focus": "Tezgâh altıyla oturma yeri arasındaki açıklık",
+ "trial": "Bar sandalyesi için tezgâhın yerden üst yüzüne kadar olan yüksekliğinin yanında altındaki en alçak noktayı ölç. Çekmece veya kalın taşıyıcı şerit varsa bunu işaretle. Oturduğunda rahat ettiğin başka bir masa ve sandalye çiftinde dizlerine kalan boşluğu örnek al.",
+ "scenario": "Mutfakta uzun kahvaltılar yapıyorsan sırt desteğiyle ayak dayanağını birlikte dene. Dar bir tezgâh önünde kısa molalar için alıyorsan sandalyenin kullanılmadığında ne kadarının içeri girdiğini ölç. Döner modelin sırtı hareket sırasında tezgâha veya yan sandalyeye değebilir.",
+ "mistake": "Ürün kartındaki toplam yüksekliği oturma yüksekliği sanma. Minderli modellerde oturduğunda yüzeyin ne kadar çöktüğünü dene. Ayarlanabilir bir üründe en sevdiğin konumla ayaklığın arasındaki mesafenin değişip değişmediğine bak.",
+ "cost": "Takım adedi ve zemin koruyucu",
+ "value": "İki sandalyeyi yan yana dizerken gövdenin en geniş noktasıyla ayakların açıklığını ayrı değerlendir. Tekli satış fiyatıyla çiftli kutu bedelini karşılaştır. Zemine uygun yedek pabuçların ve kurulumun toplamını öğren.",
+ "seller": "Oturma yüzeyi yüksekliğini, ayaklığa uzaklığı ve tabanın en geniş ölçüsünü ayrı verebilir misiniz?",
+ "question": "Yan yana kaç kişi oturabilir?",
+ "answer": "Tezgâhın kullanılabilir kenarını işaretle. Aday genişliğinde kâğıt parçaları dizip iki kişi yan yana tabak kullanırken gereken dirsek payını gözle. Köşedeki dolap kapağına da yer bırak.",
+ "check1": "Tezgâh altındaki çıkıntıyı ölçtüm.",
+ "check2": "Ayak dayanağını oturarak denedim.",
+ "check3": "Dirsek payını iki kişiyle kontrol ettim."
+}

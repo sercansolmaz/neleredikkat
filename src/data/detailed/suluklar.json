@@ -1,0 +1,14 @@
+{
+ "focus": "Suluk kapağının sökülebilen parçaları",
+ "trial": "Bir suluk seçerken gövdenin yanında kapağın içini de gör. Üreticinin parça şemasında pipet, valf, conta ve ağızlığın hangilerinin birbirinden ayrıldığını işaretle. Bir parçayı kaybettiğinde yenisini alabilmek için kapağın tam kodunu bul. Aynı marka içinde birbirine benzeyen kapakların hangi şişelerle eşleştiğini karşılaştır.",
+ "scenario": "Masada oturarak kullanan küçük bir çocuk için iki yandaki kulpları kavramak ve suluğu kendi başına bırakabilmek önemli olabilir. Dışarıda bakım çantasına koyacağın bir sulukta ise ağızlığın kapandığında dış yüzeylere değmemesi ve kapağın çantanın içinde yanlışlıkla açılmaması öne çıkar. Hangi tasarımı seçersen seç üreticinin yaş ve gözetim açıklamasına bak.",
+ "mistake": "Tek parça gibi görünen bir kapağın içinde birbirine geçirilen parçalar bulunabilir. İlandaki kolay temizlenir ifadesine dayanmak yerine üreticinin bakım şemasını aç. Her temizlikte ayırman gereken parçaları orada say.",
+ "cost": "Değişebilir valf ve pipet",
+ "value": "Gövdeyi uzun süre kullanmak istiyorsan yedek setin hangi parçaları içerdiğini öğren. Kısa ve uzun gövdeler için pipet boyları farklıysa evdeki başka şişenin parçasını kullanabileceğini varsayma. Kapağın komple bedeliyle yalnız aşınan parçanın bedelini karşılaştır.",
+ "seller": "Sattığınız sulukla aynı ürün serisine ait yedek ağızlık ve iç valf paketlerini ayrı ayrı gösterebilir misiniz?",
+ "question": "İlanda belirtilen hacim çantaya sığıp sığmayacağını anlatır mı?",
+ "answer": "Aynı miktarı alan iki gövdeden biri kısa ve geniş, diğeri uzun ve dar olabilir. Çantanın bölmesini kapak ve kulpların en geniş noktasına göre ölç. Koruyucu kapak açıldığında ihtiyaç duyulan boşluğu da hesaba kat.",
+ "check1": "Kapağın içindeki ayrılabilir parçaları saydım.",
+ "check2": "Ağızlık kodunu şişenin tam serisiyle karşılaştırdım.",
+ "check3": "Kulplar dahil dış ölçüyü bakım çantasında kontrol ettim."
+}

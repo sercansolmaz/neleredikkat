@@ -1,0 +1,14 @@
+{
+ "focus": "Klavye ön kenarıyla desteğin sıkışmış yüksekliği",
+ "trial": "Bilek desteği ararken klavyenin masaya bakan ön kenar yüksekliğini ayakları günlük kullandığın konumdayken ölç. Masanın kenarıyla boşluk tuşu arasına ne kadar alan kaldığını not et. Mağazada örnek desteğin üzerine elini dinlenirken bıraktığında malzemenin nasıl çöktüğüne ve klavyeye yaklaşabildiğin mesafeye bak.",
+ "scenario": "Sayısal tuş takımı bulunan geniş bir klavyede desteğin yazı alanının önüne mi yoksa tüm klavyeye mi hizalanacağını düşün. Fare için ayrı bir parça arıyorsan geniş hareketler yaptığında altlığın kenarıyla desteğin çakışmadığını dene. Kalem tablet kullanırken parçayı kolayca kenara alabiliyor musun kontrol et.",
+ "mistake": "Yüksekliğe yalnızca kutuda verilen en kalın noktadan karar verme. Yuvarlatılmış ön kenar ve yumuşak dolgu elinin temas ettiği bölümde farklı hissedilebilir. Kendi masanın kaplamasına yakın bir yüzeyde tabanın kayıp kaymadığını dene.",
+ "cost": "Yüzey kılıfı ve takım fiyatı",
+ "value": "Kumaş kaplı bir desteğin kılıfı ayrılmıyorsa üreticinin temizlik yöntemini oku. Klavyeyle aynı uzunlukta olmayan hazır takımların fiyatını ayrı fare ve klavye destekleriyle kıyasla. Seyahate götüreceğin parçayı ayrıca ölç.",
+ "seller": "Ön ve arka kenarın yüksekliklerini, kaydırmaz taban dahil toplam derinliği paylaşabilir misiniz?",
+ "question": "Klavyemin altına girmesi gereken bir bağlantı var mı?",
+ "answer": "Bazı aksesuarlar yalnızca belirli klavye serilerine göre biçimlendirilir. Alt görünüşü inceleyip klipssiz kullanımın desteklenip desteklenmediğini ürün açıklamasında bul.",
+ "check1": "Ön kenarı kullanım konumunda ölçtüm.",
+ "check2": "Dolguyu elimle karşılaştırdım.",
+ "check3": "Fare hareketine yer bıraktım."
+}

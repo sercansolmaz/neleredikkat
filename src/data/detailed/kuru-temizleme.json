@@ -1,0 +1,14 @@
+{
+ "focus": "Giysi tesliminde leke ve aksesuar kaydı",
+ "trial": "Kuru temizleme hizmetine götüreceğin giysiyi aydınlık bir yerde askıya as. Lekenin yerini belli eden bir genel fotoğraf ve dokuyu gösteren bir yakın çekim al. Bakım etiketini görevliyle birlikte okuyup daha önce lekeye uyguladığın işlemleri anlat. Teslim fişinde leke yerinin nasıl tarif edildiğini kontrol et.",
+ "scenario": "İki parçalı takımda ceket ve pantolon için işlem önerisini birlikte sor. Özellikle aynı kumaştaki ton farkının nasıl değerlendirileceğini öğren. Boncuk işlemeli bir davet kıyafetinde ise çıkarılabilen kemeri, yedek düğmeleri ve sökülmüş süsleri tek tek kaydettir. Teslim alırken aynı listeyi kullan.",
+ "mistake": "Kasada söylenen teslim günüyle özel bir leke incelemesinden sonraki teslim günü farklı olabilir. Giysiye ihtiyaç duyacağın tarihi belirt. Ek işlem önerilirse sana hangi aşamada haber verileceğini ve onay vermediğinde nasıl teslim alacağını sor.",
+ "cost": "Parça başı ücret ve son ütü",
+ "value": "Kısa palto, uzun kaban ve çıkarılabilir astar gibi farklı kalemlerin nasıl fiyatlandığını öğren. Ütü, askılı paketleme ve adresten alım ücretlerini ayrı kontrol et. Tekrar inceleme gerektiğinde uygulanacak ücretlendirmeyi not et.",
+ "seller": "Teslim fişine sol manşetteki lekenin yerini, kemeri ve mevcut düğme eksiğini birlikte yazabilir misiniz?",
+ "question": "Giysiyi paketten çıkarmadan teslim almak yeterli mi?",
+ "answer": "Mümkünse askıda görüp önceden işaretlenen alanları kontrol et. Yaka biçimine, astarın duruşuna ve birlikte verdiğin aksesuarların tamlığına bak.",
+ "check1": "Leke yerini fotoğrafladım.",
+ "check2": "Aksesuarları fişe yazdırdım.",
+ "check3": "Son teslim gününü netleştirdim."
+}

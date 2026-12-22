@@ -1,0 +1,14 @@
+{
+ "focus": "Başlık serisi ve gövdeyi tutuş biçimi",
+ "trial": "Elektrikli törpü ararken el, ayak veya tırnak bakımı için sunulan serileri ambalajdaki kullanım amacına göre ayır. Yan yana görünen başlıkların görevlerini üreticinin açıklamasından oku. Kapalı bir teşhir örneğini eline alıp tutma bölümünün kalınlığını, ağırlık dağılımını ve ayar düğmelerinin konumunu incele.",
+ "scenario": "Evde yalnızca belirli bir iş için alıyorsan ihtiyaç duyduğun ucun tek başına yenilenebildiği bir seti araştır. Seyahat için düşünüyorsan başlıklar kutuya dizildiğinde birbirlerine temas edip etmediklerine ve gövdenin kapağı takılı boyuna bak. Şarj adaptörünün çantada kaplayacağı yeri ölç.",
+ "mistake": "Birbirine benzeyen uçları sadece fotoğrafa bakarak eşleştirme. Yedek başlığın bağlantı kodunu, desteklenen gövde listesini ve tek kullanımlık parçaları üretici belgesinden öğren. Ürünün hangi yüzeylere yönelik olduğuyla ilgili açıklamayı kendi ihtiyacınla karşılaştır.",
+ "cost": "Yedek uç ve bakım aksesuarı",
+ "value": "Setteki sarf parçalarının sayısını çıkar. Yenileme paketinde elindeki cihazla uyumlu kaç uç bulunduğuna bak. Üreticinin önerdiği bakım fırçası ve saklama kutusu ayrı satılıyorsa toplam maliyete ekle.",
+ "seller": "Seçtiğim gövdenin uyumlu yedek başlıklarını ve ambalajdaki kullanım amacı açıklamalarını gönderebilir misiniz?",
+ "question": "Kablolu ve şarjlı gövdeleri mağazada nasıl karşılaştırabilirim?",
+ "answer": "Kapalı örnekleri sırayla tut. Kablo çıkışının bileğine göre konumuna ve şarjlı gövdede ağırlığın hangi noktada toplandığına bak.",
+ "check1": "Başlıkların kullanım alanını okudum.",
+ "check2": "Tutma bölümünü elimde karşılaştırdım.",
+ "check3": "Sarf parçasının kodunu doğruladım."
+}

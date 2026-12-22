@@ -1,0 +1,14 @@
+{
+ "focus": "Masa ve dolapların birlikte kapladığı alan",
+ "trial": "Ofis mobilya setleri arasında seçim yaparken masanın dış sınırını zeminde kâğıt bantla işaretle. Kesonun çekmecesi açıkken sandalyenin nereye kadar geri gidebildiğini gör. Masaya bir ziyaretçi sandalyesi ekle ve dosya dolabına giden yolu yeniden yürü. Duvar dibindeki süpürgelik payını plana ekle.",
+ "scenario": "Müşteri ağırlanan bir odada karşılıklı oturduğunuzda ön panelin misafirin dizlerine ne kadar yer bıraktığı önemli. Ortak çalışma alanında ise yan yana iki masanın birleştiği kenarlara bak. Ayakların yerleşimi ve kablo çıkışlarının yönü ortak ekran koyacağın yeri değiştirebilir.",
+ "mistake": "Görseldeki dönüşlü masanın iki yönde de kurulabileceğini varsayma. Oturan kişinin bakış açısından uzantının yönünü gösteren bir kroki iste. Alt tabladaki hazır deliklerin alternatif kuruluma uygunluğunu teyit et.",
+ "cost": "Kat teslimi ve kurulum kapsamı",
+ "value": "Dolap rafları, masa altı kablo sepetleri ve çekmece kilitlerini teklif üzerinde ayrı ayrı işaretle. Üst kata taşıma, ambalaj toplama ve ikinci bir kurulum ziyareti için çıkabilecek ücretleri de toplam bedele ekle.",
+ "seller": "Teklifteki parça kodlarını ve her parçanın kurulu dış ölçülerini aynı çizimde görebilir miyim?",
+ "question": "İleride aynı takıma bir masa daha ekleyebilir miyim?",
+ "answer": "Serinin tekil satış koşullarını ve tabla dekor kodunu öğren. Mevcut masayla aynı hizada durması için tabla kalınlığıyla birlikte yerden üst kenara kadar olan yüksekliği karşılaştır.",
+ "check1": "Kesonun açılma alanını çizdim.",
+ "check2": "Masa dönüş yönünü doğruladım.",
+ "check3": "Teklifteki rafları saydım."
+}

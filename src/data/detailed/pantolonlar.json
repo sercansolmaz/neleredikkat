@@ -1,0 +1,14 @@
+{
+ "focus": "İç bacak boyu ve belin oturduğu yükseklik",
+ "trial": "Pantolonlar için beden araştırmasına en rahat ettiğin modeli düz bir zemine sererek başla. Düğmesini kapatıp bel bandını germeden iki yan arasını ölç. Ağ birleşiminden paça ucuna kadar iç dikişi takip et. Ön ağ yüksekliğini de kaydet ve satıcının bitmiş ürün ölçüleriyle karşılaştır.",
+ "scenario": "Ofiste uzun süre oturuyorsan deneme kabininde bir sandalyeye oturup bel bandının yerini ve ceplerin açılma miktarını kontrol et. Geniş paçalı bir modeli farklı ayakkabılarla kullanacaksan en sık giydiğin iki taban yüksekliğinde paçanın nerede bittiğine bak. Arkadan da fotoğraf çek.",
+ "mistake": "Beden tablosundaki vücut çevresini düz zeminde tek taraftan aldığın genişlikle doğrudan karşılaştırma. Tablonun vücuda mı giysiye mi ait olduğunu öğren. Lastikli bellerde serbest durumdaki ölçüyle esneme aralığını ayrıca iste.",
+ "cost": "Paça tadilatı ve dikiş ayrıntısı",
+ "value": "Kısaltma gerekiyorsa paça ucundaki fermuarın, yırtmacın veya orijinal denim dikişinin korunup korunamayacağını terziye sor. İki farklı boy satılıyorsa tadilatlı seçeneğin maliyetini hazır boyun teslim bedeliyle karşılaştır.",
+ "seller": "Seçtiğim bedende ön ağ yüksekliğiyle birlikte diz hizasındaki ve paça ucundaki düz genişliği paylaşır mısınız?",
+ "question": "Aynı beden iki pantolon neden farklı uzunlukta görünüyor?",
+ "answer": "Belin vücutta oturduğu yer ve ağ kesimi paçanın duruşunu etkiler. İki modeli aynı ayakkabıyla deneyip iç bacak ölçüsünü ve bel konumunu beraber değerlendir.",
+ "check1": "Referans pantolonumun iç dikişini ölçtüm.",
+ "check2": "Tablonun ölçü türünü öğrendim.",
+ "check3": "Otururken ceplerin duruşuna baktım."
+}

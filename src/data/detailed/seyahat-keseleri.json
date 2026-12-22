@@ -1,0 +1,14 @@
+{
+ "focus": "Büzgü hattının altında kalan gerçek boy",
+ "trial": "Seyahat keseleri ararken içine koyacağın en uzun şişe veya ayakkabıyı ölç. Keseyi kapatmak için ayrılan büzgü payını üst uzunluktan çıkar. Ürün kalınlaştıkça kumaşın yanlara açılıp boydan ne kadar kaybettiğini görmek için benzer ölçüde dolu bir örnek iste.",
+ "scenario": "Yolculuk sonunda giyilmiş çamaşırları ayrı tutacaksan kirli ve temiz keselerini dokunarak veya renklerinden ayırabilmek işe yarar. Bakım şişelerini taşımak içinse iç astarın silinebilirliğini ve taban dikişini incele. Yalnızca dış kumaşın özelliğinden sıvı geçişi hakkında sonuç çıkarma.",
+ "mistake": "Düz zeminde ölçülen en, dolu kesenin alabileceği en geniş eşyanın çapı olmayabilir. Bir çift ayakkabıyı yan yana mı yoksa ayrı ayrı mı yerleştireceğini belirle. Taban körüğü bulunup bulunmadığına bak.",
+ "cost": "İç astar ve tekli boy seçimi",
+ "value": "Hazır setteki her keseye bir kullanım alanı ata. Aynı boydan birkaç tane gereken durumda iki karma setle tekli seçenekleri fiyatlandır. İç astar uzun süre kurumaya ihtiyaç duyuyorsa kısa aktarmalarda koyacağın yedek keseyi düşün.",
+ "seller": "Büzgü kapandığında kullanılabilen boyu ve açık halde taban körüğünün derinliğini paylaşabilir misiniz?",
+ "question": "Saten bir kesede küçük aksesuarlar kaybolur mu?",
+ "answer": "Boş örneği kapatıp büzgünün ortasında kalan aralığa bak. Küçük küpe veya bağlantı parçaları için ayrı fermuarlı bir göz bulunan seçenekleri incele.",
+ "check1": "Büzgü payını ölçüden çıkardım.",
+ "check2": "Ayakkabıları birlikte yerleştirdim.",
+ "check3": "Astarın bakım bilgisini okudum."
+}

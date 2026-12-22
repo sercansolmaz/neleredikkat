@@ -1,0 +1,14 @@
+{
+ "focus": "Teklifte oda oda hazırlık ve teslim kapsamı",
+ "trial": "Boya badana hizmeti için keşif sırasında her odada yapılacak işleri yaz. Duvarların yanında tavanı, kapı kasalarını, süpürgelikleri ve pencere çevresini ayrı kalemler halinde göster. Tamir bekleyen yüzeyleri işaretleyip ustadan hangi hazırlığın teklifine dahil olduğunu aynı listeye eklemesini iste.",
+ "scenario": "Eşyalı evde çalışılacaksa mobilyaların kim tarafından taşınacağını, korunacağını ve yerine konacağını belirle. Boş bir eve taşınmadan önce boya yaptırıyorsan zemin temizliği ve diğer ekiplerin giriş tarihleriyle boya ekibinin teslim gününü eşleştir. Teslim sonrası rötuş için zaman bırak.",
+ "mistake": "Evin brüt metrekaresine bakılarak verilen iki fiyatı doğrudan kıyaslama. Tavan yüksekliği ve boyanmayacak sabit dolaplar yüzey miktarını değiştirir. Koyu renkten açık renge geçilecek duvarlarda ek kat gerekirse nasıl fiyatlandırılacağını sor.",
+ "cost": "Yüzey onarımı ve ek kat",
+ "value": "Seçtiğin boya serisini, renk kodunu ve planlanan kat sayısını teklif üzerinde gör. Malzeme alımı sana aitse ustanın hazırladığı miktar listesini kullan. Açılmamış kutuların ve rötuş için kalan boyanın teslimini konuş.",
+ "seller": "Bir odada örnek renk uygulaması, duvar onarımları ve iş bitimi temizliği toplam fiyata dahil mi?",
+ "question": "İş sonunda odayı nasıl kontrol edebilirim?",
+ "answer": "Ustayla birlikte gün ışığında ve normal oda aydınlatmasında yüzeylere bak. Anahtar çevreleri, köşeler ve eski tamir yerlerindeki renk farklarını oda listene işleyip rötuş gününü belirle.",
+ "check1": "Boyanacak yüzeyleri odalara ayırdım.",
+ "check2": "Ek kat ücretini netleştirdim.",
+ "check3": "Teslim kontrolü için gün belirledim."
+}

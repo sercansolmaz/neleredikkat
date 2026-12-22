@@ -1,4 +1,5 @@
 'use client';
+import { PRODUCTS } from '@/data/products';
 
 import React, { useState, useEffect, useMemo } from 'react';
 import { ChecklistItem } from '@/types/guide';
@@ -105,6 +106,12 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
   const [isLoaded, setIsLoaded] = useState(false);
   const [shareLabel, setShareLabel] = useState<string | null>(null);
 
+  const [celebrate, setCelebrate] = useState(false);
+  useEffect(() => {
+    if (!PRODUCTS.some(p=>p.slug===guideSlug)) return;
+    fetch('/api/weekly?guide='+encodeURIComponent(guideSlug),{method:'POST'}).catch(()=>{});
+  },[guideSlug]);
+
   // Load from localStorage on client mount
   useEffect(() => {
     try {
@@ -123,6 +130,7 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
   // Toggle item
   const toggleItem = (id: string) => {
     const updated = { ...checkedIds, [id]: !checkedIds[id] };
+    setCelebrate(items.every(x=>updated[x.id]));
     setCheckedIds(updated);
     try {
       localStorage.setItem(storageKey, JSON.stringify(updated));
@@ -133,6 +141,7 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
 
   // Reset checklist
   const resetChecklist = () => {
+    setCelebrate(false);
     setCheckedIds({});
     try {
       localStorage.removeItem(storageKey);
@@ -219,13 +228,17 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
   return (
     <div id="checklist" className="bg-white dark:bg-slate-800/90 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 sm:p-7 shadow-sm">
 
+      {celebrate && isAllCompleted && <div className="nd-party" role="status" onAnimationEnd={e=>{if(e.target===e.currentTarget)setCelebrate(false)}}>
+        <strong>Liste tamamlandı!</strong>
+        {Array.from({length:18},(_,i)=><i key={i} style={{transform:'rotate('+i*20+'deg) translateY(-100px)'}}/>)}
+      </div>}
       {/* Header & Progress Stats */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-5 border-b border-slate-100 dark:border-slate-700">
         <div>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <span>Uygulanabilir Kontrol Listesi</span>
             {isAllCompleted && (
-              <span className="text-xs bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 font-semibold px-2.5 py-1 rounded-full flex items-center gap-1 animate-bounce print:hidden">
+              <span className="text-xs bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 font-semibold px-2.5 py-1 rounded-full flex items-center gap-1 print:hidden">
                 <Sparkles className="w-3.5 h-3.5" />
                 Tamamlandı!
               </span>
@@ -403,6 +416,11 @@ export default function InteractiveChecklist({ guideSlug, guideTitle, categorySl
               <Share2 className="w-4 h-4" />
               Sonucu Paylaş
             </button>
+            <a className="text-sm font-bold underline underline-offset-4" target="_blank" rel="noopener noreferrer"
+              href={'https://wa.me/?text='+encodeURIComponent([guideTitle,...items.map(x=>(checkedIds[x.id]?'☑ ':'☐ ')+x.text),
+                'https://neleredikkat.com/'+categorySlug+'/'+guideSlug+'/#checklist'].join('\n'))}>
+              Listeyi WhatsApp’ta paylaş
+            </a>
             <button
               onClick={printDecisionFile}
               className="inline-flex items-center gap-2 bg-white dark:bg-slate-700 border border-slate-300 dark:border-slate-600 hover:border-emerald-500 text-slate-700 dark:text-slate-200 text-sm font-bold px-5 py-2.5 rounded-xl transition-colors"

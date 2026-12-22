@@ -1,0 +1,14 @@
+{
+ "focus": "Döşeme planı ve görünür kesimlerin yeri",
+ "trial": "Fayans ustasıyla keşifte odanın kapısından görünen duvarı belirle. Seçtiğin karonun gerçek ölçüsünü ve desen yönünü paylaş. Ustadan ilk sırayı ve son sırada kalacak kesimleri çizimde göstermesini iste. Nişler, pencere çevresi ve kapı kenarlarındaki küçük parçaların görünüşünü önceden değerlendir.",
+ "scenario": "Desenli bir mutfak arası yaptırıyorsan görselin başlangıç ve bitiş yerini prizlerle dolap çizgileri üzerinde incele. Zemini de yenilenen bir banyoda hazırlık işlerini kimin üstleneceğini ve diğer uzmanların hangi sırada geleceğini netleştir. Kullanılan sistemin mekâna uygunluğu için ilgili uzmanlardan görüş al.",
+ "mistake": "Metrekare ücretine delik açma, köşe profili ve eski kaplama sökümünün dahil olduğunu varsayma. Özel kesim yapılacak noktaları fotoğrafta işaretle. Aynı işaretli listeyi teklif aldığın tüm ustalarla paylaş.",
+ "cost": "Kesim, hazırlık ve kalan kutular",
+ "value": "Malzemeleri kimin satın alacağını ve uygulama öncesi hazırlığın hangi bedelle yapıldığını yazdır. Desen eşleştirmesi için öngörülen fazla miktarı ustaya açıklat. İş bitiminde aynı üretim partisinden ayrılacak yedek karoları belirle.",
+ "seller": "İlk sırayı ve görünür iki köşeyi çizimde gösterebilir misiniz, teklifte hangi kesimler ayrıca ücretli?",
+ "question": "Önceki iş fotoğraflarında neye bakabilirim?",
+ "answer": "Uzak açıdan bitmiş odayı gördükten sonra kapı kenarı, niş ve profil birleşimlerinin yakın planlarını iste. Kendi seçtiğine benzer boy ve desenle yapılmış bir iş ara.",
+ "check1": "Görünür kesimleri çizimde gördüm.",
+ "check2": "Köşeleri teklif listesine aldım.",
+ "check3": "Yedek karoları belirledim."
+}

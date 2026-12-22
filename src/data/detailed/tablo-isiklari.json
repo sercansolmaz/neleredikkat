@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeve çıkıntısı ve yüzeydeki yansıma",
+ "trial": "Tablo ışıkları için çerçevenin dış genişliğini ve duvardan öne doğru ne kadar çıktığını ölç. Aydınlatmak istediğin görünür resim alanını ayrıca kaydet. Ürün çiziminde kolun öne uzandığı noktayı bul. Benzer bir çerçevede ışığın üst kenar altında gölge oluşturup oluşturmadığını mağaza görevlisine gösterterek incele.",
+ "scenario": "Camlı bir baskı salondaki koltuğun karşısında asılıysa oturduğun noktadan yansıma görünüp görünmediğine odaklan. Dokulu bir tuvalde fırça izlerinin belirginliği ışığın geliş yönüyle değişebilir. Orijinal veya hassas bir eser için aydınlatma seçimini eser koruma uzmanıyla değerlendir.",
+ "mistake": "Lambanın uzunluğunu tablo enine oranlamakla yetinme. Tanıtım örneğinin hangi yükseklikte ve hangi çerçeve boyunda çekildiğini öğren. Özellikle alt köşelerle üst ortanın aydınlığı arasındaki farkı aynı görüntüde incele.",
+ "cost": "Bağlantı, kumanda ve montaj",
+ "value": "Çerçeveye veya duvara uygunluğu teslimden önce uzman montaj ekibine doğrulat. Kumanda ve ışık ayarının temel pakette bulunup bulunmadığını sor. Şarjlı bir seçenekte lambanın yerinden alınması için gereken erişimi hesaba kat.",
+ "seller": "Bu tablo boyuna yakın camlı bir örnekte önden ve oturma hizasından çekilmiş görüntü paylaşabilir misiniz?",
+ "question": "Aynı duvarda iki tabloyu nasıl planlayabilirim?",
+ "answer": "İki çerçeve arasındaki boşluğu ölç. Lambaları bağımsız ayarlamanın ve yan yana açıkken ışıkların kesiştiği bölümü kontrol etmenin mümkün olup olmadığını mağazada incele.",
+ "check1": "Çerçeve derinliğini ölçtüm.",
+ "check2": "Koltuk hizasındaki yansımaya baktım.",
+ "check3": "Alt köşeleri örnekte karşılaştırdım."
+}

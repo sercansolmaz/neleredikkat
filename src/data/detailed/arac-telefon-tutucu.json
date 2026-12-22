@@ -1,0 +1,14 @@
+{
+ "focus": "Kılıfla birlikte telefonun kavranması",
+ "trial": "Telefonunun enini ve kalınlığını her gün kullandığın kılıfla ölç. Arka tarafta kamera çıkıntısı, kartlık veya halka varsa onun yerini de çiz. Tutucunun ürün fotoğrafındaki destek noktalarını bu çizimin üstüne işaretle. Yan çeneler ses düğmelerine, alt ayaklar şarj bağlantısına denk geliyor mu kontrol et.",
+ "scenario": "Aracını farklı telefon kullanan biriyle paylaşıyorsan çenelerin en dar ve en geniş açıklıklarını iki cihazla da karşılaştır. Yalnız kendi telefonunu kullanıyorsan her seferinde kılıfı sökmeden yerine oturtabilmek daha önemli olabilir. Manyetik modelde gereken halkanın kutudan çıkıp çıkmadığını ve kılıf üreticisinin bağlantı biçimiyle uyumu nasıl tarif ettiğini öğren.",
+ "mistake": "Araç içindeki bütün havalandırma kanallarının aynı biçimde olduğunu varsayma. Satıcının uyum görselinde kanalın yatay, dikey veya yuvarlak oluşuna ve bağlantı noktasının derinliğine bak.",
+ "cost": "Ek bağlantı ayağı ve uyumlu kılıf",
+ "value": "İki otomobil arasında geçiş yapıyorsan yalnızca ikinci bir taban almanın mümkün olup olmadığını sor. Kafanın tabandan ayrılamadığı bir modelde bütün düzeneği yeniden satın almak gerekebilir. Telefonu yakında değiştireceksen kavrama aralığının düşündüğün yeni boyu da kapsadığını doğrula.",
+ "seller": "Kılıflı telefonun maksimum kalınlığını ve alt destekler arasında şarj kablosuna kalan boşluğu ölçebilir misiniz?",
+ "question": "Ürün fotoğrafından araç içindeki duruşu anlayabilir miyim?",
+ "answer": "Çekim açısı konsoldaki boşlukları olduğundan geniş gösterebilir. Araç park halindeyken, görüşü ve araç kumandalarını engellemeyen bir konum bulunabildiğini kendi oturuşunda kontrol et. Araç üreticisinin aksesuar yerleşim uyarılarını esas al.",
+ "check1": "Telefonu kamera çıkıntısı ve kılıfıyla ölçtüm.",
+ "check2": "Desteklerin düğmelere ve şarj girişine denk gelmediğini gördüm.",
+ "check3": "Bağlantı ayağının konsol biçimiyle uyumunu doğruladım."
+}

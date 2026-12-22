@@ -1,0 +1,14 @@
+{
+ "focus": "Antrenman çorabıyla kalıp ve kapama denemesi",
+ "trial": "Çocuk spor ayakkabısı bakarken çocuğun antrenmanda giydiği çorabı yanında götür. Mağazada her iki ayağını da ölçtürüp seçilen modelin kendi beden tablosuyla karşılaştır. İki ayakkabıyı birlikte giydiğinde nerede bolluk veya sıkışma hissettiğini çocuğun kendi sözleriyle anlatmasını iste.",
+ "scenario": "Okulda beden eğitimi dersine tek başına hazırlanacaksa ayakkabıyı kendisinin açıp kapatmasını izle. Kulüp antrenmanı için alışveriş yapıyorsan önce antrenörden kullanılan zemini ve salonun tabanla ilgili kabul koşullarını öğren. İki kullanım için aynı modelin uygunluğunu mağazada birlikte değerlendirin.",
+ "mistake": "Ayak uzunluğunu gösteren tabloyla çıkarılabilir iç taban ölçüsünü birbirine karıştırma. Satıcının hangi veriyi paylaştığını sor. Sadece gelecek dönem de giyilsin diye büyük numaraya geçmeden önce yürürken ayakkabının topukta nasıl durduğuna bak.",
+ "cost": "Ders için ikinci çift ve değişim",
+ "value": "Spor salonu yalnızca içeride kullanılan bir çift istiyorsa bütçeyi buna göre ayır. Çevrim içi siparişte farklı numarayla değişimin kargo bedelini ve denenmiş ürün için mağazanın açıkladığı koşulları incele.",
+ "seller": "Bu renk seçeneğindeki taban salonun istediği özelliği taşıyor mu ve hangi ölçü tablosunu kullanmalıyız?",
+ "question": "Aynı markada eski numarayı yeniden alabilir miyim?",
+ "answer": "Eski ayakkabının model kodunu yeni seriyle karşılaştır. Burun biçimi ve genişlik farklı olabilir. Çocuğun güncel ölçüsünü temel alarak yeni çifti ayrıca denet.",
+ "check1": "Antrenman çorabını yanıma aldım.",
+ "check2": "İki ayağı da ölçtürdüm.",
+ "check3": "Salonun taban koşullarını öğrendim."
+}

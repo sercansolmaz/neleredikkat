@@ -1,0 +1,14 @@
+{
+ "focus": "Baş bandı ayarı ve sınıf uygulamasıyla uyum",
+ "trial": "Çocuk kulaklığı için öncelikle okulun kullandığı tablet veya bilgisayardaki bağlantı seçeneklerini belirle. Çocuğun kulaklığı yardım almadan takabildiğini ve baş bandını kendi ölçüsüne getirebildiğini mağaza örneğinde gözle. Gözlük takıyorsa yastıkların sap üstünde nasıl oturduğunu ve çıkarırken gözlüğün hareketini kontrol et.",
+ "scenario": "Canlı derslerde kullanılacaksa deneme toplantısına katılıp mikrofonun uygulamada seçilebildiğini doğrula. Yolculukta kullanılacak bir modelde kılıfın çantaya sığması ve kablolu bağlantı seçeneği önemli olabilir. Her iki durumda da yaş bilgisiyle ses sınırlama özelliklerinin hangi bağlantılarda geçerli olduğunu üretici belgesinden oku.",
+ "mistake": "Ambalajdaki çocuk görselinden ürünün bütün ayarlarının çocuğuna uygun olduğu sonucunu çıkarma. Sesle ilgili özelliklerin çalışma koşullarını ve yetişkin denetimi seçeneklerini öğren. Çocuğunun işitmesiyle ilgili bireysel sorularını sağlık uzmanına danış.",
+ "cost": "Yedek ped ve bağlantı aparatı",
+ "value": "Okul cihazıyla uyum için ek adaptör gerekiyorsa mikrofonun da desteklendiğini doğrula. Kablo veya yastıklar ayrı satılıyorsa bedellerini öğren. Saklama kutusuna isim yazılabilecek bir alan bulunup bulunmadığını kontrol et.",
+ "seller": "Kablolu ve kablosuz kullanımda ses sınırı özelliklerini açıklayan belgeyi ve mikrofon destek listesini paylaşabilir misiniz?",
+ "question": "Deneme dersinde öğretmenden ne öğrenebilirim?",
+ "answer": "Örnek bir cümlenin karşıya anlaşılır ulaşıp ulaşmadığını sor. Çocuğun konuşurken mikrofonu sürekli eliyle tutması gerekip gerekmediğini ve sesi kapatma düğmesini bulabildiğini gözle.",
+ "check1": "Gözlükle birlikte uyumu denedim.",
+ "check2": "Ders uygulamasında mikrofonu seçtim.",
+ "check3": "Üretici açıklamasını inceledim."
+}

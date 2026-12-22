@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanım alışkanlığına göre şişe ve pompa seçimi",
+ "trial": "Şampuanın büyük boyuna geçmeden önce elindeki şişenin ne kadar sürede tükendiğini not et. Ürünü evde kaç kişinin kullandığını ve aynı dönemde başka bir şişenin dönüşümlü kullanılıp kullanılmadığını yaz. Yeni ambalajı açtıktan sonraki kullanım bilgisiyle bu süreyi karşılaştır.",
+ "scenario": "Ortak banyoda aynı ürünü kullanan birkaç kişi için tek elle basılan geniş tabanlı bir şişe pratik olabilir. Spor çantasına sık sık şampuan koyuyorsan kapağın çantada açılmaması ve pompanın tekrar kilitlenebilmesi fazladan hacimden daha değerli olabilir.",
+ "mistake": "Seri adı ve şişe rengi aynı diye yeni ambalajdaki ürünün eskisiyle birebir aynı olduğunu kabul etme. Saç bakım serisindeki şampuanla kremi ayırt et. Güncel içerik listesini ve kullanım açıklamasını kendi şişenle yan yana oku.",
+ "cost": "Pompalı ambalaj ve yeniden dolum",
+ "value": "Yedek paketin maliyetini hesaplarken içine boşaltılacağı uyumlu şişeyi ilk alışverişe ekle. Sonraki alımlarda yalnızca dolum miktarını esas al. Farklı paketlerdeki net miktarların aynı ölçü biriminde yazıldığına dikkat et.",
+ "seller": "Büyük boy şişe pompasıyla mı gönderiliyor ve pompa açıkken toplam yüksekliği ne kadar?",
+ "question": "İkili paket gerçekten daha uzun gider mi?",
+ "answer": "İki şişenin de şampuan olup olmadığına ve her birinin net hacmine bak. Tanıtım görselindeki küçük hediye bakım ürününü tüketebileceğin şampuan miktarına ekleme.",
+ "check1": "Bitirdiğim şişenin süresini hesapladım.",
+ "check2": "Pompanın rafıma sığacağını ölçtüm.",
+ "check3": "Setteki şampuan miktarını ayırdım."
+}

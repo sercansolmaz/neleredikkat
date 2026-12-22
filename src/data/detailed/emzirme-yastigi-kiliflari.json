@@ -1,0 +1,14 @@
+{
+ "focus": "İç kıvrım ve fermuar yönüyle kalıp eşleştirme",
+ "trial": "Emzirme yastığı kılıfları için mevcut yastığının etiketinden üretici ve model adını bul. Orijinal kılıfı düz zeminde germeden ölç. En geniş dış boyu, iki ucun arasındaki açıklığı ve iç kıvrımdaki dikişin yönünü kaydet. Satıcıdan aynı ölçülerin yer aldığı bir kalıp çizimi iste.",
+ "scenario": "Gün içinde sık değişim yapıyorsan fermuarın köşeden köşeye ne kadar açıldığını incele. Yastığını seyahate götürüyorsan az yer kaplayan bir yedeği ve küçük saklama kesesini birlikte ölç. Farklı dolgularda kılıfın nasıl oturduğunu gösteren örneğin senin modeline ait olduğundan emin ol.",
+ "mistake": "Yalnızca hilal biçimine veya genel beden adına göre karar verme. Kalın orta bölümün gerektirdiği yan dikiş payı farklı olabilir. Üreticinin belirttiği kullanım amacı ve kılıf uyumunu doğrula. İlanda görünen yastığın fiyata dahil olup olmadığını ayrıca oku.",
+ "cost": "Yıkama sıklığı ve yedek adet",
+ "value": "Kumaşın bakım etiketini ve varsa yıkama sonrası boy değişimi açıklamasını incele. İki temizlik arasında kaç kılıf kullandığını hesapla. Aynı uyumlu modelin çift paketini tekli siparişlerle karşılaştır. Fermuar koruma parçasının iki sürümde de bulunmasına bak.",
+ "seller": "Yastığımın model koduna uygunluğu ve tam açık fermuar uzunluğunu gösteren bir görsel paylaşabilir misiniz?",
+ "question": "Kılıf ters yüz edilince neye bakabilirim?",
+ "answer": "İç dikişlerin düzgünlüğünü ve fermuar ucunun kumaşla örtüldüğü bölümü incele. Üretici bakım bilgisinde kılıfın hangi parçalarının ayrılması gerektiğini kontrol et.",
+ "check1": "İç kıvrımı ölçtüm.",
+ "check2": "Fermuar yönünü eşleştirdim.",
+ "check3": "Kalıp kodunu doğruladım."
+}

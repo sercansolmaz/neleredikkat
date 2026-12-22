@@ -1,3 +1,4 @@
+import {quick,sections} from '@/lib/catalog';
 import React from 'react';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
@@ -121,6 +122,25 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         terms: normalizeTurkish([guide.title, ...guide.keywords, ...guide.aliases].join(' ')),
         card: <GuideCard key={guide.slug} guide={guide} />
       }))} />
+      <section className="mt-10 space-y-4">
+        <h2 className="text-2xl font-bold">Konulara göre seçim rehberleri</h2>
+        {Object.entries(sections).map(([id,label])=>{
+          const parent:Record<string,string>={'mutfak-gida':'ev-yasam','mobilya-dekorasyon':'ev-yasam','yapi-bahce':'ev-yasam','hizmet-secimi':'dijital-hizmetler'};
+          if((parent[id]??id)!==category.slug)return null;
+          const items=quick.filter(q=>q.section===id&&(q.written||q.expanded));
+          if(!items.length)return null;
+          return <div key={id} className="space-y-2">
+            <h3 className="text-lg font-semibold">{label}</h3>
+            {[...new Set(items.map(q=>q.topic))].map(topic=>{
+              const group=items.filter(q=>q.topic===topic);
+              return <details key={topic} className="nd-panel">
+                <summary className="cursor-pointer font-semibold">{topic} · {group.length} rehber</summary>
+                <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-4 mt-3">{group.map(q=><li key={q.slug}><Link prefetch={false} className="block py-2 underline underline-offset-4" href={q.href}>{q.name}</Link></li>)}</ul>
+              </details>
+            })}
+          </div>
+        })}
+      </section>
     </div>
   );
 }

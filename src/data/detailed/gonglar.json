@@ -1,0 +1,14 @@
+{
+ "focus": "Tını sona ererken duyulan ses ve sehpa açıklığı",
+ "trial": "Gonglar için örnek kayıt isterken satın alacağın parçanın kendi sesini duymaya çalış. İlk vuruştan sonra kayıt hemen kesilmesin. Ses azaldıkça duyulan tonları ve tamamen sönmesine kadar geçen süreyi dinle. Aynı salonda kaydedilmiş ikinci bir örnekle karşılaştır.",
+ "scenario": "Küçük bir toplulukla kısa geçişler çalacaksan sesin sonraki cümlenin üstüne ne kadar taşındığını prova kaydında dinlemek yararlı olur. Tek başına uzun bir ses dokusu oluşturmak istiyorsan başlangıçtan sonra gelişen tını ve farklı tokmaklarla alınan örnekler seçimini yönlendirebilir.",
+ "mistake": "Yalnızca gong çapını ölçerek sehpa seçme. Üreticinin uyumlu gösterdiği sehpanın iç açıklığını, toplam yüksekliğini ve ayaklarının zeminde kapladığı alanı iste. Sahnedeki nota sehpası ve diğer çalgılar için de boşluk bırak.",
+ "cost": "Tokmak seçenekleri ve koruyucu çanta",
+ "value": "Dinlediğin kayıtta kullanılan tokmağın kutudan çıkıp çıkmadığını öğren. Taşınabilir kurulum için sehpa çantasını ve gong kılıfını ayrı fiyatlandır. Tekerlekli seçeneğin kapılardan geçip geçmeyeceğini dış ölçüsüyle kontrol et.",
+ "seller": "Kayıttaki gong gönderilecek parçanın kendisi mi ve örnekte hangi tokmak kullanıldı?",
+ "question": "Aynı çaptaki iki gongdan neden farklı kayıtlar duyuyorum?",
+ "answer": "Parçaların yapısı kadar mikrofon konumu, oda ve kayıt işlemleri de sesi etkileyebilir. Satıcıdan mikrofonu sabit tutarak aynı tokmakla iki kısa örnek kaydetmesini iste.",
+ "check1": "Sesin sönüşünü sonuna kadar dinledim.",
+ "check2": "Sehpanın ayak izini ölçtüm.",
+ "check3": "Kayıttaki tokmağın modelini öğrendim."
+}

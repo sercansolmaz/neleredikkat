@@ -1,0 +1,14 @@
+{
+ "focus": "Göz genişliği ve alt hazneye erişim",
+ "trial": "Diş fırçalıkları arasında seçim yaparken banyoda yan yana duran bütün sapları say. En kalın sapın tabanını ve tutuş kısmını ayrı ölç. Aday fırçalığın göz açıklığına ek olarak iç bölmelerin tabana kadar inip inmediğine bak. Elektrikli sapın gözden ne kadar dışarıda kalacağını hesapla.",
+ "scenario": "Ayna dolabında kullanacaksan fırçayı yukarı kaldırıp çıkarabilmek için raf yüksekliğini ölç. Lavabo kenarında daha geniş yerin varsa diş macunu tüpüyle birlikte dolu bir örneği incele. Tüpün sonuna yaklaşırken katlanan geniş bölümün diğer saplara ne kadar yer bıraktığına bak.",
+ "mistake": "Üstten görünen delik sayısını kullanılabilir göz sayısıyla karıştırma. Saplar içte birbirine dayanırsa başlıklar aynı yöne eğilebilir. Farklı kalınlıktaki fırçaların yerleştirildiği bir görüntü iste. Altlıkta biriken suyu boşaltmak için hangi parçaların ayrıldığını gör.",
+ "cost": "Çıkarılabilir taban ve montaj parçası",
+ "value": "Duvar modelinde taşıyıcı aparatın kutudan çıkıp çıkmadığını ve gövdenin temizlik için ayrılıp ayrılmadığını sor. Tezgâh üstü seçenekte altlığın tek başına satışını öğren. Set içindeki sabunluğa ihtiyacın yoksa tekli fiyatı da karşılaştır.",
+ "seller": "Gözlerin iç genişliklerini ve alt parçayı çıkardığınızda gövdenin alttan görünümünü paylaşabilir misiniz?",
+ "question": "Elektrikli fırçanın şarj yuvasına da yer ayırmalı mıyım?",
+ "answer": "Şarj tabanının dış ölçüsünü ve kablonun çıktığı yönü ayrı kaydet. Fırçalıkla birlikte kullanmak istediğin rafın düzenini üreticinin yerleşim talimatlarına göre planla.",
+ "check1": "Kalın sapın tabanını ölçtüm.",
+ "check2": "Rafın çıkarma payını denedim.",
+ "check3": "Altlığın ayrılışını gördüm."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Desenin sığacağı net alan ve dosya aktarımı",
+ "trial": "Nakış makinesi denemesi için sık işleyeceğin bir isim, küçük bir logo veya kendi çizdiğin motiften örnek hazırla. Desenin gerçek enini ve yüksekliğini belirle. Satıcıdan bu dosyayı makine ekranına aktarıp kasnak sınırları içinde göstermesini iste. Yazının başlangıç ve bitiş noktalarında kalan alanı incele.",
+ "scenario": "Bebek battaniyesine isim işleyeceksen Türkçe karakterlerdeki noktaları ve küçük harfleri bitmiş kumaşta gör. Aynı motifi tekrarladığın masa örtülerinde ise kasnağı yeniden konumlandırırken desenin devamını nasıl hizalayacağını görevliye gösterterek öğren. Denemenin kendi kullanacağın kumaşa benzer bir parçada yapılmasını iste.",
+ "mistake": "Kasnağın dış plastik ölçüsünü tek seferde işlenebilen desen alanıyla karıştırma. Üretici tablosunda makinenin izin verdiği net alanı ve bunun için gereken kasnağı ayrı bul. Kutuda büyük kasnak görünse bile seçtiğin paket koduyla eşleştir.",
+ "cost": "Nakış yazılımı ve sarf malzemeleri",
+ "value": "Hazır desen okumayla kendi çizimini dikiş verisine dönüştürmenin hangi yazılımları gerektirdiğini öğren. İplik, tela, masura ve küçük kasnak bedellerini listele. Mağazanın verdiği eğitimin dosya hazırlamayı da kapsayıp kapsamadığını sor.",
+ "seller": "Gönderdiğim motifi yeniden boyutlandırmadan hangi kasnağa aktarabilirsiniz ve deneme işlemesinin arka yüzünü de görebilir miyim?",
+ "question": "Benzer görünen iki yazı tipini nasıl karşılaştırırım?",
+ "answer": "Aynı kelimeyi hedeflediğin küçük ölçüde ve aynı kumaşta işlet. Harf içindeki boşluklara, çizgilerin birleştiği yerlere ve kenar düzgünlüğüne bak.",
+ "check1": "Motifin gerçek ölçüsünü aldım.",
+ "check2": "Net işleme alanını doğruladım.",
+ "check3": "Türkçe harfleri kumaşta inceledim."
+}

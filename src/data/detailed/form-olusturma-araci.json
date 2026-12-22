@@ -1,0 +1,14 @@
+{
+ "focus": "Son yanıta kadar koşullu soruları deneme",
+ "trial": "Form oluşturma aracı için örnek bir etkinlik kaydı hazırla. Katılım biçimine göre salona gelecek kişiye oturum seçimi, çevrim içi katılana bağlantı tercihi göster. Yanıtlayan kişi ilk seçimini geri dönüp değiştirince artık görünmeyen sorunun eski cevabının rapora girip girmediğini kontrol et.",
+ "scenario": "Tek günlük bir başvuru kampanyasında yanıt sınırına ulaşıldığında ekranda ne yazdığını ve yöneticinin nasıl bilgilendirildiğini öğren. Sürekli müşteri geri bildirimi alıyorsan yanıtların bölüm sorumlularına ayrılmasını ve aylık dosyaların aynı sütun düzeninde çıkmasını dene. Test kayıtlarında örnek bilgiler kullan.",
+ "mistake": "Sınırsız form sayısını sınırsız yanıt hakkı sanma. Hesap başına toplam yanıt, aylık kayıt ve ek dosya depolama sınırlarını ayrı araştır. Başarısız veya yarım bırakılmış denemelerin kotaya nasıl yansıdığını sor.",
+ "cost": "Ekip üyeleri ve bağlantı ücretleri",
+ "value": "Formu tasarlayan kişiyle yalnızca rapor okuyacak ekip üyelerine ayrı hesaplar açtığında fiyatın nasıl değiştiğini öğren. Kullandığın tablo uygulamasına otomatik aktarım için ek hizmet gerekiyorsa yoğun ayın maliyetini de hesapla.",
+ "seller": "Yanıt kotası dolduğunda açık formlar nasıl davranıyor ve planı artırırsam aynı bağlantılarla devam edebiliyor muyum?",
+ "question": "Mobil ekranda hangi alanları özellikle sınayabilirim?",
+ "answer": "Uzun seçenekleri, tarih girişini ve hata mesajlarını küçük ekranda dene. Zorunlu soruyu boş bıraktığında kişinin ilgili alana kolayca dönebildiğini kontrol et.",
+ "check1": "İki yanıt yolunu tamamladım.",
+ "check2": "Gizlenen cevabı raporda aradım.",
+ "check3": "Aylık sınırları ayrı listeledim."
+}

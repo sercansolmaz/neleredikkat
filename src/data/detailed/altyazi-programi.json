@@ -1,0 +1,14 @@
+{
+ "focus": "Zaman kodu ve dosya aktarımında korunacak bilgiler",
+ "trial": "Altyazı programı denemek için konuşmacının değiştiği, ekranda bir isim belirdiği ve ardından kısa bir sessizliğin geldiği kendi videondan bir bölüm ayır. Türkçe karakterler, iki satırlı bir cümle ve eğik yazı ekle. Dosyayı teslim edeceğin oynatıcıda açarak görünümü düzenleme penceresiyle karşılaştır.",
+ "scenario": "Röportaj deşifresinde ses dalgası üzerinde cümle başını bulma ve klavyeyle bitiş noktasını düzeltme süresini ölç. Bir diziyi farklı dillere hazırlıyorsan özgün metni ve çeviriyi aynı zaman çizelgesinde izleyebilmek önemli. Çeviriyi yenilerken kaynak satırların sürelerini koruyabildiğini dene.",
+ "mistake": "İlk satırın doğru anda görünmesini tüm bölüm için yeterli sayma. Uzun videoda baştan, ortadan ve sondan belirgin konuşma anları seç. Kayma büyüyorsa proje ile videonun kare hızı bilgilerini karşılaştır.",
+ "cost": "Otomatik çözümleme ve ekip koltukları",
+ "value": "Ücretli planda ses çözümleme süresinin hangi işlemlerde azaldığını incele. Yeniden işlenen kayıtları, çeviri kullanımını ve yalnızca düzeltme yapacak ekip üyelerinin erişim ücretlerini aylık iş hacmine göre hesapla.",
+ "seller": "Deneme sürümünde hazırladığım altyazıyı zaman kodlarıyla birlikte hangi dosya biçimlerinde dışarı aktarabilirim?",
+ "question": "Altyazıyı videonun içinden daha sonra değiştirebilir miyim?",
+ "answer": "Görüntüye işlenmiş bir teslim yerine düzenlenebilir proje kopyasını ve ayrı altyazı dosyasını sakla. Yeniden içe aktarımda satır sonlarının korunup korunmadığını küçük bir örnekte dene.",
+ "check1": "Türkçe karakterleri oynatıcıda inceledim.",
+ "check2": "Son sahnenin zamanını karşılaştırdım.",
+ "check3": "Çeviriyi ayrı dosyaya aktardım."
+}

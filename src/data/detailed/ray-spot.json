@@ -1,0 +1,14 @@
+{
+ "focus": "Mevcut ray serisi ve duvarda oluşan ışık alanı",
+ "trial": "Ray spot seçerken montajı yapan uzmandan mevcut rayın marka, seri ve bağlantı türünü öğren. Satıcının uyumluluk listesinde seri kodunu bul. Aydınlatılacak duvarla tavan arasındaki ölçüleri ve sergilenecek nesnenin boyunu kaydet. Benzer mesafeden aydınlatılmış bir yüzey örneği iste. Spotun gövde boyuyla ray altına yaptığı çıkıntıyı incele.",
+ "scenario": "Tablo aydınlatmasında çerçevenin köşelerine kadar ulaşan ışığı ve cam üzerindeki yansımayı mağazada değerlendir. Bir mağaza rafında ürünleri öne çıkarmak istiyorsan farklı renkte iki ambalajı örnek ışık altında yan yana koy. Etiketlerin okunabilirliğine ve üst raf gölgelerine bak.",
+ "mistake": "Aynı dış görünüme sahip adaptörleri birbirinin yerine takılabilir sayma. Ray ve spotun elektriksel uyumunu, varsa ışık ayarı için gereken parçaları yetkili elektrikçiye doğrulat. Fotoğraftaki sıcak renk görünümünü tek ölçüt olarak alma. Üreticinin verdiği ışık bilgilerini karşılaştır.",
+ "cost": "Uyumlu adaptör ve kurulum",
+ "value": "Birden fazla başlık alacaksan her birinde ray adaptörünün dahil olduğunu teyit et. Işık kaynağının tek başına değişip değişmediğini ve servis bedelini öğren. Tüm başlıklar için kurulum teklifini toplu al.",
+ "seller": "Seçtiğim ray koduyla çalışan başlıkları ve farklı mesafelerdeki ışık dağılımını gösteren çizimi paylaşabilir misiniz?",
+ "question": "Küçük bir odada iki modelin parlaklığını nasıl kıyaslarım?",
+ "answer": "Benzer renkte bir duvar üzerinde eşit uzaklıktan yapılmış gösterimi izle. Işığın merkezini ve kenara geçişteki farkı normal oturma konumundan değerlendir.",
+ "check1": "Ray serisini ustadan öğrendim.",
+ "check2": "Başlık çıkıntısını ölçtüm.",
+ "check3": "Çerçeve yansımasını inceledim."
+}

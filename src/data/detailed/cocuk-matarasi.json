@@ -1,0 +1,14 @@
+{
+ "focus": "Kapağın çocuk tarafından yeniden kapatılması",
+ "trial": "Çocuk matarasını incelerken kapağı ilk kez açmanın ötesine geç. Çocuk bir yudum aldıktan sonra kapağın tam kapandığını nasıl anlayacak, bunu boş bir örnek üzerinde gör. Düğme, kilit ve taşıma halkasının birbirine engel olup olmadığını kontrol et. Çantanın yan gözüne koyduğunda düğme dışarıda mı kalıyor bak.",
+ "scenario": "Okulda sık sık su dolduracak bir çocuk için kolay kavranan gövde ve açılırken çantaya takılmayan bir kapak iyi bir başlangıç olabilir. Spor çantasında formayla birlikte taşınacak bir matara içinse kapağın istemeden açılmasını önleyen mekanizma ve doluyken taşınan ağırlık daha çok önem kazanabilir. Çantanın cep ağzı ile alt bölümünü ayrı ayrı ölç.",
+ "mistake": "Kapağın üstten çekilmiş bir fotoğrafı temizlenecek parçaların sayısını göstermez. Pipet, conta ve ağızlığın ayrı parçalar halinde gösterildiği üretici çizimini incele. Yaş beyanını ve bakım uyarılarını doğrula.",
+ "cost": "Yedek ağızlık ve kapak seti",
+ "value": "Ağızlık değiştiğinde tüm kapağı mı alman gerektiğini sor. Aynı görünümdeki yeni serinin kapağı eski şişeye uymayabilir. Yedek satıcısının stokta tuttuğu parçanın kodunu kaydet. Birden fazla matara alıyorsan ortak yedek kullanılan modelleri kıyasla.",
+ "seller": "Seçtiğim hacim için kapağın ve içindeki contanın ayrı satış kodları var mı?",
+ "question": "En büyük matara okul için daha kullanışlı olur mu?",
+ "answer": "Okulda yeniden doldurma olanağını ve çocuğun çantayı ne kadar taşıdığını düşün. Büyük gövde yan cebe sığmıyorsa matara kitaplarla aynı bölmeye girebilir. Günlük çantanın düzenini bozmadan taşınabilecek ölçüyü tercih et.",
+ "check1": "Çocuğun kapağı kendisinin kapatabildiğini gördüm.",
+ "check2": "Matara çapını çantanın yan cebiyle karşılaştırdım.",
+ "check3": "Ağızlık ve contanın yedek kodlarını öğrendim."
+}

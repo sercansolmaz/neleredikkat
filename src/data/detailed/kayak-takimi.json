@@ -1,0 +1,14 @@
+{
+ "focus": "Ders seviyesine göre takım kapsamı ve servis",
+ "trial": "Kayak takımı ararken katılacağın programın eğitmeninden seviyene ve kullanacağın pist türüne uygun ekipman listesini al. Mağazaya boy, kullanım geçmişi ve varsa mevcut botunun model bilgisiyle git. Aday takımların bot ve bağlama uyumunu yetkili kayak servisine doğrulat. Uyum ayarlarını profesyonel ekibe bırak.",
+ "scenario": "İlk tatilinde derslere katılacaksan farklı boylar deneyebileceğin kiralama paketinin kapsamını öğren. Düzenli kayak yapıyorsan daha önce rahat ettiğin kiralık takımın tam kodunu kaydet. Aynı isimle satılan başka bir sezonun ürününü eğitmeninle karşılaştır. Kendi takımını taşımanın ulaşım bedelini de düşün.",
+ "mistake": "Fotoğrafta baton ve bot bulunmasını tam set satın aldığın şeklinde yorumlama. Her parçanın model kodunu ve adedini teklif üzerinde gör. İkinci el bir adayda dış yüzey görüntüsüne dayanmak yerine yetkin bir servisten teknik durum değerlendirmesi iste.",
+ "cost": "Sezonluk bakım ve taşıma",
+ "value": "Başlangıçtaki uzman hazırlığı, periyodik bakım, uygun taşıma çantası ve spor bagajı ücretini listele. Bunları sezon içinde kullanacağın gün sayısıyla birlikte kiralama teklifiyle karşılaştır. Tesiste bırakacaksan saklama hizmeti için ayrı fiyat al.",
+ "seller": "Elimdeki bot için servis uyum kontrolü, profesyonel ayar ve teslim değerlendirmesi paket bedeline giriyor mu?",
+ "question": "Deneme kiralamasında hangi bilgileri saklamalıyım?",
+ "answer": "Kayak ve botun tam modelini, kullanılan boyu ve eğitmenin önerilerini yaz. Aynı gün denediğin iki takımda rahat hissettiğin özellikleri ayrı ayrı not et.",
+ "check1": "Eğitmenin listesini aldım.",
+ "check2": "Uyumu servise doğrulattım.",
+ "check3": "Spor bagajını bütçeye ekledim."
+}

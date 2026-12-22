@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanılabilir hacim ve sapın dönüş alanı",
+ "trial": "Kovalar için alışverişe başlamadan önce kovayı dolduracağın musluğun altıyla lavabo tabanı arasını ölç. Adayın ağız genişliğini, taban çapını ve sapı yana yatırıldığındaki yüksekliğini öğren. Kovanın dolunca musluğun altından eğilmeden çıkıp çıkamayacağını bu ölçülerle değerlendir.",
+ "scenario": "Yer silerken geniş bir paspas kullanıyorsan bez takılı başlığın uzunluğunu kovanın tabana yakın iç genişliğiyle karşılaştır. Balkonda bitkilere su taşıyacaksan dökme ağzının yerini ve tabanın altında ikinci elinle kavrayabileceğin bir girinti bulunup bulunmadığını incele. Sapın en üst konumunda bacağına ne kadar yaklaştığını dene.",
+ "mistake": "Ağzına kadar verilen litre değerini her seferinde taşıyacağın miktar olarak düşünme. İç ölçü çizgisinin son işaretiyle üst kenar arasındaki paya bak. Sıkma aparatı eklenen modellerde aparat takılıyken ulaşılabilen su seviyesini ayrıca sor.",
+ "cost": "Süzgeç, kapak ve saklama alanı",
+ "value": "İki kovayı üst üste saklamak istiyorsan iç içe geçtiklerinde toplam yüksekliği öğren. Kapak, tekerlekli taban ve paspas sıkma parçası için aynı serinin hangi boylarıyla uyumlu olduklarını kontrol et. Paketle tekli parçaların bedelini topla.",
+ "seller": "İçteki son litre çizgisinin yerini ve sap dikken oluşan yüksekliği cetvelle gösterebilir misiniz?",
+ "question": "Dar bir dolapta yuvarlak mı dikdörtgen kova mı daha iyi yerleşir?",
+ "answer": "Kapı menteşelerinin önündeki dar açıklığı ölç. İki adayın tabanını ve dışarı taşan sap bağlantılarını kâğıda çizerek rafta kalan alanı karşılaştır.",
+ "check1": "Musluk altındaki boşluğu ölçtüm.",
+ "check2": "Paspas başlığının enini kaydettim.",
+ "check3": "Son hacim çizgisini gördüm."
+}

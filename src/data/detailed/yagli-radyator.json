@@ -1,0 +1,14 @@
+{
+ "focus": "Tekerlekler dahil taban genişliği ve kumanda erişimi",
+ "trial": "Yağlı radyatör ilanında verilen ölçülerin tekerleklerle birlikte mi alındığını sor. Üreticinin yerleşim için belirttiği boşlukları kılavuzdan öğren. Cihazın düşünülen konumunu kâğıt üzerinde işaretleyerek kapılar ve hareketli mobilyalar için gereken alanla çakışıp çakışmadığını kontrol et. Mekâna uygunluğu uzmanla değerlendir.",
+ "scenario": "Odalar arasında taşımayı düşünüyorsan ürünün soğuk ve boşta duran teşhir örneğinde tutma yerinin konumunu ve tekerleklerin dönüşünü incele. Tek odada kalacak bir cihazda ise kumanda panelindeki işaretlerin okunabilirliği ve ayar değişikliklerinin ekranda nasıl göründüğü daha önemli olabilir.",
+ "mistake": "Dilim sayısını tek başına oda uygunluğu olarak yorumlama. Üreticinin verdiği örnek alanın hangi koşullarda hesaplandığını sor. Odanın yüksekliğini, pencere yapısını ve mevcut ısıtma düzenini ihtiyaç değerlendirmesine dahil et.",
+ "cost": "Tüketim karşılaştırması ve servis",
+ "value": "İki modelin enerji tüketim örneklerini incelerken kullanım süresiyle test ortamının aynı olup olmadığını öğren. Yalnızca en yüksek güç bilgisinden aylık ödeme tahmini yapma. Kontrol paneli ve tekerlek takımı için yerel servis desteğini araştır.",
+ "seller": "Kılavuzun yerleşim bölümünü, takılı tekerleklerle toplam ölçüleri ve cihazın net ağırlığını gönderebilir misiniz?",
+ "question": "Gece kullanılacak odada panelle ilgili ne sormalıyım?",
+ "answer": "Panel aydınlatmasının parlaklığını değiştirme seçeneğini ve ayar sırasında sesli bildirim olup olmadığını sor. Mağaza görevlisinden ilgili ekran modlarını göstermesini iste.",
+ "check1": "Tekerleklerin kapladığı alanı öğrendim.",
+ "check2": "Yerleşim açıklamalarını inceledim.",
+ "check3": "Panel yazılarını mağazada okudum."
+}

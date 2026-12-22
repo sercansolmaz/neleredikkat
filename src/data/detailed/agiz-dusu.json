@@ -1,0 +1,14 @@
+{
+ "focus": "Hazneye erişim ve yedek başlık bulunabilirliği",
+ "trial": "Ağız duşu seçerken lavabo kenarındaki boşluğu ve üst dolaba kadar yüksekliği ölç. Tezgâh modelinde haznenin yukarı doğru çıkarılması için gereken payı hesaba kat. Taşınabilir bir modelde dolum kapağının yerini ve boş cihazın elde nasıl durduğunu mağazada incele. Kullanım uygunluğunu diş hekimine danış.",
+ "scenario": "Evde birkaç kişi için düşünüyorsan üreticinin kişisel başlıklar ve gövdenin ortak kullanımına ilişkin açıklamalarını oku. Renk halkalı başlıkları ayırabileceğin saklama alanına bak. Seyahat için alıyorsan hazne ve kabloyla birlikte kesenin ne kadar yer kapladığını ölç.",
+ "mistake": "Kutudaki başlık adetlerini doğrudan yedek sayısı olarak değerlendirme. Farklı amaçlara yönelik uçlar olabilir. Diş hekiminin önerdiği başlığın tam kodunu ve tek pakette o türden kaç adet bulunduğunu kontrol et.",
+ "cost": "Başlık paketi ve servis",
+ "value": "Sık alacağın başlık türünün ayrı satıldığı paketi fiyatlandır. Dahili pilli bir cihazda pil servisiyle ilgili destek koşullarını öğren. Masa üstü modelde haznenin ve varsa bağlantı hortumunun yedek olarak bulunup bulunmadığını sor.",
+ "seller": "Bu gövdeyle uyumlu başlıkların kodlarını ve kutudaki saklama aparatının kaç başlık aldığını paylaşabilir misiniz?",
+ "question": "Temizlik kolaylığı satın almadan anlaşılabilir mi?",
+ "answer": "Haznenin ağız genişliğine, kapak çevresindeki girintilere ve üreticinin hangi parçaların ayrılmasına izin verdiğine bak. Bakım çizimindeki aşamaları günlük düzeninle karşılaştır.",
+ "check1": "Lavabo çevresini ölçtüm.",
+ "check2": "Önerilen başlığın kodunu doğruladım.",
+ "check3": "Haznenin bakım çizimini inceledim."
+}

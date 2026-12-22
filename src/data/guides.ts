@@ -1626,7 +1626,7 @@ export const GUIDES: Guide[] = [
     slug: 'kablosuz-mikrofon-alirken',
     categorySlug: 'ses-muzik-creator',
     title: 'Kablosuz Mikrofon Alırken Nelere Dikkat Edilmeli?',
-    shortTitle: 'Kablosuz Mikrofon Alirken',
+    shortTitle: 'Kablosuz Mikrofon Alırken',
     description: 'Frekans bandı (2.4GHz / UHF / Bluetooth), menzil, pil yapısı ve gecikme kriterleriyle doğru kablosuz mikrofon seçme rehberi. Kablosuz mikrofon alırken nelere dikkat edilmeli, burada.',
     intro: [
       'Kablosuz mikrofonlar vlogger’ların, sunucuların ve eğitmenlerin en kritik ekipmanıdır; çünkü ses kalitesi izleyiciyi elinde tutan en önemli öğedir ve kablolu çekimlerde hareket özgürlüğünü sınırlar.',
@@ -2599,7 +2599,7 @@ export const GUIDES: Guide[] = [
     slug: 'hava-temizleyici-alirken',
     categorySlug: 'ev-yasam',
     title: 'Hava Temizleyici Alırken Nelere Dikkat Edilmeli?',
-    shortTitle: 'Hava Temizleyici Alirken',
+    shortTitle: 'Hava Temizleyici Alırken',
     description: 'CADR değeri, oda ölçüsü uyumu, HEPA sınıfı, ses seviyesi ve filtre maliyetiyle doğru hava temizleyici seçme rehberi.',
     intro: [
       'Hava temizleyici alırken en kritik kavram CADR (Clean Air Delivery Rate) değeridir: cihazın dakikada ne kadar temiz hava ürettiğini gösterir. Oda ölçüsüyle uyumsuz CADR, cihazın hiçbir şey yapmadığı hissine yol açar.',
@@ -2683,7 +2683,7 @@ export const GUIDES: Guide[] = [
     slug: 'su-aritma-cihazi-alirken',
     categorySlug: 'ev-yasam',
     title: 'Su Arıtma Cihazı Alırken Nelere Dikkat Edilmeli?',
-    shortTitle: 'Su Arıtma Cihazı Alirken',
+    shortTitle: 'Su Arıtma Cihazı Alırken',
     description: 'Aritma teknolojisi (ters ozmoz/ultrafiltrasyon), filtre aşamaları, atık su oranı ve kapasite kriterleriyle doğru su arıtma cihazı seçme rehberi.',
     intro: [
       'Su arıtma cihazı seçiminde ilk adım, bölgenizdeki su kaynak analizini yapmaktır: kireç (sertlik), ağır metal, klor ve mikrobiyolojik yük, hangi teknolojinin gerekli olduğunu belirler.',

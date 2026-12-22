@@ -1,0 +1,14 @@
+{
+ "focus": "Net su miktarı ve cihazın yerleşeceği bölüm",
+ "trial": "Akvaryum ısıtıcısı bakarken akvaryumun dış ölçülerinden hesaplanan hacimle gerçekten eklediğin su miktarını ayrı not et. Varsa dış haznenin ve dekorun etkisini akvaryum uzmanıyla değerlendir. Kışın odada gözlediğin sıcaklık aralığını ve beslediğin türleri bildir. Üreticinin model tablosundaki önerinin hangi koşullara dayandığını öğren.",
+ "scenario": "Ayrı filtre bölmeli küçük bir tankta cihazın boyu kadar bağlantı parçalarının kapladığı alanı da incele. Geniş bir akvaryumda ise ürün seçimini yalnızca litre bilgisine bağlama. Mevcut düzenin tamamını değerlendirebilen yetkili bir uzmandan yerleşim ve uyum görüşü al.",
+ "mistake": "Ürün ailesinin fotoğrafındaki en kısa cihazı sipariş edeceğin sürümle karıştırma. Farklı güç seçeneklerinde gövde boyu değişebilir. Satıcının verdiği ölçüyü ürün koduyla birlikte üreticinin teknik çiziminde doğrula. Kurulum koşullarını kılavuzdan incele.",
+ "cost": "Kumanda ve bağlantı parçaları",
+ "value": "Sıcaklık ayar birimi ayrı satılıyorsa başlangıç maliyetine ekle. Üreticinin sağladığı yedek tutucuların kodlarını ve teslim sürelerini sor. Benzer iki teklifte teknik destek ve arızalı ürün teslim hizmetinin kapsamını karşılaştır.",
+ "seller": "Seçtiğim sürümün tutucular dahil dış boyutlarını ve hacim tablosunun esas aldığı ortam koşullarını paylaşabilir misiniz?",
+ "question": "Ayar ekranı için hangi ayrıntı önemli olabilir?",
+ "answer": "Ekranda görünen değerin ayarlanan hedef mi yoksa ölçülen sıcaklık mı olduğunu kılavuzda bul. Göstergenin planlanan konumdan okunabilirliğini mağaza örneğinde incele.",
+ "check1": "Net su miktarını not ettim.",
+ "check2": "Sürüm kodunu çizimle eşleştirdim.",
+ "check3": "Uzmandan uyum görüşü aldım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kendi ekipmanın için konum geçmişi ve hizmet kapsamı",
+ "trial": "GPS takip cihazları için deneme hesabı istediğinde yalnızca haritadaki simgeyi incelemekle yetinme. Sana ait bir ekipmanın örnek yolculuğunu seç. Kayıt saatlerini, son güncelleme bilgisini ve hareket geçmişinin kaç gün saklandığını kontrol et. Deneme verisini rapor olarak indirip sütunları aç.",
+ "scenario": "Kendi karavanının uzun süre parkta kaldığı dönemlerde planın sabit gideri önemli olabilir. İşletmene ait kiralık ekipmanların kayıtlarını takip edeceksen yetkili kullanıcıların hangi varlıkları görebildiğini ve raporların ekipman adına göre ayrılıp ayrılmadığını incele. Kullanımı kendi mülkünle ve izinli durumlarla sınırla.",
+ "mistake": "Konum belirleme özelliğiyle o bilginin telefonuna ulaştırılması için gereken hizmetleri aynı kalem sanma. Hangi bağlantının ve aboneliğin pakete dahil olduğunu öğren. Seyahat rotandaki hizmet kapsamını sağlayıcının güncel açıklamasından kontrol et.",
+ "cost": "Hat yenileme ve rapor saklama",
+ "value": "İlk bağlantı süresinin ne zaman başladığını sor. Sonraki dönemde hat ücreti, uygulama lisansı ve ek rapor saklama bedelini ayrı yaz. Kullanmadığın aylar için üyeliği durdurabiliyorsan yeniden açma koşullarına bak.",
+ "seller": "Deneme hesabındaki geçmiş kayıtları hangi dosya biçimlerinde indirebilirim ve hizmet sona erince verilerime ne kadar süre erişebilirim?",
+ "question": "Pil süresi örneklerini nasıl karşılaştırabilirim?",
+ "answer": "Ölçümlerde kullanılan güncelleme aralığını ve günlük hareket süresini iste. Farklı kullanım koşulları için verilen tahminleri aynı satırda değerlendirmeden önce kendi kullanım düzenini belirt.",
+ "check1": "Geçmiş kayıtları örnek dosyada açtım.",
+ "check2": "Hizmet kapsamını rotamla karşılaştırdım.",
+ "check3": "Hat ve uygulama bedelini ayırdım."
+}

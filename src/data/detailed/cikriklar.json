@@ -1,0 +1,14 @@
+{
+ "focus": "Lif besleme hissi ve masura kapasitesi",
+ "trial": "İplik eğirmek için çıkrıklar arasında seçim yaparken kullanmak istediğin liften küçük bir örnek götür. Eğitmenin aynı lifle ince ve daha kalın iki iplik hazırlamasını izle. Ardından kendi hızında kısa bir deneme yap. Ayağının pedala erişimini, ellerinin çalıştığı yüksekliği ve ipliğin masuraya sarılışını değerlendir.",
+ "scenario": "Atölyede sabit bir köşe kuracaksan oturduğun sandalyeyle lif girişinin konumuna bak. Bir kursa gidip geleceksen katlanabilen modelin pedalları ve tekeri toplandığında ortaya çıkan taşıma boyunu öğren. Çantayı açtıktan sonra çalışmaya hazır hâle gelmesi için gereken parçaları say.",
+ "mistake": "Masuranın dış çapından elde edeceğin iplik miktarını tahmin etmek güçtür. Kendi örneğine yakın kalınlıkta bir iplikle doldurulmuş masuranın tartım bilgisini sor. İki kat iplik hazırlamak istiyorsan aynı anda gerekecek dolu ve boş masuraları öğretmeninle planla.",
+ "cost": "Ek masuralar ve katlama sehpası",
+ "value": "Çıkrıkla gelen masura adedini ve ayrı tutucu sehpanın kutuya girip girmediğini öğren. Farklı kalınlıklar için satılan ek parçaların kendi modelinle eşleşmesini kontrol et. Yedek tahrik bandının fiyatını ve temin süresini sor.",
+ "seller": "Teşhirdeki masurayla paket içindeki masura aynı boyda mı ve boş ağırlığını öğrenebilir miyim?",
+ "question": "Tek veya çift pedala nasıl karar verebilirim?",
+ "answer": "İki örneği aynı sandalyede benzer sürelerle dene. Duruşunu bozmadan ritmi koruyabildiğin ve lif hazırlarken rahatça durabildiğin düzeni not et.",
+ "check1": "Kendi lifimle deneme yaptım.",
+ "check2": "Pedal yüksekliğini karşılaştırdım.",
+ "check3": "Katlama için masuraları saydım."
+}

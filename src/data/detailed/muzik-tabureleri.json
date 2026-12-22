@@ -1,0 +1,14 @@
+{
+ "focus": "Çalgıyla oturma yüksekliği ve ayakların hareketi",
+ "trial": "Müzik tabureleri için alışverişten önce rahat çaldığın oturağın yerden yüksekliğini ve enini ölç. Prova sırasında mindere oturduğunda oluşan çökme payını da düşün. Mağazada çalgınla veya benzer bir örnekle kısa bir parça çal. Ayar kolunun bacağına değip değmediğini ve tabureyi konumlandırırken nereye uzandığını gözlemle.",
+ "scenario": "Piyanoda pedal kullandığın bir pasajla klavyenin iki ucuna giden bir gamı art arda dene. Gitarla oturuyorsan gövdenin oturma kenarına çarpıp çarpmadığını ve ayağını koyduğun yerin rahatlığını incele. Aynı tabureyi başka bir müzisyenle paylaşıyorsan kendi yüksekliğine dönmenin süresini ölç.",
+ "mistake": "Geniş bir minder her çalgıda fazladan hareket alanı sağlamayabilir. Ön kenarın diz arkana uzaklığına ve ayakların pedalın iki yanına geldiğinde taburenin ayaklarına kalan mesafeye bak. Kayıt ortamı için oturuş değiştirirken mekanizmadan gelen sesleri de dinle.",
+ "cost": "Taşıma, döşeme ve ayar parçaları",
+ "value": "Katlanır bir taburede çantanın uzunluğunu ve ayaklar toplandığında kapladığı kalınlığı öğren. Minder kılıfının yenilenme bedelini ve ayar mekanizması için servis hizmetini sor. Sabit kullanılacak modelde zeminle temas eden parçaları incele.",
+ "seller": "En düşük ve en yüksek oturum ölçülerini minder dahil verebilir misiniz, arada kaç ayar konumu var?",
+ "question": "Piyano dersinde iki kişi yan yana oturabilir mi?",
+ "answer": "Öğretmenle birlikte kullanacağın alanı klavye önünde ölç. Üreticinin iki kişi için tasarladığı modellerde net oturma genişliğini ve bağımsız ayar seçeneklerini araştır.",
+ "check1": "Çalgımla kısa pasaj denedim.",
+ "check2": "Pedal çevresini kontrol ettim.",
+ "check3": "Minderli yüksekliği öğrendim."
+}

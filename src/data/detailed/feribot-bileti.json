@@ -1,0 +1,14 @@
+{
+ "focus": "Araç sınıfı ve yolcuların rezervasyonda görünmesi",
+ "trial": "Feribot bileti alırken seçtiğin kalkış iskelesini haritada aç. Aynı şehirden hareket eden farklı hatların araç giriş noktalarını karıştırmamak için rezervasyonda yazan terminal adını kontrol et. Aracın ölçülerini ve taşıdığın ek donanımı işletmenin sınıf açıklamalarıyla karşılaştır.",
+ "scenario": "Yaya yolcuysan iskeleden varış adresine giden son toplu taşıma saatini öğren. Araçla geçeceksen terminale kabul için istenen zamanı yol planına ekle. Özellikle dönüşte trafik gecikmesi ihtimaline karşı daha sonraki sefere değişiklik koşullarını incele.",
+ "mistake": "Araç fiyatının otomobildeki herkesin geçişini kapsadığını varsayma. Sürücünün bilette nasıl gösterildiğini ve diğer yolcuların ayrı ayrı eklendiğini ödeme özetinden doğrula. Gidiş ve dönüş için yolcu sayısını yeniden oku.",
+ "cost": "Araç farkı ve koltuk seçimi",
+ "value": "Kabin, numaralı koltuk ve varsa evcil hayvan alanı için eklenen tutarları kontrol et. Farklı limana giden daha ucuz bir seferi değerlendirirken varıştan sonra kat edeceğin ek yolu da toplam maliyete ekle.",
+ "seller": "Tavan kutusu takılı aracım için hangi sınıfı seçmeliyim ve ölçü bilgisini rezervasyonda nereye girmeliyim?",
+ "question": "Dönüşte farklı bir araçla gelirsem bilet geçerli olur mu?",
+ "answer": "Plaka değişikliğiyle araç sınıfı değişikliği farklı işlemler olabilir. İşletmeye yeni aracın bilgilerini bildirip işlem süresini ve varsa ücret farkını yolculuktan önce öğren.",
+ "check1": "Araç giriş terminalini haritada buldum.",
+ "check2": "Yolcu listesini iki yönde kontrol ettim.",
+ "check3": "Tavan kutusunu sınıf hesabına ekledim."
+}

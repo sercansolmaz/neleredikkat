@@ -1,0 +1,14 @@
+{
+ "focus": "Sesin hangi cihazdan hangi cihaza gideceği",
+ "trial": "Bluetooth adaptörü ararken bir kâğıda kaynak cihazın adını yazıp yanına sesi duymak istediğin cihazı ekle. Aralarına yön gösteren bir ok çiz. Televizyondan kulaklığa ses göndermekle telefondan eski bir müzik setine ses aktarmak için gereken işlevi ürün kılavuzunda ayrı ayrı ara.",
+ "scenario": "Masaüstü bilgisayara fare ve klavye bağlamak istiyorsan işletim sistemi desteği ve cihaz türleri listesine bak. Kulaklıkla toplantıya gireceksen ses çıkışına ek olarak mikrofonun da uygulamada seçilebildiğini dene. Yalnızca ses aktarımı sunan bir cihazın çevre birimlerini de desteklediğini düşünme.",
+ "mistake": "USB fişini görünce sesin veya verinin o bağlantıdan geçtiğini varsayma. Bazı ürünlerde ayrı bir ses kablosu gerekebilir. Kılavuzdaki bağlantı çiziminde güç girişiyle ses girişini ayırıp mevcut cihazının çıkışlarıyla karşılaştır.",
+ "cost": "Kablo ve ikinci cihaz desteği",
+ "value": "Kutudaki kabloların uçlarını ve uzunluklarını listele. İki kulaklık bağlayacaksan aynı anda ses verme özelliğini sor. İhtiyacın olmayan alıcı veya verici işlevine ek ücret ödemeden önce tek yönlü seçenekle fiyat karşılaştır.",
+ "seller": "Benim cihazlarım arasındaki aktarım yönü destekleniyor mu ve bu düzende mikrofon veya ses ayarı kullanılabiliyor mu?",
+ "question": "Video izlerken gecikmeyi nasıl deneyebilirim?",
+ "answer": "İki cihazının birlikte çalıştığı örnekte bir konuşma sahnesi aç. Dudak hareketiyle duyduğun sesin uyumunu izle. Sadece müzik dinleyerek bu farkı anlamak zor olabilir.",
+ "check1": "Aktarım yönünü çizdim.",
+ "check2": "USB bağlantısının işlevini öğrendim.",
+ "check3": "Konuşma videosuyla sesi denedim."
+}

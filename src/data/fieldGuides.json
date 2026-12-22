@@ -1,0 +1,2841 @@
+{
+ "derin-dondurucu": {
+  "group": "Beyaz eşya",
+  "focus": "çekmeceli gövde veya üstten kapak",
+  "trial": "En çok dondurduğun tepsinin enini çekmece içiyle karşılaştır. Üstten açılan modelde alttaki pakete kaç sepet kaldırarak ulaşacağına bak.",
+  "cost": "yedek sepet",
+  "shop": true,
+  "mistake": "Üstten açılan kapağın üstüne sabit raf planlamak"
+ },
+ "kurutmali-camasir-makinesi": {
+  "group": "Beyaz eşya",
+  "focus": "tek seferde kurutulabilen yük",
+  "trial": "Normal yıkama yükünü kurutma kapasitesiyle kıyasla. İki tur gerekiyorsa ikinci turun bitiş saatini de hesapla.",
+  "cost": "ikinci kurutma döngüsü",
+  "shop": true,
+  "mistake": "Yıkama kapasitesini tek seferde kurutulacak miktar sanmak"
+ },
+ "mini-buzdolabi": {
+  "group": "Beyaz eşya",
+  "focus": "kapı rafının kullanılabilir yüksekliği",
+  "trial": "Uzun şişeni yerleştirdiğinde üst rafı sökmek gerekip gerekmediğini ölç. Buzluk bölmesinin altında kalan boşluğu kontrol et.",
+  "cost": "ek şişe rafı",
+  "shop": true,
+  "mistake": "Kapı rafları doluyken iç rafın derinliğini hesaba katmamak"
+ },
+ "tezgah-ustu-bulasik-makinesi": {
+  "group": "Beyaz eşya",
+  "focus": "alt sepette tabak yüksekliği",
+  "trial": "En büyük tabağı dik yerleştirince püskürtme koluna kalan açıklığı satıcıya ölçtür. Üst dolabın kapağını da açmayı dene.",
+  "cost": "bağlantı kiti",
+  "shop": true,
+  "mistake": "Tezgâh üstünde gider hortumuna dönüş payı bırakmamak"
+ },
+ "ankastre-buzdolabi": {
+  "group": "Beyaz eşya",
+  "focus": "dolap kapağı bağlantısı",
+  "trial": "Mutfak çizimindeki niş ve menteşe yönünü montaj şablonuna taşı. Sebzelik çekmecesinin komşu duvara çarpmadan çıkmasını kontrol et.",
+  "cost": "mobilya kapağı uyarlaması",
+  "shop": true,
+  "mistake": "Mevcut mobilya kapağını her gövdeye takabileceğini varsaymak"
+ },
+ "buz-makinesi": {
+  "group": "Beyaz eşya",
+  "focus": "günlük üretim ve hazne farkı",
+  "trial": "Misafir geldiğinde ilk yarım saatte kaç bardak hazırlayacağını say. İlk buz çevrimi ile bir günün toplam üretimini ayır.",
+  "cost": "su filtresi",
+  "shop": true,
+  "mistake": "Bir günlük buz miktarını hazır bekleyen stok sanmak"
+ },
+ "turk-kahvesi-makinesi": {
+  "group": "Kahve",
+  "focus": "küçük fincanda taban seviyesi",
+  "trial": "Evdeki fincanı suyla doldurup cezvenin alt çizgisiyle karşılaştır. İki kişilik siparişte farklı şeker tercihleri için gereken turu say.",
+  "cost": "yedek cezve",
+  "shop": true,
+  "mistake": "Büyük cezvede tek fincanın da aynı sonucu vereceğini düşünmek",
+  "also": "kahve-ogutucu"
+ },
+ "filtre-kahve-makinesi": {
+  "group": "Kahve",
+  "focus": "küçük porsiyon demlemesi",
+  "trial": "Kupa hacmini sürahinin çizgileriyle eşleştir. Yarım sürahi hazırladığında kahvenin filtrede eşit ıslanıp ıslanmadığını incele.",
+  "cost": "kâğıt filtre",
+  "shop": true,
+  "mistake": "Sürahi üzerindeki fincan sayısını evdeki kupa adediyle eşitlemek",
+  "also": "kahve-ogutucu"
+ },
+ "cay-makinesi": {
+  "group": "Kahve",
+  "focus": "demlik ile su dengesi",
+  "trial": "Her bardakta kullandığın dem ve sıcak suyu ölç. Önce hangi haznenin biteceğini bul ve yeniden kaynatma süresine bak.",
+  "cost": "demlik süzgeci",
+  "shop": true,
+  "mistake": "Yalnızca su haznesini büyütüp dem miktarını sabit bırakmak"
+ },
+ "kahve-ogutucu": {
+  "group": "Kahve",
+  "focus": "ayarlar arası geçiş",
+  "trial": "Aynı çekirdekten iki küçük porsiyon tart. Ayarı değiştirdikten sonra çıkan kahve miktarını ve önceki öğütümden kalanları gözle.",
+  "cost": "öğütücü dişli seti",
+  "shop": true,
+  "mistake": "Ayar sayısını kullanılabilir incelik aralığıyla karıştırmak",
+  "also": "mutfak-tartisi"
+ },
+ "su-isiticisi": {
+  "group": "Kahve",
+  "focus": "tek kupa için asgari su",
+  "trial": "Alt dolum çizgisine kadar gereken suyu kupana aktar. Kapağı açınca musluğun altına sığıp sığmadığını ölç.",
+  "cost": "kireç süzgeci",
+  "shop": true,
+  "mistake": "En yüksek hacme odaklanıp tek seferde fazla su ısıtmak"
+ },
+ "kapsullu-kahve-makinesi": {
+  "group": "Kahve",
+  "focus": "kapsül biçimi",
+  "trial": "Sevdiğin kahvenin kutusundaki sistem adını cihazla eşleştir. Bir büyük kupa için iki kapsül kullanıyorsan hesabı buna göre yap.",
+  "cost": "aylık kapsül paketi",
+  "shop": true,
+  "mistake": "Benzer görünen kapsülleri aynı yuvaya uygun saymak"
+ },
+ "tam-otomatik-kahve-makinesi": {
+  "group": "Kahve",
+  "focus": "süt hattı temizliği",
+  "trial": "Peş peşe sade kahve ve sütlü içecek seç. Otomatik durulama sonrasında elle yıkanacak parçaları ve su tepsisinin doluluğunu incele.",
+  "cost": "süt hortumu seti",
+  "shop": true,
+  "mistake": "Otomatik durulamanın süt kabındaki her parçayı temizlediğini varsaymak",
+  "also": "sut-kopurtucu"
+ },
+ "french-press": {
+  "group": "Kahve",
+  "focus": "pistonun tabana erişimi",
+  "trial": "Tek kişilik su seviyesinde tel filtrenin kahveyi tutabildiğini dene. Camı çıkarıp yıkarken sapın nasıl ayrıldığına bak.",
+  "cost": "yedek cam hazne",
+  "shop": true,
+  "mistake": "Camın dış hacmini fincana dökeceğin miktar sanmak"
+ },
+ "moka-pot": {
+  "group": "Kahve",
+  "focus": "demlenen miktar",
+  "trial": "Üreticinin fincan tanımını mililitreye çevir. Taban çapını kendi ocak gözünün kabul ettiği ölçüyle karşılaştır.",
+  "cost": "conta ve filtre seti",
+  "shop": true,
+  "mistake": "Evdeki büyük kupayı bir moka porsiyonu saymak",
+  "also": "kahve-ogutucu"
+ },
+ "sut-kopurtucu": {
+  "group": "Kahve",
+  "focus": "sıcak süt ve köpük çizgileri",
+  "trial": "En sık hazırladığın iki içeceğin süt miktarını topla. Köpürtme konumunda işaretli üst sınırı aşıyorsan iki tur planla.",
+  "cost": "çırpıcı halka",
+  "shop": true,
+  "mistake": "Süt ısıtma çizgisine kadar köpürtme yapmayı planlamak"
+ },
+ "modem": {
+  "group": "Veri",
+  "focus": "internet hattı türü",
+  "trial": "Sağlayıcından bağlantının hangi cihazda sonlandığını öğren. Mevcut kutunun kalması gerekiyorsa yalnız yönlendirici seçeneğini de karşılaştır.",
+  "cost": "ayrı yönlendirici",
+  "shop": true,
+  "mistake": "Her internet hattının aynı modem girişine bağlandığını varsaymak",
+  "also": "ethernet-kablosu"
+ },
+ "dahili-ssd": {
+  "group": "Veri",
+  "focus": "yuva boyu ve arabirim",
+  "trial": "Bilgisayarın servis belgesinde boş yuvanın türünü ve kabul ettiği uzunlukları bul. Eski diskten dosya taşıma yolunu önceden belirle.",
+  "cost": "aktarım kutusu",
+  "shop": true,
+  "mistake": "Fiziksel olarak benzer yuvalarda veri yolunu kontrol etmemek"
+ },
+ "hafiza-karti": {
+  "group": "Veri",
+  "focus": "kesintisiz video kaydı",
+  "trial": "Kameranın hedef kayıt modu için verdiği kart sınıfını ara. Kısa seri çekimden sonra yeniden çekime hazır olma süresini ölç.",
+  "cost": "uyumlu kart okuyucu",
+  "shop": true,
+  "mistake": "Kartın üzerinde yazan okuma hızına bakarak video seçimi yapmak"
+ },
+ "harici-sabit-disk": {
+  "group": "Veri",
+  "focus": "uzun kopyalamada süre",
+  "trial": "Tek video dosyasıyla bir klasör dolusu küçük fotoğrafı ayrı aktar. Son birkaç dakikadaki hızı da not et.",
+  "cost": "ikinci yedekleme diski",
+  "shop": true,
+  "mistake": "İlk birkaç saniyedeki hızla bütün arşivin süresini tahmin etmek",
+  "also": "usb-c-sarj-kablosu"
+ },
+ "wi-fi-sinyal-guclendirici": {
+  "group": "Veri",
+  "focus": "ara noktadaki sinyal",
+  "trial": "Priz olan iki ara noktada aynı görüşmeyi dene. Kaynak ağ daha o noktada kopuyorsa kablolu erişim seçeneğini araştır.",
+  "cost": "ek erişim noktası",
+  "shop": true,
+  "mistake": "Tekrarlayıcıyı kaynak sinyalin ulaşamadığı son noktaya göre seçmek"
+ },
+ "usb-bellek": {
+  "group": "Veri",
+  "focus": "küçük dosya yazımı",
+  "trial": "Bir ders klasörünü belleğe kopyala. İkinci cihazda açıp dosya isimlerini ve iki yandaki girişlerin kullanılabilirliğini kontrol et.",
+  "cost": "çift uçlu dönüştürücü",
+  "shop": true,
+  "mistake": "Yazma hızını bilgisayara okuma süresinden çıkarmak"
+ },
+ "nas-depolama": {
+  "group": "Veri",
+  "focus": "kullanılabilir disk alanı",
+  "trial": "Seçtiğin disk düzeninde üreticinin kapasite aracına diskleri tek tek gir. Arşivin yıllık artışı için kalan alanı hesapla.",
+  "cost": "ayrı yedekleme diski",
+  "shop": true,
+  "mistake": "Disk kapasitelerini doğrudan toplayıp tamamını arşive ayırmak",
+  "also": "ag-anahtari"
+ },
+ "ag-anahtari": {
+  "group": "Veri",
+  "focus": "boş bağlantı sayısı",
+  "trial": "Modem bağlantısı dahil bütün kabloları çiz. Masa ve televizyon köşesini ekledikten sonra kaç giriş arttığını kontrol et.",
+  "cost": "kısa ağ kabloları",
+  "shop": true,
+  "mistake": "Üst ağa giden bağlantıyı boş port saymak",
+  "also": "ethernet-kablosu"
+ },
+ "ethernet-kablosu": {
+  "group": "Veri",
+  "focus": "uçlar dahil güzergâh",
+  "trial": "Duvar boyunca dönüşleri ip ile ölç. Hazır fişin kablo kanalındaki en dar dönüşten geçip geçmediğini kontrol et.",
+  "cost": "kablo kanalı",
+  "shop": true,
+  "mistake": "Düz çizgi ölçüp kapı çevresindeki dönüşleri unutmak"
+ },
+ "tasinabilir-modem": {
+  "group": "Veri",
+  "focus": "eşzamanlı bağlantı",
+  "trial": "Seyahatte bağlayacağın bilgisayarı ve telefonu aynı anda dene. Bir dosya yüklenirken sesli görüşmenin akışını dinle.",
+  "cost": "veri paketi",
+  "shop": true,
+  "mistake": "Boş ağ testini kalabalık kullanımın ölçüsü saymak"
+ },
+ "tost-makinesi": {
+  "group": "Pişirme",
+  "focus": "kapalı plaka açıklığı",
+  "trial": "İki kalın sandviçin kenarlarını kâğıda çiz. Plakanın olukları ve dış çerçevesi arasında ikisinin birlikte kalıp kalmadığını dene.",
+  "cost": "yedek plaka",
+  "shop": true,
+  "mistake": "Dış gövde enini kullanılabilir kızartma alanı sanmak"
+ },
+ "ankastre-ocak": {
+  "group": "Pişirme",
+  "focus": "büyük tencerelerin yerleşimi",
+  "trial": "En geniş iki tencerenin çapını şablonda yan yana işaretle. Sapların diğer gözlere ve düğmelere denk gelip gelmediğine bak.",
+  "cost": "tezgâh kesimi",
+  "shop": true,
+  "mistake": "Göz sayısı kadar büyük tencerenin yan yana sığacağını düşünmek"
+ },
+ "davlumbaz": {
+  "group": "Pişirme",
+  "focus": "çalışma kademesinde ses",
+  "trial": "Mağazada normal yemek için kullanacağın kademeyi dinle. Mutfakta dış çıkış olup olmadığını montaj ekibiyle netleştir.",
+  "cost": "karbon filtre",
+  "shop": true,
+  "mistake": "Yalnızca en yüksek emiş değerine göre karar vermek"
+ },
+ "mini-firin": {
+  "group": "Pişirme",
+  "focus": "iç tepsi derinliği",
+  "trial": "Kullandığın borcamın kulplarıyla birlikte genişliğini ölç. Kapağın kapanması ve üst rafa kalan alanı ayrıca hesapla.",
+  "cost": "uygun fırın tepsisi",
+  "shop": true,
+  "mistake": "Litre bilgisinden tepsi genişliğini çıkarmak"
+ },
+ "induksiyon-ocak": {
+  "group": "Pişirme",
+  "focus": "tencere taban çapı",
+  "trial": "Mevcut tavaların tabanını ve üreticinin uyum işaretlerini kontrol et. İki göz birlikte açıkken güç paylaşım tablosuna bak.",
+  "cost": "uyumlu tava",
+  "shop": true,
+  "mistake": "İki gözün tek başına belirtilen azami güçlerini toplamak"
+ },
+ "elektrikli-duduklu-tencere": {
+  "group": "Pişirme",
+  "focus": "haznenin gerçek porsiyonu",
+  "trial": "Kılavuzdaki yemeğe özel dolum çizgisiyle aile tarifini karşılaştır. Süre hesabına program öncesi ve sonrası beklemeyi kat.",
+  "cost": "ikinci iç hazne",
+  "shop": true,
+  "mistake": "Program süresini yemeğin sofraya geliş süresi sanmak"
+ },
+ "ekmek-kizartma-makinesi": {
+  "group": "Pişirme",
+  "focus": "dilim derinliği",
+  "trial": "Evde kestiğin ekmeğin enini ve yüksekliğini ölç. Küçük dilim için kaldırma kolunun erişimini boş cihazda incele.",
+  "cost": "kırıntı tepsisi",
+  "shop": true,
+  "mistake": "Ekmek kalınlığını kontrol edip dilimin boyunu unutmak"
+ },
+ "elektrikli-izgara": {
+  "group": "Pişirme",
+  "focus": "yağ toplama düzeni",
+  "trial": "Izgaranın yemek konan alanını ölç. Plakaların evyeye sığmasını ve tepsinin önden çıkarılabilmesini dene.",
+  "cost": "değişebilir ızgara yüzeyi",
+  "shop": true,
+  "mistake": "Oluklarla yağ kanalını pişirme alanına dahil etmek"
+ },
+ "ekmek-yapma-makinesi": {
+  "group": "Pişirme",
+  "focus": "küçük somun seçeneği",
+  "trial": "İki günde tükettiğin ekmeği tart. En küçük tarifle karşılaştır ve karıştırma paletinin somundan nasıl ayrıldığını incele.",
+  "cost": "palet ve hazne",
+  "shop": true,
+  "mistake": "Sadece en büyük somunun gramajına bakmak"
+ },
+ "yogurt-makinesi": {
+  "group": "Pişirme",
+  "focus": "kavanoz başına porsiyon",
+  "trial": "Haftalık öğün sayısını kavanoz adedine böl. Bir kısmı buzdolabındayken yeni parti için yeterli kap kalıyor mu kontrol et.",
+  "cost": "kapaklı kavanoz takımı",
+  "shop": true,
+  "mistake": "Toplam litre hesabında günlük tek porsiyonu kaçırmak"
+ },
+ "telefon-sarj-adaptoru": {
+  "group": "Telefon",
+  "focus": "iki çıkışta güç dağılımı",
+  "trial": "Telefon ve tableti aynı anda bağladığın satırı güç tablosunda bul. İki bağlantıda da kullandığın kabloların desteğine bak.",
+  "cost": "uyumlu şarj kablosu",
+  "shop": true,
+  "mistake": "Toplam gücün her çıkışta aynı anda bulunacağını düşünmek",
+  "also": "usb-c-sarj-kablosu"
+ },
+ "usb-c-sarj-kablosu": {
+  "group": "Telefon",
+  "focus": "şarj ve dosya aktarımı",
+  "trial": "Telefonunla kısa video kopyalayıp geçen süreyi ölç. Görüntü aktarımı gerekiyorsa iki cihazla birlikte kablonun özellik listesini doğrula.",
+  "cost": "görüntü dönüştürücüsü",
+  "shop": true,
+  "mistake": "Aynı uç biçiminin bütün veri hızlarını desteklediğini sanmak"
+ },
+ "kablosuz-sarj-standi": {
+  "group": "Telefon",
+  "focus": "yatay konumda hizalama",
+  "trial": "Kamera çıkıntısı standı eğiyor mu kontrol et. Telefonu yatay ve dikey yerleştirip iki konumda da şarj göstergesini izle.",
+  "cost": "duvar adaptörü",
+  "shop": true,
+  "mistake": "Düz bir örnek telefonla deneyip kendi kamera çıkıntını unutmak",
+  "also": "telefon-sarj-adaptoru"
+ },
+ "telefon-kilifi": {
+  "group": "Telefon",
+  "focus": "kamera çerçevesi",
+  "trial": "Geniş açılı bir kare çekip köşelere bak. Kalın uçlu kablonun kılıfı esnetmeden oturduğunu doğrula.",
+  "cost": "uyumlu ekran koruyucu",
+  "shop": true,
+  "mistake": "Aynı seri adındaki farklı ekran boylarını karıştırmak"
+ },
+ "ekran-koruyucu": {
+  "group": "Telefon",
+  "focus": "kenar boşluğu",
+  "trial": "Kılıfın içe kıvrılan dudağını ölç. Koruyucu şablonunun bu bölgeye binip binmediğine ve ön kamera açıklığına bak.",
+  "cost": "uygulama aparatı",
+  "shop": true,
+  "mistake": "Kılıfla koruyucunun kenarlarını ayrı ayrı ölçmek"
+ },
+ "telefon-gimbali": {
+  "group": "Telefon",
+  "focus": "çekim sırasında denge",
+  "trial": "Mikrofon alıcısını takıp dikey çekime geç. Geniş açıdayken motorun kadraja girip girmediğini ve telefonun dengede kaldığını incele.",
+  "cost": "karşı ağırlık",
+  "shop": true,
+  "mistake": "Çıplak telefon ağırlığıyla bütün çekim setini değerlendirmek",
+  "also": "yaka-mikrofonu"
+ },
+ "masaustu-telefon-standi": {
+  "group": "Telefon",
+  "focus": "görüntülü görüşme açısı",
+  "trial": "Sandalyende oturup ön kamerayı göz hizasına getir. Alt taraftaki kabloyu takınca eğim değişiyor mu dene.",
+  "cost": "açılı kablo",
+  "shop": true,
+  "mistake": "Standı şarj kablosu takılı olmadan denemek"
+ },
+ "telefon-sogutucusu": {
+  "group": "Telefon",
+  "focus": "tutuş alanı",
+  "trial": "Kelepçenin ses tuşlarıyla çakışmasını kontrol et. Normal oyun tutuşunda parmaklarının hava çıkışını örtüp örtmediğine bak.",
+  "cost": "besleme kablosu",
+  "shop": true,
+  "mistake": "Tuş yerlerini hesaba katmadan yalnız telefon enine bakmak"
+ },
+ "manyetik-telefon-halkasi": {
+  "group": "Telefon",
+  "focus": "katlandığında çıkıntı",
+  "trial": "Halkayı kapatıp telefonu düz masaya bırak. Ekranın köşelerine bastığında sallanma olup olmadığını dene.",
+  "cost": "uyumlu arka kapak",
+  "shop": true,
+  "mistake": "Masa üstünde sürekli sallanan bir arka çıkıntıyı gözden kaçırmak"
+ },
+ "sarj-istasyonu": {
+  "group": "Telefon",
+  "focus": "aynı anda dolan cihazlar",
+  "trial": "Telefon, kulaklık ve saati gerçek kayışlarıyla yerleştir. Saatin şarj parçasının istasyona dahil olup olmadığını kontrol et.",
+  "cost": "saat şarj modülü",
+  "shop": true,
+  "mistake": "Üç yuva gördüğünde üç şarj modülünü de dahil saymak",
+  "also": "usb-c-sarj-kablosu"
+ },
+ "hali-yikama-makinesi": {
+  "group": "Temizlik",
+  "focus": "su tankları arasındaki fark",
+  "trial": "Bir halının alanını hesaplayıp denemede kullanılan suyla kaç dolum gerekeceğine bak. Kirli su haznesinin boşaltma ağzını incele.",
+  "cost": "döşeme başlığı",
+  "shop": true,
+  "mistake": "Su püskürtme genişliğini geri toplama performansıyla karıştırmak"
+ },
+ "buharli-temizleyici": {
+  "group": "Temizlik",
+  "focus": "başlık değiştirme süresi",
+  "trial": "Temizleyeceğin yüzeyleri kılavuzdaki uyum listesiyle eşleştir. Dar derz ve geniş zemin için ayrı uçların pakette olduğunu doğrula.",
+  "cost": "mikrofiber bez",
+  "shop": true,
+  "mistake": "Evdeki yüzeylere uymayan uçları paket avantajı saymak"
+ },
+ "buhar-kazanli-utu": {
+  "group": "Temizlik",
+  "focus": "kazan ve ütü ağırlığı",
+  "trial": "Ütü masasındaki boş alanı tabanla karşılaştır. Hortumun gömlek kolunun uç kısmına rahatça erişip erişmediğini dene.",
+  "cost": "kireç kartuşu",
+  "shop": true,
+  "mistake": "Hafif ütü başlığına bakıp dolu kazanın yerini planlamamak"
+ },
+ "koltuk-yikama-makinesi": {
+  "group": "Temizlik",
+  "focus": "koltuk aralığına erişim",
+  "trial": "Başlık enini iki minder arasındaki boşlukla karşılaştır. Makine yerde dururken sırtlığın tepesine uzanmayı dene.",
+  "cost": "dar emiş ucu",
+  "shop": true,
+  "mistake": "Koltuğun üst kısmına erişemeyen hortumu geç fark etmek"
+ },
+ "dikey-utu": {
+  "group": "Temizlik",
+  "focus": "askıda kullanım süresi",
+  "trial": "Bir gömleğin iki yüzü için gereken zamanı su haznesinin çalışma süresiyle kıyasla. Askı konumunda hortum boyuna bak.",
+  "cost": "askı aparatı",
+  "shop": true,
+  "mistake": "Hazne dolum aralarını çalışma süresinin dışında bırakmak"
+ },
+ "buharli-utu": {
+  "group": "Temizlik",
+  "focus": "dolu hazneyle hareket",
+  "trial": "Elde ağırlığı kıyaslarken hazne seviyesini eşitle. Taban ucunun düğme aralarına uzanabildiğini soğuk örnekte kontrol et.",
+  "cost": "kireç önleyici sarf",
+  "shop": true,
+  "mistake": "Tabanın ön ucunu görmeden genişliğe göre seçim yapmak"
+ },
+ "sarjli-el-supurgesi": {
+  "group": "Temizlik",
+  "focus": "koltuk rayına erişim",
+  "trial": "Dar ucu takıp kanepe kenarına uzan. Filtreyi boşaltırken toz kabının hangi yöne açıldığını dene.",
+  "cost": "yedek filtre",
+  "shop": true,
+  "mistake": "Sadece açık yüzeydeki emiş denemesine güvenmek"
+ },
+ "islak-kuru-zemin-temizleyici": {
+  "group": "Temizlik",
+  "focus": "duvar kenarında kalan şerit",
+  "trial": "Başlığın dış kenarıyla rulo arasını ölç. Temizlikten sonra ruloyu söküp kurutacağın alanı belirle.",
+  "cost": "yedek rulo",
+  "shop": true,
+  "mistake": "Kendi kendini yıkama sonrası ruloyu kurutma süresini atlamak"
+ },
+ "buharli-paspas": {
+  "group": "Temizlik",
+  "focus": "bezin kapladığı alan",
+  "trial": "En dar mobilya aralığını başlık eniyle karşılaştır. Zemin üreticisinin buharlı temizliğe uygunluk bilgisini incele.",
+  "cost": "yıkanabilir bez seti",
+  "shop": true,
+  "mistake": "Dar köşelere büyük dikdörtgen başlıkla ulaşmayı beklemek"
+ },
+ "blender-seti": {
+  "group": "Hazırlık",
+  "focus": "çubuk uzunluğu",
+  "trial": "Derin çorba tencerenin yüksekliğini ölç. Küçük soğan için ayrı doğrayıcının bıçak seviyesine bak.",
+  "cost": "doğrayıcı kapağı",
+  "shop": true,
+  "mistake": "Büyük çırpma kabını küçük doğrayıcı hacmiyle karıştırmak"
+ },
+ "mutfak-robotu": {
+  "group": "Hazırlık",
+  "focus": "besleme ağzı genişliği",
+  "trial": "En çok rendelediğin sebzeyi kaç parçaya kesmen gerektiğini ölç. Disklerin kaldırıldığı kutuyu incele.",
+  "cost": "dilimleme diski",
+  "shop": true,
+  "mistake": "Birbirinin benzeri diskleri farklı işlevler saymak"
+ },
+ "hamur-yogurma-makinesi": {
+  "group": "Hazırlık",
+  "focus": "un ile hamur kapasitesi",
+  "trial": "Tarifindeki un, su ve ek malzemelerin toplamını kılavuzdaki hamur sınırıyla eşleştir. Kancanın küçük miktara erişimini araştır.",
+  "cost": "ikinci karıştırma kabı",
+  "shop": true,
+  "mistake": "Un ağırlığını hazır hamur ağırlığı yerine kullanmak"
+ },
+ "kati-meyve-sikacagi": {
+  "group": "Hazırlık",
+  "focus": "posa haznesi",
+  "trial": "Bir bardak için kullandığın meyveyi tart. Süzgecin temizliğiyle birlikte hazırlık süresini karşılaştır.",
+  "cost": "temizlik fırçası",
+  "shop": true,
+  "mistake": "Sıkma süresini ölçüp süzgeç temizliğini hesaba katmamak"
+ },
+ "el-mikseri": {
+  "group": "Hazırlık",
+  "focus": "düşük devir başlangıcı",
+  "trial": "Çırpıcıların küçük kâsenin tabanına erişimini ve en düşük devirde sıçrama miktarını incele.",
+  "cost": "yedek çırpıcı",
+  "shop": true,
+  "mistake": "Hız basamaklarının sayısına bakıp başlangıç hızını denememek"
+ },
+ "rondo": {
+  "group": "Hazırlık",
+  "focus": "küçük miktarda doğrama",
+  "trial": "Tek avuç malzemede alt bıçakla taban arasındaki boşluğu ölç. Haznede kalan iri parçaları karşılaştır.",
+  "cost": "bıçak grubu",
+  "shop": true,
+  "mistake": "Sadece dolu hazneyle yapılan tanıtımı esas almak"
+ },
+ "smoothie-blender": {
+  "group": "Hazırlık",
+  "focus": "içme şişesi bağlantısı",
+  "trial": "Dolu şişenin kapağını kapatıp sızıntıyı kontrol et. Tabanın araçtaki bardaklığa uyup uymadığını ölç.",
+  "cost": "ikinci şişe",
+  "shop": true,
+  "mistake": "Yedek şişeyi kapak ve bıçakla beraber geliyor sanmak"
+ },
+ "narenciye-sikacagi": {
+  "group": "Hazırlık",
+  "focus": "iki meyve boyuna uyum",
+  "trial": "Küçük limon ile büyük portakal için farklı başlık bulunup bulunmadığını ve posa ayarını kontrol et.",
+  "cost": "sıkma konisi",
+  "shop": true,
+  "mistake": "Tek boy koniden bütün meyvelerde aynı verimi beklemek"
+ },
+ "vakum-makinesi": {
+  "group": "Hazırlık",
+  "focus": "poşet genişliği",
+  "trial": "Dondurduğun en geniş paketi ölç. Cihazın kabul ettiği poşet dokusunu ve rulo enini karşılaştır.",
+  "cost": "vakum rulosu",
+  "shop": true,
+  "mistake": "Poşet tipini araştırmadan toplu rulo sipariş vermek"
+ },
+ "mutfak-tartisi": {
+  "group": "Hazırlık",
+  "focus": "büyük kâsede ekran görünürlüğü",
+  "trial": "Kâseyi platforma koyup dara tuşuna uzan. Rakamları eğilmeden okuyabildiğini kontrol et.",
+  "cost": "pil takımı",
+  "shop": true,
+  "mistake": "Sıfırlanan kabın fiziksel ağırlığını kapasite hesabından çıkarmak"
+ },
+ "soundbar": {
+  "group": "Ses",
+  "focus": "televizyon kumandasıyla kullanım",
+  "trial": "Tek kumandayla ses ayarı ve açılışı dene. Çubuk ön kenardayken altyazının kapanmadığını kontrol et.",
+  "cost": "uyumlu görüntü ve ses kablosu",
+  "shop": true,
+  "mistake": "Yalnızca ekran köşegenine bakıp ayak aralığını kaçırmak",
+  "also": "hdmi-kablosu"
+ },
+ "bluetooth-hoparlor": {
+  "group": "Ses",
+  "focus": "cihazlar arasında geçiş",
+  "trial": "Telefondan müziği durdurup dizüstünden devam ettir. Yeniden eşleştirme gerekip gerekmediğini izle.",
+  "cost": "taşıma kılıfı",
+  "shop": true,
+  "mistake": "Çoklu eşleşmeyi aynı anda iki ses kaynağı çalmak sanmak"
+ },
+ "kablosuz-kulak-ici-kulaklik": {
+  "group": "Ses",
+  "focus": "sağ ve sol uç uyumu",
+  "trial": "Konuşurken ve başını çevirirken iki tarafı ayrı değerlendir. Kutuda farklı uç boyları ara.",
+  "cost": "yedek kulak uçları",
+  "shop": true,
+  "mistake": "Bir kulakta iyi oturan ucu iki tarafta zorlamak"
+ },
+ "oyuncu-kulakligi": {
+  "group": "Ses",
+  "focus": "mikrofonun ortam sesi",
+  "trial": "Oyun arkadaşına konuşurken klavyede yaz. Kendi sesinle tuşların dengesini kısa kayıtta dinle.",
+  "cost": "ayırıcı kablo",
+  "shop": true,
+  "mistake": "Bilgisayar bağlantı biçiminin konsolda da çalışacağını varsaymak"
+ },
+ "plak-calar": {
+  "group": "Ses",
+  "focus": "plak çıkış seviyesi",
+  "trial": "Pikapta ve bağlayacağın sistemde hangi girişlerin olduğunu yaz. Ön yükseltecin nerede bulunduğunu doğrula.",
+  "cost": "yedek iğne",
+  "shop": true,
+  "mistake": "Dahili ses çıkışını her amfi girişine uygun saymak",
+  "also": "stereo-amfi"
+ },
+ "stereo-amfi": {
+  "group": "Ses",
+  "focus": "kaynak girişleri",
+  "trial": "Pikap, televizyon ve yayın cihazını aynı anda bağlayacak girişleri işaretle. Kaynak değiştirmeyi dene.",
+  "cost": "harici dönüştürücü",
+  "shop": true,
+  "mistake": "Girişlerin sayısını bağlantı türlerinden bağımsız değerlendirmek",
+  "also": "raf-tipi-hoparlor"
+ },
+ "raf-tipi-hoparlor": {
+  "group": "Ses",
+  "focus": "raf derinliği",
+  "trial": "Kablolar takılıyken kasanın arkasında kalan mesafeyi ölç. Oturduğun noktadan iki hoparlörün yüksekliğini eşleştir.",
+  "cost": "hoparlör ayağı",
+  "shop": true,
+  "mistake": "Rafın duvara sıfır derinliğini kullanılabilir alan sanmak",
+  "also": "subwoofer"
+ },
+ "av-alici": {
+  "group": "Ses",
+  "focus": "eşzamanlı görüntü kaynakları",
+  "trial": "Konsol ve oynatıcının kullandığı görüntü biçimlerini giriş tablosunda ayrı ayrı doğrula.",
+  "cost": "ek bağlantı kablosu",
+  "shop": true,
+  "mistake": "Bütün görüntü girişlerinin aynı özellikleri sunduğunu varsaymak",
+  "also": "hdmi-kablosu"
+ },
+ "subwoofer": {
+  "group": "Ses",
+  "focus": "oturma yerinde bas dengesi",
+  "trial": "Aynı kısa pasajı koltuğun iki ucundan dinle. Bir konumda notaların birbirine karışıp karışmadığını değerlendir.",
+  "cost": "bağlantı kablosu",
+  "shop": true,
+  "mistake": "Tek koltukta yüksek bas duyunca odanın tümünü yeterli saymak"
+ },
+ "kulaklik-amfisi": {
+  "group": "Ses",
+  "focus": "düşük seste kanal dengesi",
+  "trial": "Kendi kulaklığınla düşük düzeyde konuşma aç. Ses ortada kalıyor mu ve kademeler yeterince ince mi dinle.",
+  "cost": "jak adaptörü",
+  "shop": true,
+  "mistake": "Yalnızca en yüksek çıkışa bakıp düşük düzey kontrolünü atlamak"
+ },
+ "aktif-gurultu-onleyici-kulaklik": {
+  "group": "Ses",
+  "focus": "ortam gürültüsünde konuşma",
+  "trial": "Aynı masada sabit fan sesiyle yakındaki insan sesini ayrı dene. Mod geçişlerinde ses düzeyini sabit tut.",
+  "cost": "yedek kulak yastığı",
+  "shop": true,
+  "mistake": "Fan gürültüsündeki azalmayı konuşma seslerine genellemek"
+ },
+ "masaustu-bilgisayar": {
+  "group": "Bilgisayar",
+  "focus": "ekran dahil toplam kurulum",
+  "trial": "Masanın altındaki havalandırma boşluğunu ve ekrana ulaşacak kablo uzunluğunu ölç. İşletim sistemi kalemini ara.",
+  "cost": "sistem lisansı",
+  "shop": true,
+  "mistake": "Yalnız kasanın fiyatını kullanıma hazır setle karşılaştırmak",
+  "also": "mekanik-klavye"
+ },
+ "oyun-bilgisayari": {
+  "group": "Bilgisayar",
+  "focus": "oyunda kare süreleri",
+  "trial": "Oynadığın haritada aynı çözünürlükte yoğun bir sahneyi karşılaştır. Ortalama kare hızının yanında takılma anlarını say.",
+  "cost": "uygun yenileme hızında ekran",
+  "shop": true,
+  "mistake": "Farklı çözünürlüklerde ölçülen oyun sonuçlarını yan yana koymak",
+  "also": "oyuncu-faresi"
+ },
+ "mini-pc": {
+  "group": "Bilgisayar",
+  "focus": "çevre birimi kapasitesi",
+  "trial": "Kamera, disk, ekran ve alıcıyı bağlantı çiziminde yerleştir. Boş gelen bellek ve disk yuvalarını öğren.",
+  "cost": "bellek modülü",
+  "shop": true,
+  "mistake": "Boş gövde fiyatına bellek ve disk dahil sanmak",
+  "also": "ram"
+ },
+ "hepsi-bir-arada-bilgisayar": {
+  "group": "Bilgisayar",
+  "focus": "ekranın bağımsız kullanımı",
+  "trial": "Görüntü bağlantısının giriş mi çıkış mı olduğunu doğrula. Bilgisayarı yenilediğinde ekranı koruyabilecek misin araştır.",
+  "cost": "harici ekran",
+  "shop": true,
+  "mistake": "Görüntü çıkışını harici kaynak girişi sanmak"
+ },
+ "is-istasyonu": {
+  "group": "Bilgisayar",
+  "focus": "uygulama desteği",
+  "trial": "Çalıştığın uygulamanın önerilen donanım listesini proje boyutuyla karşılaştır. Büyük bir örnek sahneyi açtır.",
+  "cost": "uzatılmış servis paketi",
+  "shop": true,
+  "mistake": "Küçük bir örnek dosyayı büyük sahnenin temsilcisi saymak"
+ },
+ "bilgisayar-kasasi": {
+  "group": "Bilgisayar",
+  "focus": "kullanılabilir iç uzunluk",
+  "trial": "Ön fanlar ve radyatör takılıyken ekran kartına kalan mesafeyi teknik çizimde işaretle.",
+  "cost": "ek kasa fanı",
+  "shop": true,
+  "mistake": "Boş kasada verilen kart ölçüsünü dolu düzende kullanmak",
+  "also": "ekran-karti"
+ },
+ "ekran-karti": {
+  "group": "Bilgisayar",
+  "focus": "yazılım ve bellek gereksinimi",
+  "trial": "En ağır sahnende kullanılan görüntü belleğine bak. Kartın kasa içinde kapladığı yuva sayısını ölç.",
+  "cost": "güç kaynağı değişimi",
+  "shop": true,
+  "mistake": "Kart uzunluğunu kontrol edip komşu yuvaları unutmak"
+ },
+ "anakart": {
+  "group": "Bilgisayar",
+  "focus": "aynı anda çalışan yuvalar",
+  "trial": "Üretici tablosunda iki depolama yuvası doluyken hangi bağlantıların kullanılabildiğine bak.",
+  "cost": "kablosuz ağ modülü",
+  "shop": true,
+  "mistake": "Bütün disk bağlantılarının aynı anda kullanılabileceğini varsaymak",
+  "also": "islemci"
+ },
+ "islemci": {
+  "group": "Bilgisayar",
+  "focus": "işlemci ile anakart eşleşmesi",
+  "trial": "Anakartın destek listesinde tam işlemci kodunu ve gerekli yazılım sürümünü bul.",
+  "cost": "işlemci soğutucusu",
+  "shop": true,
+  "mistake": "Yalnız soket adını karşılaştırmak"
+ },
+ "ram": {
+  "group": "Bilgisayar",
+  "focus": "bellek yerleşimi",
+  "trial": "Mevcut modül sayısını ve boş yuvaları öğren. Hedef kapasiteye ulaşmak için çıkarılacak parçaları hesaba kat.",
+  "cost": "eşleşen modül seti",
+  "shop": true,
+  "mistake": "Toplam belleği görüp dolu yuva sayısını atlamak"
+ },
+ "yenilenmis-telefon": {
+  "group": "Kullanılmış",
+  "focus": "pil ve ekran geçmişi",
+  "trial": "Yenileme raporundaki parçaları cihaz ekranındaki bilgilerle karşılaştır. Düz renkli görüntüde kenarları incele.",
+  "cost": "pil değişimi",
+  "shop": false,
+  "mistake": "Kozmetik sınıftan pil süresi tahmin etmek"
+ },
+ "yenilenmis-tablet": {
+  "group": "Kullanılmış",
+  "focus": "kalemle çizgi sürekliliği",
+  "trial": "Uyumlu kalemle ekranı köşeden köşeye tara. Aynı bölgede çizgi kesiliyorsa başka uçla tekrarla.",
+  "cost": "kalem ve uç",
+  "shop": false,
+  "mistake": "Parmakla dokunma denemesini kalem testi yerine geçirmek"
+ },
+ "yenilenmis-bilgisayar": {
+  "group": "Kullanılmış",
+  "focus": "disk ve bellek yapılandırması",
+  "trial": "İlandaki değerleri sistem özetindeki kapasiteyle karşılaştır. Boşta kalan yükseltme yuvalarını sor.",
+  "cost": "depolama yükseltmesi",
+  "shop": false,
+  "mistake": "İlk satıştaki donanımın aynen korunduğunu düşünmek"
+ },
+ "ikinci-el-akilli-saat": {
+  "group": "Kullanılmış",
+  "focus": "şarj ve kayış durumu",
+  "trial": "Kendi telefonunla eşleşmenin tamamlanabildiğini ve saatin kutudaki aparatta şarj olduğunu gör.",
+  "cost": "şarj yuvası",
+  "shop": false,
+  "mistake": "Saat açılınca kendi hesabınla eşleşeceğini varsaymak"
+ },
+ "ikinci-el-tablet": {
+  "group": "Kullanılmış",
+  "focus": "dokunmatik alan",
+  "trial": "Ekran klavyesinde her satırı dene. Cihazı döndürüp aynı fiziksel bölgedeki tuşlara tekrar dokun.",
+  "cost": "uyumlu adaptör",
+  "shop": false,
+  "mistake": "Ekranın ortasından köşeler hakkında sonuç çıkarmak"
+ },
+ "ikinci-el-ekran-karti": {
+  "group": "Kullanılmış",
+  "focus": "uzun yük altında görüntü",
+  "trial": "Satıcıdan aynı oyunu bir süre açık tutmasını iste. Farklı görüntü çıkışlarında bozulma ve fan sesini karşılaştır.",
+  "cost": "teknik inceleme",
+  "shop": false,
+  "mistake": "Sadece masaüstü görüntüsüyle uzun kullanım kararı vermek"
+ },
+ "ikinci-el-televizyon": {
+  "group": "Kullanılmış",
+  "focus": "panel bütünlüğü",
+  "trial": "Tek renk zeminlerle başlayıp kaydırmalı bir maç görüntüsüne geç. Normal izleme mesafenden gölge aramayı tekrarla.",
+  "cost": "ayak takımı",
+  "shop": false,
+  "mistake": "Mağaza tanıtım videosunda düzgün görünen panelle yetinmek"
+ },
+ "ikinci-el-masaustu-bilgisayar": {
+  "group": "Kullanılmış",
+  "focus": "sonradan değişen parçalar",
+  "trial": "İlk faturadaki listeyi mevcut sistem özetiyle eşleştir. Depolama birimlerinin satışa dahil olduğunu doğrula.",
+  "cost": "işletim sistemi lisansı",
+  "shop": false,
+  "mistake": "Kasa üzerindeki etiketi içerideki bileşenlerin kanıtı saymak"
+ },
+ "ikinci-el-el-konsolu": {
+  "group": "Kullanılmış",
+  "focus": "analog çubukların merkez konumu",
+  "trial": "Oyun içindeki kamera hareketini tuşları bırakarak izle. İki yöndeki yavaş dönüşleri karşılaştır.",
+  "cost": "kontrolcü servisi",
+  "shop": false,
+  "mistake": "Düğmeler çalışınca analog hassasiyetini sınamamak"
+ },
+ "ikinci-el-robot-supurge": {
+  "group": "Kullanılmış",
+  "focus": "temizleme turunun tamamlanması",
+  "trial": "Bir oda temizliğinde istasyona dönüşü izle. Rulonun, fırçanın ve istasyonun teslim kapsamını yaz.",
+  "cost": "filtre ve fırça seti",
+  "shop": false,
+  "mistake": "Robotun açılmasını istasyonun da çalıştığına yorarak satın almak"
+ },
+ "vantilator": {
+  "group": "Ev havası",
+  "focus": "salınım genişliği",
+  "trial": "İki koltuğu aynı salınım içinde tutabildiğini kontrol et. Sabit konumda düşük hızdaki sesi dinle.",
+  "cost": "uzaktan kumanda",
+  "shop": true,
+  "mistake": "En yüksek hızdaki hava akışından gece konforu çıkarmak"
+ },
+ "hava-nemlendirici": {
+  "group": "Ev havası",
+  "focus": "tankı doldurma biçimi",
+  "trial": "Musluk altı yüksekliğini hazneyle karşılaştır. İç yüzeye temizlik sırasında erişebildiğine bak.",
+  "cost": "su kartuşu",
+  "shop": true,
+  "mistake": "Çıkarılmayan hazneyi musluğa taşıyabileceğini düşünmek"
+ },
+ "nem-alma-cihazi": {
+  "group": "Ev havası",
+  "focus": "sürekli tahliye seçeneği",
+  "trial": "Tank dolduğunda boşaltmak için izleyeceğin yolu ölç. Nem toplama değerlerinin verildiği ortam koşullarını eşleştir.",
+  "cost": "tahliye hortumu",
+  "shop": true,
+  "mistake": "Farklı nem düzeylerinde ölçülen litre değerlerini karşılaştırmak"
+ },
+ "tasinabilir-klima": {
+  "group": "Ev havası",
+  "focus": "tipik çalışma süresi",
+  "trial": "Odayı hangi saatlerde kullandığını tabloya yaz. Seçilen kademenin tüketim değerini aylık süreyle birlikte değerlendir.",
+  "cost": "aylık enerji tüketimi",
+  "shop": true,
+  "mistake": "En yüksek gücü gün boyu kesintisiz tüketim kabul etmek"
+ },
+ "kule-tipi-vantilator": {
+  "group": "Ev havası",
+  "focus": "taban ve kumanda erişimi",
+  "trial": "Dar köşede salınım sırasında gövdenin perdeye yaklaşmasını izle. Ekran ışığının kapanabildiğine bak.",
+  "cost": "uzaktan kumanda pili",
+  "shop": true,
+  "mistake": "Gövde enine bakıp taban çapını göz ardı etmek"
+ },
+ "hava-sogutucu": {
+  "group": "Ev havası",
+  "focus": "su haznesinin bakımı",
+  "trial": "Dolum ağzının erişimini ve peteklerin çıkarılabilirliğini kontrol et. Nemli bir günde beklediğin etkiyi ayrıca sorgula.",
+  "cost": "yedek petek",
+  "shop": true,
+  "mistake": "Su haznesinin büyüklüğünü odanın serinleme derecesi sanmak"
+ },
+ "duduklu-tencere": {
+  "group": "Sofra",
+  "focus": "yemeğe göre dolum sınırı",
+  "trial": "En sık yaptığın tarifi kılavuzdaki dolum işaretleriyle karşılaştır. Sapları dahil dolap derinliğini ölç.",
+  "cost": "yedek conta",
+  "shop": true,
+  "mistake": "Toplam hacmin tamamını her tarifte kullanmayı planlamak"
+ },
+ "celik-tencere-seti": {
+  "group": "Sofra",
+  "focus": "gerçek gövde adedi",
+  "trial": "Kapakları ayrı sayıp tencere çaplarını listele. İki büyük parçayı komşu ocak gözlerinde konumlandır.",
+  "cost": "ayrı satılan kapak",
+  "shop": true,
+  "mistake": "Kapak adedini ayrı tencere saymak"
+ },
+ "dokum-tava": {
+  "group": "Sofra",
+  "focus": "doluyken taşıma ağırlığı",
+  "trial": "Tavayı soğukken iki elinle kavra. Yardımcı kulpla birlikte fırının içine sığıp sığmadığını ölç.",
+  "cost": "uyumlu kapak",
+  "shop": true,
+  "mistake": "Yalnız boş tavayı tek elle kaldırarak karar vermek"
+ },
+ "yapismaz-tava": {
+  "group": "Sofra",
+  "focus": "düz pişirme alanı",
+  "trial": "Ağız çapıyla düz taban çapını ayrı ölç. İki porsiyonu taban büyüklüğünde bir kâğıda yerleştir.",
+  "cost": "uygun spatula",
+  "shop": true,
+  "mistake": "Üst çapı düz taban alanı gibi düşünmek"
+ },
+ "yemek-takimi": {
+  "group": "Sofra",
+  "focus": "kişi başına servis içeriği",
+  "trial": "Altı kişilik sofrayı parça listesiyle kur. Servis tabaklarının kişi sayısına dahil edilip edilmediğine bak.",
+  "cost": "ek servis kâsesi",
+  "shop": true,
+  "mistake": "Kişi sayısından tüm servis parçalarının dahil olduğu sonucunu çıkarmak",
+  "also": "catal-kasik-takimi"
+ },
+ "catal-kasik-takimi": {
+  "group": "Sofra",
+  "focus": "çatal ve bıçak dengesi",
+  "trial": "Bir takımı elde dene. Bıçakların çekmecedeki bölmeye ve makine sepetine oturmasını ölç.",
+  "cost": "servis çatalı",
+  "shop": true,
+  "mistake": "Tatlı takımının ana sete dahil olduğunu varsaymak"
+ },
+ "termos": {
+  "group": "Sofra",
+  "focus": "içme kapağı ve sızdırma",
+  "trial": "Su doldurup kapalı kapağı bir peçete üzerinde farklı açılarda dene. Parçaları yıkamak için ayır.",
+  "cost": "kapak contası",
+  "shop": true,
+  "mistake": "Isı tutma süresinden kapağın sızdırmaz olduğu sonucuna varmak"
+ },
+ "kesme-tahtasi": {
+  "group": "Sofra",
+  "focus": "kaymadan çalışma alanı",
+  "trial": "Tezgâhta boş kalan kısmı ve yıkayacağın evyeyi ölç. Sap deliğinin kestiği alanı hesaptan çıkar.",
+  "cost": "saklama standı",
+  "shop": true,
+  "mistake": "Tahtayı tezgâha göre seçip yıkama alanını unutmak"
+ },
+ "kek-kalibi": {
+  "group": "Sofra",
+  "focus": "tarif hacmi",
+  "trial": "Kalıbın çizimindeki iç ölçüleri kullandığın tarifin kabıyla karşılaştır. Orta boşluğun kapladığı paya dikkat et.",
+  "cost": "taşıma kabı",
+  "shop": true,
+  "mistake": "Aynı çaptaki iki kalıbı eşit hacimli kabul etmek"
+ },
+ "dokum-tencere": {
+  "group": "Sofra",
+  "focus": "kapak dahil yükseklik",
+  "trial": "Fırın rafları arasındaki boşluğu tutamakla birlikte ölç. Tencerenin boş ağırlığını da karşılaştır.",
+  "cost": "uyumlu kapak düğmesi",
+  "shop": true,
+  "mistake": "Fırın ölçüsünde kapak tutamağını dışarıda bırakmak"
+ },
+ "kose-koltuk": {
+  "group": "Oda",
+  "focus": "uzun modülün yönü",
+  "trial": "Çizimi koltuğa karşıdan bakarak işaretle. Uzanma bölümünün balkon kapısının açılma çizgisiyle kesişmesini kontrol et.",
+  "cost": "modül taşıma",
+  "shop": true,
+  "mistake": "Köşenin yönünü oturan kişiyle karşıdan bakan kişi için aynı tarif etmek"
+ },
+ "tv-unitesi": {
+  "group": "Oda",
+  "focus": "cihaz rafının derinliği",
+  "trial": "Oyun konsolunu fişleri takılı düşünerek ölç. Kapak kapalıyken kumandanın çalışmasını dene.",
+  "cost": "kablo düzenleyici",
+  "shop": true,
+  "mistake": "Kapak derinliğini iç raf ölçüsüne katmak"
+ },
+ "kitaplik": {
+  "group": "Oda",
+  "focus": "raf aralığı",
+  "trial": "En uzun albümü dik yerleştir. Raf kalınlığını düşüp kaç sıranın gerçekten kullanılabileceğini hesapla.",
+  "cost": "ek raf",
+  "shop": true,
+  "mistake": "Ayarlanabilir rafların her yükseklikte duracağını düşünmek"
+ },
+ "yatakli-kanepe": {
+  "group": "Oda",
+  "focus": "yatak açma yönü",
+  "trial": "Kanepeyi açınca sehpanın nereye gideceğini belirle. Yatış yüzeyindeki birleşim yerini uzanarak dene.",
+  "cost": "yatak pedi",
+  "shop": true,
+  "mistake": "Yalnızca kapalı kanepe ölçüsünden plan yapmak"
+ },
+ "berjer": {
+  "group": "Oda",
+  "focus": "oturak derinliği",
+  "trial": "Sırtını yaslayıp ayaklarının konumunu kontrol et. Kolçakların yan masaya yaklaşmana izin verdiğini dene.",
+  "cost": "ayak pufu",
+  "shop": true,
+  "mistake": "Yüksek sırtlı modeli daha derin oturumlu sanmak"
+ },
+ "yemek-sandalyesi": {
+  "group": "Oda",
+  "focus": "masa altına giriş",
+  "trial": "İki sandalye yan yanayken masa ayaklarına kalan payı ölç. Kolçakları alt kayıtla karşılaştır.",
+  "cost": "döşeme yenileme",
+  "shop": true,
+  "mistake": "Masa başına sığacak sandalye sayısını yalnız tabla boyundan hesaplamak",
+  "also": "orta-sehpa"
+ },
+ "ayakkabilik": {
+  "group": "Oda",
+  "focus": "uzun ayakkabılarda boşluk",
+  "trial": "En büyük çiftini taban boyu ve bilek yüksekliğiyle ölç. Eğik rafta kapağın kapanmasına bak.",
+  "cost": "ayarlanabilir raf",
+  "shop": true,
+  "mistake": "Raf sayısından bot kapasitesini hesaplamak"
+ },
+ "portmanto": {
+  "group": "Oda",
+  "focus": "dolu askıda geçiş",
+  "trial": "En kalın kabanın omuz enini şablona ekle. Giriş kapısı açıkken askıya erişimi dene.",
+  "cost": "ek askılık",
+  "shop": true,
+  "mistake": "Boş askılığın çıkıntısını kabanlı derinlik sanmak"
+ },
+ "orta-sehpa": {
+  "group": "Oda",
+  "focus": "koltuktan erişim",
+  "trial": "Koltukta sırtını yaslayıp kupayı nereye bırakabildiğini işaretle. Ayak uzatma alanını boş bırak.",
+  "cost": "zemin koruyucu",
+  "shop": true,
+  "mistake": "Sadece odanın ortasını ölçüp koltuktan uzanmayı unutmak"
+ },
+ "sifonyer": {
+  "group": "Oda",
+  "focus": "çekmece açıklığı",
+  "trial": "En alttaki çekmece açıkken karşıdaki yatağa kalan mesafeyi ölç. İç derinliği katlı kıyafetle karşılaştır.",
+  "cost": "çekmece bölücü",
+  "shop": true,
+  "mistake": "Dış gövde derinliğini çekmece içine eşitlemek"
+ },
+ "akilli-bileklik": {
+  "group": "Mobil",
+  "focus": "bildirim okunabilirliği",
+  "trial": "Uzun bir mesaj gönder. Açık havada metnin nerede kesildiğine ve yanıt seçeneklerine bak.",
+  "cost": "yedek kordon",
+  "shop": true,
+  "mistake": "Ekran boyundan okunabilir yazı büyüklüğünü tahmin etmek"
+ },
+ "tablet-kalemi": {
+  "group": "Mobil",
+  "focus": "kalem nesli",
+  "trial": "Tabletin ayarlarından tam model kodunu al. Kullandığın çizim uygulamasında ince ve kalın çizgiler dene.",
+  "cost": "yedek kalem ucu",
+  "shop": true,
+  "mistake": "Kalemlerin benzer görünümünden nesil uyumu çıkarmak",
+  "also": "tablet-kilifi"
+ },
+ "tablet-klavyesi": {
+  "group": "Mobil",
+  "focus": "klavye yerleşimi",
+  "trial": "Türkçe bir paragraf yaz. Masa dışında kucağında kullanırken ekran açısını ve taban dengesini dene.",
+  "cost": "standlı kılıf",
+  "shop": true,
+  "mistake": "Ekran dilinden fiziksel tuş dizilimi çıkarmak",
+  "also": "tablet-kalemi"
+ },
+ "tablet-kilifi": {
+  "group": "Mobil",
+  "focus": "kapak ve düğme açıklıkları",
+  "trial": "Kameranın yerini şablonla karşılaştır. Kapağı arkaya katladığında kalem yuvasına erişimi incele.",
+  "cost": "kalem tutacağı",
+  "shop": true,
+  "mistake": "İnç ölçüsü aynı olan tabletlerin kamera dizilimini eşit saymak"
+ },
+ "akilli-yuzuk": {
+  "group": "Mobil",
+  "focus": "ölçü seti",
+  "trial": "Deneme halkasını günlük işler sırasında kullan. Şarj yuvasının seçilen boyla eşleştiğini doğrula.",
+  "cost": "uygulama üyeliği",
+  "shop": true,
+  "mistake": "Günlük takı ölçüsünü denemeden doğrudan aktarmak"
+ },
+ "spor-saati": {
+  "group": "Mobil",
+  "focus": "rota görünümü",
+  "trial": "Sık geçtiğin iki kavşakta ekran üzerindeki yön bilgisini dene. Telefon bağlantısı olmadan rota açmayı kontrol et.",
+  "cost": "harita paketi",
+  "shop": true,
+  "mistake": "Rota çizgisini tam çevrimdışı harita sanmak"
+ },
+ "mobil-cizim-ekrani": {
+  "group": "Mobil",
+  "focus": "ekranda çizim kayması",
+  "trial": "Kalemle dört köşede aynı daireyi çiz. Uç ile çizgi arasındaki farkı normal çalışma açında gözle.",
+  "cost": "ekran standı",
+  "shop": true,
+  "mistake": "Çizim alanını dış çerçeveyle birlikte ölçmek"
+ },
+ "e-murekkep-not-defteri": {
+  "group": "Mobil",
+  "focus": "el yazısını dışa aktarma",
+  "trial": "Türkçe notu PDF olarak bilgisayarında aç. Vurgular ve kenar yazılarının korunduğunu kontrol et.",
+  "cost": "eşitleme hizmeti",
+  "shop": true,
+  "mistake": "Görünen el yazısının düzenlenebilir metne dönüşeceğini varsaymak"
+ },
+ "kablosuz-fare": {
+  "group": "Masa",
+  "focus": "alıcı bağlantısı",
+  "trial": "Bilgisayar uyandıktan sonra imleci hareket ettir. İkinci cihaza geçiş düğmesinin erişimini dene.",
+  "cost": "yedek alıcı",
+  "shop": true,
+  "mistake": "Kutudaki alıcıyı herhangi bir kablosuz alıcıyla değiştirilebilir sanmak"
+ },
+ "mekanik-klavye": {
+  "group": "Masa",
+  "focus": "tuş hissi",
+  "trial": "Aynı metni yazıp boşluk ve silme tuşlarını dinle. Türkçe karakterlerin tuş üzerindeki yerini incele.",
+  "cost": "tuş başlığı seti",
+  "shop": true,
+  "mistake": "Anahtar renginden tek başına ses düzeyi çıkarmak"
+ },
+ "web-kamerasi": {
+  "group": "Masa",
+  "focus": "görüntülü toplantı kadrajı",
+  "trial": "Bir pencereyi arkana alıp görüşme aç. Yazılı bir kâğıdı gösterdikten sonra yüzüne tekrar odaklanma süresini ölç.",
+  "cost": "masa tripodu",
+  "shop": true,
+  "mistake": "Dar masada geniş açıya yerleşecek arka planı unutmak",
+  "also": "masa-lambasi"
+ },
+ "monitor-kolu": {
+  "group": "Masa",
+  "focus": "masa kenarı bağlantısı",
+  "trial": "Tabla altındaki çıta ile kenar arasını ölç. Ekranın ayaksız ağırlığını kolun destek tablosuyla eşleştir.",
+  "cost": "uyum plakası",
+  "shop": true,
+  "mistake": "Ekranın ayaklı ağırlığını kol hesabında kullanmak"
+ },
+ "ergonomik-dikey-fare": {
+  "group": "Masa",
+  "focus": "başparmak erişimi",
+  "trial": "Elini kaldırmadan yan düğmelere bas. Bir metni seçip sürüklerken imlecin yer değiştirip değiştirmediğine bak.",
+  "cost": "geniş fare altlığı",
+  "shop": true,
+  "mistake": "İlk tutuşu uzun metin düzenleme rahatlığıyla eşitlemek"
+ },
+ "grafik-tablet": {
+  "group": "Masa",
+  "focus": "etkin yüzey oranı",
+  "trial": "Ekranın en boy oranında kalem alanını eşleştir. Tek harekette köşeden köşeye çizgi çekmeyi dene.",
+  "cost": "yedek uç takımı",
+  "shop": true,
+  "mistake": "Çizim yüzeyinin tamamının her ekran oranında kullanılacağını düşünmek"
+ },
+ "kvm-anahtari": {
+  "group": "Masa",
+  "focus": "bilgisayar geçişi",
+  "trial": "İki bilgisayar arasında klavye, fare ve görüntüyü birlikte değiştir. Ekran geri geldiğinde pencere dizilimini kontrol et.",
+  "cost": "ikinci kablo seti",
+  "shop": true,
+  "mistake": "Görüntü geçişini USB geçişiyle eşzamanlı sanmak",
+  "also": "hdmi-kablosu"
+ },
+ "usb-baglanti-istasyonu": {
+  "group": "Masa",
+  "focus": "eşzamanlı ekran sayısı",
+  "trial": "İki ekranı genişletilmiş masaüstü olarak aç. Dizüstü şarj olurken harici diskten dosya kopyala.",
+  "cost": "güç adaptörü",
+  "shop": true,
+  "mistake": "İki görüntü çıkışını iki bağımsız masaüstü garantisi saymak",
+  "also": "usb-c-sarj-kablosu"
+ },
+ "monitor-isigi": {
+  "group": "Masa",
+  "focus": "ekran yüzeyinde yansıma",
+  "trial": "Boş siyah bir pencere açıp normal göz hizanda ışık izini ara. Kameraya ayrılan üst kenarı ölç.",
+  "cost": "masa kumandası",
+  "shop": true,
+  "mistake": "Üst kenarda kamerayla ortak alanı unutmak"
+ },
+ "sayisal-tus-takimi": {
+  "group": "Masa",
+  "focus": "tuş dizilimi",
+  "trial": "Sık kullandığın tabloya ondalıklı değer gir. Virgül ve Enter tuşlarının uygulamadaki davranışına bak.",
+  "cost": "bağlantı alıcısı",
+  "shop": true,
+  "mistake": "Tuş üzerindeki noktanın uygulamada aynı karakteri yazacağını varsaymak"
+ },
+ "oyuncu-faresi": {
+  "group": "Masa",
+  "focus": "yan tuş konumu",
+  "trial": "Çok kullandığın iki komutu ata. Fareyi kaldırıp ortalarken istemeden tetiklenen komut olup olmadığını izle.",
+  "cost": "yedek kaydırma ayağı",
+  "shop": true,
+  "mistake": "En yüksek hassasiyet değerini el uyumunun önüne koymak"
+ },
+ "su-sebili": {
+  "group": "Ev düzeni",
+  "focus": "damacana yerleşimi",
+  "trial": "Üstten ve alttan yüklemeyi ayır. Büyük sürahinin musluk altına sığdığı yüksekliği ölç.",
+  "cost": "damlama tepsisi",
+  "shop": true,
+  "mistake": "Sadece gövde yüksekliğini ölçüp damacana değişim boşluğunu atlamak"
+ },
+ "aritmali-surahi": {
+  "group": "Ev düzeni",
+  "focus": "filtreli su hacmi",
+  "trial": "Üst hazne doluyken altta biriken suyu ölç. Sürahiyi buzdolabı kapısındaki rafa göre boyutlandır.",
+  "cost": "filtre kartuşları",
+  "shop": true,
+  "mistake": "Sürahi hacmini tek dolumda çıkan su sanmak"
+ },
+ "sarjli-damacana-pompasi": {
+  "group": "Ev düzeni",
+  "focus": "ağız çapı",
+  "trial": "Kullandığın damacananın boynunu ölç. Hortumun tabana ulaşmasını ve sürahiye döküş açısını incele.",
+  "cost": "yedek hortum",
+  "shop": true,
+  "mistake": "Pompanın bütün kapaklara aynı şekilde oturacağını varsaymak"
+ },
+ "cop-kutusu": {
+  "group": "Ev düzeni",
+  "focus": "poşet tutucu",
+  "trial": "Evde kullandığın torbayı iç kovaya tak. Kapağın tezgâh altında tamamen açıldığını dene.",
+  "cost": "özel boy torba",
+  "shop": true,
+  "mistake": "Hazne litresinden torba ağzının genişliğini tahmin etmek"
+ },
+ "vakumlu-hurc": {
+  "group": "Ev düzeni",
+  "focus": "valf uyumu",
+  "trial": "Süpürgenin ucuyla valfi karşılaştır. Katlanmış yorganın fermuar hattına baskı yapmadan yerleşmesine bak.",
+  "cost": "el pompası",
+  "shop": true,
+  "mistake": "Boş torbanın enini dolu hurcun taban ölçüsü saymak"
+ },
+ "camasir-sepeti": {
+  "group": "Ev düzeni",
+  "focus": "doluyken taşıma",
+  "trial": "Sepeti iki yandan tutup banyo kapısını geçmeyi dene. Kulpları genişliğe ekle.",
+  "cost": "çıkarılabilir kumaş torba",
+  "shop": true,
+  "mistake": "Kulpları ölçü dışında tutmak"
+ },
+ "ayakkabi-duzenleyici": {
+  "group": "Ev düzeni",
+  "focus": "çift başına yükseklik",
+  "trial": "En yüksek tabanlı ayakkabıyı üst rafa koy. Dolap kapağına kalan burun mesafesini ölç.",
+  "cost": "ek düzenleyici modül",
+  "shop": true,
+  "mistake": "İki katlı aparatla her ayakkabının iki kat sığacağını düşünmek"
+ },
+ "banyo-rafi": {
+  "group": "Ev düzeni",
+  "focus": "şişe yüksekliği",
+  "trial": "Pompalı şişenin üstüne el payı ekle. Suyun birikebileceği taban girintilerini incele.",
+  "cost": "montaj seti",
+  "shop": true,
+  "mistake": "Pompa düğmesini kullanmak için gereken yüksekliği unutmak"
+ },
+ "yorgan": {
+  "group": "Tekstil",
+  "focus": "dolgu dağılımı",
+  "trial": "Yorganı ışığa tutup bölmelerin kenarlarını incele. Nevresimin köşelerine tam oturduğunu kontrol et.",
+  "cost": "uygun nevresim",
+  "shop": true,
+  "mistake": "Dolgu ağırlıklarını farklı boylar arasında doğrudan karşılaştırmak",
+  "also": "nevresim-takimi"
+ },
+ "nevresim-takimi": {
+  "group": "Tekstil",
+  "focus": "takım içeriği",
+  "trial": "Yastık kılıflarının adedini ve çarşaf biçimini tek tek say. Yorganla kapatma hattını eşleştir.",
+  "cost": "ayrı çarşaf",
+  "shop": true,
+  "mistake": "Çift kişilik etiketiyle çarşafın kendiliğinden uyacağını düşünmek"
+ },
+ "yatak-koruyucu-alez": {
+  "group": "Tekstil",
+  "focus": "yatak köşesine oturma",
+  "trial": "Ped dahil yatak yüksekliğini ölç. Köşe lastiklerinin alta ne kadar döndüğünü incele.",
+  "cost": "yedek alez",
+  "shop": true,
+  "mistake": "Yatağın pedli yüksekliğini unutmak"
+ },
+ "karartma-perdesi": {
+  "group": "Tekstil",
+  "focus": "kenar ışığı",
+  "trial": "Rayın duvardan açıklığını ve iki kanadın örtüşmesini ölç. Numuneyi güneş alan pencerede dene.",
+  "cost": "yan ray",
+  "shop": true,
+  "mistake": "Yalnızca kumaşa bakıp kenarlardan giren ışığı gözden kaçırmak"
+ },
+ "battaniye": {
+  "group": "Tekstil",
+  "focus": "koltukta kullanım payı",
+  "trial": "İki kişinin oturduğu genişliğe iki yanda kıvrılma payı ekle. Katlandığında rafta kapladığı alanı ölç.",
+  "cost": "saklama hurcu",
+  "shop": true,
+  "mistake": "Diz örtüsüyle yatak örtüsünü aynı ölçüde beklemek"
+ },
+ "pike": {
+  "group": "Tekstil",
+  "focus": "yan sarkma",
+  "trial": "Yatağın eninden kalan kumaşı iki yana böl. Yıkanmış numunenin dokusunu elindeki çarşafla karşılaştır.",
+  "cost": "eş yastık kılıfı",
+  "shop": true,
+  "mistake": "Yan sarkma hesabını tek kenara yapmak"
+ },
+ "lastikli-carsaf": {
+  "group": "Tekstil",
+  "focus": "lastik dönüşü",
+  "trial": "Dört köşedeki yüksekliği pedle ölç. Çarşaf cebinin yatak altına dönecek kadar derin olduğunu doğrula.",
+  "cost": "ikinci takım",
+  "shop": true,
+  "mistake": "Yatak enini ölçüp ceple taban arasındaki payı unutmak"
+ },
+ "yatak-pedi": {
+  "group": "Tekstil",
+  "focus": "yatağa sabitleme",
+  "trial": "Mevcut yatağın üstünde pedin kaymasını dene. Yeni toplam kalınlığa eski çarşafın uyduğunu doğrula.",
+  "cost": "derin cepli çarşaf",
+  "shop": true,
+  "mistake": "Ped kalınlığını yatak ölçüsünden bağımsız seçmek"
+ },
+ "masa-lambasi": {
+  "group": "Işık",
+  "focus": "gölgenin yönü",
+  "trial": "Yazı yazdığın elin karşısına lambayı yerleştir. Kolu hareket ettirince başlığın sabit kaldığını dene.",
+  "cost": "masa kelepçesi",
+  "shop": true,
+  "mistake": "Sağ elle yazarken oluşan gölgeyi soldan çalışmaya genellemek"
+ },
+ "lambader": {
+  "group": "Işık",
+  "focus": "okuma noktasına erişim",
+  "trial": "Koltuk sırtını şablonda işaretle. Ayağın koltuk altına girmesi gerekip gerekmediğini ölç.",
+  "cost": "uyumlu ampul",
+  "shop": true,
+  "mistake": "Ayak çapının mobilya altına gireceğini varsaymak"
+ },
+ "led-ampul": {
+  "group": "Işık",
+  "focus": "armatür içinde boy",
+  "trial": "Duy tipini ve camın iç derinliğini karşılaştır. Aynı lümen değerinde iki ışık rengini duvarda dene.",
+  "cost": "uyumlu dimmer",
+  "shop": true,
+  "mistake": "Güç tüketimi değerini tek başına parlaklık gibi okumak"
+ },
+ "led-serit": {
+  "group": "Işık",
+  "focus": "köşelerde devamlılık",
+  "trial": "Rafın doğrusal uzunluklarını ayrı topla. Üreticinin kesim aralıklarını plana yerleştir.",
+  "cost": "köşe birleştiricileri",
+  "shop": true,
+  "mistake": "Toplam şerit uzunluğunu kesintisiz döşenebilen hat sanmak"
+ },
+ "aplik": {
+  "group": "Işık",
+  "focus": "ışığın duvara dağılımı",
+  "trial": "Yatak başından düğmeye erişimi ölç. Yukarı ve aşağı açılan ışığın göz hizasına gelip gelmediğine bak.",
+  "cost": "montaj hizmeti",
+  "shop": true,
+  "mistake": "Duvardaki aydınlık alanı kitap üzerine düşen ışıkla karıştırmak"
+ },
+ "abajur": {
+  "group": "Işık",
+  "focus": "başlık geçirgenliği",
+  "trial": "Başlığın iç yüzeyine ve alt açıklığına bak. Otururken ampulün doğrudan görünüp görünmediğini dene.",
+  "cost": "yedek abajur başlığı",
+  "shop": true,
+  "mistake": "Koyu başlıkla açık başlığı aynı geçirgenlikte düşünmek"
+ },
+ "gunluk-spor-ayakkabi": {
+  "group": "Ayakkabı",
+  "focus": "burun genişliği",
+  "trial": "Parmakların önündeki boşluğu ve küçük parmağın yana temasını ayrı değerlendir. Dönüşte topuğun kalkmasına bak.",
+  "cost": "yedek iç taban",
+  "shop": true,
+  "mistake": "Taban uzunluğuna bakıp burun kesimini atlamak"
+ },
+ "yuruyus-ayakkabisi": {
+  "group": "Ayakkabı",
+  "focus": "bükülme çizgisi",
+  "trial": "Normal adımla yürürken sayanın nerede katlandığını kontrol et. Parmak üstünde baskı oluşturan dikişi ara.",
+  "cost": "tabanlık",
+  "shop": true,
+  "mistake": "Yalnızca ayakta sabit durarak karar vermek"
+ },
+ "kislik-bot": {
+  "group": "Ayakkabı",
+  "focus": "kalın çorap payı",
+  "trial": "Kışın kullandığın çorapla dene. Paçanın bot ağzına oturmasını ve bileğin otururken hareketini kontrol et.",
+  "cost": "bakım spreyi",
+  "shop": true,
+  "mistake": "İnce mağaza çorabıyla kışlık kalıp seçmek"
+ },
+ "deri-ayakkabi": {
+  "group": "Ayakkabı",
+  "focus": "saya kırımı",
+  "trial": "Birkaç adım sonra oluşan kıvrımı ve bağcık aralığını incele. Aynı ışıkta iki tekin rengini karşılaştır.",
+  "cost": "bakım kremi",
+  "shop": true,
+  "mistake": "Sıkı kalıbın mutlaka istenen genişliğe açılmasını beklemek"
+ },
+ "sandalet": {
+  "group": "Ayakkabı",
+  "focus": "kayış ayar aralığı",
+  "trial": "Ön ve arka kayışları ayrı ayarla. Ayağın platform üzerinde öne kayıp kaymadığını gözle.",
+  "cost": "yedek kayış",
+  "shop": true,
+  "mistake": "Ayağın öne kaymasını yalnız arka kayışla çözmeye çalışmak"
+ },
+ "krampon": {
+  "group": "Ayakkabı",
+  "focus": "oynanan saha tipi",
+  "trial": "Sahanın yüzey tanımını ürün etiketindeki taban seçeneğiyle eşleştir. Kramponu maç çorabıyla dene.",
+  "cost": "taşıma torbası",
+  "shop": true,
+  "mistake": "Forma rengine göre taban seçmek"
+ },
+ "basketbol-ayakkabisi": {
+  "group": "Ayakkabı",
+  "focus": "yan hareketlerde oturuş",
+  "trial": "Düz yürüyüşten sonra yana adımda ayağın ayakkabı içindeki hareketini kontrol et. Bağcık ayarını tekrarla.",
+  "cost": "yedek bağcık",
+  "shop": true,
+  "mistake": "Bağcıkları sıkınca fazla geniş kalıbın uyacağını varsaymak"
+ },
+ "deniz-ayakkabisi": {
+  "group": "Ayakkabı",
+  "focus": "iç dikişler",
+  "trial": "Çıplak ayakla dene. Topuğun kumaşa sürtündüğü yeri ve su tahliye açıklıklarını incele.",
+  "cost": "ıslak ürün çantası",
+  "shop": true,
+  "mistake": "Islak zemindeki davranışı kuru mağaza zemininden çıkarmak"
+ },
+ "patika-kosu-ayakkabisi": {
+  "group": "Ayakkabı",
+  "focus": "inişte parmak payı",
+  "trial": "Mağazadaki eğimli deneme zemininde burnun öne temasını kontrol et. Normal koşu çorabını kullan.",
+  "cost": "tozluk",
+  "shop": true,
+  "mistake": "Yalnız düz zeminde parmak mesafesine bakmak"
+ },
+ "gelin-ayakkabisi": {
+  "group": "Ayakkabı",
+  "focus": "etek boyuyla uyum",
+  "trial": "Provaya gerçek ayakkabıyla git. Yürürken etek ucunu ve gün içinde kullanacağın ikinci çiftle boy farkını karşılaştır.",
+  "cost": "topuk koruyucu",
+  "shop": true,
+  "mistake": "Elbise tadilatını topuk yüksekliğini seçmeden bitirmek"
+ },
+ "okul-cantasi": {
+  "group": "Çanta",
+  "focus": "defter köşeleri",
+  "trial": "Büyük bir klasör yerleştir. Fermuarı kapatırken üst köşelerin kıvrılmasına ve mataranın içeri baskısına bak.",
+  "cost": "matara kılıfı",
+  "shop": true,
+  "mistake": "Fermuar boşluğunu ölçmeden dış boya güvenmek"
+ },
+ "laptop-cantasi": {
+  "group": "Çanta",
+  "focus": "cihazın gövde eni",
+  "trial": "Bilgisayarı koruyucu kılıfıyla ölç. Şarj adaptörünü eklediğinde ekrana denk gelen sert çıkıntıları kontrol et.",
+  "cost": "adaptör kesesi",
+  "shop": true,
+  "mistake": "Aynı inçteki bilgisayarların aynı kasayı kullandığını düşünmek"
+ },
+ "kabin-boy-valiz": {
+  "group": "Çanta",
+  "focus": "teker dahil dış ölçü",
+  "trial": "Valizi doldurup sert iki yüzey arasında en geniş yerinden ölç. Uçacağın biletin bagaj hakkıyla karşılaştır.",
+  "cost": "ek bagaj",
+  "shop": true,
+  "mistake": "Genişletme fermuarı kapalı ölçüyü dolu valize uygulamak"
+ },
+ "spor-cantasi": {
+  "group": "Çanta",
+  "focus": "ayakkabı gözü",
+  "trial": "Spor ayakkabılarını koyduktan sonra havluya kalan alanı kontrol et. Islak kıyafeti ayırabileceğin bölmeye bak.",
+  "cost": "ıslak giysi torbası",
+  "shop": true,
+  "mistake": "Ayakkabı gözünün ana bölmeden yer almadığını sanmak"
+ },
+ "beslenme-cantasi": {
+  "group": "Çanta",
+  "focus": "kapların dik taşınması",
+  "trial": "Günlük yemek kabını ve çatal kutusunu yerleştir. Sapından kaldırınca kabın yana yatıp yatmadığını dene.",
+  "cost": "soğutucu blok",
+  "shop": true,
+  "mistake": "Dik kap yüksekliğini boş çantanın kenarıyla eşitlemek"
+ },
+ "ilkokul-sirt-cantasi": {
+  "group": "Çanta",
+  "focus": "askı ayarının alt sınırı",
+  "trial": "Çantayı ders kitaplarıyla doldur. Askıları kısaltınca arka panelin sırtta nerede sonlandığını kontrol et.",
+  "cost": "yağmur örtüsü",
+  "shop": true,
+  "mistake": "Oturması için askıların kısalabildiği son noktayı atlamak"
+ },
+ "trekking-cantasi": {
+  "group": "Çanta",
+  "focus": "gövde uzunluğu",
+  "trial": "Dolu örnekte sırt panelini ayarla. Bel kemerini bağladıktan sonra yan ceplere uzanmayı dene.",
+  "cost": "iç astar torbası",
+  "shop": true,
+  "mistake": "Litre farkını sırt uzunluğu farkı sanmak"
+ },
+ "kabin-sirt-cantasi": {
+  "group": "Çanta",
+  "focus": "koltuk altı yerleşimi",
+  "trial": "Çantayı tam yükle dik tut. Üst sap ve dış cepler dahil ölçüleri taşıyıcının şablonuyla karşılaştır.",
+  "cost": "sıkıştırma kayışı",
+  "shop": true,
+  "mistake": "Esnek ceplerin kabin ölçüsünü değiştirmeyeceğini varsaymak"
+ },
+ "evrak-sirt-cantasi": {
+  "group": "Çanta",
+  "focus": "belge bölümü",
+  "trial": "Dosyayı kıvırmadan çıkar. Laptop ve kalın evrak yan yanayken sırt bölümünün şeklini incele.",
+  "cost": "belge kılıfı",
+  "shop": true,
+  "mistake": "Dosyaların fermuardan bükülmeden çıkacağını düşünmek"
+ },
+ "bisiklet-ise-gidis-cantasi": {
+  "group": "Çanta",
+  "focus": "bagaj bağlantısı",
+  "trial": "Çantayı bisikletin bagaj ölçüleriyle eşleştir. Taşıma modunda bağlantı parçalarının sırta temasını dene.",
+  "cost": "bagaj adaptörü",
+  "shop": true,
+  "mistake": "Bagajdaki kullanım rahatlığını omuza taşımaya genellemek"
+ },
+ "tekerlekli-seyahat-cantasi": {
+  "group": "Çanta",
+  "focus": "teker açıklığı",
+  "trial": "Çantayı dar bir dönüşte çek. Alt kumaşın yere yaklaşmasını ve sapın kilitlendiği yüksekliği kontrol et.",
+  "cost": "yedek teker",
+  "shop": true,
+  "mistake": "Yumuşak tabanın yüklüyken alçalmasını gözden kaçırmak"
+ },
+ "bagaj-askili-canta": {
+  "group": "Çanta",
+  "focus": "valiz sapına geçiş",
+  "trial": "Askı tünelini kendi valizinin çift çubuğuyla ölç. Dolu çantayı takıp yana doğru kaymaya bak.",
+  "cost": "ek sabitleme kayışı",
+  "shop": true,
+  "mistake": "Tek çubuklu sapta denenmiş askıyı çift çubuğa almak"
+ },
+ "kosu-bandi": {
+  "group": "Egzersiz",
+  "focus": "bant yüzeyi",
+  "trial": "Mağazada alıştığın adım temposunda yürüyüşü dene. Katlı gövdenin kapıdan geçişini ölç.",
+  "cost": "bakım hizmeti",
+  "shop": true,
+  "mistake": "Katlanmış cihazın dik durduğu alanı çalışma alanı saymak"
+ },
+ "kondisyon-bisikleti": {
+  "group": "Egzersiz",
+  "focus": "sele ve pedal mesafesi",
+  "trial": "İki kişi kullanacaksa her ikisinin ayarını bul. Arada ayar değiştirmek için gereken süreyi ölç.",
+  "cost": "zemin matı",
+  "shop": true,
+  "mistake": "İki kişinin aynı sele ayarını kullanacağını düşünmek"
+ },
+ "pilates-mati": {
+  "group": "Egzersiz",
+  "focus": "matın sıkışması",
+  "trial": "Diz ve avuç altında aynı bölgeyi deneyip geri toparlanmasını izle. Sarılmış çapı dolapla karşılaştır.",
+  "cost": "taşıma askısı",
+  "shop": true,
+  "mistake": "Sadece kalınlıktan yüzey tutuşu çıkarmak"
+ },
+ "ayarlanabilir-dambil": {
+  "group": "Egzersiz",
+  "focus": "ağırlık basamakları",
+  "trial": "Sık kullandığın üç ağırlığı tablodan bul. Tek ürünle çift paket ayrımını ve tutacak boyunu kontrol et.",
+  "cost": "saklama standı",
+  "shop": true,
+  "mistake": "Tek dambıl fiyatını çiftle kıyaslamak"
+ },
+ "eliptik-bisiklet": {
+  "group": "Egzersiz",
+  "focus": "adım yayı",
+  "trial": "Pedal en üst konuma çıktığında baş üstü boşluğunu hesapla. Tutacakların hareket alanını duvarda işaretle.",
+  "cost": "teslimat ve montaj",
+  "shop": true,
+  "mistake": "Tavan payını pedal en alttayken ölçmek"
+ },
+ "direnc-bandi": {
+  "group": "Egzersiz",
+  "focus": "direnç aralığı",
+  "trial": "Set içindeki bantların uzunluğunu eşit konumlarda karşılaştır. Üreticinin direnç tablosunda hangi uzamanın esas alındığına bak.",
+  "cost": "yedek bant",
+  "shop": true,
+  "mistake": "Farklı serilerin renklerini aynı direnç sanmak"
+ },
+ "kurek-ergometresi": {
+  "group": "Egzersiz",
+  "focus": "ray uzunluğu",
+  "trial": "Mağazada normal çekiş boyunca oturağın ilerlediği mesafeyi izle. Çalışma sesini başka odadan da dinle.",
+  "cost": "zemin koruyucu",
+  "shop": true,
+  "mistake": "Ray uzunluğunu depolama boyuyla karıştırmak"
+ },
+ "agirlik-sehpasi": {
+  "group": "Egzersiz",
+  "focus": "sırtlık kademeleri",
+  "trial": "Sık kullanacağın açılarda oturak ve sırtlık arasındaki boşluğu kontrol et. Katlanmış ölçüleri ayrıca iste.",
+  "cost": "kurulum bedeli",
+  "shop": true,
+  "mistake": "Açı sayısına odaklanıp aradaki gerçek kademeleri kaçırmak"
+ },
+ "yoga-blogu": {
+  "group": "Egzersiz",
+  "focus": "kavrama genişliği",
+  "trial": "Üç farklı yüzünü sırayla zemine koy. Elinle rahat kavradığın boyutu ve ikinci bir bloğa ihtiyaç duyup duymadığını dene.",
+  "cost": "eş blok",
+  "shop": true,
+  "mistake": "Tek blok ve ikili paket bedelini karıştırmak"
+ },
+ "kamp-sandalyesi": {
+  "group": "Kamp",
+  "focus": "oturma yüksekliği",
+  "trial": "Kendi masanın altına kolçakların sığmasını kontrol et. Katlı sandalyenin bagaja çapraz mı girdiğini ölç.",
+  "cost": "taşıma kılıfı",
+  "shop": true,
+  "mistake": "Kolçaklı modelde masaya yaklaşma payını unutmak",
+  "also": "kamp-lambasi"
+ },
+ "kamp-masasi": {
+  "group": "Kamp",
+  "focus": "katlı tabla boyu",
+  "trial": "İki tabak ve pişirme kabının tabanını kâğıda çiz. Ayakların diz hizasındaki açıklığını ölç.",
+  "cost": "ek yan tabla",
+  "shop": true,
+  "mistake": "Dört kişinin oturduğu alanı yalnız tabla boyundan hesaplamak",
+  "also": "kamp-sandalyesi"
+ },
+ "kamp-lambasi": {
+  "group": "Kamp",
+  "focus": "düşük kademede süre",
+  "trial": "Akşam okuma saatlerinin toplamını hesapla. Lambayı masaya koyduğunda çevredekilerin göz hizasına bak.",
+  "cost": "şarj kablosu",
+  "shop": true,
+  "mistake": "En parlak kademeyle en uzun kullanım süresini birlikte beklemek"
+ },
+ "sisme-yatak": {
+  "group": "Kamp",
+  "focus": "şişirilmiş dış sınır",
+  "trial": "Çadırın eğimli kenarları arasında yatak yüksekliğindeki genişliği ölç. Pompa ucunun uyumunu kontrol et.",
+  "cost": "pompa",
+  "shop": true,
+  "mistake": "Yatağı çadırın dış ölçüsüne göre seçmek"
+ },
+ "kamp-buzdolabi": {
+  "group": "Kamp",
+  "focus": "dolu yük ve iç yükseklik",
+  "trial": "En uzun şişeyi dik yerleştir. Kapak açıldığında bagaj rafına çarpıp çarpmayacağını ölç.",
+  "cost": "araç bağlantı kablosu",
+  "shop": true,
+  "mistake": "İç hacimden dik şişe yüksekliği tahmin etmek"
+ },
+ "termal-canta": {
+  "group": "Kamp",
+  "focus": "buz aküsünden kalan alan",
+  "trial": "Soğutucu blokları yerleştirdikten sonra kaç yemek kabının düz kaldığını say. Dikişlere erişimi kontrol et.",
+  "cost": "buz aküsü",
+  "shop": true,
+  "mistake": "Çantayı soğutucu bloklar olmadan ölçmek"
+ },
+ "kamp-mutfak-seti": {
+  "group": "Kamp",
+  "focus": "iç içe yerleşim",
+  "trial": "Bütün kapları saplarıyla birlikte topla. En küçük kabı almak için kaç parçayı açman gerektiğini say.",
+  "cost": "katlanır sap",
+  "shop": true,
+  "mistake": "Sapları çıkarınca nerede taşıyacağını düşünmemek"
+ },
+ "tenis-raketi": {
+  "group": "Spor",
+  "focus": "sap ölçüsü ve denge",
+  "trial": "Aynı toplam ağırlıkta iki farklı dengeli raketi kıyasla. Telli ve telsiz ağırlığı karıştırma.",
+  "cost": "tel çekimi",
+  "shop": true,
+  "mistake": "İpleri takılı raketle çıplak gövdeyi aynı koşulda tartılmış saymak"
+ },
+ "yuzucu-gozlugu": {
+  "group": "Spor",
+  "focus": "burun köprüsü",
+  "trial": "Kayışı aşırı sıkmadan göz çevresindeki teması dene. Alternatif burun parçalarının kutuda olduğunu kontrol et.",
+  "cost": "yedek kayış",
+  "shop": true,
+  "mistake": "Yüz uyumsuzluğunu daha sıkı kayışla gidermeye çalışmak"
+ },
+ "futbol-topu": {
+  "group": "Spor",
+  "focus": "zemin ve boy",
+  "trial": "Oynadığın sahadaki topun boy numarasını ve yüzeyini not al. Aynı basınç koşulunda iki topu karşılaştır.",
+  "cost": "top pompası",
+  "shop": true,
+  "mistake": "Yalnız lig logosuna göre boy seçmek"
+ },
+ "basketbol-topu": {
+  "group": "Spor",
+  "focus": "dış saha yüzeyi",
+  "trial": "Saha türü işaretini kontrol et. Kuru elle sektirme ve pas sırasında yüzey tutuşunu karşılaştır.",
+  "cost": "şişirme iğnesi",
+  "shop": true,
+  "mistake": "Parke ve asfalt için aynı kaplama beklentisiyle alışveriş yapmak"
+ },
+ "masa-tenisi-raketi": {
+  "group": "Spor",
+  "focus": "sap biçimi",
+  "trial": "Ön ve arka el arasında geçiş yaparken sapın avuçta dönmesini kontrol et. Lastiklerin ayrı değişebilmesini sor.",
+  "cost": "raket lastiği",
+  "shop": true,
+  "mistake": "Sadece hücum puanına bakıp sap tipini unutmak"
+ },
+ "voleybol-topu": {
+  "group": "Spor",
+  "focus": "salon veya plaj kullanımı",
+  "trial": "Kulübün kullandığı topu referans al. Çevre ölçüsü ve yüzey malzemesini kullanım yerine göre karşılaştır.",
+  "cost": "taşıma ağı",
+  "shop": true,
+  "mistake": "Salon topunun plajdaki örnekle aynı hissi vereceğini düşünmek"
+ },
+ "badminton-seti": {
+  "group": "Spor",
+  "focus": "setin saha kapsamı",
+  "trial": "Oyuncu sayısıyla raketleri eşleştir. File, direk ve taşıma kutusunun listede ayrı gösterildiğine bak.",
+  "cost": "yedek tüy top",
+  "shop": true,
+  "mistake": "File olan her pakette direklerin bulunduğunu sanmak"
+ },
+ "padel-raketi": {
+  "group": "Spor",
+  "focus": "ağırlık merkezi",
+  "trial": "Aynı boydaki yuvarlak ve damla gövdeleri kısa vuruşlarda karşılaştır. Sap çevresini kendi tutuşuna göre dene.",
+  "cost": "üst grip",
+  "shop": true,
+  "mistake": "Gövde ağırlığı aynıysa salınımın da aynı olacağını varsaymak"
+ },
+ "aksiyon-kamerasi": {
+  "group": "Görüntü",
+  "focus": "hedef kare hızında kadraj",
+  "trial": "Aynı yürüyüşü sabitleme açıkken ve kapalıyken çek. Kenarlardan kaybolan görüntü alanını karşılaştır.",
+  "cost": "bağlantı aparatı",
+  "shop": true,
+  "mistake": "Sabitleme kapalı görüntüyü etkin çekimin kadrajı sanmak",
+  "also": "hafiza-karti"
+ },
+ "aninda-baski-fotograf-makinesi": {
+  "group": "Görüntü",
+  "focus": "film başına görüntü alanı",
+  "trial": "Elindeki albüm gözüne baskı ölçüsünde kâğıt koy. Beyaz çerçeveyi çıkarınca kalan fotoğraf alanını ölç.",
+  "cost": "film kartuşu",
+  "shop": true,
+  "mistake": "Film kâğıdının dış ölçüsünü görüntü alanı saymak"
+ },
+ "kamera-gimbali": {
+  "group": "Görüntü",
+  "focus": "lensle denge",
+  "trial": "En uzun lensini takıp yakınlaştırmayı değiştir. Kolların ekran ve bağlantı kablolarına temasını incele.",
+  "cost": "hızlı bağlantı plakası",
+  "shop": true,
+  "mistake": "Yalnızca taşıma kapasitesine bakıp denge aralığını atlamak",
+  "also": "kamera-kafesi"
+ },
+ "fotograf-yazicisi": {
+  "group": "Görüntü",
+  "focus": "gerçek baskı alanı",
+  "trial": "Aynı portreyi kenarlı ve kenarlıksız bastır. Kadrajdan eksilen alanı ve ten tonunu karşılaştır.",
+  "cost": "baskı seti",
+  "shop": true,
+  "mistake": "Kâğıt fiyatından tam baskı maliyeti çıkarmak"
+ },
+ "kamera-cantasi": {
+  "group": "Görüntü",
+  "focus": "lens takılı erişim",
+  "trial": "Çantayı omzunda tutup gövdeyi çıkar. Bölmelerin lens kapağını sıkıştırıp sıkıştırmadığını incele.",
+  "cost": "modüler ayraç",
+  "shop": true,
+  "mistake": "Objektif çıkarılmış gövdeye göre çanta seçmek",
+  "also": "kamera-bataryasi"
+ },
+ "flas": {
+  "group": "Görüntü",
+  "focus": "seri çekimde bekleme",
+  "trial": "Aynı parlaklıkta art arda portre çek. Sonraki kareye kadar beklediğin süreyi ölç.",
+  "cost": "kablosuz tetikleyici",
+  "shop": true,
+  "mistake": "Tek patlamadan seri çekim performansı çıkarmak",
+  "also": "reflektor"
+ },
+ "nd-filtre": {
+  "group": "Görüntü",
+  "focus": "geniş açıda köşe farkı",
+  "trial": "Açık renkli duvarı farklı yoğunluklarda çek. Karanlık köşe veya çapraz gölge beliren noktayı işaretle.",
+  "cost": "çap uyarlama halkası",
+  "shop": true,
+  "mistake": "Sadece en düşük yoğunlukta görüntüyü kontrol etmek"
+ },
+ "reflektor": {
+  "group": "Görüntü",
+  "focus": "yansıtma yüzeyi",
+  "trial": "Bir yüzde gölgeli tarafı beyaz ve gümüş yüzeyle ayrı aydınlat. Parlama ve gözlerdeki yansımayı karşılaştır.",
+  "cost": "tutucu kol",
+  "shop": true,
+  "mistake": "Açık çapı taşıma boyuyla karıştırmak"
+ },
+ "kamera-bataryasi": {
+  "group": "Görüntü",
+  "focus": "çekim döngüsü",
+  "trial": "Bir klibin kapladığı pil yüzdesini aynı ayarlarda ölç. Boş pili doldururken çekimin nasıl süreceğini planla.",
+  "cost": "çiftli şarj yuvası",
+  "shop": true,
+  "mistake": "Fotoğraf adedinden video süresini tahmin etmek"
+ },
+ "video-kayit-karti": {
+  "group": "Görüntü",
+  "focus": "kaydedilen çıkış",
+  "trial": "Hareketli bir sahneyi kaydet. Dosya özelliklerini harici ekrana giden sinyalden ayrı incele.",
+  "cost": "ikinci görüntü kablosu",
+  "shop": true,
+  "mistake": "Ekrana aktarılan çözünürlüğü dosyaya yazılan sanmak"
+ },
+ "kamera-monitoru": {
+  "group": "Görüntü",
+  "focus": "parlak ortamda netlik",
+  "trial": "Ekranı pencere yönüne çevir. Netlik yardımını açıp yazılı etikette odak geçişlerini izle.",
+  "cost": "güneşlik",
+  "shop": true,
+  "mistake": "Ekran parlaklığını içeride denemekle yetinmek",
+  "also": "kamera-bataryasi"
+ },
+ "softbox": {
+  "group": "Görüntü",
+  "focus": "ışık kaynağı bağlantısı",
+  "trial": "Kullandığın ışığın bağlantı yuvasını doğrula. Açılmış kutunun tavana ve fonla arandaki mesafeye etkisini ölç.",
+  "cost": "ışık ayağı",
+  "shop": true,
+  "mistake": "Işık bağlantısı aynı olmadan sadece çapa göre sipariş vermek",
+  "also": "reflektor"
+ },
+ "kamera-kafesi": {
+  "group": "Görüntü",
+  "focus": "kapaklara erişim",
+  "trial": "Pil kapağını açıp ekranı dışa çevir. Mikrofon kablosuyla birlikte tutamağın yerleşimini incele.",
+  "cost": "üst tutamak",
+  "shop": true,
+  "mistake": "Gövdenin önceki sürümündeki kapak yerleşimine güvenmek"
+ },
+ "masaustu-urun-cekim-cadiri": {
+  "group": "Görüntü",
+  "focus": "parlak ürün yansıması",
+  "trial": "Parlak bir şişeyi üç açıdan fotoğraflayıp ön açıklığın yansımasını izle. En büyük ürünün çevresinde boşluk bırak.",
+  "cost": "yedek fon",
+  "shop": true,
+  "mistake": "Ürün sığdığında yansıma kontrolüne de alan kaldığını sanmak"
+ },
+ "dijital-piyano": {
+  "group": "Enstrüman",
+  "focus": "tuş tepkisi ve pedal",
+  "trial": "Aynı notayı hafif ve kuvvetli çal. Pedalı bırakırken sesin kesilme biçimini kendi kulaklığınla dinle.",
+  "cost": "pedal ünitesi",
+  "shop": true,
+  "mistake": "Dahili hoparlörün yüksek sesini tuş kalitesi saymak",
+  "also": "podcast-kulakligi"
+ },
+ "klasik-gitar": {
+  "group": "Enstrüman",
+  "focus": "sap genişliği",
+  "trial": "İlk üç perdede öğrendiğin iki akor arasında geçiş yap. Yan telin istemeden sustuğu konumları kontrol et.",
+  "cost": "ilk tel değişimi",
+  "shop": true,
+  "mistake": "Daha kısa gövdeyi otomatik olarak dar saplı sanmak",
+  "also": "gitar-kaposu"
+ },
+ "elektro-gitar": {
+  "group": "Enstrüman",
+  "focus": "manyetik konumları",
+  "trial": "Aynı amfide temiz tonda kısa bir ritim çal. Anahtar konumlarını değiştirirken çıkış düzeylerini dinle.",
+  "cost": "amfi ve bağlantı kablosu",
+  "shop": true,
+  "mistake": "Efektli kayıtla manyetik farkını değerlendirmek",
+  "also": "gitar-amfisi"
+ },
+ "akustik-gitar": {
+  "group": "Enstrüman",
+  "focus": "gövde derinliği",
+  "trial": "Otururken sağ kolunun gövdeye geliş açısını kontrol et. Aynı pasajı pena ve parmakla çal.",
+  "cost": "taşıma kılıfı",
+  "shop": true,
+  "mistake": "Gövde büyüklüğünü oturuş rahatlığından bağımsız seçmek",
+  "also": "gitar-kaposu"
+ },
+ "gitar-amfisi": {
+  "group": "Enstrüman",
+  "focus": "düşük düzeyde ton",
+  "trial": "Mağazada evde kullanabileceğin ses düzeyine in. Temiz ve efektli ses arasında geçerken seviye farkına bak.",
+  "cost": "kanal pedalı",
+  "shop": true,
+  "mistake": "Evde hiç kullanmayacağın ses seviyesinde karar vermek",
+  "also": "gitar-kablosu"
+ },
+ "bas-gitar": {
+  "group": "Enstrüman",
+  "focus": "tel aralığı",
+  "trial": "En kalın ve en ince tel arasında geçiş yap. Askı takıldığında sapın aşağı yönelip yönelmediğine bak.",
+  "cost": "geniş askı",
+  "shop": true,
+  "mistake": "Oturarak deneyip askıdaki dengeyi unutmak",
+  "also": "gitar-kablosu"
+ },
+ "elektronik-davul": {
+  "group": "Enstrüman",
+  "focus": "vuruş bölgeleri",
+  "trial": "Trampetin orta ve kenar seslerini peş peşe dene. Pedalı kullanırken zemine aktarılan sesi ayrıca dinlet.",
+  "cost": "davul taburesi",
+  "shop": true,
+  "mistake": "Kulaklıktaki sessizliği alt kata aktarılan titreşimle karıştırmak",
+  "also": "podcast-kulakligi"
+ },
+ "keman": {
+  "group": "Enstrüman",
+  "focus": "çalgı boyu",
+  "trial": "Öğretmeninle iki boyu dene. Yayın, omuz desteğinin ve ilk ayarın paketteki yerini kontrol et.",
+  "cost": "omuz desteği",
+  "shop": true,
+  "mistake": "Çalgı boyunu yalnız yaşa göre seçmek"
+ },
+ "ukulele": {
+  "group": "Enstrüman",
+  "focus": "akort düzeni",
+  "trial": "Dersindeki akortla gelen tel düzenini karşılaştır. Yüksek perdelerde iki parmağın aynı anda yerleşmesini dene.",
+  "cost": "uygun tel seti",
+  "shop": true,
+  "mistake": "Boy ve akort düzenini tek bir seçim saymak",
+  "also": "metronom"
+ },
+ "baglama": {
+  "group": "Enstrüman",
+  "focus": "kısa veya uzun sap",
+  "trial": "Aynı türküyü iki sapta çal. Teknenin dizde oturuşunu ve üst perdelere erişimi karşılaştır.",
+  "cost": "tezene ve kılıf",
+  "shop": true,
+  "mistake": "Sap boyuna bakıp tekne derinliğini gözden kaçırmak",
+  "also": "metronom"
+ },
+ "metronom": {
+  "group": "Enstrüman",
+  "focus": "ölçü vurgusu",
+  "trial": "Çalıştığın ritmin ilk vuruşunu ayrı sesle işaretle. Kapatıp açınca tempo ve bölümlerin korunmasına bak.",
+  "cost": "ayak kumandası",
+  "shop": true,
+  "mistake": "Yalnız tempo aralığına bakıp alt bölümleri atlamak"
+ },
+ "gitar-kaposu": {
+  "group": "Enstrüman",
+  "focus": "sap eğrisi",
+  "trial": "Açık akoru kaydet, sonra kapoyu farklı perdelere takıp her teli ayrı dinle. Akortta kayan telleri not et.",
+  "cost": "yedek baskı pedi",
+  "shop": true,
+  "mistake": "Bütün gitar saplarını aynı eğride varsaymak"
+ },
+ "nota-cevirme-pedali": {
+  "group": "Enstrüman",
+  "focus": "uygulamada sayfa yönü",
+  "trial": "Notayı iki sayfa görünümünde aç. Geri dönüş ve ileri geçişin prova hızında tutarlı olmasını dene.",
+  "cost": "şarj kablosu",
+  "shop": true,
+  "mistake": "Sayfa değişimini yalnız ana ekranda denemek"
+ },
+ "cajon-tasima-kilifi": {
+  "group": "Enstrüman",
+  "focus": "köşe ve fermuar payı",
+  "trial": "Çalgıyı çıkıntılarıyla ölç. Üst sapı kaldırınca fermuarın oturma yüzeyine baskısını kontrol et.",
+  "cost": "omuz askısı",
+  "shop": true,
+  "mistake": "Kılıf dış boyunu kullanılabilir iç mesafe saymak"
+ },
+ "ses-kayit-cihazi": {
+  "group": "Yayın",
+  "focus": "iki konuşmacıyı ayırma",
+  "trial": "Sol ve sağ kanala iki ayrı konuşma kaydet. Kurguda tek konuşmacının sesini değiştirebildiğini doğrula.",
+  "cost": "hafıza kartı",
+  "shop": true,
+  "mistake": "İki girişi iki bağımsız kayıt garantisi saymak",
+  "also": "hafiza-karti"
+ },
+ "yaka-mikrofonu": {
+  "group": "Yayın",
+  "focus": "kıyafet sürtünmesi",
+  "trial": "Yakayı çevirip başını iki yana hareket ettir. Kumaştan gelen hışırtıyı kayıtta kontrol et.",
+  "cost": "rüzgâr süngeri",
+  "shop": true,
+  "mistake": "Hareketsiz konuşma kaydıyla karar vermek",
+  "also": "ses-kayit-cihazi"
+ },
+ "usb-mikrofon": {
+  "group": "Yayın",
+  "focus": "doğrudan dinleme",
+  "trial": "Kulaklığı mikrofona tak. Yazılımdan gelen sesle kendi sesinin dengesini ayrı ayarlamayı dene.",
+  "cost": "masa kolu",
+  "shop": true,
+  "mistake": "Bilgisayarda duyulan gecikmeli sesi doğrudan dinleme sanmak",
+  "also": "mikrofon-kolu"
+ },
+ "podcast-kulakligi": {
+  "group": "Yayın",
+  "focus": "kayda sızan ses",
+  "trial": "Karşı taraf konuşurken kendi kanalını tek başına dinle. Kulaklığı gözlükle uzun bir bölüm boyunca kullan.",
+  "cost": "kulak pedi",
+  "shop": true,
+  "mistake": "Yalnız müzik dinleyerek mikrofon sızıntısını değerlendirmek",
+  "also": "usb-mikrofon"
+ },
+ "tasinabilir-ses-sistemi": {
+  "group": "Yayın",
+  "focus": "bağımsız giriş seviyesi",
+  "trial": "Arka plan müziği çalarken anons yap. Yalnızca müziği kısabileceğin bir kontrol ara.",
+  "cost": "hoparlör sehpası",
+  "shop": true,
+  "mistake": "Toplam ses düzeyini ayrı kaynak ayarı sanmak",
+  "also": "mikrofon-kablosu"
+ },
+ "sahne-monitoru": {
+  "group": "Yayın",
+  "focus": "sahne içinde yön",
+  "trial": "Müzisyen konumunu değiştirip aynı vokal kaydını dinle. Düz ve eğimli yerleşimde kapsanan alanı karşılaştır.",
+  "cost": "monitör kablosu",
+  "shop": true,
+  "mistake": "Dinleyiciye bakan hoparlörle sahne dönüşünü eş tutmak",
+  "also": "miks-konsolu"
+ },
+ "mikrofon-kolu": {
+  "group": "Yayın",
+  "focus": "masaya aktarılan titreşim",
+  "trial": "Kol uzatılmışken klavyede yaz. Mikrofonun aşağı kaymasını ve kayıttaki masa darbelerini kontrol et.",
+  "cost": "titreşim askısı",
+  "shop": true,
+  "mistake": "Kolu yalnızca katlı konumda denemek",
+  "also": "pop-filtre"
+ },
+ "kulak-ici-sahne-monitoru": {
+  "group": "Yayın",
+  "focus": "sahnede kanal ayrımı",
+  "trial": "Aynı karışımda vokal ve ritmi takip et. Başını çevirdiğinde uçların oturuşu değişiyor mu dene.",
+  "cost": "yedek kulak ucu",
+  "shop": true,
+  "mistake": "Kulağa uymayan ucu daha yüksek sesle telafi etmeye çalışmak"
+ },
+ "pop-filtre": {
+  "group": "Yayın",
+  "focus": "filtre çapı",
+  "trial": "Patlamalı ünsüzler içeren aynı cümleyi iki mesafede kaydet. Filtrenin metni kapatmadığını kontrol et.",
+  "cost": "bağlama kelepçesi",
+  "shop": true,
+  "mistake": "Metin ekranıyla mikrofon arasındaki görüş çizgisini unutmak"
+ },
+ "kablosuz-enstruman-sistemi": {
+  "group": "Yayın",
+  "focus": "enstrüman jakına oturma",
+  "trial": "Vericiyi gerçek gitarınla dene. Askı takıldığında gövdeye temasını ve pedal zincirine bağlantıyı incele.",
+  "cost": "şarj ünitesi",
+  "shop": true,
+  "mistake": "Bağlantı ucunun gövde girintisine gireceğini varsaymak"
+ },
+ "mikrofon-kablosu": {
+  "group": "Yayın",
+  "focus": "bağlantı uçları",
+  "trial": "Mikrofon kolunu sonuna kadar açıp kablonun takip edeceği hattı ölç. İki uç tipini girişlerle eşleştir.",
+  "cost": "kablo tutucu",
+  "shop": true,
+  "mistake": "Masa genişliğini kol açıkken gereken uzunluk saymak"
+ },
+ "kayit-kabini": {
+  "group": "Yayın",
+  "focus": "havalandırma sesi",
+  "trial": "Fan çalışırken konuşmayı kaydet. İçerideki yankıyla dışarıdan gelen gürültüyü ayrı ayrı dinle.",
+  "cost": "kurulum ve taşıma",
+  "shop": true,
+  "mistake": "Oda yankısını azaltmayı dışarıdan ses geçişiyle karıştırmak"
+ },
+ "dj-kontrolcusu": {
+  "group": "Yayın",
+  "focus": "kulaklık ön dinlemesi",
+  "trial": "Ana çıkıştan ilk parça çalarken sıradakini kulaklıkta hazırla. Lisansın kendi bilgisayarında çalışmasını doğrula.",
+  "cost": "yazılım lisansı",
+  "shop": true,
+  "mistake": "Deneme lisansını sürekli kullanım hakkı sanmak"
+ },
+ "ses-mikseri-cantasi": {
+  "group": "Yayın",
+  "focus": "düğmelerin korunması",
+  "trial": "Mikserin en yüksek düğmesini ölçüye ekle. Üst cep doluyken kapağın kumandalara uyguladığı baskıya bak.",
+  "cost": "koruyucu kapak",
+  "shop": true,
+  "mistake": "Düğmeleri hariç tutarak yalnız kasayı ölçmek"
+ },
+ "miks-konsolu": {
+  "group": "Yayın",
+  "focus": "ayrı monitör karışımı",
+  "trial": "Giriş listesine stereo kaynakların iki kanalını yaz. Vokal ve davulcu için farklı karışımlar oluşturmayı dene.",
+  "cost": "sahne kablo seti",
+  "shop": true,
+  "mistake": "Stereo giriş çiftlerini bağımsız mikrofon girişi saymak"
+ },
+ "gitar-kablosu": {
+  "group": "Yayın",
+  "focus": "açılı fiş yönü",
+  "trial": "Gitarı askıya takıp kablonun gövdeyle buluşmasını kontrol et. Pedallar arasındaki dar boşluğu ölç.",
+  "cost": "kısa pedal kablosu",
+  "shop": true,
+  "mistake": "Fişin gövdeden çıkış yönünü atlamak"
+ },
+ "mikrofon-preamfisi": {
+  "group": "Yayın",
+  "focus": "düşük seviyeli kayıtta gürültü",
+  "trial": "Aynı cümleyi iki girişte eşit çıkış düzeyine getir. Sessiz aralıklardaki dip sesini karşılaştır.",
+  "cost": "hat kablosu",
+  "shop": true,
+  "mistake": "Daha yüksek sesli kaydı doğrudan daha temiz sanmak",
+  "also": "mikrofon-kablosu"
+ },
+ "dijital-sahne-piyanosu": {
+  "group": "Yayın",
+  "focus": "ses geçişi",
+  "trial": "Pedal basılıyken piyano sesinden yaylılara geç. Önceki akorun kesilip kesilmediğini dinle.",
+  "cost": "sahne standı",
+  "shop": true,
+  "mistake": "Tek bir tınıyla bütün konser akışını değerlendirmek",
+  "also": "nota-cevirme-pedali"
+ },
+ "akustik-panel": {
+  "group": "Yayın",
+  "focus": "konuşma kuyruğu",
+  "trial": "Aynı konumda panel öncesi ve sonrası kayıt iste. Cümle sonuyla diğer odadan gelen sesi ayır.",
+  "cost": "montaj çerçevesi",
+  "shop": true,
+  "mistake": "Farklı mikrofon mesafelerinde alınmış iki örneği karşılaştırmak"
+ },
+ "sahne-isigi": {
+  "group": "Yayın",
+  "focus": "kamera altında titreşim",
+  "trial": "Kullandığın kare hızında farklı parlaklıkları kaydet. Görüntü üzerinde ilerleyen bantları kontrol et.",
+  "cost": "ışık kumandası",
+  "shop": true,
+  "mistake": "Işığı sadece tam güçte ve çıplak gözle denemek"
+ },
+ "yayin-kontrol-paneli": {
+  "group": "Yayın",
+  "focus": "sahne kısayolları",
+  "trial": "Uygulama arka plandayken kayıt başlat ve mikrofonu sustur. Tuş simgesinin gerçek durumu gösterdiğini doğrula.",
+  "cost": "eklenti lisansı",
+  "shop": true,
+  "mistake": "Tuş ışığıyla uygulama durumunun her zaman eşleştiğini sanmak"
+ },
+ "muzik-produksiyon-klavyesi": {
+  "group": "Yayın",
+  "focus": "tuş aralığı ve atama",
+  "trial": "Bas ve akoru iki elle çalarken oktav değiştirme sayısını not et. Düğmelere yazılım içinden görev ata.",
+  "cost": "sustain pedalı",
+  "shop": true,
+  "mistake": "Tuş sayısını tek elle çalınan ezgiye göre belirlemek",
+  "also": "kulaklik-amfisi"
+ },
+ "video-mikseri": {
+  "group": "Yayın",
+  "focus": "geçişte ses takibi",
+  "trial": "İki kamera arasında geçiş yaparken mikrofonu sabit tut. Çıkış dosyasında ses eşleşmesini incele.",
+  "cost": "görüntü dönüştürücü",
+  "shop": true,
+  "mistake": "Görüntü geçişinde sesin her zaman sabit kalacağını düşünmek",
+  "also": "video-kayit-karti"
+ },
+ "efekt-pedali": {
+  "group": "Yayın",
+  "focus": "efekt açık ve kapalı denge",
+  "trial": "Aynı gitar cümlesini iki konumda benzer ses düzeyinde kaydet. Grup içinde hangi notaların kaybolduğunu dinle.",
+  "cost": "uyumlu besleme adaptörü",
+  "shop": true,
+  "mistake": "Ses artışını ton iyileşmesi sanmak",
+  "also": "gitar-kablosu"
+ },
+ "canli-yayin-kamerasi": {
+  "group": "Yayın",
+  "focus": "kesintisiz yayın",
+  "trial": "Bir ders süresince görüntü aktar. Çerçevede odak işareti kalıp kalmadığını ve bekleme modunu kontrol et.",
+  "cost": "sürekli besleme kiti",
+  "shop": true,
+  "mistake": "Kısa ön izlemeyi uzun yayın süresine genellemek",
+  "also": "yaka-mikrofonu"
+ },
+ "gitar-ses-karti": {
+  "group": "Yayın",
+  "focus": "yazılımdan dinleme gecikmesi",
+  "trial": "Kullandığın amfi eklentisiyle kısa ritim kaydet. Kulaklık sesiyle pena hareketini karşılaştır.",
+  "cost": "amfi yazılımı",
+  "shop": true,
+  "mistake": "Efektsiz doğrudan dinlemeyle yazılım gecikmesini ölçmek",
+  "also": "gitar-kablosu"
+ },
+ "prompter-kumandasi": {
+  "group": "Yayın",
+  "focus": "kaydırma hassasiyeti",
+  "trial": "Metni yatay ekranda aç. Tek satır geri dönüşü ve tuşların mikrofon kaydına girip girmediğini dene.",
+  "cost": "telefon tutucu",
+  "shop": true,
+  "mistake": "Kumandayı çekimdeki uygulama yerine menüde sınamak"
+ },
+ "renk-kalibrasyon-cihazi": {
+  "group": "Yayın",
+  "focus": "iki ekran profili",
+  "trial": "Her ekrana ayrı profil ata. Bilgisayarı yeniden başlatınca aynı fotoğraftaki gri tonları karşılaştır.",
+  "cost": "profil yazılımı güncellemesi",
+  "shop": true,
+  "mistake": "İki ekranı aynı profil dosyasıyla eşleştirmeye çalışmak"
+ },
+ "tasinabilir-ses-kayit-mikseri": {
+  "group": "Yayın",
+  "focus": "bağımsız kanal kaydı",
+  "trial": "Kameraya giden karışımı değiştir. Hafıza kartındaki kaynak kanallarının ayrı düzenlenebilmesini doğrula.",
+  "cost": "kayıt kartı",
+  "shop": true,
+  "mistake": "Stereo karışımı çok kanallı kayıt sanmak",
+  "also": "hafiza-karti"
+ },
+ "kurgu-kontrol-kadrani": {
+  "group": "Yayın",
+  "focus": "kurgu zaman çizelgesi",
+  "trial": "Bir kare ileri ve geri git. Kadranı hızlı çevirdikten sonra durduğun kareyi uygulamalar arasında karşılaştır.",
+  "cost": "uygulama profili",
+  "shop": true,
+  "mistake": "Kısayolların tüm kurgu programlarında aynı çalışmasını beklemek"
+ },
+ "tv-kutusu": {
+  "group": "Oyun",
+  "focus": "yayın uygulaması desteği",
+  "trial": "En çok izlediğin iki yayını mağazada ara. Kumandayla altyazı ve ses dilini değiştirmeyi dene.",
+  "cost": "ek uygulama aboneliği",
+  "shop": true,
+  "mistake": "Uygulamanın açılmasını hedef görüntü kalitesi için yeterli saymak",
+  "also": "hdmi-kablosu"
+ },
+ "oyun-kolu": {
+  "group": "Oyun",
+  "focus": "analog hareket",
+  "trial": "Bir yarışta gazı yavaşça artır. Kumandayı bıraktığında kameranın kendi kendine hareketine bak.",
+  "cost": "şarj kiti",
+  "shop": true,
+  "mistake": "Menüde yön değiştirmeyi hassas hareket testi sanmak"
+ },
+ "el-konsolu": {
+  "group": "Oyun",
+  "focus": "oyun kütüphanesi",
+  "trial": "Sık oynadığın beş oyunun cihaz desteğini kontrol et. Çevrimdışı başlatmayı dene.",
+  "cost": "genişletme kartı",
+  "shop": true,
+  "mistake": "Satın aldığın her oyunun yeni platforma taşınacağını varsaymak",
+  "also": "hafiza-karti"
+ },
+ "hdmi-kablosu": {
+  "group": "Oyun",
+  "focus": "görüntü modu",
+  "trial": "Konsol ve televizyonun hedef çözünürlükte seçtiği yenileme hızını doğrula. Güzergâhı dönüşlerle ölç.",
+  "cost": "uzun kablo",
+  "shop": true,
+  "mistake": "Hedef hız ve çözünürlüğü farklı girişlerde denemek"
+ },
+ "projeksiyon-perdesi": {
+  "group": "Oyun",
+  "focus": "görünür alan",
+  "trial": "Görüntüyü duvara yansıtıp kenarları işaretle. Perdenin siyah çerçevesini en hesabından düş.",
+  "cost": "montaj aparatı",
+  "shop": true,
+  "mistake": "Kasa enini izlenebilir görüntü genişliğine eşitlemek"
+ },
+ "sanal-gerceklik-gozlugu": {
+  "group": "Oyun",
+  "focus": "gözlükle görüş alanı",
+  "trial": "Kendi gözlüğünle yazıların kenarlarına bak. Görüntü ayarını iki kişi arasında değiştirmeyi dene.",
+  "cost": "düzeltici lens eki",
+  "shop": true,
+  "mistake": "Yalnızca merkeze bakarak kenar okunurluğunu değerlendirmek"
+ },
+ "direksiyon-seti": {
+  "group": "Oyun",
+  "focus": "masa bağlantısı",
+  "trial": "Direksiyon kelepçesiyle tabla kenarını ölç. Pedala bastığında sandalye ile pedal arasındaki hareketi izle.",
+  "cost": "pedal standı",
+  "shop": true,
+  "mistake": "Pedal alanını hesaba katmadan masa seçmek"
+ },
+ "oyun-koltugu": {
+  "group": "Oyun",
+  "focus": "kolçak mesafesi",
+  "trial": "Klavye ve fareyi kullanırken iki kolçağı masaya yaklaştır. Alt tabla açıklığını ölç.",
+  "cost": "zemin koruyucu",
+  "shop": true,
+  "mistake": "Yüksek sırtlı her koltuğun kendi masa boyuna uyacağını düşünmek"
+ },
+ "kedi-kumu": {
+  "group": "Evcil hayvan",
+  "focus": "kumun evde taşınması",
+  "trial": "Küçük paketle başla. Bir haftada eklenen miktarı tart ve çevreye taşınan taneleri gözle.",
+  "cost": "kum paspası",
+  "shop": true,
+  "mistake": "Paket ağırlığını doğrudan kullanım günü saymak",
+  "also": "kedi-kumu-paspasi"
+ },
+ "kedi-tasima-cantasi": {
+  "group": "Evcil hayvan",
+  "focus": "kapı açıklığı",
+  "trial": "İç boyla giriş ölçüsünü ayır. Kedinin alışık olduğu minderi yerleştirdikten sonra kalan yüksekliği ölç.",
+  "cost": "çıkarılabilir minder",
+  "shop": true,
+  "mistake": "Taşıma çantasının dışından iç yüksekliği tahmin etmek"
+ },
+ "otomatik-mama-kabi": {
+  "group": "Evcil hayvan",
+  "focus": "porsiyon tutarlılığı",
+  "trial": "Kullandığın mama ile aynı ayarda birkaç porsiyon tart. Hazne doluyken ve azalınca çıkan miktarı kıyasla.",
+  "cost": "yedek kap",
+  "shop": true,
+  "mistake": "Porsiyon sayısını gram cinsinden sabit ölçü sanmak"
+ },
+ "kedi-su-pinari": {
+  "group": "Evcil hayvan",
+  "focus": "pompa ve hazne erişimi",
+  "trial": "Pompa yuvasını ve dar kanalları incele. Filtre değişimi sonrasında evde yıkanacak parçaları say.",
+  "cost": "filtre paketi",
+  "shop": true,
+  "mistake": "Hazne büyüklüğünü temizlik kolaylığı yerine kullanmak"
+ },
+ "kedi-tuvaleti": {
+  "group": "Evcil hayvan",
+  "focus": "iç dönüş alanı",
+  "trial": "Kapalı modelin gerçek iç enini ölç. Kürekle temizlerken üst kapağı çıkarman gerekip gerekmediğini dene.",
+  "cost": "uygun kürek",
+  "shop": true,
+  "mistake": "Üst kapak eğiminin daralttığı alanı hesaba katmamak",
+  "also": "kedi-kumu-paspasi"
+ },
+ "kedi-agaci": {
+  "group": "Evcil hayvan",
+  "focus": "platform genişliği",
+  "trial": "Kedinin uzandığı alanı üst platformla kıyasla. Yerleşim şablonuna taban ve çıkıntıları dahil et.",
+  "cost": "tırmalama direği",
+  "shop": true,
+  "mistake": "En üst raftaki çıkıntıyı taban ölçüsüne dahil sanmak"
+ },
+ "kedi-kumu-paspasi": {
+  "group": "Evcil hayvan",
+  "focus": "tanelerin toplanması",
+  "trial": "Tuvalet çıkışından ilk dönüşe kadar mesafeyi ölç. Katmanların arasını boşaltmayı dene.",
+  "cost": "altlık",
+  "shop": true,
+  "mistake": "Yalnız giriş enini ölçüp kedinin dönüş yönünü unutmak"
+ },
+ "kedi-tasima-sirt-cantasi": {
+  "group": "Evcil hayvan",
+  "focus": "iç taban boyu",
+  "trial": "Çanta omuzdayken tabanın aldığı şekli incele. İç minderi yerleştirince kalan hacmi ölç.",
+  "cost": "yedek taban",
+  "shop": true,
+  "mistake": "Çantanın boşken koruduğu şekli yük altında da beklemek"
+ },
+ "kopek-mama-saklama-kabi": {
+  "group": "Evcil hayvan",
+  "focus": "paketle saklama",
+  "trial": "Kullandığın mama paketini ağzı katlı halde ölç. Dolabın içinde kapak açılma payını kontrol et.",
+  "cost": "ölçek",
+  "shop": true,
+  "mistake": "Kuru mama ağırlığını saklama kabının litresiyle eşitlemek"
+ },
+ "yavas-yeme-mama-kabi": {
+  "group": "Evcil hayvan",
+  "focus": "girintilerin erişimi",
+  "trial": "Kullandığın taneleri boş kaba koy. Girintiler arasında kalanları nasıl temizleyeceğini dene.",
+  "cost": "kaymaz taban",
+  "shop": true,
+  "mistake": "Üstten fotoğrafla girinti derinliğine karar vermek"
+ },
+ "sarjli-matkap": {
+  "group": "Atölye",
+  "focus": "batarya platformu",
+  "trial": "Elindeki akünün seri kodunu uyum listesinde ara. İlanda gövde ağırlığıyla akülü ağırlığı ayır.",
+  "cost": "şarj cihazı",
+  "shop": true,
+  "mistake": "Batarya dahil olmayan gövdeyi tam setle kıyaslamak",
+  "also": "takim-cantasi"
+ },
+ "akulu-vidalama": {
+  "group": "Atölye",
+  "focus": "dar alana erişim",
+  "trial": "Mobilyanın iç boşluğunu uç takılı gövde uzunluğuyla karşılaştır. Sapın dönüş mesafesini kontrol et.",
+  "cost": "kısa uç seti",
+  "shop": true,
+  "mistake": "Dar alanda uç uzunluğunu unutmak",
+  "also": "tornavida-seti"
+ },
+ "darbeli-matkap": {
+  "group": "Atölye",
+  "focus": "malzemeye uygunluk",
+  "trial": "Çalışacağın yüzeyi ve gereken çapı üreticinin kapasite tablosunda eşleştir. Taşıma çantası içeriğini say.",
+  "cost": "uyumlu uç paketi",
+  "shop": true,
+  "mistake": "Aynı çap bilgisini farklı malzemelere uygulamak"
+ },
+ "takim-cantasi": {
+  "group": "Atölye",
+  "focus": "düzenleyici derinliği",
+  "trial": "En uzun el aletinin dış sınırını çiz. Üst tabla takılıyken alt bölmenin kullanılabilir boyunu ölç.",
+  "cost": "bölme kutuları",
+  "shop": true,
+  "mistake": "Üst tablaya ayrılan alanı ana bölmeye dahil etmek"
+ },
+ "lazer-metre": {
+  "group": "Atölye",
+  "focus": "ölçüm referansı",
+  "trial": "Aynı rafı mezura ve cihazla ölç. Ön ve arka kenar referansını değiştirip sonuçları karşılaştır.",
+  "cost": "tripod",
+  "shop": true,
+  "mistake": "Ön ve arka referansla alınan ölçüleri karıştırmak"
+ },
+ "zimpara-makinesi": {
+  "group": "Atölye",
+  "focus": "toz toplama bağlantısı",
+  "trial": "Örnek ahşap yüzeyde kenar ve orta bölgenin bitişini incele. Mevcut emiş hortumunun çapını ölç.",
+  "cost": "zımpara kâğıdı paketi",
+  "shop": true,
+  "mistake": "Zımpara kâğıdı ölçüsünü kontrol edip delik dizilimini unutmak"
+ },
+ "calisma-tezgahi": {
+  "group": "Atölye",
+  "focus": "sıkıştırma payı",
+  "trial": "En geniş iş parçasını işaretle. Kenardaki mengene tabanının ve çekmecenin çakışmasını kontrol et.",
+  "cost": "mengene",
+  "shop": true,
+  "mistake": "Tezgâh kenarını tamamen kullanılabilir kabul etmek",
+  "also": "takim-cantasi"
+ },
+ "lokma-takimi": {
+  "group": "Atölye",
+  "focus": "setin ölçü dağılımı",
+  "trial": "En sık kullandığın somun ölçülerini listele. Toplam parça sayısında uzatmaların payını ayır.",
+  "cost": "adaptör",
+  "shop": true,
+  "mistake": "Uzatma ve adaptörleri ayrı lokma ölçüsü saymak"
+ },
+ "tornavida-seti": {
+  "group": "Atölye",
+  "focus": "uç biçimleri",
+  "trial": "Mobilyadaki vida başlarını setteki uç çizimleriyle eşleştir. Derin yuvalar için gövde boyuna bak.",
+  "cost": "uzatma aparatı",
+  "shop": true,
+  "mistake": "Aynı görünen farklı uç profillerini birbiri yerine almak"
+ },
+ "dikis-makinesi": {
+  "group": "Atölye",
+  "focus": "kumaş katlarında ilerleme",
+  "trial": "Kendi kumaş numunende düz dikişle katlı kenarı karşılaştır. İlik açma adımlarını gösteren deneme iste.",
+  "cost": "baskı ayağı seti",
+  "shop": true,
+  "mistake": "Tek katlı örnekteki sonucu kalın kenara genellemek"
+ },
+ "3d-yazici": {
+  "group": "Atölye",
+  "focus": "baskı tablası",
+  "trial": "İlk modelinin sınır kutusunu kullanılabilir baskı alanıyla kıyasla. Dilimleyicide destek malzemesi miktarını gör.",
+  "cost": "filament",
+  "shop": true,
+  "mistake": "Baskı hacmini dış kasa boyuyla karıştırmak"
+ },
+ "overlok-makinesi": {
+  "group": "Atölye",
+  "focus": "iplik değişimi",
+  "trial": "İki farklı kumaş kenarında örnek dikiş iste. Renk değiştirirken yeniden geçirilecek iplik sayısını öğren.",
+  "cost": "iplik konileri",
+  "shop": true,
+  "mistake": "Hazır iplikli makineyi görüp yeniden hazırlama süresini atlamak"
+ },
+ "akrilik-boya-seti": {
+  "group": "Atölye",
+  "focus": "renk karışımı",
+  "trial": "Setteki iki ana rengi karıştırıp kuruyan örneği incele. Tüplerin hacmini ve beyaz boya miktarını karşılaştır.",
+  "cost": "ek beyaz boya",
+  "shop": true,
+  "mistake": "Islak renk ile kurumuş numuneyi kıyaslamak"
+ },
+ "suluboya-seti": {
+  "group": "Atölye",
+  "focus": "pigment davranışı",
+  "trial": "Aynı kâğıtta ince ve yoğun katmanı kuruduktan sonra karşılaştır. Tek renk dolumların satıldığını doğrula.",
+  "cost": "suluboya kâğıdı",
+  "shop": true,
+  "mistake": "Ton sayısını pigment çeşitliliği kabul etmek",
+  "also": "akrilik-boya-seti"
+ },
+ "orgu-ipi": {
+  "group": "Atölye",
+  "focus": "aynı boya partisi",
+  "trial": "Örnekte kullanılan ip miktarını proje alanına oranla. Yumakların parti numaralarını karşılaştır.",
+  "cost": "yedek yumak",
+  "shop": true,
+  "mistake": "Farklı serilerde renk kodunu tek başına yeterli görmek"
+ },
+ "otobus-bileti": {
+  "group": "Seyahat",
+  "focus": "varış terminali",
+  "trial": "İneceğin terminalden son adrese kadar seferleri kontrol et. Gece saatinde aktarmayı kaçırdığın bir plan çıkar.",
+  "cost": "terminal transferi",
+  "shop": false,
+  "mistake": "Aynı şehirdeki iki terminali aynı noktada varsaymak"
+ },
+ "tren-bileti": {
+  "group": "Seyahat",
+  "focus": "aktarma süresi",
+  "trial": "İstasyon adlarını ve peron değişimini kontrol et. İki ayrı biletle tek rezervasyonun değişiklik koşullarını oku.",
+  "cost": "koltuk seçimi",
+  "shop": false,
+  "mistake": "Aynı şehirdeki istasyon değişimini peron geçişi saymak"
+ },
+ "apart-otel": {
+  "group": "Seyahat",
+  "focus": "mutfak kapsamı",
+  "trial": "Hazırlayacağın iki öğünü yazıp gereken kapları oda listesinde bul. Ortak alanla oda içi mutfağı ayır.",
+  "cost": "son temizlik",
+  "shop": false,
+  "mistake": "Ortak mutfak görselini oda donanımı sanmak"
+ },
+ "havalimani-transferi": {
+  "group": "Seyahat",
+  "focus": "karşılama saati",
+  "trial": "Uçuşun geciktiği bir senaryoda beklemenin hangi andan başladığını sor. Valiz adedini araçla eşleştir.",
+  "cost": "ek bekleme",
+  "shop": false,
+  "mistake": "Uçağın iniş saatini terminalden çıkış saati kabul etmek"
+ },
+ "karavan-kiralama": {
+  "group": "Seyahat",
+  "focus": "günlük kilometre",
+  "trial": "Kamp alanları arasındaki gidiş dönüşleri topla. Teslim noktasına geri dönüşü sınıra dahil et.",
+  "cost": "kilometre aşımı",
+  "shop": false,
+  "mistake": "Yalnız gidiş mesafesini günlük sınıra uygulamak"
+ },
+ "yurt-disi-turu": {
+  "group": "Seyahat",
+  "focus": "serbest zaman",
+  "trial": "Gezilecek noktalar arasındaki otobüs sürelerini programdan ayır. İki tur arasında gerçekten boş kalan vakti hesapla.",
+  "cost": "isteğe bağlı gezi",
+  "shop": false,
+  "mistake": "Programda adı geçen her noktada uzun mola beklemek"
+ },
+ "gunubirlik-tur": {
+  "group": "Seyahat",
+  "focus": "buluşma ve dönüş",
+  "trial": "Toplama duraklarının sırasını çıkar. Son dönüş saatinden eve ulaşabileceğin bağlantıyı kontrol et.",
+  "cost": "müze girişi",
+  "shop": false,
+  "mistake": "Hareket noktasına erişimi gezi süresinden bağımsız düşünmek"
+ },
+ "hostel": {
+  "group": "Seyahat",
+  "focus": "yatak çevresi",
+  "trial": "Dolap içini valizinle karşılaştır. Erken çıkışta eşyaya erişim saatini ve ortak alanı sor.",
+  "cost": "havlu kiralama",
+  "shop": false,
+  "mistake": "Yatak ücretine bütün hizmetlerin dahil olduğunu varsaymak"
+ },
+ "tekne-kiralama": {
+  "group": "Seyahat",
+  "focus": "kullanılabilir rota süresi",
+  "trial": "Liman çıkışı ve dönüş saatinden hazırlığı çıkar. Hava koşullarında plan değişirse izlenecek yolu öğren.",
+  "cost": "yakıt farkı",
+  "shop": false,
+  "mistake": "Kiralama saatinin tamamını seyir süresi saymak"
+ },
+ "kruvaziyer-turu": {
+  "group": "Seyahat",
+  "focus": "limanda kalan saatler",
+  "trial": "Gemiden ayrılma ve tekrar binme saatleri arasından merkeze gidiş dönüşü düş. Kalan süreyi turla karşılaştır.",
+  "cost": "liman servisi",
+  "shop": false,
+  "mistake": "Liman süresini şehir merkezindeki zamanla eşitlemek"
+ },
+ "bulut-depolama": {
+  "group": "Dijital",
+  "focus": "gerçek depolama payı",
+  "trial": "Aile üyelerinin mevcut klasörlerini topla. Bir dosyayı eski sürümüne döndürmeyi ve topluca indirmeyi dene.",
+  "cost": "ek alan paketi",
+  "shop": false,
+  "mistake": "Eşitlemeyi tek başına bağımsız yedek sanmak"
+ },
+ "dijital-yayin-platformu": {
+  "group": "Dijital",
+  "focus": "eşzamanlı izleme",
+  "trial": "Evdeki iki ekranda farklı içerikleri aynı anda aç. Bir bölümü çevrimdışı oynatmayı dene.",
+  "cost": "ek ekran",
+  "shop": false,
+  "mistake": "Profil adedini aynı anda kullanılabilir ekran saymak"
+ },
+ "muzik-aboneligi": {
+  "group": "Dijital",
+  "focus": "çevrimdışı liste",
+  "trial": "Sık kullandığın çalma listesini indir. Ağ kapalıyken araç bağlantısından parçalar arasında geçiş yap.",
+  "cost": "aile paketi farkı",
+  "shop": false,
+  "mistake": "Listeye eklenen her parçanın çevrimdışı hazır olduğunu düşünmek"
+ },
+ "ofis-yazilimi": {
+  "group": "Dijital",
+  "focus": "belgelerde biçim koruma",
+  "trial": "Karmaşık bir tabloyu ve dipnotlu metni içe aktar. Kaydedip eski uygulamada formülleri ve satır sonlarını karşılaştır.",
+  "cost": "ikinci cihaz lisansı",
+  "shop": false,
+  "mistake": "Dosya açılmasını formüllerin korunduğuna kanıt saymak"
+ },
+ "video-duzenleme-yazilimi": {
+  "group": "Dijital",
+  "focus": "kurgu biçimi desteği",
+  "trial": "Kameranın ürettiği dosyayı kesip altyazı ekle. Hedef boyutta dışa aktararak ses ve görüntü eşleşmesini kontrol et.",
+  "cost": "efekt paketi",
+  "shop": false,
+  "mistake": "Ön izleme kalitesini teslim dosyası kalitesiyle karıştırmak"
+ },
+ "fotograf-duzenleme-yazilimi": {
+  "group": "Dijital",
+  "focus": "toplu fotoğraf işlemi",
+  "trial": "Bir klasöre aynı renk ayarını uygula. Dosyaları yeniden adlandırıp özgün dosyaların yerini kontrol et.",
+  "cost": "bulut arşivi",
+  "shop": false,
+  "mistake": "Dışa aktarılan görüntüyle düzenlenebilir projeyi eş tutmak"
+ },
+ "e-ticaret-altyapisi": {
+  "group": "Dijital",
+  "focus": "ürün aktarımı",
+  "trial": "Varyantlı bir ürünü deneme mağazasına aktar. Örnek siparişi dışa çıkarıp stok satırlarının korunmasını incele.",
+  "cost": "entegrasyon ücreti",
+  "shop": false,
+  "mistake": "Katalog aktarımının varyant stoklarını da taşıdığını varsaymak"
+ },
+ "online-toplanti-platformu": {
+  "group": "Dijital",
+  "focus": "dışarıdan katılım",
+  "trial": "Yeni bir tarayıcıda davet açıp konuk olarak katıl. Ekran paylaşımı ve kaydı indirme yetkilerini dene.",
+  "cost": "kayıt alanı",
+  "shop": false,
+  "mistake": "Toplantı süresini kayıt kotasıyla karıştırmak"
+ },
+ "proje-yonetimi-yazilimi": {
+  "group": "Dijital",
+  "focus": "misafir rolü",
+  "trial": "Örnek projeye dış katılımcı ekle. Görev bağımlılıklarının takvim ve dışa aktarma dosyasındaki görünümünü karşılaştır.",
+  "cost": "ilave kullanıcı",
+  "shop": false,
+  "mistake": "Her misafir hesabını ücretsiz koltuk saymak"
+ },
+ "crm-yazilimi": {
+  "group": "Dijital",
+  "focus": "müşteri geçmişi",
+  "trial": "Temsili iki kaydı birleştir. Görüşme notları ve özel alanların indirilen dosyaya nasıl geçtiğine bak.",
+  "cost": "raporlama modülü",
+  "shop": false,
+  "mistake": "Kişi listesini indirmeyi tüm geçmişin yedeği sanmak"
+ },
+ "randevu-programi": {
+  "group": "Dijital",
+  "focus": "randevu çakışması",
+  "trial": "Aynı saat aralığını iki farklı takvimden seç. İptal edilen saatin yeniden açılmasını gözle.",
+  "cost": "mesaj paketi",
+  "shop": false,
+  "mistake": "Takvim görünümünü iki yönlü eşitleme sanmak"
+ },
+ "stok-takip-programi": {
+  "group": "Dijital",
+  "focus": "varyant takibi",
+  "trial": "Renk ve beden için farklı stok satırları aç. İade edilen ürünün doğru depoya eklenmesini dene.",
+  "cost": "barkod entegrasyonu",
+  "shop": false,
+  "mistake": "Toplam ürün adedine bakıp renk stoklarını atlamak"
+ },
+ "web-sitesi-olusturucu": {
+  "group": "Dijital",
+  "focus": "taşınabilir içerik",
+  "trial": "Bir deneme sayfasını metin, resim ve bağlantılarıyla dışa aktar. Yeni temada adreslerin korunmasına bak.",
+  "cost": "alan adı yenileme",
+  "shop": false,
+  "mistake": "Tema değişiminde her adresin kendiliğinden korunacağını düşünmek"
+ },
+ "aile-fotograf-arsivi-uygulamasi": {
+  "group": "Dijital",
+  "focus": "ortak albüm izinleri",
+  "trial": "Örnek albümden fotoğraf indir. Çekim tarihini, konum alanını ve paylaşımı kaldırdığında erişimi kontrol et.",
+  "cost": "ek depolama",
+  "shop": false,
+  "mistake": "Albümü indirmekle özgün dosyaları korumayı eş tutmak"
+ },
+ "sesli-kitap-uygulamasi": {
+  "group": "Dijital",
+  "focus": "dinleme sınırı",
+  "trial": "Örnek bir kitabın bölümleri arasında geç. Aylık süre sınırını kendi haftalık dinleme sürenle hesapla.",
+  "cost": "ek dinleme süresi",
+  "shop": false,
+  "mistake": "Katalogda görünen her kitabı pakete dahil saymak"
+ },
+ "dijital-piyano-ogrenme-uygulamasi": {
+  "group": "Dijital",
+  "focus": "nota algılama",
+  "trial": "Kendi piyanonla yavaş bir akor dizisi çal. Aynı bölümü iki el ayrı çalışmayı dene.",
+  "cost": "bağlantı adaptörü",
+  "shop": false,
+  "mistake": "Nota gösterimini gerçek çalma geri bildirimiyle karıştırmak"
+ },
+ "cevrimdisi-harita-uygulamasi": {
+  "group": "Dijital",
+  "focus": "çevrimdışı yön bulma",
+  "trial": "Bir bölgeyi indirip ağı kapat. Rotadan farklı bir başlangıç noktası seçerek yeniden hesaplamayı dene.",
+  "cost": "ek bölge paketi",
+  "shop": false,
+  "mistake": "Haritayı görüntülemeyi çevrimdışı rota oluşturmak sanmak"
+ },
+ "bulut-oyun-hizmeti": {
+  "group": "Dijital",
+  "focus": "bekleme ve tepki",
+  "trial": "Akşam kullandığın bağlantıda oyuna gir. Sırada beklediğin süreyi ve komut gecikmesini ayrı değerlendir.",
+  "cost": "oyun lisansı",
+  "shop": false,
+  "mistake": "Bağlantı hızından tek başına komut gecikmesi tahmin etmek"
+ },
+ "ses-kayit-yazilimi": {
+  "group": "Dijital",
+  "focus": "kanal ve eklenti desteği",
+  "trial": "Kendi ses kartınla iki kanal kaydet. Projeyi ayrı ses dosyaları halinde dışarı aktarmayı dene.",
+  "cost": "eklenti paketi",
+  "shop": false,
+  "mistake": "Proje dosyasını başka programa doğrudan taşınabilir sanmak"
+ },
+ "pdf-duzenleme-yazilimi": {
+  "group": "Dijital",
+  "focus": "belge düzeni",
+  "trial": "İki sütunlu bir örneğin metnini değiştir. Türkçe harfleri ve tablo hizasını başka okuyucuda kontrol et.",
+  "cost": "metin tanıma modülü",
+  "shop": false,
+  "mistake": "Metin seçilebilmesini tarama düzenleme desteği saymak"
+ },
+ "ses-desifre-yazilimi": {
+  "group": "Dijital",
+  "focus": "konuşmacı ayrımı",
+  "trial": "İki kişinin sırayla konuştuğu izinli bir kaydı dene. Özel adları ve zaman kodlarını düzeltmeye harcadığın süreyi ölç.",
+  "cost": "dakika aşımı",
+  "shop": false,
+  "mistake": "İyi bir stüdyo kaydını kalabalık toplantıya örnek almak"
+ },
+ "esya-depolama": {
+  "group": "Hizmet",
+  "focus": "kullanılabilir depo hacmi",
+  "trial": "En büyük mobilyanın kapıdan geçişini ve kutuların önüne bırakılacak erişim koridorunu ölç. Ziyaret saatlerini sor.",
+  "cost": "depoya taşıma",
+  "shop": false,
+  "mistake": "Tavan yüksekliğinin tamamını istif alanı saymak"
+ },
+ "hali-yikama-hizmeti": {
+  "group": "Hizmet",
+  "focus": "ölçüm yöntemi",
+  "trial": "Saçaklar dahil ve hariç boyu kaydet. Yuvarlak halının nasıl fiyatlandırıldığını teklif üzerinde göster.",
+  "cost": "teslim alma",
+  "shop": false,
+  "mistake": "Halının en geniş yerini ölçmeden fiyat almak"
+ },
+ "koltuk-temizligi-hizmeti": {
+  "group": "Hizmet",
+  "focus": "koltuk başına kapsam",
+  "trial": "Oturum, sırt yastığı ve çıkarılabilir kılıfları ayrı saydır. Köşe bölümünün fiyattaki yerini sor.",
+  "cost": "ek minder",
+  "shop": false,
+  "mistake": "Her köşe koltuğu aynı sayıda oturum kabul etmek"
+ },
+ "mobilya-montaji": {
+  "group": "Hizmet",
+  "focus": "paket kapsamı",
+  "trial": "Modül ve kapak sayısını montaj listesine yaz. Ayar, ambalaj ve eski mobilyanın sökümünü ayrı doğrula.",
+  "cost": "söküm bedeli",
+  "shop": false,
+  "mistake": "Paket başına bedelle modül başına bedeli karıştırmak"
+ },
+ "ozel-olcu-dolap-yaptirma": {
+  "group": "Hizmet",
+  "focus": "iç bölmeler",
+  "trial": "Ölçülü çizime askı yüksekliği ve çekmece adetlerini ekle. Donanım kodlarını iki teklifte karşılaştır.",
+  "cost": "ek ray takımı",
+  "shop": false,
+  "mistake": "Dış ölçüye göre fiyat alıp iç donanımı belirsiz bırakmak"
+ },
+ "perde-diktirme": {
+  "group": "Hizmet",
+  "focus": "pile hesabı",
+  "trial": "Rayın enini bitmiş perdeyle eşleştir. Kullanılan kumaş metresiyle dikilmiş ürün enini ayrı yazdır.",
+  "cost": "korniş montajı",
+  "shop": false,
+  "mistake": "Ray metresini kullanılan kumaş metresi sanmak"
+ },
+ "dil-kursu": {
+  "group": "Hizmet",
+  "focus": "konuşma zamanı",
+  "trial": "Bir örnek derste öğrenci başına aktif konuşma dakikasını say. Kaçırdığın dersi telafi biçimini sor.",
+  "cost": "ders materyali",
+  "shop": false,
+  "mistake": "Sınıf süresinin tamamını kişisel konuşma pratiği saymak"
+ },
+ "dugun-salonu": {
+  "group": "Hizmet",
+  "focus": "gerçek misafir kapasitesi",
+  "trial": "Masa planından sahne ve dans alanını ayır. Son masadan görüşü ve servis geçişini kontrol et.",
+  "cost": "fazladan masa",
+  "shop": false,
+  "mistake": "Ayakta kapasiteyi masalı oturma planında kullanmak"
+ },
+ "dugun-fotografcisi": {
+  "group": "Hizmet",
+  "focus": "teslim dosyaları",
+  "trial": "Tam bir örnek albüm gör. Düzenlenmiş kare adedini ve baskı çözünürlüğünü yazılı teklifte bul.",
+  "cost": "ek çekim saati",
+  "shop": false,
+  "mistake": "Çekilen kare sayısını düzenlenmiş teslim sayısı sanmak"
+ },
+ "spor-salonu": {
+  "group": "Hizmet",
+  "focus": "yoğun saatte erişim",
+  "trial": "Normal gideceğin saatte üç istasyonun bekleme süresini ölç. Dolap ve grup dersi kapsamını öğren.",
+  "cost": "ders rezervasyonu",
+  "shop": false,
+  "mistake": "Boş öğle saatini iş çıkışına örnek almak"
+ },
+ "muzik-kursu": {
+  "group": "Hizmet",
+  "focus": "bireysel prova",
+  "trial": "Örnek derste fiilen çaldığın dakikayı say. Ders dışında çalışma odasına erişimi ve enstrüman kullanımını sor.",
+  "cost": "enstrüman kiralama",
+  "shop": false,
+  "mistake": "Ders süresinin tamamında tek başına çalacağını düşünmek"
+ },
+ "ozel-ders": {
+  "group": "Hizmet",
+  "focus": "ders sonrası takip",
+  "trial": "Örnek bir ödevin ne zaman ve nasıl değerlendirildiğini sor. Ders süresinden geribildirime ayrılan kısmı belirle.",
+  "cost": "kaynak seti",
+  "shop": false,
+  "mistake": "Paketteki ders adedini toplam saatle karıştırmak"
+ },
+ "telefon-ekran-degisimi": {
+  "group": "Hizmet",
+  "focus": "parça ve işçilik ayrımı",
+  "trial": "Teslimden önce ekran parlaklığını ve dokunmatik alanı kaydet. Kullanılacak panel kodunu yazılı al.",
+  "cost": "ön inceleme",
+  "shop": false,
+  "mistake": "Sadece panel bedelini işlem toplamı sanmak"
+ },
+ "bilgisayar-tamir-servisi": {
+  "group": "Hizmet",
+  "focus": "arıza tespiti",
+  "trial": "Onarım yapılmazsa ödenecek ücreti ve değiştirilecek parçanın kodunu iste. Teslimde aynı iş yükünü tekrarla.",
+  "cost": "tespit bedeli",
+  "shop": false,
+  "mistake": "Onarımı reddedince hiçbir ücret doğmayacağını varsaymak"
+ },
+ "kamera-lens-kiralama": {
+  "group": "Hizmet",
+  "focus": "gövde uyumu",
+  "trial": "Kendi gövdende netleme ve görüntü kaydını teslim anında dene. Kapakları ve çantayı envantere ekle.",
+  "cost": "geç teslim",
+  "shop": false,
+  "mistake": "Teslim günlerini hesaptan çıkarmak"
+ }
+}

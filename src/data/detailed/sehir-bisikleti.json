@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük rotaya ve saklama alanına uygun kadro",
+ "trial": "Şehir bisikletini seçeceğin mağazaya giderken evdeki asansörün kapı genişliğini ve kabin derinliğini not al. Bisikletin toplam uzunluğunu, gidon enini ve varsa ön sepetin çıkıntısını bunlarla karşılaştır. Kadro için üreticinin boy tablosundan başlayıp mağazada iki yakın bedeni kendi oturuşunda değerlendirme imkanı iste.",
+ "scenario": "Evden işe birkaç duraklık düz bir yolda dik oturuş ve işe giderken çantanı taşıyacak bir bagaj senin için önemli olabilir. Yolculuğun sonunda bisikleti merdivenden çıkarman gerekiyorsa çamurluk, kilit ve bagaj eklenmiş ağırlığı öğren. Katalogda hafif görünen bir bisiklet günlük eşyalarınla düşündüğünden daha zor taşınabilir.",
+ "mistake": "Tekerlek boyunu kadro bedeniyle aynı şey sanma. Aynı jant ölçüsünü kullanan iki bisiklette sele ile gidon arasındaki mesafe ve kadroya binerken aşacağın yükseklik farklı olabilir.",
+ "cost": "Bagaj, çamurluk ve park ekipmanı",
+ "value": "Günlük işe gidiş için alacağın aksesuarları listele. Bir modelde standart gelen parçalar diğerinde ayrıca satılabilir. Mevcut çantanı kullanmak istiyorsan taşıyıcının boru ölçülerini ve çantanın askı uyumunu kontrol et. İki teklifi bu parçalar eklendikten sonra karşılaştır.",
+ "seller": "Denediğim kadro bedeninde gidon genişliğini, takılı aksesuarlarla toplam ağırlığı ve bisikletin uçtan uca uzunluğunu öğrenebilir miyim?",
+ "question": "Alçak girişli kadro ne zaman fark yaratır?",
+ "answer": "Yol boyunca sık sık inip biniyorsan veya arkada büyük bir çanta taşıyorsan bacağını kadronun üzerinden nasıl geçirdiğin önem kazanabilir. Mağazada kullandığın günlük kıyafetlerle iki kadro biçimini karşılaştır. Rahat bulduğun hareketi seçiminde dikkate al.",
+ "check1": "Kadro çizelgesini kendi ölçülerimle karşılaştırdım.",
+ "check2": "Asansör ve depoya giriş ölçülerini aldım.",
+ "check3": "Üzerinde kullanacağım aksesuarlarla toplam ağırlığı öğrendim."
+}

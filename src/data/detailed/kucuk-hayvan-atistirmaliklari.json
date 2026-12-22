@@ -1,0 +1,14 @@
+{
+ "focus": "Ödül paketinde parça sayısı ve içerik listesi",
+ "trial": "Küçük hayvan atıştırmalıkları satın alırken paketin önündeki hayvan çiziminden önce arka etiketin hangi türe yönelik olduğunu oku. Ürünün ödül veya tamamlayıcı yem olarak nasıl tanımlandığını bul. Daha önce kullanılan paketin içerik listesiyle yenisini karşılaştır. Hayvanına uygunluğu konusunda veterinerine danış.",
+ "scenario": "Ara sıra kullandığın bir üründe tekrar kapanan küçük bir paketle büyük ekonomik kutuyu karşılaştır. Birkaç farklı küçük hayvanın varsa her biri için önerilen ürünleri ayrı listele. Ortak bir görseli bulunan karma kutuda her çeşidin etiketini tek tek görmek iste.",
+ "mistake": "Benzer ağırlıktaki iki pakette eşit sayıda parça olacağını düşünme. Kurutulmuş dilimler, çubuklar ve küçük taneler farklı boylarda olabilir. Görselde tek parça gösteriliyorsa gerçek ölçüsünü ve ürünün hangi biçimde teslim edildiğini sor.",
+ "cost": "Kullanılabilir miktar ve saklama",
+ "value": "Üreticinin açıldıktan sonraki saklama açıklamasını kendi alışveriş aralığınla karşılaştır. Önceki paketten kullanılmadan kalan miktarı hatırla. Tek tek ambalajlı bir seçeneğin fiyat farkını gerçekte kullandığın miktar üzerinden değerlendir.",
+ "seller": "Bu çeşidin tam içerik listesini, paket tarihini ve varsa ayrı iç ambalajların sayısını gösterebilir misiniz?",
+ "question": "İlk alışverişte karışık kutu avantajlı mı?",
+ "answer": "Kutudaki her ürünü ayrı değerlendir. Veterinerin uygun gördüğü çeşitlerin net miktarını bulup aynı ürünlerin tekli paketleriyle karşılaştır. Kullanmayacağın çeşitleri tasarruf hesabına katma.",
+ "check1": "Tür bilgisini etiketten kontrol ettim.",
+ "check2": "İç ambalajları ayrı saydım.",
+ "check3": "Kalan miktarı hesaba kattım."
+}

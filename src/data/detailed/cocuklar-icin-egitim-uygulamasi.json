@@ -1,0 +1,14 @@
+{
+ "focus": "Yanlış cevaptan sonra sunulan yardım",
+ "trial": "Çocuklar için eğitim uygulamasının örnek etkinliğini önce kendin tamamla. Bilerek yanlış bir cevap seç ve sonraki ekranı oku. Çözümün hangi adımında yanıldığını anlatıyor mu, yalnızca yeniden denemeni mi istiyor? Bir sonraki soruda aynı beceriyi farklı bir örnekle çalıştırıp çalıştırmadığına bak.",
+ "scenario": "Okumaya yeni başlayan bir çocuk yönergeleri tekrar dinleyebilmekten yararlanabilir. Kendi başına okuyan bir çocuk içinse kaldığı etkinliğe dönebilmek ve zorlandığı konuyu yeniden açabilmek daha değerli olabilir. İki kardeş aynı cihazı kullanacaksa ilerlemelerinin ayrı tutulduğunu dene.",
+ "mistake": "Ebeveyn raporundaki dolu çubukları öğrenme düzeyi olarak yorumlamadan önce ne ölçtüklerini öğren. Tamamlanan ekran sayısıyla yardımsız çözülen alıştırma sayısı aynı bilgiyi vermez.",
+ "cost": "Aile paketi ve ek içerikler",
+ "value": "Deneme hesabıyla gelecek konunun kilidine dokunup hangi paketin gerektiğini kontrol et. Kardeş profillerine aynı içeriklerin açılıp açılmadığını ve ek cihaz ücretini aylık bütçene kat.",
+ "seller": "Satın alma ekranına ve dış bağlantılara erişimi ebeveyn panelinden nasıl sınırlandırabiliyorum?",
+ "question": "İnternetsiz yolculukta derslere devam edilebilir mi?",
+ "answer": "Örnek bir bölümü indirip cihaz çevrimdışıyken uygulamayı yeniden aç. Seslerin geldiğini kontrol et. Bağlantı geri döndüğünde tamamladığın etkinliğin doğru profile kaydedildiğine bak.",
+ "check1": "Yanlış cevap açıklamasını okudum.",
+ "check2": "Ebeveyn ayarlarını ayrı ayrı inceledim.",
+ "check3": "Çevrimdışı etkinliğin kaydını doğruladım."
+}

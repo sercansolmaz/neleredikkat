@@ -1,0 +1,14 @@
+{
+ "focus": "Bakım etiketindeki kurutma koşulları",
+ "trial": "Kırışmayan gömlek ararken satıcıdan ürünün yıkandıktan sonra ütülenmeden çekilmiş bir fotoğrafını iste. Özellikle düğme patına, yaka uçlarına ve manşet çevresine bak. Bakım etiketini evde kullandığın yıkama ve kurutma düzeniyle karşılaştır. Askıda kurutmaya ayıracağın yer yoksa bu koşula bağlı bir sonuç işine yaramayabilir.",
+ "scenario": "Seyahatte gömleğini valizden çıkarıp toplantıya yetişiyorsan kat izlerinin ne kadar belirgin kaldığı önemli olabilir. Ofiste gün boyu oturuyorsan bel ve dirsek çevresindeki kırışıklıklar daha çok gözüne çarpabilir. Deneme kabininde oturup kollarını büktükten sonra kumaşın toparlanışına bak. Omuz veya göğüste sürekli gerilen bir kalıp da çizgi oluşturabilir.",
+ "mistake": "Kolay ütülenir açıklamasını ütü gerektirmeyeceği şeklinde okuma. Üreticinin hangi sonucu hangi bakım adımlarından sonra beklediğini sor. Mağazada buharlanmış bir gömleğin ilk görünümü bu soruyu yanıtlamaz.",
+ "cost": "Profesyonel ütü ve bakım gideri",
+ "value": "Haftada kaç gömlek giydiğini ve hangilerini dışarıda ütülettiğini düşün. Daha yüksek fiyatlı kumaş yalnızca gövdeyi düzgün tutuyor, yakayı yine ütülemen gerekiyorsa gerçekte kazanacağın zamanı buna göre değerlendir. Önce tek gömlekle kendi bakım düzeninde sonuç almayı deneyebilirsin.",
+ "seller": "Tanıtım görselindeki gömlek yıkandıktan sonra nasıl kurutuldu ve çekim öncesinde ütü veya buhar uygulandı mı?",
+ "question": "Kumaş karışımına bakarak iki gömlek arasında seçim yapabilir miyim?",
+ "answer": "Lif oranı iyi bir başlangıçtır. Ancak dokunun sıklığı, gömleğin kesimi ve dikişlerin bitişi de görünümü etkiler. Benzer içerikteki iki gömleği aynı ışıkta omuz, kol ve ön pat boyunca karşılaştır.",
+ "check1": "Gömleğin bakım etiketini kendi kurutma düzenimle karşılaştırdım.",
+ "check2": "Oturduğumda düğme patının gerilip gerilmediğine baktım.",
+ "check3": "Yıkama sonrası ütüsüz görünümü sordum."
+}

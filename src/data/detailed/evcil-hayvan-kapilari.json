@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeve içindeki gerçek geçiş ölçüsü",
+ "trial": "Evcil hayvan kapısı ilanında dış çerçeve, montaj açıklığı ve hayvanın kullanabileceği iç geçiş ölçüsünü birbirinden ayır. Evdeki mevcut geçidin eşik yüksekliğini ve çevresindeki boşluğu ölç. Seçtiğin modelde kanat açıldığında çerçevenin içinde kalan net alanı gösteren bir çizim iste. Yüzeyin uygunluğunu montajı üstlenecek uzmana doğrulat.",
+ "scenario": "İki oda arasında kedinin kum kabına rahat ulaşmasını istiyorsan kanadın sesini ve iki yönde ne kadar alan kapladığını önceliklendirebilirsin. Birden fazla hayvanın yaşadığı evde yalnızca belirli hayvanların bir bölüme erişmesini istiyorsan kimlik tanıma ve bağımsız geçiş ayarlarını araştır. İhtiyacın olmayan bir elektronik özellik bakım yükünü artırabilir.",
+ "mistake": "Katalogda örnek verilen hayvan ağırlığını doğrudan geçiş ölçüsü yerine kullanma. Benzer ağırlıktaki iki hayvanın omuz yüksekliği ve gövde genişliği farklı olabilir. Uyum konusunda kararsızsan veterinerden değerlendirme iste.",
+ "cost": "Yüzeye uygun adaptör ve yedek kanat",
+ "value": "İç kapı, kalın duvar ve cam yüzey için sunulan parçalar değişebilir. Aynı ürün kodu için seçtiğin yüzeye gereken ek çerçeveyi ve uzman montajını ayrı sor. Kanadın çizilmesi veya çatlaması halinde gövdeyi değiştirmeden yedek alınıp alınamadığını öğren.",
+ "seller": "Kapının içinden geçilebilen boşluğu ve kanadın açıkken iki tarafta kapladığı mesafeyi gösterebilir misiniz?",
+ "question": "Mevcut boşluğa yeni bir geçiş kapısı alacaksam hangi ölçü önemli?",
+ "answer": "Eski kapının dış çerçevesi duvardaki açıklığı örtebilir. Önceki kurulum çizimini bul veya uzman ölçümü iste. Yeni ürünün hem açıklığa hem de hayvanın ihtiyaç duyduğu net geçişe uyduğunu ayrı ayrı kontrol et.",
+ "check1": "Dış çerçeve ile net geçişi ayırdım.",
+ "check2": "İki yandaki kanat hareketini planladım.",
+ "check3": "Yedek kanat ve montaj adaptörünün fiyatını öğrendim."
+}

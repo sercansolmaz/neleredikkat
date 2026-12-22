@@ -1,0 +1,14 @@
+{
+ "focus": "Yoğun saatlerde kaynak sınırları ve taşıma desteği",
+ "trial": "Web barındırma planlarını karşılaştırmak için mevcut sitenin en yoğun günündeki ziyaretçi dağılımını, dosya sayısını ve veri tabanı boyutunu çıkar. Yeni bir proje kuruyorsan örnek bir sayfanın içerdiği görsel ve indirmeleri listele. Sağlayıcıya bunları iletip hangi kaynak sınırına önce yaklaşabileceğini sor.",
+ "scenario": "Nadiren güncellenen bir tanıtım sitesinde yönetim kolaylığı ve yenileme bedeli öne çıkabilir. Aynı anda sipariş alan bir mağazada ise eşzamanlı işlem kapasitesini, yoğun saatteki destek yöntemini ve geçici plan yükseltme seçeneklerini incele. Deneme hesabında kaynak kullanım ekranını bul.",
+ "mistake": "Geniş disk alanını bütün dosyaların sınırsız tutulabileceği anlamında yorumlama. Dosya sayısı kotasını, posta kutularının kapladığı alanı ve yedeklerin nasıl sayıldığını ayrı öğren. Tek bir hesapta birkaç site barındıracaksan kaynakların nasıl paylaşıldığını sor.",
+ "cost": "Taşıma ve yedekten geri dönüş",
+ "value": "Ücretsiz taşımaya dosya, veri tabanı ve e-posta aktarımından hangilerinin dahil olduğunu yazılı al. Bir yedeğin geri yüklenmesi için örnek ücret ve süre iste. Tanıtım döneminden sonraki yıllık fiyatla birlikte hesapla.",
+ "seller": "Örnek bir destek talebinde hesabımın kaynak sınırına ulaştığı saati hangi rapordan gösterebilir ve hangi yükseltmeyi önerebilirsiniz?",
+ "question": "Hizmetten ayrılmayı önceden nasıl değerlendirebilirim?",
+ "answer": "Deneme sitesindeki dosyaları ve veri tabanını hangi biçimde dışarı alabileceğini kontrol et. Kullandığın site oluşturma aracının başka bir sunucuya aktarılabilen bir çıktı verip vermediğini öğren.",
+ "check1": "Dosya sayımı ve boyutu ayırdım.",
+ "check2": "Yenileme tarifesini kaydettim.",
+ "check3": "Örnek siteyi dışarı aktardım."
+}

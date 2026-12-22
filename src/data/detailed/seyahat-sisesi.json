@@ -1,0 +1,14 @@
+{
+ "focus": "Kapağın da sığdığı sıvı çantası ve dolum ağzı",
+ "trial": "Seyahat şişesi için önce taşıyacağın ürünleri ayır. Akışkan bir losyonla koyu kıvamlı şampuanın aynı uçtan nasıl çıkacağını düşün. Üreticinin şişe malzemesiyle uyumlu gördüğü içerikleri incele. Doldurma ağzının iç çapını ve kapağın altındaki açıklığı satıcıdan ayrı ayrı iste.",
+ "scenario": "Tek gecelik gezilerde küçük kapları kolay ayırt etmek için yazısı silinmeyen etiketlere ihtiyaç duyabilirsin. Uzun bir seyahatte ise kullandığın ürünün günlük miktarını ölçüp kaç doluma ihtiyacın olacağını hesapla. Uçuş planlıyorsan geçeceğin havalimanlarının güncel sıvı kurallarını kontrol et.",
+ "mistake": "Şişenin yalnızca gövde uzunluğunu ölçerek fermuarlı çantaya karar verme. Pompa ve kapak açık renkli fotoğraflarda kısa görünebilir. Kapalı durumdaki tam yüksekliği ve taban enini kullanarak bütün şişeleri çantanın içinde planla.",
+ "cost": "Yedek kapak ve etiket paketi",
+ "value": "Sette gerçekten kullanacağın kap türlerini say. Ayrı bir huni, yedek tıpa veya etiket gerekiyorsa bunları tekli şişe fiyatına ekle. Kullanılmayan kavanozların set indirimini ne kadar etkilediğine bak.",
+ "seller": "Kapak kapalıyken toplam boyu ve şişenin içine ulaşmak için sökülebilen parçaları gösterebilir misiniz?",
+ "question": "Kullanım sonrasında içinin kuruduğunu görebilir miyim?",
+ "answer": "Geniş ağızlı bir modelde omuz kısmının içeriden görünüşünü incele. Şeffaflık, tabanın biçimi ve çıkarılabilir parçalar temizlik sonrası kontrolü kolaylaştırabilir. Üreticinin bakım tarifine bak.",
+ "check1": "İçerik uyumunu ambalajdan okudum.",
+ "check2": "Kapakla toplam yüksekliği ölçtüm.",
+ "check3": "Çantadaki yerleşimi planladım."
+}

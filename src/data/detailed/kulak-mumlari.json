@@ -1,0 +1,14 @@
+{
+ "focus": "Kulak mumlarını kullanmayın",
+ "trial": "Kanada Sağlık Bakanlığı kulak mumlarının kanıtlanmış tıbbi faydası bulunmadığını ve ciddi yaralanmalara yol açabildiğini bildiriyor. Yanık, kulak yolunun erimiş mumla tıkanması ve kulak zarının zarar görmesi bildirilen riskler arasında. Kulak temizliği amacıyla bu ürünleri satın almaktan kaçın.",
+ "scenario": "Bir tanıtımda ürünün kulak kirini vakumla çektiği söylenebilir. Bir başka ilanda ise yalnızca rahatlama vadeden bir bakım deneyimi anlatılabilir. İlkinde iddia edilen emme etkisinin araştırmalarda gösterilmediğini hatırla. İkincisinde kullanılan daha yumuşak ifadeler de aynı uygulamanın yaralanma riskini ortadan kaldırmaz.",
+ "mistake": "Videonun sonunda gösterilen koyu renkli kalıntıyı kulaktan çıkan kirin kanıtı sayma. Görüntü kalıntının kaynağını göstermez. Böyle bir karşılaştırmayı evde tekrarlamaya çalışma.",
+ "cost": "Sağlık iddiasının kaynağı",
+ "value": "Bir satış sayfasında uzman görüşü ifadesini gördüğünde atıf yapılan kurumun kendi açıklamasını bul. Başlıktaki vaatle kaynakta anlatılan sonucu yan yana oku. Uyarıların tanıtım metninde yer alıp almadığına özellikle bak.",
+ "seller": "İlanda adı geçen kurum gerçekten kulak mumu kullanımını öneriyor mu?",
+ "question": "Kulağımda dolgunluk hissediyorsam ne yapmalıyım?",
+ "answer": "Dolgunluğun nedenini bir ürün ilanından belirleyemezsin. Kulak mumu denemek yerine değerlendirme için bir sağlık uzmanına başvur. Daha önce kullandıysan bunu görüşmede belirt.",
+ "check1": "Resmî sağlık uyarısını okudum.",
+ "check2": "Temizleme iddiasının dayanağını araştırdım.",
+ "check3": "Yaralanma risklerini öğrendim."
+}

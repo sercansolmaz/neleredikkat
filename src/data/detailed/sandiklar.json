@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak hareketi ve içeride kalan net derinlik",
+ "trial": "Sandıklar için ayırdığın duvar köşesinde süpürgelik, pencere kolu ve raf gibi çıkıntıları ölç. Satıcıdan kapağın tam açık konumunu yandan gösteren bir çizim iste. Arka tarafa taşan bölümün ve kapağın en yüksek noktasının yerini kâğıt şablonla canlandır. Sandığın önünde eğilip içeriden eşya alabileceğin kadar alan bırak.",
+ "scenario": "Yatak ucunda nevresim saklayacaksan büyük bir takımı katlayıp elde ettiğin yığının boyunu ölç. Alt yüzeyle kapak içindeki çıkıntılar arasında kalan derinliği öğren. Antrede aksesuar koyacaksan çıkarılabilir küçük bölmelerin ve ana gözün ayrı ölçülerini incele. Gövdenin kapıya mesafesini hesaba kat.",
+ "mistake": "Üstünde minder bulunan bir fotoğraf sandığın oturmak için tasarlandığını tek başına göstermez. Üreticinin kullanım açıklamasında hangi amaçları belirttiğine bak. Özellikle çocukların bulunduğu evlerde kapak ve kullanım uyarılarını incele. Belirsiz bir ürünü oyuncak sandığı olarak seçme.",
+ "cost": "İç astar ve teslimat",
+ "value": "Kumaş astarın çıkarılıp temizlenebilmesini ve yenileme bedelini sor. Kulp, ayak ve kapak donanımının ayrı satışını araştır. Tek parça gelen büyük bir sandığın paketli ölçülerini merdiven dönüşüyle karşılaştır. Kat teslim ücretini öğren.",
+ "seller": "Kapak açıkken arkaya gereken boşluğu ve menteşe çıkıntıları hariç iç ölçüleri paylaşabilir misiniz?",
+ "question": "Küçük eşyalar tabanda kaybolur mu?",
+ "answer": "Sık aradığın eşyaları küçük bir kutuya yerleştir. Sandık içi bölmelerin bu kutuyla uyumunu ve üstteki eşyaları çıkarmadan erişimi kontrol et.",
+ "check1": "Kapak yüksekliğini duvarda işaretledim.",
+ "check2": "Katlanmış takımı ölçtüm.",
+ "check3": "Astarın bakımını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kapağı açmadan okunabilen skala ve raf bağlantısı",
+ "trial": "Fırın termometresi için fırının soğuk ve boş halindeki raf düzenini incele. Tel aralıklarını, tepsinin önünde kalan boşluğu ve kapak camından görünen bölümü ölç. Aday göstergenin gerçek boyunda bir kâğıt çizimiyle rakamların normal duruş mesafenden okunup okunmadığını değerlendir. Kâğıdı deneme sonunda çıkar.",
+ "scenario": "Fırın içindeki ortam sıcaklığını takip etmek istiyorsan bu amaç için sunulan göstergeleri incele. Bir yiyeceğin iç sıcaklığını ölçmek için ürün bakıyorsan ayrı bir ürün grubuna ihtiyacın olabilir. Üreticinin kullanım amacını ve izin verilen çalışma koşullarını okumadan iki türü birbirinin yerine alma.",
+ "mistake": "Kadrandaki sık çizgileri ölçüm doğruluğu sanma. Bölme aralığını ve üreticinin açıkladığı ölçüm sapmasını ayrı satırlara yaz. Kullanmayı planladığın sıcaklık aralığı için verilmiş bir teknik açıklama olup olmadığını sor.",
+ "cost": "Askı aparatı ve ölçüm belgesi",
+ "value": "Rafa asılabilen ve tabanı üzerinde duran sürümlerin hangi bağlantılarla geldiğini karşılaştır. Düzenli kayıt tutacağın profesyonel bir mutfakta doğrulama belgesi gerekiyorsa hizmetin kapsamını ve yenileme bedelini ayrıca öğren.",
+ "seller": "Kadranın görünen çapını ve raf kancasının oturacağı tel ölçüsünü gösteren teknik çizimi gönderebilir misiniz?",
+ "question": "Çift birimli bir kadran seçerken neye bakabilirim?",
+ "answer": "Sık kullandığın sıcaklık biriminin hangi halkada yazıldığına bak. İki halkanın renkleri ve rakam aralıkları birbirinden kolay ayırt edilebiliyor mu incele.",
+ "check1": "Raf aralığını soğukken ölçtüm.",
+ "check2": "Kadranı okuma mesafesinden denedim.",
+ "check3": "Bölme aralığıyla doğruluğu ayırdım."
+}

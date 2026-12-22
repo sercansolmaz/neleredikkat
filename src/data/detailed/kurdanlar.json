@@ -1,0 +1,14 @@
+{
+ "focus": "Servis biçimine uygun uzunluk ve ambalaj",
+ "trial": "Kürdan alırken hazırlayacağın ikramın katlarını ve servis tabağını düşün. Bir sandviç veya meyve dilimi için gereken boyla tek lokmalık peynir sunumundaki tutma payı değişebilir. Ürün fotoğrafında cetvel veya gerçek servis örneği iste. Süslemeli modellerde toplam uzunluğun ne kadarının dekoratif başlığa ayrıldığını kontrol et.",
+ "scenario": "Küçük bir davette renkli başlıklarla farklı çeşitleri ayırmak sunumu kolaylaştırabilir. Masalara ayrı servis yapılan bir işletmede ise tekli ambalajların dağıtımı ve kutunun servis çekmecesine sığması daha önemlidir. Ortak bir dağıtıcı kullanıyorsan içindeki kanalın uzunluğunu ve kapak açıklığını satın alacağın çeşitle karşılaştır.",
+ "mistake": "Büyük kutunun üzerindeki rakamın tekil kürdan adedini mi, küçük paketlerin toplamını mı gösterdiğini incele. Ürün sayfasında farklı kutu boyları aynı görseli paylaşıyorsa seçili varyantın satırını esas al.",
+ "cost": "Tekli paketleme ve servis kabı",
+ "value": "Bir etkinlikte hazırlayacağın tabak sayısını ve her tabakta kullanılacak parçaları ayrı yaz. Kutudan kullanmadığın süs çeşitlerini toplamdan çıkar. Fazla ambalajı masalardan toplamak için gereken işi de düşündüğünde küçük paketlerin fiyat avantajı sunum biçimine göre değişebilir.",
+ "seller": "Süs başlığı hariç kullanılabilir çubuk boyunu ve kutudan çıkan tekli paket sayısını paylaşabilir misiniz?",
+ "question": "Ahşap ve bambu seçenekleri fotoğraftan karşılaştırabilir miyim?",
+ "answer": "Renkli ışık malzemenin görünümünü değiştirebilir. Satış açıklamasındaki malzeme adını, kullanım amacını ve ambalaj bilgisini kontrol et. Serviste görünüm önemliyse toplu sipariş vermeden küçük bir paketin boy ve yüzey tutarlılığını değerlendir.",
+ "check1": "Süs başlığı hariç kullanılabilir uzunluğu öğrendim.",
+ "check2": "Paket içeriğini servis başına gereken adetle karşılaştırdım.",
+ "check3": "Kürdanın mevcut dağıtıcıma sığdığını kontrol ettim."
+}

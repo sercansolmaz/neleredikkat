@@ -1,0 +1,14 @@
+{
+ "focus": "İşlemci ilanında önbellek bilgisini doğru okuma",
+ "trial": "Bilgisayarda ön bellek kapasitesini artırmak amacıyla ürün arıyorsan önce hangi bileşenin teknik bilgisini okuduğunu belirle. İşlemcinin tam model kodunu üreticinin ürün tablosunda bul. Önbellek katmanlarını ayrı not et. Satış ilanındaki toplamın hangi katmanları içerdiğini sor. Farklı birimlerle verilen değerleri aynı birime çevir.",
+ "scenario": "Yeni bilgisayar topluyorsan sık kullandığın uygulamanın aynı görevde farklı işlemcilerle aldığı sonuçları incele. Mevcut bilgisayarı yükseltirken işlemci değişiminin anakart, bellek ve soğutucuya etkisini uzman servise değerlendir. Satın alacağın parçanın ne olduğunu ve önbellek bilgisinin o parçanın hangi özelliğini anlattığını netleştir.",
+ "mistake": "İşlemci önbelleğini ayrı bir RAM modülü gibi alışveriş listesine ekleme. Aynı kapasiteye sahip iki işlemcinin her uygulamada eşit sonuç vereceğini de düşünme. Karşılaştırmalarda görev, yazılım sürümü ve diğer sistem parçalarının benzerliğini kontrol et.",
+ "cost": "Yükseltmenin toplam bedeli",
+ "value": "İki işlemci arasında karar verirken gereken ek donanımın ve montajın maliyetini yaz. Sık yaptığın bir işlemdeki süre farkını düzenli kullanımınla ilişkilendir. Sadece daha büyük önbellek sayısı için ödeyeceğin farkı ölçüm sonuçlarıyla değerlendir.",
+ "seller": "İlandaki toplam önbellek değerini hangi üretici tablosundan aldınız ve tam işlemci kodu nedir?",
+ "question": "Teknik tabloda çekirdek başına yazan sayıyı nasıl okumalıyım?",
+ "answer": "Üreticinin çekirdek başına, grup başına ve ortak kapasite açıklamalarını ayrı incele. Ortak belirtilen miktarı her çekirdek için tekrar toplama.",
+ "check1": "Tam işlemci kodunu buldum.",
+ "check2": "Önbellek katmanlarını ayırdım.",
+ "check3": "Uygulama sonuçlarını karşılaştırdım."
+}

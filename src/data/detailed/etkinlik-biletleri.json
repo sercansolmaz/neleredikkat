@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuktan görünen sahne ve giriş saati",
+ "trial": "Etkinlik biletleri arasında seçim yaparken önce salonun o geceki oturma planını aç. Sahnenin ön kenarını, varsa uzatma platformunu ve ses masasını bul. Alacağın sırayı işaretle ve aynı bloktan çekilmiş bir fotoğrafın hangi sahne düzenine ait olduğunu kontrol et.",
+ "scenario": "Dans gösterisinde sahnenin iki ucundaki hareketleri birlikte görebileceğin biraz geride bir sıra daha keyifli olabilir. Söyleşide ise konuşmacıya yakınlık ve varsa ekrandaki altyazıyı rahatça okuyabilmek öne çıkar. Aynı salonda önceki konser için sevdiğin koltuk her etkinlikte aynı avantajı vermeyebilir.",
+ "mistake": "Kapı açılış saatini gösterinin başlangıcı sanıp dönüş yolculuğunu buna göre ayarlama. Ara dahil tahmini bitişi organizatörden öğren ve son ulaşım seferini kendi güzergâhın için kontrol et.",
+ "cost": "Koltuk seçimi ve işlem bedeli",
+ "value": "Yan yana oturacak herkesin biletini seçip ödeme öncesi toplamı karşılaştır. Hizmet bedelinin sipariş başına mı yoksa her bilet için ayrı mı hesaplandığını sepet dökümünden gör.",
+ "seller": "Bu sırada sahnenin bir kısmını örten korkuluk veya etkinliğe özel kurulan kamera platformu var mı?",
+ "question": "Birlikte aldığımız biletlerle ayrı saatlerde girebilir miyiz?",
+ "answer": "Her katılımcının ayrı giriş kodu olup olmadığını ve kodun başka hesaba aktarılma koşullarını bilet platformundan öğren. Ortak sipariş numarasının tek başına ayrı giriş sağlayacağını varsayma.",
+ "check1": "Etkinliğe özel yerleşimi inceledim.",
+ "check2": "Arkadaşımın giriş yöntemini netleştirdim.",
+ "check3": "Ödeme öncesi toplamı gördüm."
+}

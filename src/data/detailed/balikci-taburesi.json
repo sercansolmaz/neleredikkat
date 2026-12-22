@@ -1,0 +1,14 @@
+{
+ "focus": "Oturma yüksekliği ve taşıma boyu",
+ "trial": "Katlanır balıkçı taburesi için önce evde rahat ettiğin bir oturağın yerden yüksekliğini ölç. Mağazada açık taburenin kumaşına oturduğunda ne kadar aşağı indiğine bak. Ayakların yerdeyken dizlerinin konumunu ve ön kenarın bacaklarına denk geldiği yeri değerlendir. Kalkarken ne kadar alana ihtiyaç duyduğunu gör.",
+ "scenario": "Avlak boyunca sık yer değiştiriyorsan tabureyi kapalı hâlde kamış çantanın yanına koy. Çantanın taşıma sapını kullanırken tabure uçlarının yürüyüşüne denk gelip gelmediğine bak. Aynı noktada uzun süre kalıyorsan oturma yüzeyinin net derinliğini ve varsa sırt desteğinin yüksekliğini denemeye daha fazla zaman ayır.",
+ "mistake": "Çerçevenin dış genişliği oturabileceğin kumaş alanından daha büyük olabilir. Yan desteklerin iç yüzleri arasını ölç. Üreticinin belirttiği taşıma sınırını ve taburenin kullanılacağı zeminle ilgili açıklamalarını ayrıca oku.",
+ "cost": "Taşıma kılıfı ve yedek pabuçlar",
+ "value": "Omuz askılı kılıfın kutudan çıkıp çıkmadığını öğren. Ayak uçlarındaki parçalar kaybolduğunda aynı kesitte yedek bulup bulamayacağını ve tek tek mi takım hâlinde mi satıldıklarını sor.",
+ "seller": "Kapalı taburenin kılıf içindeki uzunluğunu ve oturma kumaşının destekler arasındaki net enini ölçebilir misiniz?",
+ "question": "Altında çanta olan modellere otururken erişilebilir mi?",
+ "answer": "Teşhirde fermuarın açıldığı yönü incele. Oturur pozisyonda küçük malzeme kutunun çanta ağzından geçebileceği kadar boşluk kalıp kalmadığını kontrol et.",
+ "check1": "Oturunca oluşan yüksekliği denedim.",
+ "check2": "Kamış çantamla boyunu karşılaştırdım.",
+ "check3": "Kılıfın askısını kontrol ettim."
+}

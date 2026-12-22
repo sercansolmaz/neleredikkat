@@ -1,0 +1,14 @@
+{
+ "focus": "Topluluk içinde duyulan tını ve sesin sönüşü",
+ "trial": "Tamtamlar için araştırmaya başlarken partisyonunda istenen çalgıyı ve tınıyı topluluğun vurmalı çalgılar sorumlusuyla belirle. Mağazadan tek bir modelin hafif, orta ve güçlü geçişlerini içeren kesintisiz bir kayıt iste. İlk duyulan sesin ardından gelişen tonları ve sessizliğe dönüş süresini not et.",
+ "scenario": "Orkestrada belirli bir geçişi destekleyeceksen partide tamtamdan sonra hangi çalgının girdiğine bak. Mümkünse provada seyirci sıralarından da dinle. Ses tasarımı için çalışıyorsan aynı çalgıdan aldığın farklı dokuları karşılaştır. Kayıt alanında yankının etkisini ayırmak için aynı noktadan alınmış örnekler seç.",
+ "mistake": "Katalogda benzer çap ve renkte görünen iki parçanın aynı tınıya sahip olacağını düşünme. Kayıt örneğinin satılacak parçaya ait olup olmadığını sor. Kullanılan tokmağın türüyle mağazanın gönderdiği aksesuarları ayrıca karşılaştır.",
+ "cost": "Sehpa ve konser taşımacılığı",
+ "value": "Çalgı boyuna uygunluğu doğrulanmış taşıyıcı sehpayı, kılıfı ve tokmakları fiyatlandır. Büyük bir sahneye yalnızca birkaç konser için gerekiyorsa prova günleri dahil kiralama teklifi al. Nakliye ve kurulum hizmetinin hangi günleri kapsadığını yazdır.",
+ "seller": "Satıştaki parçanın kendi kaydını ve önerdiğiniz sehpanın kurulu dış ölçülerini gönderebilir misiniz?",
+ "question": "İki ses kaydı arasında nasıl daha tutarlı karar veririm?",
+ "answer": "Aynı hoparlörde aynı dinleme mesafesini kullan. Sesin sonu kesilen veya sonradan efekt eklenen kayıtları ayır. Karar öncesinde mümkünse parçayı yerinde dinle.",
+ "check1": "Partideki geçişi işaretledim.",
+ "check2": "Tınının sonunu dinledim.",
+ "check3": "Prova günlerini kiralamaya ekledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Az miktarda sosu karıştırma ve kontrollü döküş",
+ "trial": "Sos tavaları arasında seçim yaparken sık hazırladığın bir porsiyonun hacmini belirle. Aynı miktarda suyu evdeki benzer çaplı bir kaba koyup sıvının ne kadar yükseldiğine bak. Mağazada adayın iç taban genişliğini ve kenar eğimini incele. Mini çırpıcının köşe boyunca rahatça dolaşabildiğini kontrol et.",
+ "scenario": "Tatlı tabağına ince bir akışla sos dökeceksen mağazanın izin verdiği soğuk su denemesinde akışı kesince dış duvarda kalan damlaya bak. Makarna sosunu doğrudan tavada karıştıracaksan yüksek kenarları ve geniş bir spatulayı çevirebildiğin alanı değerlendir. Sapın dolu kapla verdiği dengeyi incele.",
+ "mistake": "Üst ağız çapını ocağa oturan tabanın çapıyla karıştırma. Genişleyerek açılan bir tavada iki ölçü belirgin biçimde ayrılabilir. Kullandığın ocağın kap ölçüsü açıklamalarına ve üreticinin taban uyumluluğuna bak. Sapın hangi yöne uzanacağını tezgâh planında dene.",
+ "cost": "Kapak, sap ve saklama",
+ "value": "Kapak kullanacağın tariflerde dökme ağzının üzerinde kalan açıklığı gösteren bir fotoğraf iste. Kapağın paket içeriğini ve tekli fiyatını öğren. Sap dahil toplam boyu en dar dolap rafınla karşılaştır.",
+ "seller": "İç tabanın çapını ve dökme ağzının sapa göre hangi tarafta olduğunu üstten bir fotoğrafta gösterebilir misiniz?",
+ "question": "Sol elle dökerken hangi model rahat olabilir?",
+ "answer": "Sapı sol elinde tutup tabağın duracağı tarafı düşün. İki yanda dökme ağzı bulunan bir örnekle tek ağızlı modeli soğuk suyla kıyasla.",
+ "check1": "Bir porsiyonun hacmini ölçtüm.",
+ "check2": "Çırpıcıyla kenara erişimi denedim.",
+ "check3": "Sapla toplam uzunluğu öğrendim."
+}

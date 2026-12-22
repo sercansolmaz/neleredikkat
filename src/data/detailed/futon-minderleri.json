@@ -1,0 +1,14 @@
+{
+ "focus": "İskeletin kat çizgisine uyan minder yapısı",
+ "trial": "Futon minderleri arasından mevcut iskeletine yedek seçerken eski minderi kaldırıp açık taşıyıcı yüzeyin enini ve boyunu ölç. Hareketli bölümlerin birleştiği çizgilerin baş ucundan uzaklığını kaydet. Üreticiye iskeletin modelini iletip önerilen minder kalınlığını ve desteklenen katlanma biçimini öğren.",
+ "scenario": "Her sabah koltuğa dönüşen bir futonda minder oturma konumuna geldiğinde öne doğru kayıyor mu görmek isteyebilirsin. Zeminde serip sonra dolaba kaldıracağın bir minderde ise tek başına taşıyabileceğin ağırlık ve üreticinin önerdiği saklama biçimi daha fazla önem kazanır.",
+ "mistake": "Eski minderde zamanla oluşmuş çukurun derinliğini yeni minder kalınlığı için referans alma. Mevcut kolçakların yüksekliğini ve katlandığında sırt bölümünün kaplayacağı alanı hesaba kat. Aynı iskelet üzerindeki açık ve kapalı örnekleri karşılaştır.",
+ "cost": "Ölçüye özel kılıf ve sevkiyat",
+ "value": "Standart dikdörtgen kılıfın kat yerlerinde nasıl durduğunu incele. Bölmeli bir kılıf gerekiyorsa fermuar konumu ve yıkama koşulları için ayrıca teklif al. Büyük paketin daire kapısına teslim edilip edilmediğini sor.",
+ "seller": "Bu minder iskeletimin katlanma yönüyle uyumlu mu ve kılıf dahil bitmiş ölçülerini paylaşabilir misiniz?",
+ "question": "Dolguyu yalnızca toplam ağırlıktan anlayabilir miyim?",
+ "answer": "Kılıf, iç astar ve farklı dolgu katmanları toplamı etkiler. Katmanların sırasını gösteren kesit çizimini iste. Aynı ölçüdeki örneklerde özellikle katlanan bölümün yapısını karşılaştır.",
+ "check1": "İskeletin birleşim çizgilerini ölçtüm.",
+ "check2": "Önerilen kalınlığı üreticiden öğrendim.",
+ "check3": "Kılıfın fermuar yerini inceledim."
+}

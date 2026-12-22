@@ -1,0 +1,14 @@
+{
+ "focus": "Kılıflı telefonun giriş açıklığı ve kamera penceresi",
+ "trial": "Su geçirmez telefon çantası için yalnızca ekran köşegenini yazmak yerine kılıf ve kamera çıkıntısıyla birlikte telefonunun enini, boyunu ve kalınlığını ölç. Bu boyutta bir karton örneği çantanın girişinden geçirmeyi dene. Kilit bölümü kapandığında üstte ne kadar alan kaldığını ve kamera penceresinin yerini incele.",
+ "scenario": "Yağışlı bir yürüyüşte haritaya bakmak için ekranın tamamının görülebildiğini ve askının boyunu kontrol et. Suya yakın etkinliklerde kullanmayı düşünüyorsan üreticinin beyan ettiği kullanım koşullarını etkinliğin gereksinimleriyle karşılaştır. Uygunluğu doğrulanmamış bir çantayı değerli cihazınla sınama.",
+ "mistake": "Ürün görselindeki su altı fotoğrafını kendi telefonun için performans kanıtı sayma. Üreticinin tam model için bildirdiği sınırları, istisnaları ve cihaz koymadan önce önerdiği kontrolü oku. Kapamanın bakım bilgilerini de değerlendir.",
+ "cost": "Askı ve yedek bağlantı",
+ "value": "Boyun ve bilek askılarının hangilerinin kutudan çıktığını sor. Aynı çantada kart taşımak istiyorsan ayrı bölmenin telefona ayrılan alanı ne kadar azalttığını öğren. Özel bir taşıma aparatı gerekecekse fiyatı ekle.",
+ "seller": "Tamamen kapalı durumdaki kullanılabilir iç boyla şeffaf kamera bölümünün ölçülerini gösterebilir misiniz?",
+ "question": "Dokunmatik kullanım için hangi örneği istemeliyim?",
+ "answer": "Aynı telefon modeliyle mağazada kuru ortamda yapılan bir gösterim iste. Ekran köşelerine erişimi ve yan düğmelerin yerini incele. Bu denemeyi suya dayanıklılık ölçümü olarak yorumlama.",
+ "check1": "Kılıf ve kamera çıkıntısını ölçtüm.",
+ "check2": "Karton örnekle ağzı denedim.",
+ "check3": "Kullanım sınırlarını üreticiden okudum."
+}

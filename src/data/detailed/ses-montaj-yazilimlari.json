@@ -1,0 +1,14 @@
+{
+ "focus": "Çok kanallı ses düzenleme ve proje devri",
+ "trial": "Ses montaj yazılımları için kendi kayıtlarından bir konuşma, kısa bir müzik ve ortam sesi seç. Üçünü ayrı kanallara yerleştir. Konuşmanın ortasındaki boşluğu kısaltırken müziğin başlangıcını sabit tutmayı dene. Bir kesitin iki ucunda ses geçişi oluştur. Projeyi kapatıp açtığında kaynak kayıtların ve yaptığın değişikliklerin yerini kontrol et.",
+ "scenario": "Podcast düzenliyorsan karşılıklı konuşan kişilerin farklı mikrofonlarda kaydedilmiş bir bölümünü kullan. Bir konuşmacının sesini geçici olarak kapatıp diğer kanaldaki zamanlamayı izle. Video için çalışıyorsan kısa bir görüntü dosyasıyla sesin eşleşmesini başta ve sonda incele. Dışa aktarılan dosyayı ikinci bir oynatıcıda dinle.",
+ "mistake": "Tek bir karışım dosyasının başka bir editöre düzenleme için yeteceğini düşünme. Kanalları ortak bir başlangıç noktasından ayrı ayrı çıkarabildiğini dene. Proje klasörünün dışındaki örneklerin teslim paketine kopyalanıp kopyalanmadığını kontrol et.",
+ "cost": "Ses eklentileri ve işbirliği",
+ "value": "Kullandığın efektleri programla gelenler ve ayrıca aldıkların olarak ayır. İkinci bilgisayarda açılacak projede hangi eklentilerin yeniden lisanslanacağını sor. Ortak depolama ve otomatik deşifre gibi servislerin kullanım bedellerini öğren.",
+ "seller": "Seçtiğim lisansla aynı anda kaç mikrofon kanalını bağımsız kaydedebilir ve ayrı dosyalar olarak teslim edebilirim?",
+ "question": "Kulaklıkta duyduğum gecikmeyi satın almadan değerlendirebilir miyim?",
+ "answer": "Kendi ses arabiriminle deneme sürümünü aç. Normalde kullandığın efektler devredeyken kısa bir konuşmayı dinleyip kayıtla izleme arasındaki hissi değerlendir.",
+ "check1": "Kesmeyi kanallar üzerinde denedim.",
+ "check2": "Proje klasörünü yeniden açtım.",
+ "check3": "Ayrı ses dosyalarını dinledim."
+}

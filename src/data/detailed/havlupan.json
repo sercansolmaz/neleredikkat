@@ -1,0 +1,14 @@
+{
+ "focus": "Havlu aralıkları ve duvardan çıkıntı",
+ "trial": "Havlupan için ayırdığın duvarı çizerken kapı pervazını, prizleri, duşakabin kenarını ve mevcut tesisatın yerini işaretle. Günlük kullandığın banyo havlusunu asacağın biçimde katla. Katlanmış enini ve kalınlığını ölç. Ürün çiziminde iki dikme arasında ve boru gruplarının arasındaki boşlukları bul.",
+ "scenario": "Aile banyosunda aynı anda birkaç havlu asacaksan her havlunun aşağı sarkan bölümünü kâğıt şeritlerle canlandır. Alt sıranın üst sırayla ne kadar örtüştüğünü gör. Banyonun ısıtılmasında da bu üründen yararlanacaksan odanın ihtiyacını ve mevcut sistemle uyumu tesisat uzmanına hesaplat.",
+ "mistake": "Yalnızca gövde genişliği üzerinden yer ayırmak vana ve bağlantıların kapladığı alanı dışarıda bırakır. Montaj elemanlarıyla toplam derinliği, bağlantı yönünü ve havlu asıldığında daralacak geçişi ölçülü projede değerlendir. Eski ürünün boru merkezlerini ustaya doğrulat.",
+ "cost": "Vana takımı ve montaj teklifi",
+ "value": "Satıcının gövdeyle gönderdiği askı aparatlarını listele. Uygulayıcıdan eski havlupanı sökme, bağlantı uyarlaması, montaj ve teslim kontrolü için ayrı bedel iste. Farklı renkte vana istersen kaplama kodunu da belirt.",
+ "seller": "Dikmeler arasındaki net eni ve en geniş havlu aralığını duvar bağlantı ölçüleriyle birlikte paylaşabilir misiniz?",
+ "question": "Yuvarlak çıkıntılı bir model için hangi ölçüyü istemeliyim?",
+ "answer": "Duvardan en dıştaki eğri boruya kadar mesafeyi öğren. Duş kapısının açılma çizgisini ve asılı havlunun kalınlığını bu değere göre kontrol et.",
+ "check1": "Havlumu katlayıp ölçtüm.",
+ "check2": "Boru aralıklarını çizimde buldum.",
+ "check3": "Vana payını ustaya doğrulattım."
+}

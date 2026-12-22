@@ -1,0 +1,14 @@
+{
+ "focus": "Kapanış için ayrılan pay ve gerçek yük hacmi",
+ "trial": "Su geçirmez çanta seçerken taşımak istediğin kıyafetleri ve sert kutuları normalde paketlediğin biçimde topla. En geniş parçanın ağızdan geçebilmesi için gereken açıklığı ölç. Mağazada örnek yükle çantayı üreticinin tarif ettiği şekilde kapatıp üst bölümde ayrılması gereken payı ve kapalı boyu gör.",
+ "scenario": "Yağmurlu işe gidişlerde taşıyacaksan dizüstü bölmesinin konumunu ve askıların palto üzerinden ayarını incele. Kano gezisi için düşünüyorsan geziyi düzenleyen ekibin istediği koruma koşullarını öğren. Üreticinin sıçrama, yağmur ve suya dalma için hangi iddiaları hangi koşullarla belgelediğini ayrı ayrı kontrol et.",
+ "mistake": "Yalnızca dış kumaşın adından bütün çantanın aynı korumayı sağladığı sonucunu çıkarma. Ön cep, ana bölme ve kablo çıkışı için ürün açıklamasında farklı ifadeler olabilir. Özellikle telefon gibi eşyaları koyacağın bölümün kapsamını yazılı olarak sor.",
+ "cost": "İç düzenleyici ve omuz takımı",
+ "value": "Çıkarılabilir askının ve bel kemerinin pakette yer alıp almadığını öğren. İç ayırıcı veya ayrı koruyucu kılıf kullanacaksan bunları da deneme yüküne ekle. Tokaların yedek satışını ve onarım hizmetinin koşullarını incele.",
+ "seller": "Belirtilen hacim kapanış payı ayrıldıktan sonra mı ölçüldü ve ön cep için hangi koşullar geçerli?",
+ "question": "Sert bir kutuyla kıyafetleri aynı çantaya nasıl sığdıracağımı anlarım?",
+ "answer": "Kutunun taban köşelerini ve kapağını da kapsayan bir maket hazırla. Kıyafetlerle birlikte yerleştirip üst kısmın zorlanmadan kapanabildiğini kontrol et.",
+ "check1": "En geniş kutumu ölçtüm.",
+ "check2": "Kapanış payını yükle denedim.",
+ "check3": "Ön cebin kapsamını öğrendim."
+}

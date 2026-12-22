@@ -1,0 +1,14 @@
+{
+ "focus": "Araç belgesindeki onay kodu ve ambalajdaki ürün türü",
+ "trial": "Araç antifrizi için servis görüşmesine aracının model yılı, motor sürümü ve son bakım faturasıyla hazırlan. Yetkili servisten bu araç için geçerli üretici şartnamesinin tam adını iste. Satıştaki ürünün teknik belgesinde hangi onayların belirtildiğini gösterip araçla uyumunu uzmanına doğrulat. Belge veya sürüm eksikse açıklama bekle.",
+ "scenario": "Yetkili bakım kapsamında değişim teklifi alıyorsan kullanılan ürünün stok kodunu ve teklif edilen miktarı yazdır. İkinci el bir otomobilin bakım geçmişi belirsizse eski faturaları servise sunarak gerekli işlemi değerlendirmelerini iste. Teknik uygulamayı servise bırak ve teklif kapsamını işlemden önce öğren.",
+ "mistake": "Sıvının rengiyle veya etiketteki genel uyum ifadesiyle karar verme. Ambalajdaki hazır ürün ve konsantre tanımlarını birbirinden ayır. Üreticinin ürün kodunda yer alan ek harflerin hangi sürümü gösterdiğini satıcıya sor. Kodları doğrulamadan kutu fiyatlarını karşılaştırma.",
+ "cost": "Bakım teklifi ve ürün bedeli",
+ "value": "Servis fiyatında sıvı, kontrol, işçilik ve diğer hizmetlerin ayrı gösterilmesini iste. Teklifleri aynı işlem kapsamı üzerinden değerlendir. İşlem öncesi teknik inceleme gerekiyorsa bedelini ve sonradan onay alınacak ek işleri öğren.",
+ "seller": "Aracım için üreticinin istediği onay kodunu ve bu teklifteki ürünün onu karşılayan belgesini paylaşabilir misiniz?",
+ "question": "Bir önceki faturadaki kod artık satılmıyorsa ne yapabilirim?",
+ "answer": "Yeni kodun eski ürünün yerine geçtiğini gösteren üretici açıklamasını yetkili servisten iste. Aracın tam sürümü için uygunluğun yeniden teyit edilmesini talep et.",
+ "check1": "Araç sürümünü doğrulattım.",
+ "check2": "Onay kodunu servisle eşleştirdim.",
+ "check3": "İşçilik tutarını ayırdım."
+}

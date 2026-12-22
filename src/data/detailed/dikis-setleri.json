@@ -1,0 +1,14 @@
+{
+ "focus": "İlk onarım için gereken iplik ve iğne çeşitleri",
+ "trial": "Dikiş setleri arasında gezinmeden önce evde onarım bekleyen üç giysiyi yan yana koy. Düğmesi eksik gömleğin iplik rengini, paçası sökülen pantolonun kumaş kalınlığını ve astarın dokusunu not et. Setin renk kartelasını gün ışığında çekilmiş bir görsel üzerinden bu parçalarla karşılaştır.",
+ "scenario": "Valizde taşıyacağın küçük bir kutuda ipliklerin birbirine dolanmadan açılması ve tüm parçaların ayrı gözlere yerleşmesi işine yarar. Evde düzenli dikiş yapıyorsan benzer renklerin sayısından çok sık tükettiğin tonlarda ne kadar iplik bulunduğunu ve makaraların tekli satılıp satılmadığını araştır.",
+ "mistake": "Pakette yazan yüksek adet birkaç büyük makaradan kaynaklanmayabilir. Toplu iğnelerin, çıtçıtların ve düğmelerin tek tek sayılıp sayılmadığını kontrol et. İğne grubunda hangi tiplerin bulunduğunu ve el dikişine uygunluğunu satıcıya sor.",
+ "cost": "Makara uzunluğu ve yenileme",
+ "value": "Sık kullandığın renklerden ayrı birer makara almanın bedelini hesapla. Yalnızca kısa sarımlar içeren bir kutuyu bu ek giderle değerlendir. Evde bulunan mezura ve makasa yeniden ödeme yapıp yapmadığını incele.",
+ "seller": "Koyu renk makaraların her birinde kaç metre iplik var ve kutu kapatıldığında makaralar yerlerinde sabit kalıyor mu?",
+ "question": "Kumaş örneğiyle renk eşleştirmesini nasıl yapabilirim?",
+ "answer": "Mağaza izin verirse tek kat ipliği kumaşın üzerine koy. Makarada toplu halde gördüğün tonla ince bir çizgi halinde görünen renk farklı algılanabilir.",
+ "check1": "Onaracağım kumaşları ayırdım.",
+ "check2": "İpliği tek kat karşılaştırdım.",
+ "check3": "Makara başına uzunluğu öğrendim."
+}

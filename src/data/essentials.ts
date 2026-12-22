@@ -37,6 +37,626 @@ function product(e: Entry): Guide {
 
 export const ESSENTIALS: Guide[] = [
   product({
+  "slug": "basili-kitap",
+  "name": "Basılı Kitap",
+  "category": "hobi",
+  "keywords": [
+    "kitap",
+    "roman",
+    "basılı kitap"
+  ],
+  "description": "Aynı kitabın farklı baskılarını ISBN, çeviri, sayfa düzeni ve cilt türüne göre karşılaştırın. Setin eksiksiz olduğunu nasıl kontrol edeceğinizi öğrenin.",
+  "intro": [
+    "Bir romanı okuma grubunuz için alıyorsanız çevirmen ve baskı bilgisi önem kazanır. Aynı bölümün farklı sayfalara denk gelmesi ortak okuma sırasında sizi yavaşlatabilir.",
+    "İlandaki ISBN’yi yayınevi kataloğuyla karşılaştırın. Bir örnek sayfada yazı boyutuna, satır aralarına ve iç kenar boşluğuna birlikte bakın."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Baskı bilgisi",
+      "Ürün kodunu, dili ve yayınevini kitabın künye sayfasıyla eşleştirin.",
+      "Beklediğim baskının ISBN’sini doğruladım."
+    ],
+    [
+      "c1",
+      "Çeviri",
+      "Aynı paragrafı iki çeviriden okuyup dilin size uygunluğunu değerlendirin.",
+      "Çevirmen adını kontrol ettim."
+    ],
+    [
+      "c2",
+      "Okuma rahatlığı",
+      "Örnek sayfayı gerçek boyutuna yakın görüntüleyerek dipnotları okuyun.",
+      "Yazı boyutunu denedim."
+    ],
+    [
+      "c3",
+      "Set içeriği",
+      "Cilt numaralarını ayrı listeleyip paket içeriğiyle eşleştirin.",
+      "Beklediğim bütün ciltleri saydım."
+    ]
+  ],
+  "flags": [
+    [
+      "Kapak görseli başka baskıya ait",
+      "Kapağa bakarak çevirmeni veya baskı yılını belirleyemezsiniz."
+    ],
+    [
+      "Kısaltılmış sürüm",
+      "Tam metin arıyorsanız uyarlama ibaresini kontrol edin."
+    ]
+  ],
+  "questions": [
+    [
+      "Künye fotoğrafını görebilir miyim?",
+      "Yayınevi ve baskı bilgisini birlikte doğrularsınız."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "e-kitap-okuyucu",
+    "ajanda"
+  ]
+}),
+  product({
+  "slug": "kutu-oyunu",
+  "name": "Kutu Oyunu",
+  "category": "hobi",
+  "keywords": [
+    "kutu oyunu",
+    "masa oyunu",
+    "aile oyunu"
+  ],
+  "description": "Kutu oyunu seçerken gerçek oyuncu sayınızı, öğrenme süresini, kart dilini ve ana oyun gereksinimini karşılaştırın.",
+  "intro": [
+    "Dört kişilik bir arkadaş grubu her buluşmada dört kişi olmayabilir. En sık iki kişi oynuyorsanız kutudaki alt sınırın yanında iki kişilik kuralların nasıl işlediğini de okuyun.",
+    "Bir saatlik buluşmanın ilk bölümünü kurallar ve masa hazırlığı alabilir. Örnek bir turun anlatımını izleyip herkesin sırayla mı yoksa birlikte mi oynadığını görün."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Oyuncu sayısı",
+      "İki kişilik oyunda ek bir sanal oyuncuyu yönetmeniz gerekiyor mu diye bakın.",
+      "En sık toplanan kişi sayısıyla kuralları inceledim."
+    ],
+    [
+      "c1",
+      "Masa alanı",
+      "Açık oyun tahtasının çevresine oyuncu kartları için de yer ayırın.",
+      "Masa ölçümü kutu içeriğiyle karşılaştırdım."
+    ],
+    [
+      "c2",
+      "Dil",
+      "Kart metnini ve kural kitapçığının dilini ayrı ayrı doğrulayın.",
+      "Grubum kartları okuyabiliyor."
+    ],
+    [
+      "c3",
+      "Tekrar oynama",
+      "Senaryo kartlarının yeniden kullanılıp kullanılamadığını öğrenin.",
+      "Tekrar oynama koşullarını biliyorum."
+    ]
+  ],
+  "flags": [
+    [
+      "Genişleme paketi",
+      "Tek başına oynanamayan bir paket ana kutuyu gerektirebilir."
+    ],
+    [
+      "Kısa görünen süre",
+      "Kuralların açıklanmasını ve ilk kurulumu ayrıca hesaba katın."
+    ]
+  ],
+  "questions": [
+    [
+      "Bu sürüm ana kutu olmadan oynanıyor mu?",
+      "Ek paketin toplam maliyete etkisini öğrenirsiniz."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "yapboz",
+    "oyun-konsolu"
+  ]
+}),
+  product({
+  "slug": "yapboz",
+  "name": "Yapboz",
+  "category": "hobi",
+  "keywords": [
+    "yapboz",
+    "puzzle",
+    "parça"
+  ],
+  "description": "Yapbozda bitmiş ölçüyü, görsel yoğunluğunu, parça biçimini ve saklama alanını karşılaştırarak masanıza uygun seti seçin.",
+  "intro": [
+    "Bin parçalık iki yapbozun tamamlanma süresi farklı olabilir. Tek renk gökyüzü geniş bir alan kaplıyorsa parça biçimlerine daha çok zaman ayırmanız gerekebilir.",
+    "Yemek masasını her akşam boşaltıyorsanız bitmiş görsel ölçüsünde bir karton kesin. Kartonu düz taşıyıp kaldırabileceğiniz yeri sipariş öncesinde belirleyin."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Bitmiş ölçü",
+      "Kutu ölçüsüyle tamamlanmış görselin boyunu ayırın.",
+      "Bitmiş yapboz masama sığıyor."
+    ],
+    [
+      "c1",
+      "Ayırma alanı",
+      "Kenarlara renk grupları için küçük tepsiler yerleştirin.",
+      "Parçaları ayıracak alanım var."
+    ],
+    [
+      "c2",
+      "Görsel",
+      "Büyük düz alanlarla belirgin desenlerin oranına bakın.",
+      "Zorluk düzeyini görselden değerlendirdim."
+    ],
+    [
+      "c3",
+      "Saklama",
+      "Altlığın dolapta bükülmeden kalabildiğini kontrol edin.",
+      "Yarım kalan çalışmayı kaldırabiliyorum."
+    ]
+  ],
+  "flags": [
+    [
+      "Tek ölçü bilgisi",
+      "Kutunun ölçüsü bitmiş görselin ölçüsünü vermeyebilir."
+    ],
+    [
+      "Eksik referans",
+      "Örnek resmin üzerinde büyük bir logo bulunuyorsa ayrı poster olup olmadığını sorun."
+    ]
+  ],
+  "questions": [
+    [
+      "Eksik parça için nasıl başvurulur?",
+      "Kutu üzerindeki hangi kodları saklamanız gerektiğini öğrenirsiniz."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "kutu-oyunu",
+    "ajanda"
+  ]
+}),
+  product({
+  "slug": "ajanda",
+  "name": "Ajanda",
+  "category": "hobi",
+  "keywords": [
+    "ajanda",
+    "planlayıcı",
+    "haftalık ajanda"
+  ],
+  "description": "Haftalık ve günlük ajanda düzenlerini, kalem uyumunu ve çantada taşınacak boyutu örnek bir iş günüyle sınayın.",
+  "intro": [
+    "Son yoğun gününüzün toplantılarını, yapılacak işlerini ve notlarını bir kâğıda yazın. İlandaki örnek sayfanın ölçülerini çizerek bu bilgileri kutulara yerleştirin.",
+    "Hafta sonu da çalışıyorsanız cumartesi ve pazarın tek küçük alana sıkıştırıldığı düzenler zorlayabilir. Her gün aynı miktarda not alıp almadığınızı düşünün."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Takvim aralığı",
+      "Başlangıç ayını ve son kullanılabilir haftayı kontrol edin.",
+      "Tarih aralığı planıma uyuyor."
+    ],
+    [
+      "c1",
+      "Sayfa düzeni",
+      "Toplantı saatleri ve not alanını gerçek bir günle deneyin.",
+      "Günlük notlarımı sığdırdım."
+    ],
+    [
+      "c2",
+      "Kâğıt",
+      "Kullandığınız kalemle örnek sayfanın arkasındaki izi inceleyin.",
+      "Yazının arkaya geçişini kontrol ettim."
+    ],
+    [
+      "c3",
+      "Cilt",
+      "Sayfa ortasına yakın yazarken elinizin spirale değip değmediğine bakın.",
+      "Ajanda masada rahat açılıyor."
+    ]
+  ],
+  "flags": [
+    [
+      "Geçmiş yıl baskısı",
+      "Kapak tasarımı değişmeden farklı yıllar satışta olabilir."
+    ],
+    [
+      "Küçük yazım alanı",
+      "Dış ölçüden kenar paylarını ve dekoratif alanları çıkarın."
+    ]
+  ],
+  "questions": [
+    [
+      "İç sayfanın tam fotoğrafı var mı?",
+      "Hafta başlangıcını ve saat aralıklarını doğrularsınız."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "yazici",
+    "basili-kitap"
+  ]
+}),
+  product({
+  "slug": "oyun-konsolu",
+  "name": "Oyun Konsolu",
+  "category": "teknoloji",
+  "keywords": [
+    "oyun konsolu",
+    "konsol",
+    "video oyunu"
+  ],
+  "description": "Oyun konsolu alırken oyun kitaplığını, disk desteğini, depolamayı ve aynı evde iki kişi oynama maliyetini birlikte değerlendirin.",
+  "intro": [
+    "İlk ay oynayacağınız üç oyunu yazın. Her birinin tam sürümünü, desteklediği cihazı ve aynı ekranda birlikte oynamaya izin verip vermediğini kontrol edin.",
+    "Eski oyunlarınızı fiziksel diskten kullanmayı planlıyorsanız aday sürümde disk okuyucu bulunduğunu doğrulayın. Oyun bazında uyumluluğu yayıncının sayfasından kontrol edin."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Oyun erişimi",
+      "En çok kullanacağınız oyunların hangi sürümde bulunduğuna bakın.",
+      "Üç oyunun uyumunu doğruladım."
+    ],
+    [
+      "c1",
+      "Depolama",
+      "Kurulum boyutlarını toplayıp kullanıma açık alanla karşılaştırın.",
+      "Oyunlar için gereken alanı hesapladım."
+    ],
+    [
+      "c2",
+      "Kumanda",
+      "İki kişilik oturum için kutudaki kumanda sayısını kontrol edin.",
+      "Ek kumanda giderini ekledim."
+    ],
+    [
+      "c3",
+      "Abonelik",
+      "Çevrim içi modların hangi üyelikleri gerektirdiğini oyun bazında okuyun.",
+      "İlk yılın toplam giderini yazdım."
+    ]
+  ],
+  "flags": [
+    [
+      "Sürüm farkı",
+      "Benzer isimli dijital ve diskli paketlerin içeriği farklı olabilir."
+    ],
+    [
+      "Paketin süresi",
+      "Oyun erişiminin süreli üyelikle verilip verilmediğini öğrenin."
+    ]
+  ],
+  "questions": [
+    [
+      "Kutuda fiziksel oyun mu indirme kodu mu var?",
+      "Kodu hangi hesapta kullanabileceğinizi kontrol edersiniz."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "televizyon",
+    "kutu-oyunu"
+  ]
+}),
+  product({
+  "slug": "sac-kurutma-makinesi",
+  "name": "Saç Kurutma Makinesi",
+  "category": "kisisel-bakim",
+  "keywords": [
+    "saç kurutma makinesi",
+    "fön makinesi",
+    "difüzör"
+  ],
+  "description": "Kurutma makinesinin tutuşunu, düğme yerleşimini, paket başlıklarını ve saklama boyunu kendi kullanım düzeninize göre karşılaştırın.",
+  "intro": [
+    "Her gün kullandığınız başlığın gövdeye takılı hâliyle ne kadar yer kapladığını düşünün. Uzun bir difüzör küçük bir çekmeceye ayrı yerleştirilmeyi gerektirebilir.",
+    "Mağazadaki kapalı teşhir ürününü iki elinizle sırayla kavrayın. Tutuşunuzu değiştirmeden hangi düğmelere ulaşabildiğinize bakın."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Ağırlık dağılımı",
+      "Başlık takıldığında dengenin ne kadar değiştiğini gözlemleyin.",
+      "Gövdeyi başlıkla denedim."
+    ],
+    [
+      "c1",
+      "Ayarlar",
+      "Hız ve sıcaklık seçeneklerinin bağımsız seçilip seçilemediğini inceleyin.",
+      "Kontrollerin yerlerini denedim."
+    ],
+    [
+      "c2",
+      "Başlıklar",
+      "İhtiyaç duyduğunuz parçaların adını paket listesinde bulun.",
+      "Beklediğim başlıklar pakette."
+    ],
+    [
+      "c3",
+      "Saklama",
+      "Sap ve kablo çıkışını da ölçüye dahil edin.",
+      "Makine çekmeceme sığıyor."
+    ]
+  ],
+  "flags": [
+    [
+      "Aksesuar görseli",
+      "Tanıtım fotoğrafındaki her parça standart pakette olmayabilir."
+    ],
+    [
+      "Eksik ağırlık bilgisi",
+      "Sadece ambalaj ağırlığı tutuş hakkında fikir vermez."
+    ]
+  ],
+  "questions": [
+    [
+      "Başlıklar ayrı satın alınabiliyor mu?",
+      "Kayıp hâlinde tam seti yenileme gereğini değerlendirirsiniz."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "tiras-makinesi",
+    "valiz"
+  ]
+}),
+  product({
+  "slug": "tiras-makinesi",
+  "name": "Tıraş Makinesi",
+  "category": "kisisel-bakim",
+  "keywords": [
+    "tıraş makinesi",
+    "sakal düzeltici",
+    "tıraş seti"
+  ],
+  "description": "Sakal uzunluğuna uygun tarakları, şarj aksesuarlarını ve yedek başlık maliyetini tıraş makinesi paketleri arasında karşılaştırın.",
+  "intro": [
+    "En sık kullandığınız iki uzunluğu milimetre olarak not edin. Bir modelin ilanında çok sayıda kademe yazması bu iki ayarın ikisinin de bulunduğu anlamına gelmeyebilir.",
+    "Seyahatlerde bütün standı taşımak istemiyorsanız cihazın hangi kablo veya yuva ile şarj olduğunu ve çantaya hangi parçaların girdiğini kontrol edin."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Uzunluk aralığı",
+      "Kılavuzdaki tarak tablosunda kullandığınız iki ölçüyü bulun.",
+      "İstediğim iki kademe mevcut."
+    ],
+    [
+      "c1",
+      "Yedek başlık",
+      "Tam model numarasıyla uyumlu parça kodunu arayın.",
+      "Yedek başlığın maliyetini öğrendim."
+    ],
+    [
+      "c2",
+      "Şarj seti",
+      "Standın ve kablonun pakette olup olmadığına bakın.",
+      "Şarj için gereken parçaları belirledim."
+    ],
+    [
+      "c3",
+      "Taşıma",
+      "Kutuya en sık kullandığınız taraklarla birlikte sığıp sığmadığını inceleyin.",
+      "Taşıma düzenini kontrol ettim."
+    ]
+  ],
+  "flags": [
+    [
+      "Benzer parça kodları",
+      "Aynı seride farklı başlık tipleri bulunabilir."
+    ],
+    [
+      "Kademe sayısı",
+      "Ara ölçüleri görmeden yalnızca toplam kademe sayısını karşılaştırmayın."
+    ]
+  ],
+  "questions": [
+    [
+      "Taraklar tek tek satılıyor mu?",
+      "Tek parçanın kaybı durumunda gideri bilirsiniz."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "sac-kurutma-makinesi",
+    "valiz"
+  ]
+}),
+  product({
+  "slug": "kopek-yatagi",
+  "name": "Köpek Yatağı",
+  "category": "evcil-hayvan",
+  "keywords": [
+    "köpek yatağı",
+    "evcil hayvan yatağı",
+    "minder"
+  ],
+  "description": "Köpeğinizin uyuma biçimiyle yatağın iç ölçüsünü karşılaştırın. Kılıfın çıkarılmasını ve evdeki yıkama imkânını değerlendirin.",
+  "intro": [
+    "Köpeğinizin en sık uzandığı alanın uzunluğunu ve genişliğini not edin. Kıvrıldığı ve tamamen uzandığı iki farklı pozisyon için ayrı ölçü alın.",
+    "Örneğin dış genişliği 80 cm olan bir yatakta iki yandaki kenarlar onar santimetreyse iç genişlik yaklaşık 60 cm kalır. Satıcıdan kullanılabilir alanı isteyin."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "İç ölçü",
+      "Dolgun kenarların arasında kalan yüzeyi ölçün.",
+      "Yatma alanını karşılaştırdım."
+    ],
+    [
+      "c1",
+      "Kılıf",
+      "Fermuarın tabanı ve kenarları ayrı çıkarmaya izin verip vermediğine bakın.",
+      "Kılıfın nasıl ayrıldığını gördüm."
+    ],
+    [
+      "c2",
+      "Yıkama",
+      "Etiketteki bakım talimatını evdeki makineyle karşılaştırın.",
+      "Temizlik yöntemini belirledim."
+    ],
+    [
+      "c3",
+      "Yerleşim",
+      "Yerde şablonla kapı açılımını ve geçişi deneyin.",
+      "Yatak için uygun köşeyi ölçtüm."
+    ]
+  ],
+  "flags": [
+    [
+      "Sadece dış ölçü",
+      "Kalın kenarlar kullanılabilir yüzeyi daraltır."
+    ],
+    [
+      "Belirsiz bakım açıklaması",
+      "Yıkanabilir ibaresinin hangi katman için kullanıldığını sorun."
+    ]
+  ],
+  "questions": [
+    [
+      "Yedek kılıf aynı ölçüde bulunuyor mu?",
+      "Yıkama günleri için alternatif hazırlarsınız."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "kedi-tirmalama-tahtasi",
+    "elektrikli-supurge"
+  ]
+}),
+  product({
+  "slug": "kedi-tirmalama-tahtasi",
+  "name": "Kedi Tırmalama Tahtası",
+  "category": "evcil-hayvan",
+  "keywords": [
+    "kedi tırmalama tahtası",
+    "kedi tırmalama direği",
+    "kedi ürünleri"
+  ],
+  "description": "Kedinizin tercih ettiği yüzey yönünü, kesintisiz tırmalama alanını ve değiştirilebilir parçaları ürünler arasında kıyaslayın.",
+  "intro": [
+    "Kediniz daha çok halının kenarını mı yoksa koltuğun dik yüzeyini mi seçiyor? Birkaç günlük gözlemle yatay tabla ve dik direk arasında ilk elemeyi yapabilirsiniz.",
+    "Tırmalama yüzeyini ayrı ölçün. Toplam yüksekliğe dahil edilen taban, platform ve dekoratif bölüm kullanılabilir uzunluğu azaltabilir."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Yüzey yönü",
+      "Evde en çok tercih edilen noktaları karşılaştırın.",
+      "Yatay veya dik yüzeye karar verdim."
+    ],
+    [
+      "c1",
+      "Kesintisiz alan",
+      "İple kaplı bölümün başladığı ve bittiği yerleri belirleyin.",
+      "Kullanılabilir yüzeyi ölçtüm."
+    ],
+    [
+      "c2",
+      "Taban",
+      "Ürünün taban ölçüsünü evdeki yerleşime göre işaretleyin.",
+      "Taban için yeterli alan ayırdım."
+    ],
+    [
+      "c3",
+      "Yenileme",
+      "Karton veya ipli yüzeyin ayrı satılıp satılmadığını sorun.",
+      "Yedek yüzeyin fiyatını buldum."
+    ]
+  ],
+  "flags": [
+    [
+      "Dekoratif yükseklik",
+      "Toplam yüksekliğin tamamı tırmalama için kullanılamayabilir."
+    ],
+    [
+      "Özel ölçü yedek",
+      "Uyumlu parçayı ürün koduyla bulmayı deneyin."
+    ]
+  ],
+  "questions": [
+    [
+      "Tablanın iki yüzü de kullanılabiliyor mu?",
+      "Yüzey eskidiğinde yenileme seçeneklerini karşılaştırırsınız."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "kopek-yatagi",
+    "koltuk"
+  ]
+}),
+  product({
+  "slug": "serit-metre",
+  "name": "Şerit Metre",
+  "category": "ev-yasam",
+  "keywords": [
+    "şerit metre",
+    "metre",
+    "ölçü aleti"
+  ],
+  "description": "Şerit metrenin uzunluğunu, rakam görünürlüğünü ve gövde ölçüsünü evde yapacağınız ölçümlere göre seçin.",
+  "intro": [
+    "Bir dolap nişiyle odanın uzun duvarını ölçmek farklı beklentiler yaratır. En uzun mesafeyi not edin ve kaç ölçümü tek başınıza yapacağınızı belirleyin.",
+    "Mağazada kısa bir mesafeyi hem sağdan hem soldan okumayı deneyin. Kasanın kendi uzunluğunun üzerinde yazması iç ölçülerde hesabı kolaylaştırabilir."
+  ],
+  "criteria": [
+    [
+      "c0",
+      "Uzunluk",
+      "En uzun ölçüm için bandın kaç metre olması gerektiğine bakın.",
+      "Gerekecek en uzun mesafeyi belirledim."
+    ],
+    [
+      "c1",
+      "Okunabilirlik",
+      "Santimetre ve milimetre işaretlerini normal bakış açınızdan okuyun.",
+      "Bölüntüleri rahat okuyorum."
+    ],
+    [
+      "c2",
+      "Gövde",
+      "Kasanın üzerinde kendi uzunluğunun yazılı olup olmadığına bakın.",
+      "Kasanın ölçüsünü biliyorum."
+    ],
+    [
+      "c3",
+      "Taşıma",
+      "Gövdenin elinize ve alet çantanıza uygunluğunu kontrol edin.",
+      "Gövdeyi rahat kavrayabiliyorum."
+    ]
+  ],
+  "flags": [
+    [
+      "Karışık birimler",
+      "İnç ve santimetre ölçeklerinin yerleşimini inceleyin."
+    ],
+    [
+      "Eksik ürün ölçüsü",
+      "Paket boyutu kasanın gerçek uzunluğunu göstermeyebilir."
+    ]
+  ],
+  "questions": [
+    [
+      "Bandın iki yüzünde de ölçek var mı?",
+      "Farklı yönlerden okuma kolaylığını karşılaştırırsınız."
+    ]
+  ],
+  "scenarios": [],
+  "related": [
+    "calisma-masasi",
+    "gardirop"
+  ]
+}),
+  product({
     slug: 'akilli-telefon', name: 'Akıllı Telefon', category: 'teknoloji',
     keywords: ['telefon', 'cep telefonu', 'yeni telefon', 'akıllı telefon', 'android', 'iphone', 'sıfır telefon'],
     description: 'Telefonun kaç yıl güncelleme alacağını, ne kadar depolamaya ihtiyacınız olduğunu ve kamerayı mağazada nasıl deneyeceğinizi öğrenin.',

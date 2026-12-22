@@ -1,0 +1,14 @@
+{
+ "focus": "Bagajda kalacak alan ve müzikte bas dengesi",
+ "trial": "Motorlu araç subwoofer seçeneklerini incelerken bagaja sürekli koyduğun büyük eşyaların yerlerini belirle. Aday kabinin dış ölçülerinde bir karton kutu hazırlayıp araç park hâlindeyken bagaj planını dene. Arka koltukların hareket alanını ve taban altındaki eşyalara erişimi de hesaba kat.",
+ "scenario": "Konser kayıtları dinliyorsan bildiğin bir parçada bas gitarla davulun ayrı ayrı takip edilip edilmediğine kulak ver. Elektronik müzik seviyorsan uzayan bas seslerinin ardından gelen vokalin netliğini değerlendir. İki sistemi de aynı koltukta ve benzer dinleme düzeyinde karşılaştırmaya çalış.",
+ "mistake": "Çıplak hoparlörün çapına bakarak hazır kabinli modelle yer karşılaştırması yapma. Montaj firmasından önerdiği kutunun eğimini, koruma ızgarasıyla toplam derinliğini ve bağlantılar için istediği boşluğu çizim üzerinde göstermesini iste.",
+ "cost": "Kabin ve amplifikatör teklifi",
+ "value": "Dahili amplifikatörlü bir paketle ayrı bileşenleri karşılaştırırken firmadan araçtaki mevcut ses sistemi için gereken ek arayüzleri listelemesini iste. Ayar hizmetiyle sökülebilir bağlantı seçeneğinin ücretlerini de öğren.",
+ "seller": "Bu araç kasasında tamamlanmış örnek bir uygulamanın bagaj tabanına erişimi gösteren fotoğrafı var mı?",
+ "question": "Sürücü koltuğundan bas miktarını değiştirebilir miyim?",
+ "answer": "Seçilen pakette fiziksel seviye kumandası bulunup bulunmadığını sor. Orijinal multimedya ekranındaki ayarların hangilerinin kullanılabileceğini bir gösterimle doğrulat.",
+ "check1": "Bagajda kabin maketi denedim.",
+ "check2": "Aynı kaydı iki sistemde dinledim.",
+ "check3": "Arayüz maliyetini teklifte gördüm."
+}

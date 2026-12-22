@@ -1,0 +1,14 @@
+{
+ "focus": "Biberon serisiyle halka ve uç eşleşmesi",
+ "trial": "Biberon emzikleri için sipariş verirken mevcut şişenin tabanındaki veya kutusundaki tam seri adını bul. Şişenin ağzını, sabitleme halkasını ve kullanılan emziğin kodunu üreticinin uyum çizimiyle karşılaştır. Hangi akış seçeneğinin bebeğin için uygun olduğunu takip eden sağlık uzmanına danış.",
+ "scenario": "Aynı markanın iki farklı biberon serisini kullanıyorsan hangi uçların hangi halkayla eşleştiğini ayrı ayrı kaydet. Evle bakım verilen başka bir yer arasında yedek taşıyorsan ambalajdaki işaretleri ve parçaların ayırt edilmesini değerlendirebilirsin. Yedek set için uyumlu saklama kabı bulunup bulunmadığını sor.",
+ "mistake": "Bir markanın akış adını başka bir markada aynı özellik olarak kabul etme. Üreticinin o seri için verdiği açıklamayı incele. Görünüşleri benzer iki ürünün kapak, valf veya halka uyumu farklı olabilir. Kılavuzda belirtilmeyen bir birleşimi sipariş öncesi üreticiye sor.",
+ "cost": "Tekli uç ve tam set",
+ "value": "Yedek paketinde yalnızca silikon bölümün mü yoksa başka parçaların da mı bulunduğunu kontrol et. Aynı modelin farklı boylarını içeren kutuyu gerçekten kullanacağın adet üzerinden fiyatlandır. Temizlik ve yenileme talimatlarını üreticiden öğren.",
+ "seller": "Mevcut şişemin model koduyla eşleşen emzik ve halka kodlarını gösteren tabloyu paylaşabilir misiniz?",
+ "question": "Yeni kutuda farklı bir simge varsa ne yapabilirim?",
+ "answer": "İşaretin neyi anlattığını güncel kılavuzda ara. Seri değişmişse eski ambalajdaki ürün kodunu üretici desteğine ileterek uygun yedek bilgisini yazılı iste.",
+ "check1": "Şişe serisini kaydettim.",
+ "check2": "Halka eşleşmesini doğruladım.",
+ "check3": "Paket içeriğini ayrı saydım."
+}

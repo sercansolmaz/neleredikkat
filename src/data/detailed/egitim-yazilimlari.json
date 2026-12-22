@@ -1,0 +1,14 @@
+{
+ "focus": "Seviye geçişi ve hatadan sonra verilen açıklama",
+ "trial": "Eğitim yazılımları için deneme hesabına başlarken zaten bildiğin bir konu ve zorlandığın bir konu seç. İlk değerlendirmeden sonra hangi derse yönlendirildiğini kaydet. Bir alıştırmada bilerek yanlış seçenek işaretleyip geri bildirimi oku. Yazılımın hatanın nedenini anlatıp anlatmadığına ve yeni bir deneme sunup sunmadığına bak.",
+ "scenario": "Tek başına yabancı dil çalışıyorsan birkaç gün sonra aynı kelimelerin hangi etkinlikte geri geldiğini gözlemle. Sınıfta kullanacaksan örnek bir öğrenci grubu oluştur. Öğretmen panelinde soruyu atlayanlarla yanlış yanıtlayanları ayrı görebilmeyi ve farklı gruplara başka alıştırmalar atamayı dene.",
+ "mistake": "İlerleme çubuğunun dolmasını konuyu öğrendiğinin kanıtı sayma. Bir sonraki bölümün hangi koşulda açıldığını incele. Videoyu sonuna kadar izlemekle uygulama sorularında belirli bir sonuç almanın rapora nasıl yansıdığını karşılaştır.",
+ "cost": "Profil sayısı ve öğretmen erişimi",
+ "value": "Aile veya sınıf paketinde aynı anda çalışabilecek kişileri say. Ayrı ilerleme geçmişi, rapor indirme ve çevrimdışı dersler için gereken planı belirle. Yıllık paketi kullanacağın gerçek eğitim aylarına göre değerlendir.",
+ "seller": "Bir öğrenci seviye değerlendirmesini yeniden yaptığında önceki sonuçlarıyla yeni çalışma planını aynı raporda görebilir miyiz?",
+ "question": "Deneme dersleri bütün konuları temsil ediyor mu?",
+ "answer": "İçindekiler listesinden başlangıç ve ileri düzey birer ünite seçip örnek etkinlik iste. Açıklama uzunluğunu, uygulama çeşitlerini ve geri bildirim biçimini karşılaştır.",
+ "check1": "Yanlış yanıt açıklamasını okudum.",
+ "check2": "Seviye geçiş koşulunu öğrendim.",
+ "check3": "Profil raporlarını ayrı inceledim."
+}

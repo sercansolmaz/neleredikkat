@@ -1,0 +1,14 @@
+{
+ "focus": "Çekim miktarı ve kutudaki disk seçenekleri",
+ "trial": "Kıyma makinesi seçmek için önce kasaptan tek seferde ne kadar kıyma aldığını düşün. Sık hazırladığın yemeklerde hangi inceliği tercih ettiğini yaz. Satıcıdan kutudaki disklerin delik ölçülerini ve her diskin verdiği sonucu gösteren ayrı örnek fotoğrafları iste.",
+ "scenario": "Az miktarda köftelik kıyma hazırlıyorsan tezgâhı kaplayan parçaların sayısı ve temizlikten sonra saklayacağın aksesuarlar seçiminde ağırlık kazanabilir. Toplu yemek hazırlığında ise kılavuzda verilen çalışma ve ara sürelerini okuyarak bir seferlik alışverişinin kaç bölüme ayrılacağını değerlendir.",
+ "mistake": "İlandaki yüksek güç değerinden doğrudan bir saatte işlenebilecek miktarı çıkarmaya çalışma. Üreticinin kapasiteyi hangi malzeme ve disk için verdiğini araştır. Farklı koşullarda alınan sonuçları aynı sütunda sıralama.",
+ "cost": "Yedek disk ve servis parçası",
+ "value": "En çok kullanacağın diskin yedek kodunu öğren. Makinenin tam modeline uygun parçanın tek başına mı yoksa setle mi satıldığını kontrol et. Kullanmayacağın ilave aparatların paket fiyatına etkisini sade sürümle karşılaştır.",
+ "seller": "Kutuya hangi diskler dahil ve kılavuzda her parçanın temizlik yöntemi ayrı gösteriliyor mu?",
+ "question": "Tezgâh ölçüsünde makine gövdesine ek olarak neyi hesaba katmalıyım?",
+ "answer": "Üst tepsinin dolap altına sığıp sığmadığına ve çıkışın önünde kullanmak istediğin kabın yüksekliğine bak. Ölçü çiziminde aksesuarların takılı olduğu görünüşü iste.",
+ "check1": "Tercih ettiğim inceliği belirledim.",
+ "check2": "Kapasitenin ölçüm koşullarını okudum.",
+ "check3": "Kabıma gereken yüksekliği ölçtüm."
+}

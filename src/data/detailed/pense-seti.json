@@ -1,0 +1,14 @@
+{
+ "focus": "Takımdaki çene biçimlerini iş listesiyle eşleştirme",
+ "trial": "Pense seti bakarken son projelerinde ihtiyaç duyduğun işleri listele. Küçük bir parçayı kavramak, dar bir alana ulaşmak ve geniş bir yüzeyi tutmak gibi ihtiyaçları ayrı yaz. Kutu çiziminde her ihtiyacın yanına karşılık gelen çene biçimini yerleştir. Boş kalan satırlar için mağazadan ürün açıklaması iste.",
+ "scenario": "Hobi masasındaki küçük montajlar için alışveriş yapıyorsan uç kalınlığı ve sapların açıldığında eline nasıl oturduğu önem kazanır. Düzenli atölye kullanımında aynı türün farklı boylarını gerçekten kullanıp kullanmadığını düşün. Aletlerin saklandığı kutunun tezgâh çekmecesine sığıp sığmadığını ölç.",
+ "mistake": "Saptaki renkli kaplamadan özel kullanım yeterliliği çıkarma. Her alet için üreticinin tanımladığı kullanım alanını ayrı oku. Sette birbirine benzeyen iki parçayı değerlendirirken toplam boyla çene boyunu birbirinden ayır.",
+ "cost": "Eksik boy ve taşıma çantası",
+ "value": "Kullanmayacağın parçaları listeden çıkarıp kalanların tekli satış fiyatlarını topla. Eksik olan küçük bir penseyi ayrıca almak gerektiğinde setin toplam bedelini yeniden hesapla. Kutudaki yuvaların standart mı yoksa belirli bir modele özel mi olduğunu öğren.",
+ "seller": "Her parçanın çene uzunluğunu ve en uç noktadaki genişliğini gösteren ölçü tablosunu paylaşabilir misiniz?",
+ "question": "Sap ergonomisini mağazada nasıl değerlendirebilirim?",
+ "answer": "Görevlinin sunduğu boş teşhir örneğini elinde tut. Sapların açık konumunda parmaklarının nereye denk geldiğine ve kapanırken avucunda kalan boşluğa bak.",
+ "check1": "İşleri çene tipleriyle eşleştirdim.",
+ "check2": "Toplam boyla uç boyunu ayırdım.",
+ "check3": "Tekli alım tutarını hesapladım."
+}

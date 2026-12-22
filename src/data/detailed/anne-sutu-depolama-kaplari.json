@@ -1,0 +1,14 @@
+{
+ "focus": "Pompaya bağlantı ve okunabilir etiket alanı",
+ "trial": "Anne sütü depolama kapları seçerken kullandığın pompanın marka ve seri adını kaydet. Üreticinin uyumluluk tablosunda doğrudan bağlanan kaplarla ara parça isteyenleri ayır. Boş bir örnekte kapağın ve pompa bağlantısının nasıl değiştirildiğini gösteren görüntü iste. Etiket yapıştırmak için kalan düz alanı ölç.",
+ "scenario": "Evde birden çok kabı aynı rafta tutacaksan tarih ve saat bilgisini kabı yerinden almadan görebileceğin bir etiket düzeni dene. Çantayla taşıyacaksan kapak dahil toplam yüksekliği, çantanın bölmelerini ve kullanacağın diğer parçaların kapladığı yeri birlikte değerlendir. Dik konumda kaç kabın sığacağını hesapla.",
+ "mistake": "Kabın toplam hacmiyle üzerinde işaretlenen dolum sınırını ayırt et. Derecelendirme çizgilerinin küçük miktarlarda nereden başladığını ve hangi birimin kullanıldığını yakından incele. Seçtiğin saklama biçimi için ürünün kendi kullanım ve temizlik talimatlarını oku.",
+ "cost": "Yedek kapak ve pompa adaptörü",
+ "value": "Kutu üzerindeki parça sayısının kaç tam kap ve kapak çifti verdiğini çıkar. Farklı işlevli kapakların adedini ayrı kaydet. Pompa adaptörü, yazılabilir etiket ve tekil yedek kapak giderlerini set fiyatıyla birlikte değerlendir.",
+ "seller": "Bu kabın pompa modelime uygun bağlantısını, dolum çizgisini ve kapak üzerindeki yazı alanını gösterebilir misiniz?",
+ "question": "Çekmeceli bir bölmede etiket yerini nasıl seçebilirim?",
+ "answer": "Kapağın üstüne ve kabın yanına ayrı örnek etiketler yerleştir. Çekmece kısmen açıkken hangi bilgileri eğilmeden okuyabildiğine bak.",
+ "check1": "Pompa serisini tabloyla eşleştirdim.",
+ "check2": "Tam kapaklı kapları saydım.",
+ "check3": "Tarih etiketinin yerini denedim."
+}

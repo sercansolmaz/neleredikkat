@@ -1,0 +1,14 @@
+{
+ "focus": "Burun bandı ve başlık ayar aralığı",
+ "trial": "Yularlar için beden tablosunu açmadan önce atının bakımından sorumlu eğitmenle birlikte hâlihazırda uygun bulunan yuların ölçülerini kaydet. Burun bandını, yan kayışları ve başın üzerinden geçen kısmı ayrı ayrı ölçtür. Markanın çiziminde tokaların uzunluğa katılıp katılmadığını bul. Mevcut ayarın iki yönde bıraktığı payı not et.",
+ "scenario": "Binicilik kulübünde birbirine benzeyen ekipmanları ayırman gerekiyorsa isim etiketi için yer ve renk seçenekleri işine yarayabilir. Seyahat takımı hazırlıyorsan eğitmenin belirlediği modele uygun bir yedeğin katlandığında kapladığı alanı incele. Temizleme ve kurutma koşullarını malzeme etiketinden öğren.",
+ "mistake": "İlanlardaki küçük, orta veya büyük at tanımları markadan markaya değişebilir. Bir kayışın uzunluğu uygunken diğerinin ayar sınırına gelmesi mümkün. Üreticinin en kısa ve en uzun ölçülerini karşılaştırıp son uyumu deneyimli bir görevliye değerlendirterek karar ver.",
+ "cost": "Değiştirilebilir parçalar ve isimlik",
+ "value": "Yedek kayış, çıkarılabilir dolgu ve isim plakasının tekil satışını araştır. Takımda görünen yardımcı parçaların hangilerinin dahil olduğunu sor. Kişiselleştirme yaptırmadan önce beden değişimi seçeneklerini yazılı öğren.",
+ "seller": "Bu bedende burun bandıyla yan kayışların ayrı ayar aralıklarını ve toka yerlerini ölçülü gösterebilir misiniz?",
+ "question": "Dolgulu modelde hangi ölçüyü karşılaştırmalıyım?",
+ "answer": "Dolgu yerindeyken içte kalan ölçüyü satıcıya sor. Elindeki yuların aynı noktadaki karşılığını eğitmeninle birlikte değerlendir.",
+ "check1": "Mevcut kayışları ayrı ölçtürdüm.",
+ "check2": "Tokaların ölçüye katıldığını araştırdım.",
+ "check3": "İsimlik ücretini ayrıca öğrendim."
+}

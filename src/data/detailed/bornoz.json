@@ -1,0 +1,14 @@
+{
+ "focus": "Ön kapanma payı ve ıslak saç için yaka biçimi",
+ "trial": "Bornoz alırken rahat ettiğin bir ev giysisini düz zemine serip koltuk altı genişliğini ve enseyle etek ucu arasını ölç. Mağazada bornozun iki ön parçasını üst üste getirerek kuşağı bağla. Oturduğunda diz hizasında kalan kapanma payına bak. Lavaboya uzanırken kolların bileğinde nereye geldiğini kontrol et.",
+ "scenario": "Duştan sonra saçını kapüşona topluyorsan kapüşonun derinliğine ve ıslak kumaşın omuzda toplanacağı yere dikkat et. Yüzme çantasına koymak için bir model arıyorsan katlanmış hacmi ve gerçek ürün ağırlığını öğren. Evdeki askı kancasının bornozun kulp ölçüsüyle eşleşmesini de incele.",
+ "mistake": "Havlu kumaşın metrekare ağırlığını bütün bornozun kuru ağırlığıyla karıştırma. Ayrıca beden büyüdükçe bel köprülerinin yeri değişebilir. Kol boyu rahat diye büyük bedene geçmeden önce kuşağın yüksekliğini ve ceplerin eline uzaklığını karşılaştır.",
+ "cost": "Yedek kuşak ve takım parçaları",
+ "value": "Bornoz setindeki el havlusu, terlik ve saç havlusunu tek tek incele. Terlik bedenini seçemiyorsan kullanacağın parçaların ayrı fiyatlarını hesapla. Yedek kuşak teminini ve kurutma etiketinin evdeki programa uygunluğunu sor.",
+ "seller": "Bu bedende iki ön kenar arasındaki açık genişliği ve enseyle kuşak köprüsü arasındaki mesafeyi ölçebilir misiniz?",
+ "question": "Çift taraflı dokumada hangi yüzü incelemeliyim?",
+ "answer": "İç yüzün ilmeklerine, yaka dönüşüne ve dış dokunun kol ucunda içeri kıvrılıp kıvrılmadığına bak. Yıkanmış örneğin hissini karşılaştır.",
+ "check1": "Ön kapanmayı oturarak denedim.",
+ "check2": "Kuşak yüksekliğini kontrol ettim.",
+ "check3": "Askı kulpunu ölçtüm."
+}

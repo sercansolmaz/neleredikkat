@@ -1,0 +1,14 @@
+{
+ "focus": "İlk kayıt ve sonraki yılların yenileme tablosu",
+ "trial": "Alan adı ararken beğendiğin birkaç seçeneği bir arkadaşına telefonda söyleyip nasıl yazdığını sor. Özellikle bitişik kelimelerde, Türkçe karakterlerde ve uzantıda hangi noktaların açıklama gerektirdiğine bak. Sonra aynı yazımı farklı kayıt firmalarında aratarak tekliflerin gerçekten aynı alan adına ait olduğunu doğrula.",
+ "scenario": "Yalnızca kısa süreli bir etkinlik sayfası hazırlıyorsan etkinlikten sonra bağlantıların ne kadar daha çalışmasını istediğini düşün. Kurumsal e-posta adreslerinde uzun yıllar kullanacağın bir isim içinse kayıt hesabının kimin yönetiminde olacağını ve çalışan değiştiğinde yetkinin nasıl devredileceğini önceden planla.",
+ "mistake": "Arama sonucundaki düşük bedelin hangi süreye ve hangi ek ürünlere bağlı olduğunu okumadan karar verme. Alan adını sepette tek başına bırakıp toplamı yeniden incele. Özel fiyatlı bir isimde yenilemenin de özel tarifeden yapılıp yapılmadığını sor.",
+ "cost": "Yenileme ve aktarım giderleri",
+ "value": "İlk kayıtla takip eden iki yenilemeyi ayrı satırlara yaz. Tekliflerin para birimini ve vergilerin toplamda görünüp görünmediğini kontrol et. Başka kayıt firmasına geçmeyi düşünüyorsan o uzantıya ait transfer ücretini de araştır.",
+ "seller": "Bu alan adının ikinci yıl yenileme bedelini ve isteğe bağlı ek hizmetleri ayrı gösteren bir teklif verebilir misiniz?",
+ "question": "Siteyi kuran ajans alan adını da alacaksa ne istemeliyim?",
+ "answer": "Kayıt sahibinin hangi bilgilerle tanımlanacağını ve yönetim hesabına nasıl erişeceğini baştan netleştir. Proje tesliminde alan adıyla site barındırma hizmetini ayrı ayrı kontrol et.",
+ "check1": "İsmi sesli söyleyerek denedim.",
+ "check2": "Yenileme teklifini kaydettim.",
+ "check3": "Yönetim hesabının sorumlusunu belirledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Hedef ortamda yeniden üretilebilir derleme",
+ "trial": "Derleme ve programlama araçları için deneme projesine birkaç kaynak dosyası, bir dış bağımlılık ve kısa bir test ekle. Çalıştırmak istediğin işletim sistemiyle işlemci mimarisini belirle. Projeyi boş bir çalışma klasöründe açıp belgelenen komutlarla derle. Çıktıyı hedeflediğin deneme ortamında çalıştır. Kullandığın sürümleri ve gereken ek kurulumları kaydet.",
+ "scenario": "Tek başına geliştirme yapıyorsan bir dosyayı değiştirdikten sonraki bekleme süresini ve hatanın editörde gösterildiği satırı incele. Ekipte çalışıyorsan projeyi ikinci bilgisayarda aynı ayarlarla başlat. Otomatik test hizmetinin ürettiği raporu yereldeki sonuçlarla karşılaştır. Kişisel ayar dosyalarına bağımlı kalan adımları belirle.",
+ "mistake": "Editörde çalışan bir örneğin komut satırında da aynı biçimde derleneceğini düşünme. Grafik arayüz olmadan kurulabilen bileşenleri ve desteklenen hedefleri kontrol et. Hata ayıklayıcı, paket yöneticisi ve derleyicinin lisans kapsamlarını ayrı öğren.",
+ "cost": "Ekip koltukları ve derleme süresi",
+ "value": "Geliştirici sayısının yanına otomatik çalışan işlerin sıklığını yaz. Deneme projesinde temiz derleme ve küçük değişiklik sonrası geçen zamanı ayrı ölç. Aylık işlem hakkını, ek çalışan ortam ücretini ve üretilen dosyaların saklanma bedelini hesapla.",
+ "seller": "Ekibimizdeki kullanıcı lisansları otomatik derleme makinelerinde kullanımı da kapsıyor mu, bunu hangi belgede görebiliriz?",
+ "question": "Yeni bir sürüme geçişi nasıl değerlendirebilirim?",
+ "answer": "Örnek projenin bağımsız bir kopyasında güncellemeyi dene. Aynı testleri çalıştırıp yeni uyarıları, çıktı boyunu ve eski sürümle proje açılabilirliğini karşılaştır.",
+ "check1": "Hedef ortamı belirledim.",
+ "check2": "Temiz klasörde derlemeyi denedim.",
+ "check3": "Otomatik test raporunu karşılaştırdım."
+}

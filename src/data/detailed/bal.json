@@ -1,0 +1,14 @@
+{
+ "focus": "Ürün tanımı, parti bilgisi ve kavanoz boyu",
+ "trial": "Bal alırken aynı raftan iki kavanozu seçip etiketlerindeki ürün adlarını yan yana oku. Çiçek veya salgı balı tanımını, bildirilen üretim bölgesini ve net miktarı not et. Tek bir bitki adıyla sunulan üründe üreticinin o parti için hangi bilgileri paylaşabildiğini sor. Dolum yapan işletmeyle üretim yeri bilgisini ayır.",
+ "scenario": "Kahvaltıda farklı tatları denemeyi seviyorsan aynı üreticinin küçük kavanozlarıyla başla. Tatlı tariflerinde düzenli kullanacağın bir balda ise alışık olduğun aromanın ve kıvamın tarifteki etkisini küçük bir denemede karşılaştır. Büyük kavanozun kapağına ve dolabındaki raf aralığına da bak.",
+ "mistake": "Renk, akış hızı veya kristalleşmeden tek başına ürünün özgünlüğü hakkında hüküm verme. Satıcı analiz belgesi sunuyorsa belgedeki ürün tanımının ve parti numarasının göndereceği kavanozla ilişkisini kontrol et. Belirsizliği üreticiye sor.",
+ "cost": "Net miktar ve teslimat",
+ "value": "Kavanoz ağırlığını ürünün net miktarıyla karıştırmadan farklı boyları aynı ağırlık üzerinden fiyatlandır. Tadım setinde her kavanozun ayrı miktarını bul. Kargo paketlemesi ve hasar halinde mağazanın sağladığı desteği öğren.",
+ "seller": "Göndereceğiniz ürünün parti kodunu, bal türünü ve saklama açıklamasını gösteren etiket görüntüsünü paylaşabilir misiniz?",
+ "question": "İki balı tat açısından nasıl kıyaslayabilirim?",
+ "answer": "Aynı sade yiyecekle benzer miktarları dene. Önce kokuyu, sonra yoğunluğu ve tadın kalıcılığını kendi kelimelerinle yaz. Hangi kullanımda hangisini tercih edeceğini not et.",
+ "check1": "Tam ürün adını okudum.",
+ "check2": "Parti kodunu belgeyle karşılaştırdım.",
+ "check3": "Net ağırlığa göre fiyatladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Masa derinliği ve dizlerin önündeki boşluk",
+ "trial": "Büro masaları için verilen derinlikten monitör ayağının öne uzanan kısmını ve arkadaki kablo kapağını çıkar. Kalan alanı mevcut masanda kâğıtla sınırla. Klavyeni, fareni ve açık bir dosyayı yerleştirip yazı yazarken ön kollarının nereye geldiğine bak.",
+ "scenario": "Evrak inceleyen biriysen klavyeyi yana çekmeden bir klasörü açabileceğin genişlik işini kolaylaştırır. İki ekran kullanıyorsan ayakların konumunu ve ekranların birbirine açı yaptığı zaman kaplayacağı derinliği önceden çiz. Paylaşımlı bir odada arka tarafta sandalye geçişini de hesaba kat.",
+ "mistake": "Dıştan ölçülen tabla genişliği dizlerin için kalan alanı anlatmaz. Sabit çekmece, ön panel ve metal traverslerin net açıklığını öğren. Kendi sandalyenin kolçaklarıyla birlikte masanın altına girip girmediğini kontrol et.",
+ "cost": "Kablo kanalı ve çekmece ünitesi",
+ "value": "Ürün fotoğrafındaki hareketli keson ve masa bölücüsünün ayrı fiyatlarını sor. Ekran kolu takmayı düşünüyorsan satıcıya bağlantı parçasının ölçülerini göstererek tabla kenarının uygunluğunu doğrulat. Özel bir bağlantı gerekecekse teklif al.",
+ "seller": "Tabla altındaki en alçak parçanın yerden yüksekliğini ve iki ayak arasındaki net mesafeyi ölçebilir misiniz?",
+ "question": "Köşe masanın sağ veya sol olduğunu nasıl doğrularım?",
+ "answer": "Üstten çizime sandalyenin yerini işaretle. Otururken uzun tarafın hangi elinin yanında kaldığını satıcıya tarif et. Yönün montaj sırasında değişip değişemediğini de öğren.",
+ "check1": "Ekran ayaklarını plana yerleştirdim.",
+ "check2": "Kolçakların sığacağı açıklığı ölçtüm.",
+ "check3": "Kesonun fiyatını ayrıca sordum."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kontör tüketimi ve verileri dışarı alma",
+ "trial": "E-fatura hizmeti için son yoğun ayındaki belge sayılarını türlerine göre çıkar. Gönderdiğin faturalarla gelen belgeleri ayrı tut. Sağlayıcıdan bu örneği fiyat tablosunda işaretlemesini ve hangi işlemin kaç kontör düşürdüğünü göstermesini iste. Hesaba gerçek müşterilerin bilgilerini koymadan örnek adetlerle ilerle.",
+ "scenario": "Az sayıda müşteriye elle fatura hazırlıyorsan eski bir belgeden yeni taslak oluşturmayı ve kalem eklemeyi dene. İnternet mağazası işletiyorsan temsili bir siparişle başlayıp iptal veya iade bilgisinin muhasebe ekranına nasıl taşındığını destek ekibine gösterterek eksik adımları not et.",
+ "mistake": "En düşük birim fiyatla satılan kontör paketini yıllık ihtiyacının üzerinde alırsan kullanılmayan bakiye kalabilir. Geçerliliğin hangi gün başladığını, yeni yüklemenin eski bakiyeyi nasıl etkilediğini ve kalan miktarın nerede göründüğünü öğren.",
+ "cost": "Bağlantı modülü ve kullanıcı hesapları",
+ "value": "Muhasebecinin erişimi, mağaza bağlantısı ve ek kullanıcılar için teklif al. Aylık sabit bedellerle işlem başına düşen tüketimi ayrı hesapla. Satışların azaldığı ayda yine ödeyeceğin tutarı özellikle gör.",
+ "seller": "Hizmetten ayrılırsam seçtiğim döneme ait belgeleri özgün dosyalarıyla topluca hangi yöntemle alabilirim ve bunun ücreti nedir?",
+ "question": "Deneme hesabında hangi raporu kontrol etmeliyim?",
+ "answer": "Bir günlük örnek kayıtları dışarı aktar. Belge numarası, işlem durumu ve sipariş eşleştirmesinin kullandığın muhasebe yazılımında okunabildiğini muhasebecinle kontrol et.",
+ "check1": "Kontör tüketimini örnek ayla hesapladım.",
+ "check2": "İade sürecini tanıtımda izledim.",
+ "check3": "Toplu dosya indirmeyi denedim."
+}

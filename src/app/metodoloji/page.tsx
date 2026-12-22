@@ -64,6 +64,11 @@ export default function MetodolojiPage() {
           nereden geldiğini ve ne zaman güncellendiğini açıklar.
         </p>
       </header>
+      <section className="nd-panel space-y-3">
+        <h2>Rehber türleri</h2>
+        <p>Özgün metinli rehberlerde konuya özel yazılmış denemeler bulunur. Uygulamalı rehberler, her başlık için belirlenen seçim ölçütünü ortak yöntemlerden biriyle ve kategori sorularıyla birleştirir. Aynı ölçütü paylaşan konularda açıklamalar tekrarlanabilir. Hesap örneklerindeki tutarlar varsayımsaldır.</p>
+        <p>Konu dizininde Google Ürün Taksonomisi ve editoryal başlıklar kullanılır. Amazon arama bağlantıları satışa sunulan belirli bir modeli test ettiğimiz anlamına gelmez.</p>
+      </section>
 
       <section className="space-y-5">
         {steps.map(s => (

@@ -1,0 +1,14 @@
+{
+ "focus": "Gövde boyu kadar sol el erişimi ve yay dengesi",
+ "trial": "Viyolalar arasından iki farklı gövde boyunu öğretmeninle birlikte aynı oturumda dene. Alıştığın bir diziyi ve alt telden üst tele geçen kısa bir müzik cümlesini seç. Sol elinle geçiş yaparken hangi notalarda zorlandığını kaydet. Gövde boyunun yanında titreşen tel uzunluğunu da atölyeden öğren.",
+ "scenario": "Kemandan viyolaya geçiyorsan yalnızca görünüşü tanıdık gelen modeli seçmeden farklı sap kalınlıklarını dene. Topluluk içinde çalacaksan bir arkadaşından aynı cümleyi odanın sonunda dinlemesini rica et. Alt tellerin ne kadar belirgin duyulduğunu ve üst tellerle ses dengesini birlikte değerlendirin.",
+ "mistake": "Mağazada kullandığın omuz desteğini ve yayı kaydetmeden gövdeler hakkında karar verme. Denediğin çalgının kutusundan farklı bir yay çıkabilir. Öğretmenin uygun görürse önce aynı yayla sonra satışa dahil yayla kısa bir karşılaştırma yap.",
+ "cost": "Omuz desteği ve atölye hizmeti",
+ "value": "Kutunun çalgının gerçek uzunluk ve genişliğine uygunluğunu doğrula. İlk ayar, tel takımı ve yay bakımı için ayrı bedel iste. Kiralama seçeneğinde başka bir gövde boyuna geçişin ücretini öğren.",
+ "seller": "Denediğim viyolanın gövde ve tel uzunluklarıyla birlikte hangi yay ve omuz desteğinin teslim edileceğini yazabilir misiniz?",
+ "question": "Karşılaştırma kaydında neyi sabit tutabilirim?",
+ "answer": "Telefonu aynı uzaklıkta ve yönde bırak. Aynı kısa bölümü benzer ses şiddetinde çalıp dinle. Karar verirken kaydın yanında çalgının eldeki hissini not et.",
+ "check1": "İki gövde boyunu denedim.",
+ "check2": "Yay değişimini ayrı dinledim.",
+ "check3": "Kutunun iç ölçüsünü doğruladım."
+}

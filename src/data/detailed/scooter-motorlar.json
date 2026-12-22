@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük duraklar ve sele altı hacmi",
+ "trial": "Scooter motorlar için kısa liste hazırlarken bir gün boyunca yanında taşıdığın eşyaları aynı çantada topla. Mağazada görevli eşliğinde park hâlindeki örneğin sele altına çantanı yerleştir. Kapak altında kalan çıkıntıların fermuara denk gelip gelmediğine ve eşyaları çıkaracak el payına bak.",
+ "scenario": "Gün içinde çok sayıda kısa mola veriyorsan anahtarın cebindeyken bagaja erişim biçimini ve depoyu doldururken bagajı boşaltman gerekip gerekmediğini öğren. Apartmanda ayrılmış dar bir park yerin varsa aynalar ve arka çanta takılıyken toplam eni ve boyu plandaki boşlukla karşılaştır.",
+ "mistake": "Aynı ticari isimle sergilenen iki aracı donanım bakımından eş tutma. Satış formundaki üretim serisini katalogdaki karşılığıyla eşleştir. Teşhir örneğindeki rüzgârlık ve çanta taşıyıcısı ayrıca takılmış olabilir.",
+ "cost": "Bakım ziyaretleri ve aksesuar paketi",
+ "value": "Yıllık tahmini mesafeni servise bildirip ilgili seri için bir ziyaret takvimi ve kalemli teklif iste. Yakınındaki servisin randevu süresiyle birlikte yedek anahtar ve bagaj aksesuarlarının temin süresini öğren.",
+ "seller": "Satışa sunulan versiyonun standart donanım listesini ve fotoğraftaki ek aksesuarların kodlarını paylaşır mısınız?",
+ "question": "Sele altı için belirtilen hacim kaskımın sığacağını gösterir mi?",
+ "answer": "Kaskın kabuk biçimi ve varsa dışarı taşan parçaları yerleşimi etkiler. Kendi kaskınla kapağın zorlanmadan kapanıp kapanmadığını mağazada görevliye gösterterek kontrol et.",
+ "check1": "Günlük çantamın yerleşimine baktım.",
+ "check2": "Park yerinin enini ölçtüm.",
+ "check3": "Seriye ait bakım teklifini aldım."
+}

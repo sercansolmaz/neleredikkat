@@ -1,0 +1,14 @@
+{
+ "focus": "Kumaşın kullanılabilir eni ve taşıyıcıya uyum",
+ "trial": "Kedi yatak hamakı ilanlarında verilen boyun bağlantılar dahil toplam uzunluk mu yoksa kumaş eni mi olduğunu öğren. Kedinin sevdiği bir dinlenme minderinin ölçülerini al. Ürünün üretici tarafından desteklenen taşıyıcılarını ve kullanım sınırlarını incele. Düşündüğün yerin uygunluğunu üreticiye doğrulat.",
+ "scenario": "Kedin dinlenirken yan dönüp uzanıyorsa kumaşın kenar dikişleri arasında kalan boyu dikkate al. Kıvrılarak yatmayı seviyorsa düz ürün fotoğrafının yanında kumaşın kullanım sırasındaki biçimini gösteren yan görünüş iste. Temizlik için kumaşın ayrılma biçimi sık tüy toplanan evlerde önem kazanabilir.",
+ "mistake": "Bir sehpa veya sandalye üzerinde gösterilen modeli kendi mobilyanla uyumlu kabul etme. Üreticinin bağlantı için istediği biçim ve ölçüleri kontrol et. Kurulum hakkında belirsizlik varsa uygunluğu yetkili uzmana danış.",
+ "cost": "Yedek kumaş ve bağlantı takımı",
+ "value": "Çerçevenin mi yoksa yalnızca yedek kumaşın mı satıldığını seçili ürün kodundan öğren. Çıkarılabilir kumaşın bakım etiketini ve yenisi için teslim süresini sor. Farklı mevsimlik kılıfların aynı modele uyduğunu doğrula.",
+ "seller": "Kumaşın dikişten dikişe boyunu ve bu seri için üreticinin onayladığı taşıyıcı listesini paylaşabilir misiniz?",
+ "question": "Yıkanan parçanın yeniden takılması kolay mı?",
+ "answer": "Üreticinin bakım videosunda kumaşın hangi noktalardan ayrıldığını incele. Ayrılmadan önce başka parçaların çıkarılması gerekip gerekmediğini ve bu konuda servis desteği sunulup sunulmadığını öğren.",
+ "check1": "Kedimin sevdiği minderi ölçtüm.",
+ "check2": "Taşıyıcı uyumunu üreticiye sordum.",
+ "check3": "Yedek kumaşın kodunu öğrendim."
+}

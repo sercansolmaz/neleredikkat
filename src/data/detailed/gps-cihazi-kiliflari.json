@@ -1,0 +1,14 @@
+{
+ "focus": "Anten ve düğmelere ayrılan iç boşluk",
+ "trial": "GPS cihazı kılıfları araştırırken cihazın arkasındaki tam model adını bul. Ekranın köşegenini ölçmekle yetinmeden antenden tabana kadar toplam boyu, yan düğmelerle en geniş noktayı ve kemer klipsi takılı kalacaksa kalınlığı kaydet. Kılıfın dikiş ve dolgu sonrasında kalan iç ölçülerini iste.",
+ "scenario": "Yürürken ekrana sık bakıyorsan açık önlü kılıfın çerçevesinin ekran kenarlarındaki bilgi alanlarına denk gelip gelmediğine bak. Aracı sırt çantasında taşıyacaksan kapalı bir kutuda şarj kablosunu ayrı tutabileceğin gözü incele. Fermuar kapandığında kablo ucunun ekranın üzerine gelmediğini kontrol et.",
+ "mistake": "Aynı seri içinde kasa uzantıları ve bağlantıların konumu değişebilir. Ürünün tam model listesini oku. İlanda kullanılan cihaz fotoğrafını kendi cihazınla yandan ve arkadan karşılaştır. Özellikle askı deliğine ve pil kapağına erişimi gösteren bir görüntü iste.",
+ "cost": "Taşıma klipsi ve ek koruma",
+ "value": "Kılıfla verilen klipsin kendi çanta askının genişliğine uyup uymadığını ölç. Bilek bağı veya ayrı taşıma kayışı almak gerekiyorsa fiyatını ekle. Yağmur altında kullanım düşünüyorsan ürünün belgelenen koruma kapsamını ve fermuar açıklamasını incele.",
+ "seller": "Arka klips yerindeyken kılıfın kapanabildiğini ve anten ucunda kalan payı gösterebilir misiniz?",
+ "question": "Harita ekranı dokunmatikse şeffaf pencereyi nasıl değerlendiririm?",
+ "answer": "Mağaza örneğinde haritayı kaydırmayı ve köşedeki menüleri seçmeyi dene. Pencerenin oluşturduğu yansımayı farklı açılardan ve gün ışığında kontrol et.",
+ "check1": "Antenle toplam boyu ölçtüm.",
+ "check2": "Klipsin kalınlığını hesaba kattım.",
+ "check3": "Fermuarın ekran tarafını inceledim."
+}

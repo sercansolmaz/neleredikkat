@@ -1,0 +1,14 @@
+{
+ "focus": "Pencere altında kalan net yer ve bağlantı yönü",
+ "trial": "Panel radyatör alırken duvarın tamamı yerine pencere altındaki kullanılabilir alanı çiz. Denizliğin yerden yüksekliğini, duvardan çıkıntısını ve perdenin kapladığı kısmı işaretle. Mevcut boruların konumunu gösteren bir fotoğrafla birlikte çizimi tesisat firmasına ilet. Montajdan sonra ön yüzün odada nereye kadar uzanacağını öğren.",
+ "scenario": "Eski bir paneli değiştireceksen bağlantı merkezleri arasındaki ölçüyü ve vananın hangi tarafta olduğunu ustaya doğrulat. Yeni düzenlenen bir odada ise kanepe, kapı ve çalışma masasının yerlerini projeye ekle. Firmanın ısı ihtiyacı hesabında hangi pencere ve yalıtım bilgilerini kullandığını sor.",
+ "mistake": "Kataloglarda aynı uzunluktaki iki radyatörün karşısında farklı ısı değerleri görebilirsin. Panel tipini ve derinliğini eşleştirdikten sonra karşılaştırılan değerlerin aynı su ve oda sıcaklığı koşullarında verilip verilmediğini firmaya kontrol ettir.",
+ "cost": "Bağlantı seti ve eski panelin taşınması",
+ "value": "Vana takımı, duvar askıları ve boru uyarlamalarını ayrı satırlarda fiyatlandır. Eski panelin sökülmesi, bina dışına taşınması ve montaj sonrası kontrollerin işçilik ücretine dahil olup olmadığını öğren.",
+ "seller": "Önerdiğiniz panelin askılarla toplam derinliğini ve vana dahil duvarda kaplayacağı genişliği çizimde gösterebilir misiniz?",
+ "question": "Aynı serinin kısa ve yüksek modeli mevcut yere olur mu?",
+ "answer": "Pencere altındaki düşey boşluğu ve üreticinin istediği montaj aralıklarını birlikte değerlendirmesi için uygulayıcıdan ölçülü bir yerleşim iste. Yeni seçimin ısı hesabını da doğrulat.",
+ "check1": "Pencere altını ölçülendirdim.",
+ "check2": "Bağlantı yönünü ustaya doğrulattım.",
+ "check3": "Askılı derinliği teklifte buldum."
+}

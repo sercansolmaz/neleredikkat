@@ -1,0 +1,14 @@
+{
+ "focus": "Priz ihtiyacı ve kablonun izleyeceği yol",
+ "trial": "Uzatma kabloları için alışverişe cihaz listesini hazırlayarak başla. Birlikte kullanmayı düşündüğün cihazların kullanım kılavuzlarında uzatma kablosuna ilişkin açıklamaları bul. Elektrik bağlantısı için etiket bilgilerini yetkili elektrikçiye göster. Ortamın ve planladığın kullanımın uygunluğunu doğrulattıktan sonra prizle cihaz arasındaki gerçek güzergâhı ölçtür.",
+ "scenario": "Çalışma masasında farklı biçimlerde adaptörler kullanıyorsan en geniş adaptörlerin gövde ölçülerini kâğıda çiz. Aday priz grubunun yerleşim görselinde komşu girişlere kalan mesafeyi incele. Tek bir cihaz için ürün arıyorsan bağlantı uçlarının yerini ve üreticinin o kullanım için belirttiği koşulları ayrıca kontrol ettir.",
+ "mistake": "Priz sayısını aynı anda bağlanabilecek cihaz sayısı olarak yorumlama. Kablo üzerindeki bilgiler, fiş türü, ürünün toplam sınırları ve cihazların gereksinimleri birlikte değerlendirilmelidir. İlanda bu bilgiler karışıksa ürün etiketini iste. Belirsiz bir bağlantı için deneme yapma.",
+ "cost": "Kablo uzunluğu ve sabit çözüm teklifi",
+ "value": "Tekrarlanan bir priz ihtiyacında elektrikçiden kalıcı çözüm seçeneği için de teklif al. İki ürünün gerçek kablo boyunu, fişlerle birlikte kapladığı alanı ve paketteki montaj aparatlarını fiyatla birlikte karşılaştır.",
+ "seller": "Gönderilecek modelin kablo üzerindeki işaretlerini ve priz grubunun teknik etiketini yakından gösterebilir misiniz?",
+ "question": "İlanda belirtilen uzunluk bütün gövdeyi içeriyor mu?",
+ "answer": "Satıcıdan fiş çıkışıyla priz kutusunun giriş noktası arasındaki esnek kablo uzunluğunu ayrı iste. Ölçüm çizgisinin nerede başlayıp bittiğini incele.",
+ "check1": "Cihaz kılavuzlarını kontrol ettim.",
+ "check2": "Bağlantı gereksinimlerini elektrikçiye gösterdim.",
+ "check3": "Adaptörlerin kapladığı alanı çizdim."
+}

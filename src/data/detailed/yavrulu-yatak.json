@@ -1,0 +1,14 @@
+{
+ "focus": "Alt karyolanın çekilme yolu ve şilte yüksekliği",
+ "trial": "Yavrulu yatak alırken üst karyolanın yerini zeminde işaretle. Alt yatağın açılacağı yöne, satıcının verdiği tamamen açık ölçüyü kullanarak ikinci bir sınır çiz. Oda kapısını açıp dolaba, pencereye ve komodine doğru yürü. Alt bölümü tutup çekmek için nerede duracağını da plana ekle.",
+ "scenario": "Misafir geldiğinde ara sıra kullanacaksan kapalı konumda nevresimle birlikte ne kadar yükseklik kaldığını sor. Alt yatak her akşam açılacaksa mağazada karyolayı zemindeki halıya benzer bir yüzey üzerinde hareket ettiren bir gösterim iste. Tekerleklerin ve kulpun yerini incele.",
+ "mistake": "Üst ve alt şiltenin aynı ölçüde olacağını varsayma. İki yatak yuvasının iç enini, boyunu ve alt bölüm için izin verilen azami şilte kalınlığını yazılı al. Sepete eklediğin takımda hangi şiltelerin bulunduğuna bak.",
+ "cost": "İkinci şilte ve taşıma hizmeti",
+ "value": "Alt mekanizmanın raylı mı bağımsız tekerlekli mi olduğunu öğren. Yenileme gerektiğinde parça satışını sor. İki şiltenin fiyatını, kat teslimini ve kurulum ücretini topladıktan sonra hazır takım bedeliyle karşılaştır.",
+ "seller": "Alt yatağın çarşafı üzerindeyken kapandığını ve tamamen açıldığında iki karyolanın yerleşimini gösterebilir misiniz?",
+ "question": "İki yatağı yan yana aynı seviyeye getirebilir miyim?",
+ "answer": "Bazı tasarımlarda alt bölüm zemine yakın kalır. Yükselme mekanizması bulunan modelde iki şiltenin üst yüzeylerinin yerden ölçülerini ayrı ayrı iste.",
+ "check1": "Açık yatağın sınırını çizdim.",
+ "check2": "Alt şilte kalınlığını doğruladım.",
+ "check3": "Gece geçiş yolunu denedim."
+}

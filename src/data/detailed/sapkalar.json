@@ -1,0 +1,14 @@
+{
+ "focus": "Baş çevresi kadar önemli olan tepe derinliği",
+ "trial": "Şapkalar arasında deneme yaparken mezurayı şapkayı normalde taktığın çizgide dolaştır. Sık kullandığın bir modelin iç bandından tepesine kadar olan derinliğini de ölç. Baş çevrenle eşleşen iki adaydan biri kulaklarına kadar iniyorsa tepe biçimlerini yan yana incele.",
+ "scenario": "Saçını çoğu zaman topluyorsan arka açıklığın tokana denk gelip gelmediğini kontrol et. Güneş gözlüğüyle birlikte kullanacaksan siperliğin gözlük çerçevesine değip değmediğini başını farklı yönlere çevirerek dene. Özellikle uzun siperliklerin günlük görüşüne etkisini aynadan bakarak değerlendirmek zor olabilir.",
+ "mistake": "Tek beden ifadesinden ayar aralığını tahmin etme. Arka bant en geniş konuma getirildiğinde ne kadar pay kaldığını ve en dar konumda fazlalığın nereye toplandığını sor. İçteki ter bandının dikişini de kontrol et.",
+ "cost": "Şekli koruyan taşıma kutusu",
+ "value": "Sert kenarlı bir şapkayı sık sık valize koyacaksan üreticinin katlama ve taşıma açıklamasını incele. Ayrı bir kutu gerektiren modelin paketlenmiş hacmini ölç. Temizlik hizmeti isteyen kumaşlarda bakım giderini de bütçele.",
+ "seller": "İç bandın en küçük ve en büyük çevresiyle tepe derinliğini aynı model üzerinde ölçebilir misiniz?",
+ "question": "Siperlik uzunluğunu hangi noktadan karşılaştırmalıyım?",
+ "answer": "Alın bandının ortasında siperliğin başladığı yeri bul. Buradan ön ucuna uzanan mesafeyi ölç. Kavisli modellerde satıcıdan düz ölçü mü yoksa yüzey boyunca ölçü mü verdiğini öğren.",
+ "check1": "Baş çevremi kullanım hizasında ölçtüm.",
+ "check2": "Gözlüğümle birlikte şapkayı denedim.",
+ "check3": "Arka bandın ayar payına baktım."
+}

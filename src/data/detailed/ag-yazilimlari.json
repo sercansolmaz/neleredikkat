@@ -1,0 +1,14 @@
+{
+ "focus": "Lisansın hangi cihazları saydığı ve rapor kapsamı",
+ "trial": "Ağ yazılımları için fiyat isterken yönetmek istediğin ofislerin, ağ cihazlarının ve sanal sistemlerin listesini çıkar. Satıcıya örnek olarak çok bağlantılı bir anahtar ve birkaç kablosuz erişim noktası ver. Lisans ekranında bu grubun kaç birim tükettiğini göstermesini iste.",
+ "scenario": "Küçük bir ofisin bağlantı kesintilerini takip edeceksen örnek bir olayın başlangıç ve bitiş zamanlarını raporda bul. Birden fazla şubeye hizmet veriyorsan tek şubeyi seçerek geçmiş aya ait kullanım çizelgesi üret. Raporu alan yöneticinin okuyacağı adlar ve saat dilimiyle görüntüle.",
+ "mistake": "Paket adındaki cihaz sayısının bütün izleme özelliklerini kapsadığını varsayma. Ölçülen bağlantı noktaları, toplanan veri miktarı ve geçmiş kayıt süresi için ayrı sınırlar olup olmadığını öğren. Deneme hesabında açık olan modülleri satın alacağın sürümle eşleştir.",
+ "cost": "Geçmiş kayıt alanı ve ek kullanıcı",
+ "value": "Sezonluk yoğunlukta izleyeceğin cihaz sayısını ikinci bir listeye yaz. Bir üst pakete geçişin nasıl hesaplandığını, eski raporları saklama bedelini ve yalnızca görüntüleme yapacak çalışanların lisans ihtiyacını sor.",
+ "seller": "Aynı cihazı başka bir şubeye taşıdığımızda lisans sayacı ve geçmiş raporlar nasıl değişir?",
+ "question": "Deneme süresi sonunda hazırladığım panoları kullanabilir miyim?",
+ "answer": "Ücretli plana aktarılabilen ayarların listesini iste. Örnek bir pano ile zamanlanmış raporu dışarı aktarıp başka bir deneme alanında açma olanağını incele.",
+ "check1": "Cihaz listesini şubelere ayırdım.",
+ "check2": "Örnek lisans tüketimini gördüm.",
+ "check3": "Aylık raporu tek şubeye süzdüm."
+}

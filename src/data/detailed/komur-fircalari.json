@@ -1,0 +1,14 @@
+{
+ "focus": "Cihazın üretim serisine göre yedek parça kodu",
+ "trial": "Kömür fırçaları için sipariş vermeden önce cihazın dış etiketindeki model adını ve tip kodunu kaydet. Yetkili servisin parça listesinde aynı modelin birden fazla üretim serisi olup olmadığını sor. Servisin belirlediği yedek parça numarasını satıcının ambalaj fotoğrafında ara. Son harfleri eksik ilanlar için tam kodu iste.",
+ "scenario": "Tek bir cihaz için parça alıyorsan servis teklifindeki takımın içeriğini ve fiyatını perakende kutuyla karşılaştır. Atölyede benzer isim taşıyan birkaç makine varsa her cihazın tip kodunu ayrı kaydet. Ortak yedek alınabilecek modelleri üreticinin çapraz referans tablosunda işaretlet.",
+ "mistake": "Yalnızca en ve kalınlığın aynı görünmesi uygunluğu belirlemeye yetmez. Satıcının verdiği boy bilgisinin hangi noktalar arasından ölçüldüğünü ve bağlantı parçalarının çizimini servise ilet. Daha önce kullanılmış bir parçanın kısalmış olabileceğini göz önünde bulundur.",
+ "cost": "Çift ambalaj ve servis teklifi",
+ "value": "Fotoğrafta yan yana görünen parçaların kaçının tek pakete dahil olduğunu öğren. Tutucu ve bağlantı elemanlarının satış biçimini sor. Servisin parça teminiyle birlikte verdiği işçilik bedelini kendi temin edeceğin parça seçeneğiyle kıyasla.",
+ "seller": "Bu takımın üretici kodunu ve cihazımın tip numarasının geçtiği uyumluluk belgesini gönderebilir misiniz?",
+ "question": "Eski parça kodu mağazada bulunmuyorsa nasıl ilerlerim?",
+ "answer": "Üreticiden yeni koda geçişi gösteren kayıt iste. Yeni takımın kapsadığı modelleri ve paket içeriğini siparişten önce servisle doğrula.",
+ "check1": "Tip numarasını etiketten aldım.",
+ "check2": "Takım kodunu servise doğrulattım.",
+ "check3": "Paketteki parçaları saydım."
+}

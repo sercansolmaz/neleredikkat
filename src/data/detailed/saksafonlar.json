@@ -1,0 +1,14 @@
+{
+ "focus": "Kendi ağızlığınla ses geçişleri ve tuş erişimi",
+ "trial": "Saksafonlar arasında deneme yaparken aynı tür çalgılarda kullanabildiğin tanıdık bir ağızlık ve kamışla başla. Önce rahatça çaldığın bir melodiyi hafif sesle çal. Ardından aynı cümleyi farklı bir oktavda tekrarla. Sesin başlamasında zorlandığın notaları, parmaklarının uzak kaldığı tuşları ve kullandığın ağızlığı not et.",
+ "scenario": "Okul topluluğuna katılacaksan öğretmeninden hangi partiye ihtiyaç olduğunu öğren. Alto ile tenor arasında karar verirken çalgıyı askıda tuttuğundaki dengeyi ve kutusuyla taşıma yükünü de düşün. Sahne için yedek çalgı arıyorsan alıştığın düzenden farklı olan yan tuşları hızlı bir pasajla dene.",
+ "mistake": "Farklı odalarda kaydedilmiş iki videodaki parlaklık farkını doğrudan gövde kaplamasına bağlama. Aynı odada, aynı uzaklıktan ve benzer ses düzeyinde kısa kayıtlar al. Çalarken duyduğun sesle kayıtta duyduğunu ayrı değerlendir.",
+ "cost": "Güderi kontrolü ve ilk ayar",
+ "value": "İkinci el çalgıda bir üflemeli çalgı ustasından güderileri, mekanik boşlukları ve boyun bağlantısını incelemesini iste. Önerilen işlerin bedelini kutu, askı ve ağızlık giderlerinden ayır. İlk ayar için randevu süresini öğren.",
+ "seller": "Denemede kullandığım boyun ve ağızlık satılacak çalgıyla birlikte mi geliyor, bakım kaydını görebilir miyim?",
+ "question": "Sessiz deneme odası bulamazsam neyi değerlendirebilirim?",
+ "answer": "Askı yüksekliğini ayarlayıp çalgının sağ başparmak desteğine ve avuç içi tuşlarına erişimini incele. Ses karşılaştırması için sakin bir saate randevu al.",
+ "check1": "Aynı melodiyi iki oktavda çaldım.",
+ "check2": "Yan tuşların konumunu denedim.",
+ "check3": "İlk ayar ücretini öğrendim."
+}

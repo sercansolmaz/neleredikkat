@@ -1,0 +1,14 @@
+{
+ "focus": "Başka bilgisayarda yazı tipleri ve medya oynatma",
+ "trial": "Sunum hazırlama yazılımı seçerken kendi işinden birkaç slaytlık bir deneme dosyası oluştur. Uzun bir Türkçe başlık, ince çizgili bir tablo, konuşmacı notları ve kısa bir video ekle. Sunumu farklı bir bilgisayara taşıyıp internet bağlantısı olmadan aç. Satır sonlarını ve videonun başlangıç anını karşılaştır.",
+ "scenario": "Müşteriye sonradan düzenleyeceği bir dosya teslim edeceksen alıcının kullandığı programda tabloya satır eklemeyi ve grafik verisini değiştirmeyi dene. Sahnede kendin anlatacaksan ikinci ekranda seyirci görüntüsünü açıp kendi ekranında notların, sonraki slaydın ve sürenin yerleşimini incele.",
+ "mistake": "Paylaşım bağlantısının sende açılması davetlinin dosyayı görebileceğini göstermez. Deneme için kişisel bilgi içermeyen bir kopyayı oturum açılmamış pencerede görüntüle. Yorum bırakma, kopyalama ve indirme seçeneklerinin hangi erişim düzeyinde etkin olduğunu not et.",
+ "cost": "Ekip düzenleme hakkı ve premium içerik",
+ "value": "Ücretli bir şablonda bulunan fotoğraf ve yazı tiplerinin dışa aktarımdaki koşullarını incele. Yalnızca yorum yapan kişilerle aktif düzenleyicilerin ücretlerini ayır. Üyelik sonrasında arşivdeki dosyaları hangi biçimde alabileceğini öğren.",
+ "seller": "Kurumsal yazı tipimizi yüklediğimizde bu fontun kurulu olmadığı bir bilgisayarda hangi dışa aktarım seçenekleri görünümü korur?",
+ "question": "Son anda değişen bir slaydı ekip içinde nasıl takip edebilirim?",
+ "answer": "Sürüm geçmişinde önceki başlığı bulup ayrı kopyaya geri yüklemeyi dene. Değişikliği yapan kişinin ve zamanın dosyada nasıl gösterildiğini incele.",
+ "check1": "Türkçe başlığı ikinci bilgisayarda açtım.",
+ "check2": "Çevrimdışı video oynatmayı denedim.",
+ "check3": "Konuşmacı ekranını projektörle karşılaştırdım."
+}

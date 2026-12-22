@@ -1,0 +1,14 @@
+{
+ "focus": "Sepet tabanı ve katlar arasındaki kullanılabilir yükseklik",
+ "trial": "Buharlı pişirici seçerken bir öğünde hazırladığın sebzeleri boş bir tabağa normal porsiyonlar hâlinde yerleştir. Tabağın kapladığı alanı ve en yüksek parçanın boyunu ölç. Adayın sepet iç çapıyla katlar arasındaki açıklığı karşılaştır. Ortada buhar kanalı veya çıkıntı varsa onun kapladığı payı hesaptan çıkar.",
+ "scenario": "Aynı öğünde birkaç çeşit sebze hazırlıyorsan sepetlerin tek başına kullanılabilmesini ve zamanlama seçeneklerini kılavuzdan öğren. Kâse içinde hazırladığın bir tarif varsa kendi kâsenin ölçülerini üreticinin izin verdiği kap türleriyle karşılaştır. Kapağın üstteki kaba değmeden kapanacağını doğrula.",
+ "mistake": "İlanın toplam litre değerini her kata eşit bölme. Alt ve üst sepetlerin enleri farklı olabilir. Her katın kullanılabilir ölçülerini, tutamaklarla birlikte dış genişliğini ve dolu sepetleri koyacağın tezgâhta gereken alanı ayrı not et. Dolap altındaki yerleşimi üretici talimatından kontrol et.",
+ "cost": "Yedek sepet ve temizleme gideri",
+ "value": "Damlama haznesi, ek kâse ve sepet tabanının kutuya dahil olduğunu teyit et. Makinede yıkanmasına izin verilen parçaları ayır. Üreticinin bakım için önerdiği malzemelerin bulunabilirliğini ve hazne yenileme fiyatını öğren.",
+ "seller": "Her sepetin düz taban ölçüsünü ve kapak kapalıyken en üstte kalan iç yüksekliği paylaşabilir misiniz?",
+ "question": "Sepetlerin iç içe saklanabildiğini nasıl doğrularım?",
+ "answer": "Satıcıdan parçaların kaldırılmaya hazır biçimde üst üste yerleştirildiği bir fotoğraf iste. Kapağın tutamağı dahil toplam yüksekliği dolap rafınla karşılaştır.",
+ "check1": "Bir öğünlük alanı ölçtüm.",
+ "check2": "Kâsenin sığacağı katı belirledim.",
+ "check3": "Damlama haznesini listede buldum."
+}

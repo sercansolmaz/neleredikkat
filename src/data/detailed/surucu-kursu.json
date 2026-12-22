@@ -1,0 +1,14 @@
+{
+ "focus": "Direksiyon dersinin fiili süresi",
+ "trial": "Sürücü kursundan sana uygun saatlerde hazırlanmış örnek bir ders takvimi iste. Her satırda başlangıç ve bitiş yerini, eğitmenle buluşma saatini ve direksiyonda geçireceğin süreyi ayrı işaretle. Derslerin arka arkaya mı yoksa farklı günlere mi planlandığını öğren. Kendi işe veya okula gidiş saatlerinle çakışanları çiz.",
+ "scenario": "Hafta içi çalışan biri için akşam dersine kayıt olmakla gerçekten akşam randevusu bulabilmek farklı deneyimlerdir. Değişken vardiyada çalışıyorsan sabit ders günleri yerine önceden tarih değiştirme imkanı daha önemli olabilir. Kursun son dönemdeki boş saatlerinden kimlik bilgisi içermeyen bir örnek istemek yoğunluğu anlamanı kolaylaştırır.",
+ "mistake": "İlandaki ders sayısını doğrudan direksiyon başında geçirilen süreye çevirmek, buluşma yerine ulaşım veya bekleme payını gözden kaçırabilir. Eğitimin hangi bölümünün birebir verildiğini sözleşme öncesinde sor.",
+ "cost": "Ek ders ve telafi ücreti",
+ "value": "Aynı sınıf ve araç türü için iki ayrı teklif al. Pakete dahil dersleri, ek ders almak istersen uygulanacak bedeli ve program değişikliği ücretini ayrı yaz. Kurs tarafından iptal edilen bir randevunun hangi tarihte telafi edilebildiğini de fiyatla birlikte değerlendir.",
+ "seller": "Tercih ettiğim zaman aralığı dolu olursa bana hangi alternatif günleri sunabiliyorsunuz ve eğitmen değişiyor mu?",
+ "question": "Kurs merkezinin evime yakın olması neden tek başına yeterli olmayabilir?",
+ "answer": "Kayıt ofisi ile uygulama derslerinin başladığı nokta farklı olabilir. Her derste gideceğin gerçek buluşma yerini haritada bul. Son dersin bitiş saatinde eve döneceğin ulaşım seçeneğini de kontrol et.",
+ "check1": "Ders takvimini çalışma saatlerimle karşılaştırdım.",
+ "check2": "Buluşma yerini ve birebir ders süresini öğrendim.",
+ "check3": "Telafi ve ek ders bedellerini yazılı aldım."
+}

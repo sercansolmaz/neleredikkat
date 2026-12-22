@@ -1,0 +1,14 @@
+{
+ "focus": "Kart yuvası ve bilgisayara aktarım süresi",
+ "trial": "Kart okuyucu seçmek için kullandığın hafıza kartlarının ön ve arka yüzlerindeki seri adlarını oku. Farklı boydaki kartların hangisi için doğrudan yuva, hangisi için adaptör gerektiğini belirle. Bilgisayarında açık kalan bağlantı noktalarını ve okuyucu takıldığında yan girişlere düşen boşluğu ölç.",
+ "scenario": "Etkinlik fotoğraflarını birden fazla karttan alıyorsan her yuvanın aynı anda ayrı sürücü olarak göründüğünü gösteren bir örnek iste. Telefonda birkaç fotoğraf seçip göndereceksen dosya yöneticisinin kartı açabildiğini ve önizlemeleri oluşturabildiğini dene. Kılıfın bağlantı ucuna engel olup olmadığına bak.",
+ "mistake": "Kutudaki en yüksek hızı her kartla bekleme. Kendi kart serinle benzer dosyalardan oluşan bir klasörü aynı bilgisayara kopyalayan örnekleri karşılaştır. Tek büyük video ve çok sayıda küçük fotoğraf için süreleri ayrı not et. Hedef diskin aynı kaldığından emin ol.",
+ "cost": "Ek adaptör ve kablo değişimi",
+ "value": "Okuyucunun gövdesine sabit kısa kablonun masandaki konumuna uygunluğunu değerlendir. Çıkarılabilir kablolu bir modelde kutudaki uçları ve desteklenen aktarım biçimini öğren. Farklı cihazlar için gerekebilecek dönüştürücüleri listele.",
+ "seller": "Bu iki yuvaya aynı anda kart takıldığında klasörleri birbirinden bağımsız açabildiğinizi gösterebilir misiniz?",
+ "question": "Bir çekim sonunda bekleme süresini nasıl tahmin edebilirim?",
+ "answer": "Tipik bir kartının dolu kısmına yakın büyüklükte örnek bir klasör seç. Kopyalama işleminin tamamlanma süresini ölçüp günlük kart sayını hesaba kat.",
+ "check1": "Kart serilerimi listeledim.",
+ "check2": "Yuva kullanımını birlikte denedim.",
+ "check3": "Örnek klasörün aktarımını ölçtüm."
+}

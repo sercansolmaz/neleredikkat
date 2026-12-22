@@ -1,0 +1,14 @@
+{
+ "focus": "Açılma yayı ve kapalı durumdaki çıkıntı",
+ "trial": "Duvara katlanır masa için duvarda ayırdığın bölüme tablanın kâğıt modelini as. Açılma yönünü ürün çiziminden öğren. Açık durumdaki derinliği zeminde işaretledikten sonra sandalyeni getir. Masanın karşısındaki kapı ve dolaplar için kalan alanı ölç. Duvar uygunluğunu montaj uzmanına değerlendirt.",
+ "scenario": "Dar bir koridorda kısa süreli çalışma köşesi oluşturacaksan masa kapandığında kilit ve tutamağın duvardan ne kadar taştığını incele. Mutfakta iki kişilik yemek alanı planlıyorsan alttaki desteklerin oturan kişilerin dizlerine denk gelip gelmediğini ölçü çiziminden kontrol et.",
+ "mistake": "Yalnızca tabla ölçüsüne odaklanınca üst dolap veya pencere eşiğiyle çakışmayı gözden kaçırabilirsin. Açılış boyunca mekanizmanın geçtiği bölgeyi gösteren bir video iste. Kabloları olan ekipmanı masayı kapatmadan önce nereye kaldıracağını düşün.",
+ "cost": "Keşif, montaj ve depolama",
+ "value": "Üreticinin belirttiği kullanım koşullarını montaj firmasına göster. Keşif ve işçilik dahil fiyat al. Çalışma sonunda kaldırman gereken eşyalar için ek bir raf gerekecekse kapalı dolaplı sürümle toplam maliyeti karşılaştır.",
+ "seller": "Kapalı halde en dış noktanın duvara mesafesini ve açık konumda destekler arasındaki net genişliği paylaşabilir misiniz?",
+ "question": "Hangi masa yüksekliğini istemeliyim?",
+ "answer": "Önce kullanacağın sandalyede rahat çalıştığın bir yüzeyin yerden yüksekliğini ölç. Üreticinin izin verdiği yerleşim aralığını ve desteklerin kalınlığını kurulum ekibiyle birlikte değerlendir.",
+ "check1": "Açık tablayı zeminde işaretledim.",
+ "check2": "Kapalı çıkıntıyı geçişle karşılaştırdım.",
+ "check3": "Duvarı uzmana değerlendirttim."
+}

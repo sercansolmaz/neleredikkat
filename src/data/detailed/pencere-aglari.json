@@ -1,0 +1,14 @@
+{
+ "focus": "Aracın arka cam çerçevesi ve kapı biçimi",
+ "trial": "Araç için pencere ağları ararken marka ve modelin yanına kasa tipini, üretim yılını ve kapı sayısını yaz. Park hâlindeki aracın arka yan camını çerçevesiyle birlikte fotoğrafla. Camın alt kenarını, en yüksek bölümünü ve arka köşedeki eğimi ölç. Satıcının araç şablonuyla ölçüm noktalarını karşılaştır.",
+ "scenario": "Kamp alanında park etmiş araçta kullanmak üzere bir ağ düşünüyorsan kapının üst bölümünü saran modellerin dış çerçeveye göre ölçüsünü iste. Camın içine oturan özel kesimde ise yan taraftaki küçük sabit camın ayrı bir parça gerektirip gerektirmediğine bak. Kullanım koşullarını araç ve ürün kılavuzlarından doğrula.",
+ "mistake": "Aynı model adındaki sedan ve hatchback araçların arka kapılarını eş kabul etme. Ürün kodunun kapsadığı kasa neslini ve makyaj dönemini kontrol et. Sağ ve sol tarafların aynalı kesilip kesilmediğini gerçek ürün fotoğrafından gör.",
+ "cost": "Yan cam takımı ve saklama kılıfı",
+ "value": "Paket içeriğini cam sayısına göre çıkar. Bazı görsellerde gösterilen küçük yan parçaların ayrıca ücretlendirilip ücretlendirilmediğini sor. Çerçeveli ağı kaldıracağın bagaj cebinin boyunu öğrenip taşıma çantasıyla karşılaştır.",
+ "seller": "Aracımla aynı kasa tipinde arka kapı ağının köşelere nasıl oturduğunu ve paketin bütün parçalarını gösterebilir misiniz?",
+ "question": "Katlandığında eski biçimine dönmesi için neye bakmalıyım?",
+ "answer": "Üreticinin saklama çiziminde çerçevenin katlanıp katlanmadığını incele. Düz taşınması gereken bir ürünse tam boy saklama alanı planla.",
+ "check1": "Arka kapının eğimini ölçtüm.",
+ "check2": "Kasa kodunu satıcıya bildirdim.",
+ "check3": "Sabit cam parçasını sordum."
+}

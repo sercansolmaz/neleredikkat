@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak boşluğu ve ışığın kenarlara dağılımı",
+ "trial": "Akvaryum aydınlatması seçerken tankın dış boyuyla birlikte ışık ünitesinin oturacağı iki kenar arasını ölç. Kapak açıldığında filtre borularının ve orta desteğin nerede kaldığını çiz. Aday modelin ayak ayar aralığını ve dışarıya taşan kumanda bölümünü bu çizime yerleştir. Kurulum uyumunu uzman mağazadan teyit et.",
+ "scenario": "Geniş bir akvaryumda ön sıradaki bitkilerle arka köşelere düşen ışığı karşılaştırabilmek için benzer ölçüde bir sergi tankı gör. Kapaklı küçük bir düzende ise yemleme kapağının ve bakım açıklığının kullanılabilir kalmasına odaklan. Canlılarına uygun aydınlatma ihtiyacını akvaryum uzmanıyla değerlendir.",
+ "mistake": "Yalnızca ürünün uzunluğunu dikkate alırsan ışık veren bölümün nerede başlayıp bittiğini gözden kaçırabilirsin. Gövdenin uçlarındaki boş kısımları ve üreticinin dağılım çizimini incele. Tanıtım fotoğraflarında aynı tankın farklı kamera ayarlarıyla çekilmiş olabileceğini düşün.",
+ "cost": "Kumanda modülü ve uyumlu ayak",
+ "value": "Günlük program gereksinimini önce yaz. Bu ayarların standart kumandada mı yoksa ayrıca satılan modülde mi olduğunu öğren. Destek ayaklarını ve gerekli güç ünitesini toplam fiyata dahil et.",
+ "seller": "Tankımın eni ve derinliğine yakın ölçülerde ışık dağılımını gösteren bir örnekle ayak ölçülerini paylaşabilir misiniz?",
+ "question": "Programı tekrar girmek gerekip gerekmediğini nasıl öğrenirim?",
+ "answer": "Saati ve seçili programı cihazın mı uygulamanın mı sakladığını sor. Bağlantı kesintisinden sonra nasıl davrandığını anlatan kılavuz bölümünü incele.",
+ "check1": "Kapak hareketini çizimde gösterdim.",
+ "check2": "Işık veren bölümün boyunu öğrendim.",
+ "check3": "Kumanda paketini kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Keşif raporundan kış ve yaz giderlerine",
+ "trial": "Isı pompası için teklif alırken evin kat planını, yalıtım bilgilerini ve son bir yılın enerji tüketimlerini yetkin proje uzmanıyla paylaş. Hangi odaların hangi saatlerde kullanıldığını ekle. Aday firmalardan aynı iç ortam hedefleri ve iklim koşulları için ısı kaybı değerlendirmesiyle birlikte yerinde keşif raporu iste.",
+ "scenario": "Mevcut bir evi yeniliyorsan radyatörlerin, boru sisteminin ve elektrik altyapısının uygunluğunu ilgili uzmanlara değerlendirt. Yeni yapıda sıcak su ve soğutma ihtiyacının projede nasıl karşılandığını sor. Dış ünite yerleşimi için komşu alanları ve servis erişimini keşifte gündeme getir.",
+ "mistake": "Katalogdaki tek verim rakamını yıllık fatura tahmini sanma. Firmaların hangi dış hava koşullarını ve çalışma sıcaklıklarını temel aldığını öğren. Yardımcı ekipman tüketiminin tahmine girip girmediğini sor. Teklifte verilen sonuçları aynı varsayımlar üzerinden uzmanla karşılaştır.",
+ "cost": "Altyapı uyarlaması ve bakım",
+ "value": "Cihaz bedeli, tesisat değişikliği, elektrik işleri, uzman kurulum ve ilk çalıştırmayı ayrı listele. Planlı bakımın hangi aralıkta ve hangi bedelle verildiğini öğren. Hesabına dahil edilmeyen ek işleri belirsiz bırakma.",
+ "seller": "Keşif raporunda kullanılan iklim varsayımlarını ve aylık tüketim tahminine giren bütün ekipmanları paylaşabilir misiniz?",
+ "question": "Farklı kapasite önerileri aldığımda ne sorabilirim?",
+ "answer": "Oda bazındaki hesapları ve kullanım hedeflerini her firmadan yazılı iste. Sıcak su ihtiyacı ile yedek kapasite için yapılan varsayımları bağımsız uzmanla gözden geçir.",
+ "check1": "Tüketim kayıtlarını hazırladım.",
+ "check2": "Keşif varsayımlarını karşılaştırdım.",
+ "check3": "Altyapı bedelini ayırdım."
+}

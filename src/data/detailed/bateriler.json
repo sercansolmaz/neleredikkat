@@ -1,0 +1,14 @@
+{
+ "focus": "Çalarken gereken alan ve setten eksik çıkan parçalar",
+ "trial": "Bateriler arasında seçim yaparken odaya yalnızca davulların çaplarını çizme. Mağazada oturduğun tabureyi, ayak pedallarını ve en dıştaki zil sehpasını da kapsayan bölgeyi ölç. Bagetleri normal çalma konumunda hareket ettirdiğinde duvar ve raflara kalacak mesafeyi düşün.",
+ "scenario": "Evde kulaklıkla çalışmak için elektronik set bakıyorsan modülün sesini kapattırıp pedalların ve pedlerin odada çıkardığı sesi dinle. Prova odasında akustik set kullanacaksan mekânda mevcut zil ve sehpa listesini öğren. Kendi ekipmanınla birlikte neleri taşıman gerektiğini hesapla.",
+ "mistake": "Set fotoğrafındaki tabureyi, trampeti, zilleri ve ayak pedallarını paket listesinde tek tek bul. Bazı teklifler yalnızca belirli davul gövdelerini kapsayabilir. Elektronik seçenekte kulaklık ve ses çıkışı için gereken parçaları ayrıca doğrula.",
+ "cost": "Sehpalar ve yedek yüzeyler",
+ "value": "Deneme sırasında rahat ettiğin kurulumun parça listesini görevliyle çıkar. Sık kullandığın yüzey için yedek deri veya ped fiyatını öğren. Çalışma odasına bırakmayacağın bir sette taşıma çantalarını ve nakliyeyi de bütçele.",
+ "seller": "Fotoğraftaki düzeni kurmak için ayrıca almam gereken parçaları ve tabure dahil kullanılan zemin ölçüsünü yazabilir misiniz?",
+ "question": "Kısa bir mağaza denemesi için ne çalabilirim?",
+ "answer": "Alışık olduğun basit bir ritmi ve kısa bir geçişi tekrarla. Omuzlarını gereksiz yere uzatmadan zillere erişebildiğini ve pedalların yerleşimini öğretmeninle değerlendir.",
+ "check1": "Tabureyle birlikte alanı ölçtüm.",
+ "check2": "Zilleri paket listesinde buldum.",
+ "check3": "Aynı ritmi farklı setlerde denedim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kendi çamaşır yüküne göre yıkama maliyeti",
+ "trial": "Bebek deterjanı için iki farklı paketi karşılaştırırken çamaşırları genelde hangi büyüklükte grupladığını not et. Makinenin tam kapasitesiyle günlük kullandığın yükü birbirinden ayır. Ürün üzerindeki miktar çizelgesinde kendi yüküne, su sertliğine ve kir düzeyine karşılık gelen satırı bul. Ölçü kabındaki çizgilerin bu miktarı gösterdiğini kontrol et.",
+ "scenario": "Küçük giysileri sık yıkıyorsan küçük yükler için üreticinin verdiği seçenekleri incele. Havlu ve çarşafları toplu yıkıyorsan bu yük için gereken miktarı ayrı hesapla. İki tür yıkamanın haftalık sayısını kullanarak paketin ne kadar sürede biteceğini tahmin et.",
+ "mistake": "Etiketin önündeki yıkama sayısını bütün programlara uygulama. Bu değerin hangi yük üzerinden hesaplandığını arka etiketten öğren. Koku tercihin varsa ürün adındaki yumuşaklık ifadelerinden sonuç çıkarmadan içerik ve parfüm açıklamasını oku. Kumaş bakım etiketlerini ayrıca karşılaştır.",
+ "cost": "Ölçü kabı ve dolum paketi",
+ "value": "Ambalajdaki toplam miktarla çizelgedeki tek yıkama miktarını aynı birime getir. Birbirine bölerek yaklaşık yıkama sayısını bul. Paket bedelini çıkan sayıya bölüp yedek dolumla karşılaştır. Dolum ambalajının kendi ölçü aparatı olup olmadığını sor.",
+ "seller": "Bu boyun güncel doz tablosunu ve kapağın içindeki ölçü işaretlerini birlikte gösterebilir misiniz?",
+ "question": "Daha büyük şişenin evde kullanımı kolay olur mu?",
+ "answer": "Şişenin sap konumunu ve dolap içindeki yüksekliğini kontrol et. Dolu ağırlığıyla ölçü kabına dökmek için ayıracağın alanı da değerlendir.",
+ "check1": "Günlük yük miktarını belirledim.",
+ "check2": "Etiketteki uygun satırı buldum.",
+ "check3": "Yıkama başına fiyatı hesapladım."
+}

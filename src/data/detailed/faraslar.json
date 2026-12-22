@@ -1,0 +1,14 @@
+{
+ "focus": "Zemine oturan ön dudak ve süpürge genişliği",
+ "trial": "Faraşlar arasında karar vermek için evdeki süpürgenin kıllarının en dış iki noktası arasını ölç. Mağazada faraşı düz bir zemine koyup ön kenar boyunca ışık geçen bir boşluk olup olmadığına bak. Görevlinin izniyle küçük kâğıt parçalarını içeri doğru süpür. Kaldırdığında parçaların ağızdan geri kayıp kaymadığını izle.",
+ "scenario": "Mutfağın dar bir çekmecesinde saklayacağın el faraşında fırça sapının gövdeye nasıl geçtiğini dene. Uzun saplı modelde ayakta dururken sapı tuttuğun seviyeyi ve haznenin yere geliş açısını değerlendir. Döner hazne varsa çöp kutusuna boşaltırken tutacağın yönü kontrol et.",
+ "mistake": "Dış genişliği süpürgeye uygun görünse bile iki yan duvarın içeri kıvrılması ağız açıklığını daraltabilir. Taraklı modellerde dişler arasındaki aralığı mevcut süpürgenin kıl demetleriyle karşılaştır. Ön lastiğin köşelerinde kalkma veya bükülme olup olmadığına bak.",
+ "cost": "Yedek dudak ve duvar askısı",
+ "value": "Ön kenar yıpranırsa lastiğin bağımsız yenilenebilmesini ve parça fiyatını sor. Süpürgeyle birlikte sunulan setlerde sap uzunluklarının birbirine uyduğunu kontrol et. Dikey saklama aparatı için kapı arkasında gereken boşluğu ölç.",
+ "seller": "Faraşın iki yan duvarı arasındaki net ağız genişliğini ve lastiğin yandan görünüşünü paylaşabilir misiniz?",
+ "question": "Uzun saplı faraş dik durduğunda ne kadar yer tutar?",
+ "answer": "Hazne kapanmışken en dıştaki çıkıntıları dahil ederek derinliği ölçtür. Fırça da takılıyken ağırlığın hangi tarafa geldiğini teşhir örneğinde gör.",
+ "check1": "Süpürge başlığını ölçtüm.",
+ "check2": "Ön kenarı zeminde inceledim.",
+ "check3": "Haznenin kapanışını denedim."
+}

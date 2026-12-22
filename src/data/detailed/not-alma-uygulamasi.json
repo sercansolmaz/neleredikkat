@@ -1,0 +1,14 @@
+{
+ "focus": "Bir notun ekleriyle birlikte dışarı taşınması",
+ "trial": "Not alma uygulaması denemesinde başlıklı bir metin oluştur. İçine küçük bir tablo, kendi çizimin, bir belge eki ve başka bir nota bağlantı ekle. Aynı kaydı telefondan düzenle. Sonra klasörü dışarı aktarıp uygulamadan bağımsız bir görüntüleyicide aç. Türkçe dosya adlarını ve eklerin bulunduğu yolları kontrol et.",
+ "scenario": "Ders notlarında el yazısı kullanıyorsan bir sayfaya küçük kenar notları ekleyip büyütüldüğünde nasıl göründüğünü incele. İş toplantıları için klavyeyle yazıyorsan geçen haftaki bir kararı tarih, kişi yerine temsili bir ad ve kısa bir anahtar sözcükle aramayı dene. Paylaşım ayarlarını örnek bir hesapla incele.",
+ "mistake": "Çevrimdışı okuma seçeneğinin her eki otomatik olarak sakladığını düşünme. İnterneti kapatıp daha önce açmadığın bir belgeyi dene. İki cihazda aynı notun farklı bölümlerini değiştirdiğinde bağlantı geri gelince hangi sürümlerin korunduğuna bak.",
+ "cost": "Cihaz sayısı ve arşiv kotası",
+ "value": "Yeni bir deftere aktardığın örneğin kapladığı alanı ölç. Aylık yükleme sınırıyla toplam depolama alanını ayrı incele. Yıllık abonelikte kaç cihazı bağlayabileceğini ve geçmiş sürümlere dönüşün hangi pakette olduğunu öğren.",
+ "seller": "Hesabımdaki bütün notları başlıkları, etiketleri ve ekleriyle birlikte hangi biçimlerde toplu olarak indirebilirim?",
+ "question": "Arama kalitesini nasıl kıyaslayabilirim?",
+ "answer": "Bir kelimeyi başlıkta, metinde ve resim olarak eklenmiş bir sayfada ayrı dene. Sonuç listesinde hangi kaydın bulunduğunu ve eşleşmenin gösterilip gösterilmediğini not et.",
+ "check1": "Ekli notu başka uygulamada açtım.",
+ "check2": "Çevrimdışı belgeyi denedim.",
+ "check3": "Eski sürümlere erişimi kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Pedal sisteminden yürüyüş mesafesine ayakkabı seçimi",
+ "trial": "Bisiklet ayakkabısı bakarken pedalın tam modelini ve kullandığın bağlantı parçasının kodunu bisiklet mağazasına ilet. Ayakkabının tabanındaki bağlantı düzeniyle uyumunu uzmana doğrulat. Mağaza denemesine sürüş çorabını götürüp iki ayağını da ölçtür. Ön kısmın genişliğini ve topukta kalan boşluğu ayrı değerlendir.",
+ "scenario": "Şehir içinde sık sık bisikletten iniyor ve istasyona kadar yürüyorsan bağlantı parçasının tabandan ne kadar çıktığını aynı sistemin takılı olduğu örnekte incele. Uzun parkurlarda ayağındaki sıkılığı ara sıra değiştirmek istiyorsan kapama mekanizmasının küçük ayarlara ne ölçüde izin verdiğini mağazada dene.",
+ "mistake": "Günlük spor ayakkabında kullandığın numaraya doğrudan sipariş verme. Markanın tablosunda ayak uzunluğuyla kalıp genişliğinin nasıl belirtildiğini oku. Aynı numaranın geniş sürümü varsa iki çifti de aynı çorapla karşılaştır.",
+ "cost": "Bağlantı parçası ve değişebilir kapama",
+ "value": "Pedal setinden çıkan parçaların listesini kontrol et. Aynı parçayı ikinci kez alma. Uzman montajı, yedek kapama teli veya toka ve varsa değiştirilebilir topuk parçasını toplam bütçeye ekle.",
+ "seller": "Bu taban pedal modelimle hangi bağlantı parçası üzerinden eşleşiyor ve o parça kutuda var mı?",
+ "question": "İnternetten siparişte deneme koşullarını neden önceden sormalıyım?",
+ "answer": "Bağlantı parçalarının takılması tabanda iz bırakabilir. Beden denemesini hangi aşamada yapabileceğini ve değişim için mağazanın hangi koşulları aradığını öğren.",
+ "check1": "Pedal kodumu mağazaya götürdüm.",
+ "check2": "Kalıpları sürüş çorabıyla karşılaştırdım.",
+ "check3": "Kapama mekanizmasının yedeğini sordum."
+}

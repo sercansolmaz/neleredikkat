@@ -1,0 +1,14 @@
+{
+ "focus": "Bitki grupları ve gerçek hat uzunluğu",
+ "trial": "Sulama sistemleri için bahçeyi veya balkonu üstten çiz. Su kaynağını, saksı gruplarını ve farklı yükseklikteki alanları işaretle. Her bir hattın izleyeceği yolu köşe dönüşleriyle birlikte ölç. Her saksının konumunu ekleyip ana hattan ne kadar uzağa uzanılacağını yaz. Bu çizimi kurulum firmasına ilet.",
+ "scenario": "Mevsime göre saksıların yerini değiştiriyorsan ayrılabilen kolları ve ek bağlantıların bulunabilirliğini sor. Sabit bir bahçede çim alanla yükseltilmiş sebze yataklarının ihtiyaçlarını bahçe uzmanıyla ayrı değerlendir. İki bölgenin programlarını birbirinden bağımsız değiştirmeyi örnek kontrol ekranında dene.",
+ "mistake": "Kutudaki toplam hortum boyunun tek bir hatta kullanılabileceğini varsayma. Su kaynağının ölçümlerini ve arazi farklarını uygulayıcıya bildir. Üreticinin belirttiği hat sınırlarıyla projenin uyumunu doğrulat. Bağlantı sayısını hesaplarken köşeleri ve kapatılacak uçları unutma.",
+ "cost": "Kontrol ünitesi ve sezon sonu hizmeti",
+ "value": "Hazır paketleri çizimdeki her hattın parça listesiyle karşılaştır. Zamanlayıcı, filtre ve bağlantı aksesuarlarını ayrıca fiyatlandır. Uzun süre evde olmayacağın dönem için bakım ziyaretlerini ve sezon sonunda gereken hizmeti teklife eklet.",
+ "seller": "Çizimime göre kaç bağımsız bölge öneriyorsunuz ve her bölgede kutu dışından alınacak parçalar hangileri?",
+ "question": "Balkonda geçişe engel olacak noktaları nasıl belirlerim?",
+ "answer": "İşaretlediğin hatları zeminde geçici bir iple canlandır. Kapının açıldığı yerleri ve saksıları hareket ettirirken kullandığın alanları işaretleyip uygulayıcıyla alternatif güzergâh konuş.",
+ "check1": "Dönüşleri hat uzunluğuna ekledim.",
+ "check2": "Saksıları ihtiyaçlarına göre grupladım.",
+ "check3": "Bölge programlarını ayrı denedim."
+}

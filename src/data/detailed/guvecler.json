@@ -1,0 +1,14 @@
+{
+ "focus": "Porsiyon hacmi ve kapakla birlikte fırına sığma",
+ "trial": "Güveçler arasından seçim yaparken en sık hazırladığın tarifin malzemelerini hangi büyüklükte bir kapta topladığını düşün. Satıcıdan kabın ağız hizasına kadar olan hacmiyle tavsiye edilen kullanılabilir hacmini ayrı iste. Fırınındaki raf açıklığını ölçüp kapak tutamağı dahil toplam yüksekliği kontrol et.",
+ "scenario": "Herkese ayrı porsiyon servis edeceksen küçük kapların taban çapını kâğıda çizip tepsine diz. Kulpların yan yana geldiği noktaları hesaba kat. Tek büyük güveçle sofraya çıkacaksan boş kabın ağırlığını ve masadaki servis alanını ölç. Kapak için ayıracağın yeri unutma.",
+ "mistake": "Toprak görünümüne bakıp kabın her ocakta ve fırında kullanılabildiğini varsayma. Üreticinin izin verdiği kullanım yerlerini ve bakım açıklamalarını oku. Yalnızca sunum için üretilen dekoratif kapları pişirme kabından ayır.",
+ "cost": "Kapak ve tekli yedek",
+ "value": "Takımda belirtilen parça sayısına kapakların dahil edilip edilmediğini öğren. Küçük kaplardan biri kırılırsa aynı ölçüyü tek başına alıp alamayacağını sor. Nakliye sırasında hasar için satıcının sunduğu destek koşullarını incele.",
+ "seller": "Kulplar dahil dış genişliği, boş ağırlığı ve üreticinin belirttiği kullanılabilir hacmi paylaşabilir misiniz?",
+ "question": "Üst üste saklamak için hangi ölçüyü istemeliyim?",
+ "answer": "İç içe geçmeye uygun modellerde iki kabın birlikte yüksekliğini iste. Araya konması önerilen koruyucu parçaları ve ayrı saklanacak kapakları raf planına dahil et.",
+ "check1": "Kapaklı yüksekliği fırınla karşılaştırdım.",
+ "check2": "Porsiyonları tepsiye çizdim.",
+ "check3": "Kabın kullanım açıklamasını okudum."
+}

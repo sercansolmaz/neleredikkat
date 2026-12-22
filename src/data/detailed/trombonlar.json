@@ -1,0 +1,14 @@
+{
+ "focus": "Kulis erişimi ve aynı ezgide geçiş hissi",
+ "trial": "Trombonlar için öğretmeninle kısa bir deneme planı hazırla. Çaldığınız repertuvardan yakın ve uzak kulis konumları arasında geçen bir cümle seç. Mağazada uygun bulunan modelleri aynı oturuşla dene. Uzak bölümlere erişirken omzunun ve bileğinin konumunu öğretmeninle değerlendir. Kullanacağın çalgı türünü orkestranın beklentileriyle eşleştir.",
+ "scenario": "Okula her gün çalgıyla gidiyorsan kutunun boyunu, askı konumunu ve kılıfın toplu taşımada kapladığı alanı karşılaştır. Prova salonunda belirli bir ses grubuna katılacaksan aynı pasajı bir arkadaşın çalarken uzaktan da dinle. Mevcut ağızlığının uyumunu mağazadaki uzmana sor.",
+ "mistake": "Parlak yüzeyi kulisin iyi durumda olduğuna işaret sayma. Özellikle ikinci el bir adayda boruların ve varsa ek mekanizmanın durumunu üflemeli çalgı teknisyenine incelet. Eldeki servis belgeleriyle yakın dönemde istenen işleri karşılaştır.",
+ "cost": "Kutu ve atölye değerlendirmesi",
+ "value": "Ağızlık, sert kutu ve taşıma askısının toplamını çıkar. İlk uzman kontrolünü ve gerekiyorsa yapılacak işlemleri fiyatlandır. Öğrenci kiralamasında farklı bir modele geçtiğinde kalan sürenin nasıl aktarıldığını sor.",
+ "seller": "Denediğim çalgının tam model kodu, birlikte gelen ağızlığın ölçüsü ve kutu dahil taşıma ağırlığı nedir?",
+ "question": "Kısa bir provadan sonra neyi not edebilirim?",
+ "answer": "Geçişlerde rahat ettiğin bölümleri, çalgının eldeki dengesini ve öğretmeninin duyduğu ses farkını ayrı yaz. Son karardan önce aynı pasajı benzer koşullarda tekrar et.",
+ "check1": "Kulis erişimini öğretmenimle denedim.",
+ "check2": "Ağızlık ölçüsünü doğruladım.",
+ "check3": "Kutunun taşıma ağırlığını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kirli sakal için ara kademeler ve tarak genişliği",
+ "trial": "Sakal şekillendirici alırken berberinden yanak ve çene için kullandığı uzunlukları öğren. Aday modelin ayar tablosunda bu iki değeri bul. Aralarında kaç geçiş seçeneği olduğunu incele. Tarak çıkarıldığında yazan en kısa değerle tarak takılıyken başlayabileceğin ilk ayarı ayrı not et.",
+ "scenario": "Sakalını sürekli aynı boyda tutuyorsan ayarın tekrar açılışta korunması sana zaman kazandırabilir. Bıyık ve favorilerde farklı genişlikler arıyorsan ince başlığın gerçek enini ve hangi pakete dahil olduğunu öğren. Mağazada kapalı örneğin tutuşunu ve ayar tekerinin yerini dene.",
+ "mistake": "Kutuda çok sayıda başlık bulunmasını küçük uzunluk farkları seçebileceğin şeklinde yorumlama. Uzunluklar birkaç tarağa bölünmüşse en sık kullandığın aralıkta tarak değiştirmen gerekip gerekmediğini kontrol et.",
+ "cost": "Yedek tarak ve şarj aparatı",
+ "value": "Kırıldığında ayar tarağının tek başına satın alınabildiğini doğrula. Şarj standı gerektiren cihazda seyahat için ikinci kablo veya adaptör maliyetini araştır. Pil değişimi için servis seçeneği varsa fiyatını sor.",
+ "seller": "Yanak ve çene için istediğim uzunluklar aynı tarakta seçilebiliyor mu ve o tarağın parça kodu nedir?",
+ "question": "Yıkanabilir başlık ifadesi hangi parçayı anlatır?",
+ "answer": "Üreticinin bakım bölümündeki çizimde hangi parçaların ayrıldığını ve hangi bölümler için temizlik açıklaması verildiğini incele. Başlığa ait bilgiyi gövdenin tamamına uygulama.",
+ "check1": "Yanak ve çene boylarını yazdım.",
+ "check2": "Tarak kademelerini tabloda buldum.",
+ "check3": "Şarj aparatının içeriğini öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Anahtar tarafındaki soketler ve bilgisayar uçları",
+ "trial": "KVM kabloları ararken anahtarın arkasındaki tek bir bilgisayara ayrılan giriş grubunu fotoğraflayıp model etiketini kaydet. Kablonun anahtara giden ucuyla bilgisayar tarafında ayrılan uçları ürün çiziminde farklı renklerle işaretle. Mevcut çalışan kablonun üzerindeki parça kodunu da karşılaştır.",
+ "scenario": "Masaüstü bilgisayarda ekran kartıyla USB girişleri kasanın uzak köşelerindeyse ayrılan kolların uzunluğunu ölç. Dizüstü bilgisayarda bir bağlantı istasyonu kullanıyorsan görüntünün hangi çıkıştan geldiğini belirle. İstasyonla anahtar arasındaki mesafeye kapağın açılacağı hareket payını da ekle.",
+ "mistake": "Benzer biçimde görünen çok pinli fişleri eşdeğer sayma. Üreticinin kablo tablosunda anahtarın tam modelini ve varsa donanım sürümünü ara. Görüntüye ek olarak klavye, fare ve ses bağlantılarının hangilerinin tek demette taşındığını doğrula.",
+ "cost": "Bilgisayar başına kablo takımı",
+ "value": "İlandaki paketin bir bilgisayarı mı tüm girişleri mi kapsadığını say. Birden çok masaya ulaşacaksan her hat için gereken uzunluğu ayrı çıkar. Özel uçlu kabloya ihtiyaç duyan cihazlarda yedek takımın bulunabilirliğini araştır.",
+ "seller": "Bu parça numarasıyla desteklenen anahtarları ve bilgisayar tarafındaki ayrım noktasından sonraki kol uzunluklarını paylaşır mısınız?",
+ "question": "Monitörümün yenileme hızını koruyabilir miyim?",
+ "answer": "İstediğin çözünürlükle yenileme hızını birlikte yaz. Anahtarın, kablonun ve kullandığın dönüştürücünün aynı görüntü biçimini desteklediğini ürün belgelerinden karşılaştır.",
+ "check1": "Anahtarın giriş grubunu fotoğrafladım.",
+ "check2": "Kasa üzerindeki mesafeyi ölçtüm.",
+ "check3": "Kablo kodunu tabloda buldum."
+}

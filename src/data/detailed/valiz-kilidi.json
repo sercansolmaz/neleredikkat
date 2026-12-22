@@ -1,0 +1,14 @@
+{
+ "focus": "İki fermuar ucunun aynı anda sığdığı boşluk",
+ "trial": "Valiz kilidi seçerken fermuarları bir araya getirip uçlardaki deliklerin nasıl hizalandığına bak. En dar açıklığı ve üst üste gelen iki parçanın kalınlığını ölç. Kilidin metal halkasının çapıyla halkanın içeride bıraktığı kullanılabilir yüksekliği ayrı ayrı iste. Mağazada boş valizinle uyumu dene.",
+ "scenario": "Birbirine yakın duran iki küçük fermuar ucu için kısa gövdeli bir seçenek yeterli olabilir. Çantada kulakçıkların arasına taşıma sapı giriyorsa esnek bağlantılı bir modelin erişimini değerlendir. Kilit takıldığında sallanan gövdenin çekçek sapına denk gelip gelmediğini kontrol et.",
+ "mistake": "Kilit gövdesinin toplam genişliğini fermuarların geçeceği açıklıkla karıştırma. Kalın kauçuk kaplamalı fermuar uçlarında dış ölçü yanıltıcı olabilir. Valizin körüğünü açıp kapatırken ana bölmeyle genişletme fermuarını doğru ayırdığını da kontrol et.",
+ "cost": "Tekli kilit ve set içeriği",
+ "value": "Kendi valizlerinde gerçekten birlikte kullanılan bölmeleri say. Anahtarlı set alacaksan her kilidin ayrı anahtar gerektirip gerektirmediğini öğren. Şifreli modelde rakamların okunabilirliğini ve ayar talimatının kutuda bulunmasını incele.",
+ "seller": "Halkanın en kalın noktasını ve kapalı durumdaki iç açıklığını cetvel yanında gösterebilir misiniz?",
+ "question": "Valizde gömülü bir kilit varsa ayrıca kilit gerekir mi?",
+ "answer": "Önce gömülü kilidin hangi bölmelerin fermuarlarını tuttuğunu kontrol et. Ayrı kullanmak istediğin dış ceplerin uçları uygun değilse ek ürün satın almadan önce valiz üreticisine danış.",
+ "check1": "Fermuar uçlarını birlikte ölçtüm.",
+ "check2": "Kilit halkasının içini karşılaştırdım.",
+ "check3": "Kilitlenecek bölmeleri saydım."
+}

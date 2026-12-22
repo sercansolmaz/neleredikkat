@@ -1,0 +1,14 @@
+{
+ "focus": "Aile valizlerinde renk kodu ve değiştirilebilir isim kartı",
+ "trial": "Bavul etiketleri için evde birlikte seyahat ettiğiniz valizleri yan yana diz. Her birinin sapına farklı bir renk örneği koy. Bavulları hem dik hem yatay dururken birkaç adım öteden tanımaya çalış. Kendi grubunu kolayca ayırmak için her etikette ortak bir şekil ve farklı bir renk kullanabilirsin.",
+ "scenario": "Seyahatler arasında aynı valizi farklı aile üyeleri kullanıyorsa kartı kolay çıkarılan bir yuva seç. Küçük bir tur grubunda ise yazıların karışmaması için her bavula bir simge vermeyi dene. Dışarıdan kolay tanınan işaretle kapak altında kalan iletişim bilgisini ayrı düşün.",
+ "mistake": "Çoklu paketin görselinde tüm renkleri görmen her renkten gönderileceği anlamına gelmez. Rastgele seçim yapılıp yapılmadığını öğren. Birbirine yakın tonların loş bir terminalde ayırt edilmesi zor olabileceğinden desen farkına da bak.",
+ "cost": "Kişisel baskı ve tekrar kullanılabilir kart",
+ "value": "İsimlerin her valiz için ayrı basılması halinde tasarım ücretini sor. Değişebilir kart seçeneğinde aynı etiketi uzun süre kullanmanın maliyetini karşılaştır. Renkli baskıdan önce örnek bir adla Türkçe karakterleri dene. Gereksiz kişisel bilgileri görünür bırakma.",
+ "seller": "Paketteki renkleri ben belirleyebiliyor muyum ve isim kartını değiştirirken bağlantı kayışını tamamen çıkarmak gerekiyor mu?",
+ "question": "Farklı sap kalınlıkları için aynı set yeterli mi?",
+ "answer": "Her valizin sap çevresini ölç. Kısa toka payıyla en kalın sapa ulaşabildiğini ve küçük çantada uzun kalan bağlantının başka parçalara takılmadığını kontrol et.",
+ "check1": "Valizleri renklerle eşleştirdim.",
+ "check2": "Kart değişimini denedim.",
+ "check3": "Paket renklerini doğruladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Dış çap, düz servis alanı ve raf yüksekliği",
+ "trial": "Tabaklar için alışverişe evde en sık kullandığın yemek tabağını ölçerek başla. Kenardan kenara toplam çapı ve ortadaki düz yüzeyi ayrı kaydet. Boş dolap rafında en dar yeri bul. Bulaşık makinesindeki tel aralığını ve üst sepetin altında kalan yüksekliği mevcut tabağınla karşılaştır.",
+ "scenario": "Soslu yemekleri sık servis ediyorsan kenarın yükseldiği noktaya ve kaşığın iç kıvrıma nasıl oturduğuna bak. Kahvaltıda masaya çok sayıda küçük tabak koyuyorsan aday ölçülerde kâğıt daireler kes. Bardak, çatal ve ortak servis kaselerini yerleştirerek kişi başına kalan alanı gör.",
+ "mistake": "Tek tabağın yüksekliğini adetle çarpmak istifin gerçek boyunu vermez. Taban halkasıyla üstteki tabağın nasıl birleştiğini incele. Mağazadan aynı modelin birkaç parçasını üst üste koyarak ölçmesini iste. Derin ve düz tabakların istiflerini ayrı hesapla.",
+ "cost": "Tek parça tamamlama ve takım adedi",
+ "value": "Kutuda yazılı toplam adedin kaç kişilik yemek düzeni kurduğunu parça listesinden çıkar. Sık kullandığın boyu tek başına satın alabiliyor musun sor. Desenli seride tabakların arkasındaki bakım ve cihaz uyumu işaretlerine bak.",
+ "seller": "Aynı boydan altı tabağı üst üste koyduğunuzda toplam yüksekliği ve bir tabağın iç düz alan çapını öğrenebilir miyim?",
+ "question": "Kare bir tabak döner tablaya sığar mı?",
+ "answer": "Önce üreticinin ilgili cihaz için kullanım açıklamasını kontrol et. Karenin köşegenini ölçüp dönüş sırasında kalan iç boşlukla karşılaştır.",
+ "check1": "Servis alanını ayrıca ölçtüm.",
+ "check2": "Rafın net yüksekliğini kaydettim.",
+ "check3": "Takımdaki yemek tabaklarını saydım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Porsiyon değişince alışveriş listesinin davranışı",
+ "trial": "Yemek planlama uygulaması için aynı hafta içine ortak malzemeler kullanan iki tarif ekle. Birinde domatesi adetle, diğerinde ağırlıkla gir. Davetli sayısını yalnızca bir akşam için artır. Alışveriş listesinde hangi miktarların değiştiğine ve farklı birimlerin görünür kalıp kalmadığına bak.",
+ "scenario": "Hafta sonu birkaç öğün birden hazırlıyorsan kalan yemeği başka bir güne taşımayı dene. Evde alışverişi iki kişi paylaşıyorsanız bir telefonda alınan ürünü işaretleyip diğerinde listenin güncellendiğini kontrol edin. Market içinde bağlantı olmadığında yapılan değişikliklerin nasıl kaydedildiğini incele.",
+ "mistake": "Planı çoğaltınca her öğünün malzemesini yeniden almaya gerek olmayabilir. Uygulamada bir akşamki yemeğin ertesi gün de yeneceğini belirt. Aynı malzemelerin ikinci kez listeye yazılıp yazılmadığını kontrol et.",
+ "cost": "Ortak hesap ve tarif aktarımı",
+ "value": "Kendi tariflerini kaydetmek, aile üyelerine düzenleme hakkı vermek ve listeyi dışarı aktarmak için gereken paketi belirle. Deneme süresinde kayıt sınırını öğren. Ücretli plana geçmeden önce örnek haftayı kullanacağın biçimde paylaşmayı dene.",
+ "seller": "Porsiyonları sonradan değiştirirsem elle eklediğim market ürünleri ve alınmış işaretleri korunuyor mu?",
+ "question": "Evdeki malzemeleri hesaba katmak mümkün mü?",
+ "answer": "Örnek tarifte gereken pirincin bir kısmını kiler kaydına ekle. Alışveriş listesinde yalnızca eksik miktarın önerilip önerilmediğine ve birimlerin eşleşmesine bak.",
+ "check1": "Bir akşamın porsiyonunu değiştirdim.",
+ "check2": "Kalan yemeği ertesi güne taşıdım.",
+ "check3": "Kiler miktarını listede doğruladım."
+}

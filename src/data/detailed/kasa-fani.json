@@ -1,0 +1,14 @@
+{
+ "focus": "Montaj boşluğu, bağlantı tipi ve duyulan ses",
+ "trial": "Kasa fanı seçerken kasanın tam modelini bulup üreticinin yerleşim şemasını aç. Fanı düşündüğün bölüm için desteklenen çerçeve ölçülerini ve kalınlık payını kontrol et. Ekran kartı, radyatör veya ön panelle aynı alanı paylaşan bir yuva varsa bileşenlerin birlikte gösterildiği çizimi iste.",
+ "scenario": "Önünde yoğun bir filtre bulunan giriş için adayları incelerken üreticinin benzer engellerle verdiği çalışma verilerini ara. Masada kulağına yakın duran bir kasada ise sık kullandığın devir aralığındaki ses örneklerini karşılaştır. Kaydın aynı oda ve mikrofon mesafesinde yapılıp yapılmadığına dikkat et.",
+ "mistake": "Işıklı bir fanın bütün özelliklerini tek kabloyla yönetebileceğini varsayma. Motor ve aydınlatma için verilen bağlantı çizimlerini ayrı incele. Anakartın modelini ve mevcut denetleyicinin kodunu satıcıya bildirerek iki işlev için de uyum iste.",
+ "cost": "Denetleyici ve çoklu paket",
+ "value": "Üçlü kutu ile tekli fanları karşılaştırırken denetleyici, uzatma kablosu ve titreşim pedlerini ayrı say. Kasanın kablo güzergâhı uzunsa her bağlantının uzunluğunu öğren. Özel bağlantılı setlerde sonradan bir fan daha eklemenin bedeline bak.",
+ "seller": "Bu çerçeve kalınlığını ve motorla aydınlatmanın ayrı uçlarını gösteren ölçülü teknik çizimi gönderebilir misiniz?",
+ "question": "Aynı modelin ters kanatlı seçeneğini nasıl ayırt ederim?",
+ "answer": "Üreticinin hava yönü oklarını gösteren yan görünüşünü incele. Kasada görünmesini istediğin yüzle hedeflediğin hava yönünü aynı çizim üzerinde işaretle.",
+ "check1": "Yuva kalınlığını şemada doğruladım.",
+ "check2": "İki bağlantıyı ayrı inceledim.",
+ "check3": "Kablo güzergâhının uzunluğunu ölçtüm."
+}

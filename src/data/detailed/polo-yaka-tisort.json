@@ -1,0 +1,14 @@
+{
+ "focus": "Yakanın duruşu ve düğme patının uzunluğu",
+ "trial": "Polo yaka tişört alırken rahat kullandığın bir modelin yakasını düzleştir. Düğme şeridinin başladığı noktadan bittiği yere kadar ölç. Omuz dikişleri arasını ve kol ucunun enini ayrı kaydet. Yeni modeli bir düğme açık ve kapalı olarak giyip yakanın iki tarafının nasıl durduğuna bak.",
+ "scenario": "Ofiste ince bir ceketin içine giyeceksen yaka uçlarının ceket altında nerede kaldığını ve omuzda kumaş birikip birikmediğini kontrol et. Hafta sonu dışarıda bırakacağın bir modelde ön ve arka etek farkını, yan yırtmacı ve oturunca sırtın ne kadar yükseldiğini incele.",
+ "mistake": "Ürün fotoğrafındaki düzgün yakayı ilk yıkama sonrasındaki görünümün garantisi sayma. Yaka örgüsünü, köşelerdeki dikişi ve bakım etiketini kontrol et. Aynı markanın farklı kesimlerinde kol bandı genişliği değişebileceğinden yalnızca göğüs ölçüsüne güvenme.",
+ "cost": "Bakım ve çoklu paket",
+ "value": "Çoklu sette renklerin aynı kalıp ve kumaş karışımıyla verildiğini doğrula. Tek başına almayacağın renkleri maliyet hesabından çıkar. Ütüleme ve kurutma talimatlarını kendi günlük düzeninle karşılaştır. Yedek düğmenin bulunmasına bak.",
+ "seller": "Seçtiğim bedenin kol ağzı genişliğini ve yakadan aşağı düğme şeridinin boyunu paylaşabilir misiniz?",
+ "question": "İki beden arasında kolda sıkılık hissediyorsam neyi karşılaştırayım?",
+ "answer": "Kol ucundaki örgü bandın esnetilmemiş genişliğini ve kol evini ayrı ölçtür. Gövdeyi gereksiz büyütmeden daha rahat bir kol kesimi sunan modeli dene.",
+ "check1": "Yakanın iki duruşunu denedim.",
+ "check2": "Kol bandını ölçtüm.",
+ "check3": "Etiket bakımını karşılaştırdım."
+}

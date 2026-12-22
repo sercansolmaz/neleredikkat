@@ -1,0 +1,14 @@
+{
+ "focus": "İlk dolumdan sonraki renk tüketimi",
+ "trial": "Tanklı yazıcı seçerken son ayda bastığın belgelerden bir metin sayfası, renkli bir grafik ve sık kullandığın bir fotoğraf seç. Mağazada aynı dosyaları kendi kâğıt türüne uygun ayarla bastır. Çıktılarda küçük harflerin kenarlarını, grafikteki yakın tonları ve fotoğraftaki gölgeleri ayrı ayrı incele.",
+ "scenario": "Düzenli ders notu basıyorsan uzun bir dosyanın iki yüzlü çıktısını sıraya koymanın ne kadar sürdüğüne bak. Etiket veya davetiye hazırlıyorsan kullandığın kâğıt ölçüsünü destekleyen besleme yolunu ve baskısız kalan kenarları kontrol et. Tasarımını buna göre yeniden düzenlemek gerekebilir.",
+ "mistake": "Kutu üzerindeki sayfa sayısını her renkte alacağın fotoğraf baskısı adedi gibi okuma. Üreticinin hangi örnek belgeyi kullandığını ve ilk kurulumda harcanan mürekkebi hesaba katıp katmadığını araştır.",
+ "cost": "Şişe başına yenileme ve bakım kutusu",
+ "value": "Sık bastığın logonun baskın rengini düşün. O renge ait şişenin tek satılıp satılmadığını ve model kodunu öğren. Kullanıcı tarafından değiştirilebilen bakım kutusu varsa onun fiyatını da işletme maliyetine ekle.",
+ "seller": "Kutudaki her şişenin hacmini ve sonradan alınan standart dolum şişelerinin ürün kodlarını paylaşabilir misiniz?",
+ "question": "Küçük bir masaya sığıp sığmadığını nasıl anlarım?",
+ "answer": "Kâğıt desteği açık, çıkış tepsisi uzatılmış ve dolum kapağı kaldırılmış durumdaki ölçüleri iste. Üst rafın özellikle dolum sırasında bıraktığı boşluğu kontrol et.",
+ "check1": "Kendi belgelerimi örnek bastırdım.",
+ "check2": "Tek renk şişe fiyatı aldım.",
+ "check3": "Açık tepsinin derinliğini ölçtüm."
+}

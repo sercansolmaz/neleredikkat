@@ -1,0 +1,14 @@
+{
+ "focus": "Uygulama öncesi yüzey kaydı ve panel kapsamı",
+ "trial": "Boya koruma hizmeti için aracını aynı gün ışığında birkaç açıdan fotoğrafla. Kaputun ön kenarını, kapı kollarının çevresini ve daha önce işlem görmüş panelleri not et. İşletmeyle araç başında dolaşırken var olan çizik ve taş izlerini teslim formuna işlet. Teklife hangi yüzeylerin girdiğini çizimde işaretlet.",
+ "scenario": "Her gün açık alanda park ediyorsan uygulama sonrası bakım için işletmenin önerdiği ziyaret aralıklarını ve temizlik koşullarını öğren. Aracın yalnızca ön bölümünü korumayı planlıyorsan teklifin tamponun hangi bölümünü, aynaları ve çamurluk kenarlarını kapsadığını incele. Farklı uygulama türlerinin amaçlarını ayrı ayrı sor.",
+ "mistake": "Yeni yıkanmış bir aracın parlak görünüşünden işlemin kapsamını anlamak güçtür. Hazırlık, yüzey düzeltme ve koruma katmanı olarak sunulan işleri birbirinden ayır. Kullanılacak ürünün tam adını ve işlemden sonra sunulacak hizmeti yazılı al. Önceki bir uygulamanın yakın plan kenar görüntülerini iste.",
+ "cost": "Hazırlık işçiliği ve kontrol ziyareti",
+ "value": "Mevcut kaplamanın kaldırılması, ek yüzey hazırlığı ve sonradan yapılacak panel yenilemesinin bedelini sor. İlk kontrol ziyaretinin ücretini ve araç teslimine kadar geçecek zamanı öğren. Paketler arasında aynı panel alanlarını fiyatlandır.",
+ "seller": "Aracımın hangi panellerinde hangi ürünü kullanacağınızı ve hazırlık işlemlerini tek bir formda gösterebilir misiniz?",
+ "question": "Teslimde aracı nerede incelemeliyim?",
+ "answer": "Mümkünse hem dağınık gün ışığında hem kapalı alanda yansımaları incele. İlk fotoğrafları referans alarak kapı kenarlarını ve formdaki her paneli görevliyle gez.",
+ "check1": "Eski izleri forma işlettim.",
+ "check2": "Panel kapsamını işaretledim.",
+ "check3": "Takip ziyaretinin ücretini öğrendim."
+}

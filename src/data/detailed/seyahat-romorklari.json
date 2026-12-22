@@ -1,0 +1,14 @@
+{
+ "focus": "İç yerleşim, yüklü ağırlık ve kamp alanı ölçüleri",
+ "trial": "Seyahat römorkları arasında seçim yaparken birlikte çıkacağın kişileri ve düzenli taşıyacağın eşyaları listele. Boş römork bilgisiyle birlikte teslim edilecek aksesuarların dökümünü iste. Çekici aracın ve römorkun belgelerini yetkili bir uzmana gösterip planladığın yükle birlikte uygunluğu değerlendirmesini sağla. Eklenen donanımın ağırlığını hesaba kat.",
+ "scenario": "Tek noktada uzun kalıyorsan gündüz oturma alanı gece yatağa çevrildiğinde masanın ve boş minderlerin nereye gittiğine bak. Sık yer değiştiren bir gezi planında ise mutfak gereçlerini çıkarmadan erişilen saklama gözlerini incele. Yağmurlu bir günde herkes içerideyken kapıdan yataklara geçişi dene.",
+ "mistake": "Katalogdaki gövde uzunluğunu park için gereken toplam mesafe olarak kullanma. Ön bağlantı bölümü ve arkadaki taşıyıcı dahil dış ölçüyü öğren. Kamp alanına teklif sorarken tente ve dış kapaklar açık hâlde gereken yan mesafeyi de belirt.",
+ "cost": "Kışlık park ve teslim donanımı",
+ "value": "Park yeri, yetkili servis kontrolü ve teslimat giderlerini ayrı hesapla. Sergilenen modele sonradan eklenen mutfak, ısıtma veya depolama seçeneklerini satış formunda işaretlet. İkinci el örnekte bağımsız durum raporu için fiyat al.",
+ "seller": "Teslim edilecek donanımla tartım kaydını ve yataklar açıkken kalan iç geçişin ölçüsünü paylaşabilir misiniz?",
+ "question": "İki farklı yerleşimde saklama alanını nasıl kıyaslarım?",
+ "answer": "En büyük kamp kutunun ölçülerini al. Dolap iç hacmiyle birlikte kapak açıklığını, erişim yönünü ve yatağı toplamadan ulaşılabilen alanları karşılaştır.",
+ "check1": "Taşınacak eşyaları listeledim.",
+ "check2": "Yatak dönüşümünü yerinde gördüm.",
+ "check3": "Park ölçülerini çıkıntılarla hesapladım."
+}

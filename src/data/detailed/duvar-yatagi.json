@@ -1,0 +1,14 @@
+{
+ "focus": "Yatak açıldığında oda geçişleri ve şilte payı",
+ "trial": "Duvar yatağı için mobilyacıdan kapalı gövdenin, açılma sırasında taranan alanın ve tamamen açık yatağın ayrı ölçülerini al. Odanın krokisine dolap kapaklarını, çalışma masasını ve pencere önünü ekle. Zeminde açık konumu işaretle. Yatağın iki tarafından kapıya kadar yürüyüp günlük eşyalarını nereye taşıyacağını belirle.",
+ "scenario": "Misafir odasını ofis olarak da kullanıyorsan tablayla birleşen bir modelde masa üzerindeki eşyaların ne kadarının kaldırıldığını gösteren mağaza sunumunu izle. Her akşam açılacak bir yatakta ise çarşafla yorganın kapanırken nerede tutulacağını ve yastıklar için ayrılan bölümün derinliğini öğren.",
+ "mistake": "Yatak genişliğini mobilyanın duvarda kaplayacağı alanla karıştırma. Yan dolap, kol ve süpürgelik boşluklarını ekle. Duvarın ve zeminin uygunluğunu yetkili montaj ekibine yerinde incelet. Seçilen mekanizmanın kabul ettiği şilte kalınlığı ve ağırlığını üretici belgesinden doğrulat.",
+ "cost": "Montaj, taşıma ve servis",
+ "value": "Teklifte taşıyıcı gövde, mekanizma ve şilteyi ayrı ayrı gör. Adrese teslimle yetkili kurulum ücretlerini karşılaştır. Taşınma durumunda söküm, yeniden kurulum ve yeni odada keşif için sunulan desteği sor.",
+ "seller": "Önerdiğiniz şiltenin tam ölçüsünü ve açık konumda duvardan ayak ucuna kadar gereken mesafeyi paylaşabilir misiniz?",
+ "question": "Yatay mı dikey mi açılan model odama uyar?",
+ "answer": "İki modelin planlarını aynı oda çiziminde karşılaştır. Birinde duvarda kullanılan toplam eni, diğerinde odaya doğru gereken derinliği ve geçiş alanını ölç.",
+ "check1": "Açılma alanını zeminde işaretledim.",
+ "check2": "Şilte aralığını doğrulattım.",
+ "check3": "Yetkili keşif kapsamını öğrendim."
+}

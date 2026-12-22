@@ -1,0 +1,14 @@
+{
+ "focus": "Gövde serisini doğru başlıkla eşleştirme",
+ "trial": "Yedek diş fırçası başlığı ararken önce sapın altındaki model işaretini veya cihazın kutusunda yazan ürün kodunu bul. Üreticinin başlık uyumluluk çizelgesinde bu kodu ara. Uyumlu serinin tam adını kaydet ve satış ilanında seçtiğin renk ile paket boyunu değiştirdiğinde kodun aynı kaldığını kontrol et.",
+ "scenario": "Evde birbirine benzeyen farklı kuşaklardan saplar varsa her birinin kodunu ayrı satıra yaz. Ortak bir paket düşünüyorsan başlığın iki listede de yer aldığını doğrula. Seyahat için alıyorsan başlığın koruyucu kapakla beraber taşıma kutusundaki ayrılmış göze sığmasına bak.",
+ "mistake": "Fotoğraftaki yuvarlak veya uzun fırça biçimini bağlantı türüyle karıştırma. Başlığın sapa oturan bölümünü gösteren çizimi ve üreticinin özellikle ayrı tuttuğu serileri incele. Mevcut başlığın model adı okunuyorsa yeni ambalajdaki karşılığını sor.",
+ "cost": "Paket başına kullanılabilir adet",
+ "value": "Karma setlerde her başlık türünden kaç tane bulunduğunu öğren. Yalnızca kullanacağın türleri sayıp paket fiyatını bu adede böl. Kişilerin başlıklarını ayırmak için kullanılan renkli işaretlerin ve taşıma kapaklarının sayısını da kontrol et.",
+ "seller": "Sapımın tam modelini içeren uyumluluk listesini ve göndereceğiniz paketin arka etiketini görebilir miyim?",
+ "question": "Başlık değişimini hatırlatan özellik yeni pakette de çalışır mı?",
+ "answer": "Kılavuzdaki hatırlatma özelliğinin sapın sayacına mı belirli bir başlık serisine mi bağlı olduğunu öğren. Uygulamanın desteklediği modelleri ayrıca kontrol et.",
+ "check1": "Sapın model işaretini buldum.",
+ "check2": "Başlık serisini çizelgede doğruladım.",
+ "check3": "Karma paketteki çeşitleri saydım."
+}

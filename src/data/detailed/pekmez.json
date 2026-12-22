@@ -1,0 +1,14 @@
+{
+ "focus": "Meyve türü ve etiketteki ürün adı",
+ "trial": "Yan yana koyduğun iki pekmez kavanozunun ön yüzündeki meyve çiziminden önce arka etiketteki tam ürün adını oku. Tek meyveden yapılan bir ürün mü yoksa birkaç meyvenin karışımı mı aradığını belirle. İçindekiler listesindeki meyve adlarını, net ağırlığı ve üretici bilgisini tek satırda kaydet.",
+ "scenario": "Kahvaltıda tahinle karıştırıyorsan bir kaşıktan nasıl aktığı ve karışımın sonunda hangi tadın baskın kaldığı senin için önemli olabilir. Hamur işlerinde kullanıyorsan tarifte ölçtüğün miktarı dar ağızlı bir şişeden mi, geniş ağızlı kavanozdan mı daha rahat aldığını düşün. Daha önce denemediğin bir meyve türünü önce küçük ambalajla değerlendirebilirsin.",
+ "mistake": "Pekmezin rengi koyulaştıkça kalitesinin yükseldiğini varsayma. Farklı meyvelerden yapılan ürünleri veya farklı ışıkta çekilmiş fotoğrafları yalnız renk üzerinden sıralamak doğru bir kıyas sağlamaz. Etiket ve üreticinin verdiği parti bilgisine dön.",
+ "cost": "Kavanoz başına kargo ve kullanılmayan miktar",
+ "value": "İki ambalajın fiyatını aynı ağırlık üzerinden karşılaştır. Evdeki tüketimini hesaplarken son kavanozu ne kadar sürede bitirdiğini hatırla. Kargo avantajı için çoklu paket alacaksan açıldıktan sonra uygulanacak saklama talimatlarını ve dolapta ayırabileceğin alanı kontrol et.",
+ "seller": "Şu anda satışta olan kavanozun tam içerik listesini, net ağırlığını ve parti bilgisini bir arada görebilir miyim?",
+ "question": "Kavanozun hacmi ile ürünün ağırlığı aynı karşılaştırmada kullanılabilir mi?",
+ "answer": "Hacim kabın ne kadar yer alabildiğini, net ağırlık ise satın aldığın ürün miktarını gösterir. Bir etikette yalnızca hacim görüyorsan diğerindeki ağırlıkla doğrudan bölme yapma. Satıcıdan aynı birimde bilgi iste.",
+ "check1": "Ürün adındaki meyveyi içerik listesiyle karşılaştırdım.",
+ "check2": "İki teklifin net ağırlığını aynı birime çevirdim.",
+ "check3": "Açılmış kavanoz için saklama koşullarını okudum."
+}

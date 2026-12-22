@@ -1,0 +1,14 @@
+{
+ "focus": "Teslim edilecek aracın donanım dökümü",
+ "trial": "Satış temsilcisinden test aracının ve sana ayrılan otomobilin donanım listelerini ayrı ayrı iste. Aynı isimle sunulan pakette model yılı, gövde ve motor seçeneği değiştiğinde yer alan özellikleri satır satır işaretle. Özellikle test sürüşünde beğendiğin kamera, koltuk ayarı ve telefon bağlantısını kendi teklifinde ara.",
+ "scenario": "Her gün dar bir garaja giriyorsan park görüntüsünün nasıl sunulduğu ve aynaların kapalı konumdaki genişliği hayatını kolaylaştırabilir. Çocuklarla sık sık şehir dışına çıkıyorsan arka koltuklar yerindeyken bagaja hangi eşyaların sığdığına öncelik verebilirsin. Kendi valizlerini veya katlı bebek arabanın ölçülerini getirip yükleme ağzını ve bagaj içindeki tekerlek çıkıntılarını karşılaştır.",
+ "mistake": "Vitrindeki araçta gördüğün jantı ve döşemeyi teklifin doğal parçası sayma. Bayide sonradan eklenenlerle fabrikadan gelen donanımı teklifin ayrı satırlarında görmek iste.",
+ "cost": "Ek donanım ve teslim aksesuarları",
+ "value": "Bir üst paketi yalnızca tek bir özellik için düşünüyorsan o özelliğin alt pakete ayrıca sunulup sunulmadığını sor. İki fiyatı aynı teslim yeri, aynı renk ve aynı aksesuar listesiyle al. İstemediğin ek hizmetleri çıkardıktan sonra kalan fark kararını değiştirebilir.",
+ "seller": "Bana ayrılan aracın paket kodunu, üretim dönemini ve bu fiyata dahil opsiyonları aynı belgede gösterebilir misiniz?",
+ "question": "Otomobil henüz bayiye gelmediyse neyi karşılaştırabilirim?",
+ "answer": "Stoktaki benzer aracın fotoğrafı yerine sipariş konfigürasyonunu ve tahmini teslim aralığını iste. Siparişe açık olmayan bir donanımın yerini hangi seçeneğin alacağını yazdır. Araç geldiğinde kontrol edeceğin özellikleri bu listeye göre sırala.",
+ "check1": "Test ettiğim araçla teklif edilen aracın paketlerini karşılaştırdım.",
+ "check2": "Bagaj açıklığını ve arka koltuk yerleşimini kendi eşyalarımla değerlendirdim.",
+ "check3": "Teslim fiyatına dahil opsiyonları tek listede topladım."
+}

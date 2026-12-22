@@ -1,0 +1,14 @@
+{
+ "focus": "Çekim planını karşılayan paket içeriği",
+ "trial": "Drone ile hazırlamak istediğin kısa bir videoyu sahnelere ayır. Her sahne için hedef kadrajı, tekrar gereksinimini ve teslim edeceğin görüntü biçimini yaz. Satıcıdan doğrudan cihazdan alınmış bir örnek dosya iste. Kendi kurgu programında açıp hareketli ayrıntıları, görüntünün kenarlarını ve renk düzenleme sırasında ortaya çıkan farkları incele.",
+ "scenario": "Seyahat videosu hazırlıyorsan çantanda kumanda, pervane koruma çantası ve bataryalarla birlikte kalan alan önemlidir. Düzenli mekan çekimlerinde ise benzer kadrajların tekrar edilebilirliği ve kurgu bilgisayarına dosya aktarım süresi daha belirleyici olabilir. Çekim yapılacak yerdeki izin koşullarını ayrıca ilgili resmi kurumdan doğrulamadan bu işi satın alma gerekçesi olarak kesinleştirme.",
+ "mistake": "Tanıtımdaki uçuş süresinin tamamını kullanılabilir görüntü süresi saymak, tekrar çekimleri ve hazırlık payını gözden kaçırır. Sürenin hangi koşullarda ölçüldüğünü üretici açıklamasından öğren.",
+ "cost": "Yedek batarya ve çoklu şarj ünitesi",
+ "value": "Çekim günleri arasındaki boşluğa göre kaç bataryayı hazır tutman gerektiğini belirle. Çoklu şarj istasyonunda birbirinden bağımsız yuvalar görülmesi hepsinin aynı anda dolduğunu göstermez. Paketlerin fiyatını karşılaştırırken uyumlu güç adaptörünün ayrıca alınıp alınmayacağını öğren.",
+ "seller": "Bu paketteki kumandanın kendi ekranı var mı, yoksa telefonumun hangi uygulama ve bağlantı özelliklerini desteklemesi gerekiyor?",
+ "question": "Tanıtım videosu görüntü kalitesini değerlendirmek için yeterli mi?",
+ "answer": "Kurgu sırasında eklenen keskinlik, renk düzenlemesi ve sabitleme sonucu etkileyebilir. Kullandığın ekran oranına uygun bir ham çekim örneği iste. Dosyayı kendi çıktı ayarlarınla dışa aktarıp izlediğinde iş akışının ne kadar zaman aldığını da görebilirsin.",
+ "check1": "Kameradan alınmış örnek dosyayı kendi kurgu programımda açtım.",
+ "check2": "Kumandanın ekran ve telefon gereksinimlerini kontrol ettim.",
+ "check3": "Paketleri aynı batarya ve şarj donanımı üzerinden karşılaştırdım."
+}

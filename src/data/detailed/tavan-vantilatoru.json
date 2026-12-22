@@ -1,0 +1,14 @@
+{
+ "focus": "Kanatların kapladığı daire ve toplam sarkma",
+ "trial": "Tavan vantilatörü için odanın üstten görünüşünü çiz. Tavan yüksekliğini, eğimli bölümleri, mevcut aydınlatmaları ve kapakları yukarı açılan dolapları işaretle. Üreticinin verdiği toplam kanat çapını ve tavandan en alt noktaya uzunluğu plana ekle. Yerleşimle montaj yüzeyinin uygunluğunu yetkili uzmana yerinde doğrulat.",
+ "scenario": "Yatak odası için düşük kademede çalışan örneğin motor sesini ve kumandanın gece kullanımını incele. Yemek masası üzerinde aydınlatma da istiyorsan ışıkla fanın birbirinden bağımsız yönetilip yönetilmediğini dene. Mevcut aydınlatmanın yerini alacaksa ışık özelliklerini ürüne dahil modül üzerinden karşılaştır.",
+ "mistake": "Tek bir kanadın uzunluğunu bütün ürünün çapı gibi okuma. Merkezdeki gövdenin payını ve varsa ilave bağlantı çubuğunun yüksekliğe etkisini öğren. Kılavuzdaki boşluk koşullarını odana uygulayacak ekibin ölçülerini esas al.",
+ "cost": "Tavan keşfi ve kumanda seçeneği",
+ "value": "Uzman montajı, tavana özel üretici parçaları ve kontrol birimi için ayrı fiyat iste. Işık modülü olan bir cihazda parça yenileme ve servis koşullarını sor. Yedek kumandanın tam model kodunu kaydet.",
+ "seller": "Seçtiğim bağlantı seçeneğinde aydınlatma dahil toplam yükseklik nedir ve hangi kumanda standart pakette geliyor?",
+ "question": "Mağaza ses kaydı karar vermek için yeterli mi?",
+ "answer": "Kayıt cihazının konumu ve mağazanın arka plan sesi sonucu etkileyebilir. Kıyasladığın ürünleri aynı ortamda dinlemek ve düşük kademelerin açıklamalarını görmek iste.",
+ "check1": "Tavan engellerini plana çizdim.",
+ "check2": "Toplam yüksekliği ustaya doğrulattım.",
+ "check3": "Işıkla fanı ayrı denedim."
+}

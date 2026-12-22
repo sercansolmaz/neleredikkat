@@ -1,0 +1,14 @@
+{
+ "focus": "Kanatlar açıkken geçen yol ve uzun çamaşırlar",
+ "trial": "Çamaşır kurutmalığı alırken kuracağın yerde kanatların uçlarını ve ayakların basacağı noktaları ayrı ayrı işaretle. Dolap kapaklarını açıp çamaşır sepetini makineden taşıyarak geçişi dene. En uzun pantolonunu normalde astığın şekilde katla. Üst telden zemine kadar istediğin açıklığı ölç.",
+ "scenario": "Gömlekleri askıyla kurutuyorsan omuz genişliğiyle askı kancalarının tele oturduğu aralığa bak. Büyük havluları sık yıkıyorsan tek bir telin iki destek arasında kalan düz uzunluğunu öğren. Havluyu yan tellere taşırmadan serebildiğinde aynı anda kaç parça asabileceğini çiz.",
+ "mistake": "Toplam tel uzunluğu birbirinden çok farklı iki tasarımda aynı olabilir. Kısa çorap çubuklarını geniş yüzeyli çamaşırlardan ayrı değerlendir. Bir makineden çıkan tipik yükünü parça türüne göre grupla ve örnek bir asma sırası oluştur.",
+ "cost": "Kanat aksesuarları ve saklama yeri",
+ "value": "Mandallı bölümlerin çıkarılabilir olup olmadığını ve tekerleklerin fiyata dahil olduğunu kontrol et. Katlanmış gövdede dışarı taşan kilit ve ayakları hesaba kat. Dolapla duvar arasındaki saklama aralığını en dar noktadan ölç.",
+ "seller": "Kanatlar açıkken uçtan uca genişliği ve orta tellerin yerden yüksekliğini ayrı ayrı paylaşabilir misiniz?",
+ "question": "Kule tipi bir kurutmalıkta uzun parçalar nereye asılır?",
+ "answer": "Alt katlardan hangilerinin bağımsız kapandığını öğren. Bir kanat katlandığında üst sıradan aşağı sarkan parçaya ve komşu sıraya kalan mesafeyi kontrol et.",
+ "check1": "Kanatların sınırını yerde gösterdim.",
+ "check2": "Pantolonun asılı boyunu ölçtüm.",
+ "check3": "Bir makine için asma planı yaptım."
+}

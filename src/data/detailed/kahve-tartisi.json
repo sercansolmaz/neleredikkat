@@ -1,0 +1,14 @@
+{
+ "focus": "Akış sırasında göstergenin tepki süresi",
+ "trial": "Kahve tartısını sık kullandığın fincan veya sürahiyle dene. Kabı yerleştirip darasını aldıktan sonra azar azar su ekle. Akışı durdurduğunda ekrandaki sayının ne kadar daha değiştiğini izle. Aynı kabı kaldırıp yeniden koyarak okumanın tutarlılığını karşılaştır. Göstergeyi kabın arkasından okuyup okuyamadığına da bak.",
+ "scenario": "Espresso hazırlıyorsan fincan ve tartı birlikteyken makinenin çıkışının altına sığmaları gerekir. Damlama tepsisindeki çıkıntıları ve tartının üstündeki koruyucu matı ölçüye kat. Filtre kahvede ise büyük sürahinin ekranı kapatmaması ve demleme boyunca tartının kendi kendine kapanmaması daha önemli olabilir. İki yöntemi de kullanıyorsan en küçük alanla en ağır kabı birlikte düşün.",
+ "mistake": "Ekranda küçük basamakların görünmesi tartının hızlı tepki verdiğini göstermez. Akış devam ederken sürekli geriden gelen bir değer, hedeflediğin kahve miktarında durmayı zorlaştırabilir.",
+ "cost": "Kaydırmaz mat ve değişebilir pil",
+ "value": "Basit bir tartıyla telefonundaki zamanlayıcı işini görüyorsa otomatik başlatma özelliğini gerçek bir demlemede denemeden fazladan ücret ödeme. Şarjlı bir modelde bağlantı noktasına fincanı kaldırmadan ulaşabiliyor musun bak. Mat ayrıca satılıyorsa toplam yüksekliği ve bedeli yeniden hesapla.",
+ "seller": "Kahve akışı durduktan sonra ağırlığı ve süreyi aynı anda gösteren kesintisiz bir örnek paylaşabilir misiniz?",
+ "question": "Dara aldıktan sonra büyük bir sürahiyle kapasitenin tamamını kullanabilir miyim?",
+ "answer": "Ekranı sıfırlamak kabın tartı üzerinde oluşturduğu yükü ortadan kaldırmaz. Üreticinin izin verdiği toplam yükü incelerken sürahi, demleyici, kahve ve suyun birlikte oluşturacağı ağırlığı hesaba kat. Özellikle cam sürahiyle bu farkı baştan kontrol et.",
+ "check1": "Fincan ve tartıyı makinenin altındaki boşlukla karşılaştırdım.",
+ "check2": "Akış durunca göstergenin davranışını izledim.",
+ "check3": "Dolu sürahinin toplam ağırlığını hesapladım."
+}

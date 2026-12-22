@@ -1,0 +1,14 @@
+{
+ "focus": "Setteki taşların gerçek boy dağılımı",
+ "trial": "Masaj taşları için kutunun toplu fotoğrafını büyütüp şekilleri boy gruplarına ayır. Her gruptan bir taşın uzunluğunu, enini ve en kalın noktasını gösteren ölçüler iste. Satıcıdan büyük ve küçük örnekleri aynı cetvelin yanında fotoğraflamasını rica et. Avuç içinde nasıl kavrandığını görmek için kartondan oval örnekler kes.",
+ "scenario": "Bir eğitim programındaki malzeme listesini tamamlıyorsan eğitmenin belirttiği eşleşmiş çiftleri kutu dökümünde işaretle. Mevcut bir takımın eksiklerini kapatıyorsan elindeki parçaların renk ve yüzey fotoğraflarını gün ışığında çek. Yeni taşların kalınlık ve biçim açısından bunlarla ne kadar uyuştuğunu incele.",
+ "mistake": "Yüksek parça sayısı aradığın boydan yeterince bulunduğunu göstermez. Küçük taşları, saklama aksesuarlarını ve büyük oval parçaları ayrı say. Görselde ıslak görünen yüzeyin kuru hâlini de iste. Kenarlardaki çatlak ve pürüzleri yakından kontrol et.",
+ "cost": "Tekil taş ve bölmeli kutu",
+ "value": "Farklı boyları ayrı satın almanın bedelini ihtiyaç duyduğun parçalar üzerinden hesapla. Koruyucu bölmelerin çıkarılıp temizlenebilmesini ve üreticinin bakım talimatlarını incele. Kargo hasarında tek bir parçanın değiştirilebilip değiştirilemeyeceğini öğren.",
+ "seller": "Setin içindeki her boydan kaç adet olduğunu ve en kalın taşın yandan görünüşünü paylaşabilir misiniz?",
+ "question": "Doğal taşlar arasında renk farkı olursa nasıl karşılaştırırım?",
+ "answer": "Stoktan gönderilecek kutunun gün ışığında çekilmiş fotoğrafını iste. Ton farklarını, yüzey dokusunu ve boy tutarlılığını ayrı başlıklarda değerlendir.",
+ "check1": "Taşları boy gruplarına ayırdım.",
+ "check2": "Çiftlerin ölçülerini karşılaştırdım.",
+ "check3": "Kuru yüzeyi yakından inceledim."
+}

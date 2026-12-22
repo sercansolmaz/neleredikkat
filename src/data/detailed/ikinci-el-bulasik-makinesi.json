@@ -1,0 +1,14 @@
+{
+ "focus": "Yüklü sepetlerin hareketi ve programın bitişi",
+ "trial": "İkinci el bulaşık makinesi için satıcıdan makineyi olağan bir yükle çalıştırdığı zamana denk gelen bir randevu iste. Program tamamlandıktan sonra sepetlerin çekilmesini, üst rafın ayar mekanizmasını ve alt sepetin kapak üzerinde ilerleyişini gözle. İç kapı çevresini ve sepet tellerinin kaplamasını incele.",
+ "scenario": "Evde geniş servis tabakları kullanıyorsan en büyük tabağın çapını ölç. Üst rafın farklı konumlarında kalan yükseklikleri satıcıya sor. Mevcut mutfak kapağını korumak istediğin ankastre değişiminde modelin mobilya bağlantı biçimini ve montaj çizimini yetkili servise doğrulat.",
+ "mistake": "İçi boş kısa bir programı gerçek yıkama ve kurutma değerlendirmesi sayma. Satıcıya düzenli kullandığı programı ve önceki servis işlemlerini sor. Şüpheli bir durumda bağımsız teknik servis incelemesinin bedelini satın almadan önce öğren.",
+ "cost": "Sepet parçaları ve yeniden kurulum",
+ "value": "Eksik çatal kaşık sepetinin, katlanır tellerin ve tekerleklerin parça kodlarını bul. Model için yedek fiyatını servise sor. Söküm, taşıma ve yeni mutfakta kurulum bedelini toplam maliyete kat.",
+ "seller": "Alt sepetin öne ve arkaya hareketini, program sonu panelini ve varsa son servis belgesini gösterebilir misiniz?",
+ "question": "Dar mutfakta kapak ölçüsünü nasıl karşılaştırmalıyım?",
+ "answer": "Makinenin önünden tam açık kapağın ucuna kadar mesafeyi iste. Alt sepeti çekerken yanında duracağın alanı ve karşıdaki dolap kulplarını hesaba kat.",
+ "check1": "Yüklü sepetlerin hareketini gördüm.",
+ "check2": "Programın bitişini kontrol ettim.",
+ "check3": "Eksik parçaları fiyatlandırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Astarın kapladığı alan ve gün sonu duruşu",
+ "trial": "Keten takım elbise denerken ceketin içini açıp sırt bölümünde astarın nereye kadar indiğine bak. Pantolonun iç yüzeyini gün ışığına yakın bir yerde incele. Kumaşın ve astarın içerik etiketlerini ayrı oku. Satıcıdan aynı kesimde farklı karışımlı bir seçenek varsa yan yana getirmesini iste.",
+ "scenario": "Yazın iş toplantılarına gideceksen sandalyede oturduktan sonra diz ve dirsek çevresinde oluşan izlerin seni rahatsız edip etmediğini değerlendir. Tatil için tek takım götürüyorsan ceketi günlük pantolonunla, takım pantolonunu da yanında taşıyacağın gömlekle birlikte dene.",
+ "mistake": "Askıda düzgün duran cekette omuzun kendi omzuna nerede oturduğunu gözden kaçırma. Kollarını uzatıp geri bıraktığında yakanın ensende nasıl durduğunu kontrol et. Sadece kumaşın yumuşamasıyla kalıp sorununun çözüleceğini varsayma.",
+ "cost": "Pantolon tadilatı ve temizlik",
+ "value": "Paça ayarını kullanacağın ayakkabıyla yaptırmak için prova tarihi al. Takımın iki parçasının bakım etiketini karşılaştır. Seyahatte ihtiyaç duyabileceğin profesyonel bakım masrafını ve teslim süresini öğren.",
+ "seller": "Aynı kumaş serisinden farklı bedenlerde ceket ve pantolon seçebiliyor muyum, iki parçanın renk uyumunu görebilir miyim?",
+ "question": "Açık renk pantolonda cep izi nasıl kontrol edilir?",
+ "answer": "Gün ışığı alan bir yerde aynaya hem önden hem yandan bak. Cep torbalarının sınırlarının kumaştan ne kadar göründüğüne ve oturunca ceplerin açılıp açılmadığına dikkat et.",
+ "check1": "Sırt astarının boyuna baktım.",
+ "check2": "Cep izini gün ışığında inceledim.",
+ "check3": "Takımı oturarak denedim."
+}

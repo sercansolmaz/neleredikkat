@@ -1,0 +1,14 @@
+{
+ "focus": "Rulo göbeği ve tek elle ayırma kolaylığı",
+ "trial": "Evcil hayvan atık torbaları alırken tasmaya taktığın taşıyıcının iç genişliğini ve varsa ortasındaki pimin çapını ölç. Yeni rulonun sarılı hâlde dış çapını ve göbek açıklığını sor. İlk torbayı çektiğinde rulonun sıkışmadan dönebilmesi için içeride kalan payı mevcut rulonla karşılaştır.",
+ "scenario": "Köpeğinle yürüyüşte eldiven kullanıyorsan örnek bir torbanın kesikli çizgisini bulup tek elle ayırmayı dene. Daha büyük miktarda atık için düşünüyorsan açılmış torbaya kuru kâğıt doldur. Üst kısmı bağladığında kalan uzunluğu ve elini rahatça hareket ettirebildiğin genişliği ölç.",
+ "mistake": "Kutu üzerindeki rulo sayısına bakıp toplam kullanım adedini tahmin etme. Rulo başına torba sayısını ve bazı ruloların farklı ebatlarda olup olmadığını öğren. Kokulu seçeneklerde ambalaj açıklamasını oku. Çevreyle ilgili iddiaların hangi belge ve koşullara dayandığını sor.",
+ "cost": "Doldurma paketi ve askı kutusu",
+ "value": "Aynı taşıyıcıyı kullanabiliyorsan yeni aparat içeren seti yedek rulolarla karşılaştır. Paket fiyatını toplam torba sayısına böl. Yürüyüş başına ortalama kullanımından hareketle paketin biteceği zamanı ve yedek taşıma ihtiyacını hesapla.",
+ "seller": "Gönderilecek rulonun dış çapını, iç göbek genişliğini ve açık torbanın bağlama kısmı dahil boyunu öğrenebilir miyim?",
+ "question": "Torba ağzının kolay açıldığını nasıl anlayabilirim?",
+ "answer": "Satıcıdan normal ışıkta bir torbanın rulodan koparılıp açıldığı kesintisiz bir video iste. Açık ucu belirten baskıya bak.",
+ "check1": "Taşıyıcının içini ölçtüm.",
+ "check2": "Koparma çizgisini denedim.",
+ "check3": "Toplam torba sayısını hesapladım."
+}

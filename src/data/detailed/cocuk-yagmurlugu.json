@@ -1,0 +1,14 @@
+{
+ "focus": "İç katmanlarla kol boyu ve kapüşon görüşü",
+ "trial": "Çocuk yağmurluğu denerken çocuğun yağışlı bir günde giydiği üst katmanı da yanında bulundur. Fermuarı kapattıktan sonra çocuğun kollarını öne uzatmasını iste. Bileklerde kalan paya, etek ucunun yükseldiği yere ve kapüşonun başıyla birlikte dönüp dönmediğine bak.",
+ "scenario": "Okula yürüyerek giden bir çocuk için çantanın omuz askıları takıldığında yağmurluğun duruşunu incele. Anaokulunda sıkça kendi başına giyinecekse fermuar ucunu kavrayabildiğini ve çıtçıtları yardım almadan açabildiğini gözle. Katlanıp sınıftaki küçük askıya sığması da işine yarayabilir.",
+ "mistake": "Gelecek yıl da giyilsin düşüncesiyle fazla büyük bir kalıp seçmeden önce kapüşonun göz hizasına düşüp düşmediğini kontrol et. Etiketteki yaş aralığını çocuğun güncel boyu ve markanın ölçü tablosuyla birlikte değerlendir.",
+ "cost": "İç astar ve bakım ürünleri",
+ "value": "Çıkarılabilir iç katman ilanda ayrı bir seçenekse seçtiğin paketin içeriğini doğrula. Kumaşın bakım etiketini incele. Üreticinin belirttiği özel yıkama veya bakım ürünü varsa sonraki alışverişlerine ekle.",
+ "seller": "Seçtiğim bedende enseden eteğe uzunluğu, manşet genişliğini ve kapüşonun yandan fotoğrafını paylaşabilir misiniz?",
+ "question": "Çocuğumun çantasına sığacağını nasıl anlarım?",
+ "answer": "Montu kendi kesesine yerleştirilmiş halde ölçmelerini iste. Okul çantasındaki dolu kitapların yanında kalan alanı kullan. Keseyi çocuğun kendisinin doldurup kapatabildiğini dene.",
+ "check1": "Yağmurluğu kazak üstünde denettim.",
+ "check2": "Kapüşonu baş hareketiyle kontrol ettim.",
+ "check3": "Fermuarı tek başına açabildiğini gördüm."
+}

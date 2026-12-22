@@ -1,0 +1,14 @@
+{
+ "focus": "Teslim tutanağından geri alıma kadar kira süresi",
+ "trial": "Eşya kiralama teklifini değerlendirirken örnek bir teslim formu iste. Mobilya takımının her parçası, mevcut çizikler ve beraberindeki aksesuarlar ayrı yazılıyor mu incele. Teslimde iki tarafın da erişebileceği tarihli fotoğrafların nasıl kayda eklendiğini önceden öğren.",
+ "scenario": "Birkaç aylığına boş bir eve taşınıyorsan dolap montajı ve çıkarken söküm için ayrı randevu gerekip gerekmediği önem kazanır. Tek günlük bir etkinlikte masa sandalye kiralayacaksan mekânın hazırlık saatiyle firmanın teslim aralığını karşılaştır. Etkinlik bitiminde mekânın ne zaman boşaltılması gerektiğini de bildir.",
+ "mistake": "Kiranın bitişi için talep açtığın günle firmanın eşyayı gerçekten aldığı gün arasında fark olabilir. Nakliye ekibi geç gelirse hangi tarihe kadar ücret hesaplanacağını örnek bir takvim üzerinden yazılı netleştir.",
+ "cost": "Çift yönlü nakliye ve depozito",
+ "value": "İlk teslim, son toplama, kat taşıma ve varsa kurulum ücretlerini kira tutarına ekle. Depozitonun geri ödeme takvimini ayrıca yaz. Kısa süreli ihtiyaçta bu toplamı aynı eşyanın ikinci el alım ve tahmini satış farkıyla karşılaştır.",
+ "seller": "Takımdan yalnızca bir sandalye eksik veya hasarlı dönerse değerlendirme nasıl yapılıyor ve hangi belge paylaşılıyor?",
+ "question": "Kiralama sırasında adres değiştirirsem ne olur?",
+ "answer": "Taşımayı kimin organize edeceğini, yeni adresin hizmet bölgesine girip girmediğini ve yeniden kurulum bedelini sor. Mevcut rezervasyonun devam edip etmeyeceğini teyit et.",
+ "check1": "Teslim formunun örneğini inceledim.",
+ "check2": "Kira bitiş gününü yazılı aldım.",
+ "check3": "Toplama masrafını hesaba kattım."
+}

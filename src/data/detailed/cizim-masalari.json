@@ -1,0 +1,14 @@
+{
+ "focus": "Eğim değiştiğinde erişilen çizim alanı",
+ "trial": "Çizim masaları için sık kullandığın en büyük kâğıdı ve cetveli yanına al. Mağazada kâğıdı tablaya yerleştirip kenar tutucuların dışında kalan alanı gör. Tablayı görevlinin yardımıyla kullandığın eğime getir. Sandalyenden kalkmadan üst köşelere uzanmayı ve ön kolunu alt kenara dayamayı dene.",
+ "scenario": "Teknik çizimde uzun bir cetveli sağdan sola kaydırırken yan rafların çalışma yoluna girip girmediğine bak. Suluboya için alıyorsan tabla eğildiğinde su kabı ve paleti yatay tutacak alanı belirle. Kâğıt bandı ya da klipslerle çalışacaksan dört kenarda bırakacağın payı çiz.",
+ "mistake": "Katalogdaki toplam genişliği çizim tablasının eni sanma. Kalem tepsisi ve yan çekmece ünitesi dış ölçüye dahil olabilir. Eğim arttığında arka kenarın duvara ne kadar yaklaştığını ve ön taraftaki durdurucunun bileğine göre yüksekliğini kontrol et.",
+ "cost": "Aydınlatma ve çekmece modülü",
+ "value": "Çalışma lambanın kelepçesinin açıldığı mesafeyi tabla kenarındaki kalınlıkla karşılaştır. Işık kaynağının konumunu farklı eğimlerde incele. Paralel cetvel, depolama modülü ve yüksekliği ayarlanan taburenin hangi pakette verildiğini sor.",
+ "seller": "En dik ve yatay konumlarda ön kenarın yerden yüksekliğini ve kullanılabilir çizim enini ölçebilir misiniz?",
+ "question": "Sol elle çizerken neyi farklı denemeliyim?",
+ "answer": "Kâğıdı alıştığın yöne çevirip kalem tepsisine erişmeyi dene. Yan raf yer değiştirebiliyorsa iki konumda da dirseğinin izlediği yolu kontrol et.",
+ "check1": "Kâğıdımı tablaya yerleştirdim.",
+ "check2": "Üst köşelere erişimi denedim.",
+ "check3": "Lamba kelepçesinin payını ölçtüm."
+}

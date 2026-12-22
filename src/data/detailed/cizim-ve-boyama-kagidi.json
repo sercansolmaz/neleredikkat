@@ -1,0 +1,14 @@
+{
+ "focus": "Kâğıt yüzeyinin çalıştığın malzemeye tepkisi",
+ "trial": "Çizim ve boyama kâğıdı için mağazada birkaç tek yaprak veya numune iste. Kullandığın kurşun kalemle açık bir ton geçişi yapıp küçük bir alanı sil. Aynı bölgeye tekrar çizgi çek. Yüzeyin ışık altında nasıl göründüğünü ve silinen bölümün grafiti diğer alanlardan farklı tutup tutmadığını incele.",
+ "scenario": "Suluboya çalışıyorsan küçük bir renk geçişiyle başlayıp kuruyan örneğin dalgalanmasını ve kenar izlerini kontrol et. Keçeli kalem kullanıyorsan yaprağın altına deneme kâğıdı koy. Arka tarafa geçen rengi ve çizginin dışa taşmasını gör. Bu iki denemeyi aynı çizim tekniğiyle kullanacağın kâğıtlar arasında karşılaştır.",
+ "mistake": "Yalnızca gramajı yükselterek istediğin dokuyu bulamayabilirsin. Lif bileşimi, yüzey işlemi ve tanelilik bilgilerini üreticinin seri açıklamasından oku. Aynı blokta iki taraf farklı görünüyorsa hangi yüzün önerildiğini kontrol et. Çalışmayı tarayacaksan küçük bir örneği kendi tarayıcından geçir.",
+ "cost": "Yaprak başına maliyet ve kesim",
+ "value": "Blok boyuna yapıştırılmış kenarların dahil olup olmadığını sor. Çerçeveye girecek net resim alanını belirleyip büyük bir tabakadan kaç parça çıkacağını çiz. Tek yaprak, blok ve toplu paketleri kullanılabilir alan üzerinden karşılaştır.",
+ "seller": "Bu serinin aynı renkte farklı dokularını yan yana ve yandan gelen ışıkta gösterebilir misiniz?",
+ "question": "Çizim defterinde iki sayfaya yayılan bir çalışma yapabilir miyim?",
+ "answer": "Cildin açıkken ne kadar düz kaldığını gözlemle. Orta dikişte kaybolan alanı ve sayfaların karşılıklı yüzey dokusunu incele.",
+ "check1": "Numunede çizgiyi silip yeniledim.",
+ "check2": "Arka yüze renk geçişine baktım.",
+ "check3": "Net çizim alanını hesapladım."
+}

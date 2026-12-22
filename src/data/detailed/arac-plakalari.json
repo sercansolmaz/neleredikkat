@@ -1,0 +1,14 @@
+{
+ "focus": "Resmî plaka işlemi ve aksesuar teklifini ayırma",
+ "trial": "Araç plakaları için arama yaptığında sonuçları önce hizmet türüne göre ayır. Tescille ilgili bir ihtiyacın varsa güncel işlemi ilgili resmî kurumdan doğrula. Yalnızca aracının plaka tutucusunu yenilemek istiyorsan mevcut parçanın kodunu veya ölçülerini servisten al. Çevrim içi aksesuar paketinin ne sunduğunu buna göre incele.",
+ "scenario": "Taşıtını yeni teslim alıyorsan bayinin teslim listesinde ön ve arka tutucuların bulunup bulunmadığını kontrol et. Eski bir tutucuyu yenilemek istiyorsan aynı gövde serisinin ön ve arka konumlarında farklı parçalar kullanılıp kullanılmadığını yetkili servise sor.",
+ "mistake": "İlanda araç modeliyle çekilmiş bir fotoğrafı bütün üretim yılları için uyum kanıtı sayma. Tutucunun hangi yıl ve gövde seçeneği için üretildiğini öğren. Resmî işlemlere ilişkin satıcı iddialarını kurum açıklamalarından bağımsız kabul etme.",
+ "cost": "Ön ve arka takım bedeli",
+ "value": "Tekli tutucu, çift paket ve servis işçiliğini ayrı satırlara yaz. Aksesuar bedellerini resmî işlem için sana bildirilen giderlerle karıştırma. Ön bölümde farklı bir taşıyıcı gerekiyorsa bunun fiyatını da servisten iste.",
+ "seller": "Seçili stok kodu ön ve arka tutucuyu birlikte mi içeriyor, aracımın gövde sürümü için uyum kaydını gösterebilir misiniz?",
+ "question": "Uyum sorarken plakayı gösteren fotoğraf göndermem gerekir mi?",
+ "answer": "Önce marka, model yılı, gövde tipi ve parça koduyla bilgi iste. Görsel gerekiyorsa araç ve kişi bilgilerini paylaşmadan yalnızca aksesuarın ilgili bölümünü göster.",
+ "check1": "Hizmet türünü ayırdım.",
+ "check2": "Tutucu kodunu servisten aldım.",
+ "check3": "Takım adetlerini kontrol ettim."
+}

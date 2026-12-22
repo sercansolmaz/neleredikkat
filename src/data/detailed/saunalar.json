@@ -1,0 +1,14 @@
+{
+ "focus": "Kabin içindeki oturma düzeni ve kurulum keşfi",
+ "trial": "Saunalar için katalogda belirtilen kişi sayısını incelerken bankların kullanılabilir enini, derinliğini ve seviyelerini gösteren iç planı iste. Aynı ölçülerde bir oturma alanını evde işaretle. Karşılıklı oturma düşünüyorsan iki bank arasındaki net mesafeyi ve kapının açıldığı alanı ayrı incele.",
+ "scenario": "Var olan bir banyoya kabin ekliyorsan mekânın uygunluğunu değerlendirmesi için yetkili kurulum ekibinden yerinde keşif iste. Bahçeye bağımsız bir kabin düşünüyorsan büyük panellerin geçeceği kapıyı ve teslimat aracının ulaşabileceği noktayı ekibe göster. Sahada yapılacak hazırlıkları teklife işlet.",
+ "mistake": "Dış hacmi aynı görünen iki kabinde bank boyları farklı olabilir. İç kaplamanın, sırt dayamalarının ve ekipmana ayrılan bölümün planda kapladığı alanı incele. Uzun bankın iki ucunda ne kadar kullanılabilir yer kaldığını sor.",
+ "cost": "Kurulum hazırlığı ve bakım ziyareti",
+ "value": "Panel teslimi, yerinde montaj ve yetkili devreye alma hizmetlerini ayrı fiyatlandır. Projen için gereken uzman çalışmalarını keşif sonucuna göre eklet. Bölgedeki servisin bakım ziyaretlerine yol ücretini nasıl yansıttığını öğren.",
+ "seller": "Kabin iç ölçülerini, en büyük sevkiyat parçasının boyutunu ve kurulum öncesinde tarafımdan beklenen hazırlıkları yazabilir misiniz?",
+ "question": "Teşhir salonunda hangi ayrıntılara bakabilirim?",
+ "answer": "Çalışmayan bir sergi kabininde bank yüzeylerinin birleşimlerine, sırt dayanağının konumuna ve kapı kolunun kullanım rahatlığına bak. Temizlik için erişilmesi gereken alanları görevliye gösterterek bakım kapsamını öğren.",
+ "check1": "Bankların net boyunu işaretledim.",
+ "check2": "Teslim yolunu ekiple inceledim.",
+ "check3": "Keşif dahil fiyat aldım."
+}

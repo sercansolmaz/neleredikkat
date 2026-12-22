@@ -1,0 +1,14 @@
+{
+ "focus": "Kamera başlığının geçişi ve yakın mesafede netlik",
+ "trial": "Boroskoplar için önce incelemek istediğin boşluğu temsil eden temiz bir karton maket hazırla. Giriş deliğinin genişliğini ve ilk dönüşe kadar olan düz mesafeyi işaretle. Mağazada görevlinin kamerayı bu makete yöneltmesini iste. İçeriye koyduğun küçük basılı yazının hangi uzaklık aralığında okunabildiğini kontrol et.",
+ "scenario": "Ahşap bir maketin iç duvarlarını görüntüleyeceksen yana bakan kameranın veya ayna başlığının aynı noktadan ne kadar alan gösterdiğini incele. Boş bir kutunun dibindeki etiketi belgelemek istiyorsan öne bakan görüntüyle çalış. Dışarı aktarılan fotoğraftaki ayrıntıyı cihazın küçük ekranıyla karşılaştır.",
+ "mistake": "Sadece probun çapını bilmek dar bir dönüşten geçebileceğini göstermez. Başlığın sert bölümünün uzunluğunu ve varsa eklentinin dış çapını sor. Üreticinin kablo için belirttiği bükülme sınırını maketindeki dönüşle karşılaştır. Denemeyi boş örnek üzerinde yap.",
+ "cost": "Kayıt ortamı ve yedek prob",
+ "value": "Telefon bağlantılı bir modelde uygulamanın kendi cihazınla çalıştığını ve fotoğraf dışa aktarımını dene. Ekranlı bir modelde uyumlu kart bedelini öğren. Kablonun gövdeden ayrılıp ayrılmadığını ve yedek probun fiyatını sor.",
+ "seller": "Aynı yazıyı birkaç farklı mesafeden gösteren özgün görüntüleri ve sert uç uzunluğunu paylaşabilir misiniz?",
+ "question": "Parlak bir etiket görüntüde tamamen beyaz kalırsa neye bakabilirim?",
+ "answer": "Gösterimde aydınlatma seviyeleri değiştirilirken harflerin netliğini karşılaştır. Yakın çekimde yansımanın hangi kademede azaldığını ve kenarların seçilebilirliğini incele.",
+ "check1": "Karton geçiş örneği hazırladım.",
+ "check2": "Sert başlık uzunluğunu öğrendim.",
+ "check3": "Kayıttaki küçük harfleri inceledim."
+}

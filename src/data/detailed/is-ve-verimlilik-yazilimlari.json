@@ -1,0 +1,14 @@
+{
+ "focus": "Görev devri ve ortak çalışma kaydı",
+ "trial": "İş ve verimlilik yazılımları için tek haftalık küçük bir örnek proje kur. Bir görevi iki alt adıma böl, sorumlu ata ve dosya ekle. Son teslim tarihini değiştirip görevi başka birine devret. Yeni kişinin önceki kararları, yorumları ve bağlantılı dosyaları nerede gördüğünü kontrol et. Bildirim kutusuna gelen iletileri say.",
+ "scenario": "Tek başına serbest çalışıyorsan telefonda aldığın notu daha sonra bilgisayarda tarihli göreve dönüştür. Müşterilerle çalışıyorsan boş bir deneme alanında konuk hesabı aç. Davetlinin kendisine ayrılan projeyi görüntüleyebilmesini ve diğer çalışma alanlarının kapsam dışında kalmasını kontrol et.",
+ "mistake": "Bir görev kartını dışa aktarabildiğini görünce tüm proje geçmişinin taşınacağını sanma. Deneme dosyasını açıp alt görevleri, sorumlu alanlarını, yorumları ve tamamlanma tarihlerini tek tek bul. Ayrı indirilen eklerin hangi kartla eşleştiğini incele.",
+ "cost": "Konuk erişimi ve otomasyon kotası",
+ "value": "Tam üyelerle yalnızca onay verecek kişileri ayrı say. Tekrarlanan görevlerin kaç işlem hakkı tükettiğini örnek haftadan hesapla. Eski kayıtları arama, ortak takvim ve dosya alanı için gerekli planların tutarını karşılaştır.",
+ "seller": "Konuk kullanıcıya görev atadığımda ücretli bir üyelik oluşuyor mu ve değişikliği hangi ekranda görebilirim?",
+ "question": "Hatırlatmaların fazla gelip gelmeyeceğini nasıl anlarım?",
+ "answer": "Günlük özetle anlık uyarıları ayrı ayrı dene. Aynı etiketlemenin e-posta, masaüstü ve telefon ekranlarında kaç kez göründüğünü karşılaştır.",
+ "check1": "Görevi ikinci kullanıcıya devrettim.",
+ "check2": "Konuk hesabının erişimini denedim.",
+ "check3": "Dışa aktarılan yorumları kontrol ettim."
+}

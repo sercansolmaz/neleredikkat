@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeve içinde kalan yansıtıcı alan",
+ "trial": "Aynaları karşılaştırırken önce dış ölçülerle duvarda bir sınır oluştur. Ardından çerçevenin her kenardaki genişliğini içeri doğru işaretle. Günlük kullanımda duracağın noktadan baktığında bu ikinci alanın konumunu değerlendir. Yuvarlak modellerde üst ve alt kenarlara doğru daralan bölümü hesaba kat.",
+ "scenario": "Antrede son kez kıyafetine bakmak için boy aynası arıyorsan ayakkabılık yüzünden ne kadar geriye çekilebildiğini ölç. Yemek masasının üstünde dekoratif bir ayna düşünüyorsan sandalyeye oturduğunda karşı duvardaki hangi nesnelerin ve aydınlatmanın görüneceğini küçük bir aynayla önceden incele.",
+ "mistake": "Mağaza duvarında yan yana sergilenen parçaların tek set olduğunu sanma. Modüler tasarımda fiyatın kaç paneli kapsadığını ve örnek yerleşimde paneller arasında ne kadar boşluk bırakıldığını öğren.",
+ "cost": "Çerçeveli teslimat ve montaj",
+ "value": "Ölçüye özel siparişte kenar işlemi, çerçeve, adrese teslim ve profesyonel montajı ayrı fiyatlandır. Montaj ekibine duvarın özelliklerini bildirerek ek hizmet gerekip gerekmediğini teklif aşamasında netleştir.",
+ "seller": "Ürünün çerçeve dahil ağırlığını, net ayna ölçüsünü ve desteklenen asma yönlerini yazabilir misiniz?",
+ "question": "Aynadaki görüntü dalgalanmasını mağazada nasıl fark ederim?",
+ "answer": "Karşıdaki rafın düz kenarını yansımada takip et. Biraz yana geçtiğinde çizginin bazı bölümlerinde eğrilik görüyorsan aynı mesafeden başka bir sergi örneğine bak ve farkı görevliye göster.",
+ "check1": "Çerçevenin iç sınırını işaretledim.",
+ "check2": "Otururken görünen yansımayı inceledim.",
+ "check3": "Montaj dahil fiyat aldım."
+}

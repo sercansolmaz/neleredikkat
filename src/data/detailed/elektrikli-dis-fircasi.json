@@ -1,0 +1,14 @@
+{
+ "focus": "Sapla uyumlu yedek başlık serisi",
+ "trial": "Elektrikli diş fırçasının sapındaki model kodunu bir kenara yaz. Aynı markanın yedek başlıkları arasından bu kodun açıkça geçtiği paketleri bul. Birini alışveriş sepetine ekle ve gerçekten sipariş verilebildiğine bak. Sadece başlangıç setinde gördüğün bir başlığın sonradan ne kadar kolay bulunacağı bu küçük denemeyle anlaşılır.",
+ "scenario": "Banyoda birden fazla kişi ayrı başlıklarla aynı gövdeyi kullanacaksa renk halkası veya belirgin simgeler başlıkları ayırmayı kolaylaştırır. Seyahate sık çıkan biri içinse taşıma kutusunun içine nelerin sığdığı daha önemli olabilir. Fotoğrafta kutu kapalıysa sapla birlikte başlığın ve şarj aparatının da yerleştiği bir görüntü iste.",
+ "mistake": "İlanda öne çıkan aksesuarlar daha pahalı paketle birlikte gelebilir. Seçili renk ve paket kodunu değiştirdiğinde kutu içeriği listesinin de değişip değişmediğini kontrol et.",
+ "cost": "Yedek başlık ve şarj aparatı",
+ "value": "Paket fiyatını içindeki kullanılabilir başlık sayısına böl. Karışık bir pakette istemediğin başlıklar varsa onları hesaptan çıkar. Evdeki şarj standını kullanmayı planlıyorsan yeni sapın o standı desteklediği üreticinin listesinde görünmeden stand maliyetini silme.",
+ "seller": "Bu sapla uyumlu başlıkların ayrı satış kodlarını ve paketteki şarj aparatının tam adını paylaşabilir misiniz?",
+ "question": "Uygulamayı kurmadan hangi özelliklerin çalışacağını nasıl öğrenebilirim?",
+ "answer": "Kılavuzda sapın üzerindeki düğme ve ışıkların tanımlarını bul. İhtiyaç duyduğun zamanlayıcı veya gösterge yalnızca telefon ekranında tarif ediliyorsa satıcıdan bağlantı olmadan çekilmiş bir gösterim iste. Hiç bakmayacağın kullanım raporları için fazladan ödeme yapman gerekmeyebilir.",
+ "check1": "Sap kodunu yedek başlığın uyumluluk listesinde buldum.",
+ "check2": "Seçtiğim paketteki başlıkları ve standı ayrı ayrı doğruladım.",
+ "check3": "Telefonsuz kullanmak istediğim işlevleri kılavuzdan kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Son kaydın anlamı ve bakım verenler arasında devir",
+ "trial": "Bebek bakım zamanlayıcıları için mağazada kendi verilerini girmeden örnek bir gün oluştur. Bir etkinlik başlat, durdur ve bir süre sonra başka bir kayıt ekle. Ekrandaki sayının başlangıçtan beri geçen zamanı mı yoksa son kaydın bitişinden geçen süreyi mi gösterdiğini incele. Yanlış girilmiş bir saati düzeltmeyi dene.",
+ "scenario": "Bakımı dönüşümlü üstleniyorsanız ikinci kişiden cihazı alıp son etkinliğin ne zaman tamamlandığını bulmasını iste. Telefon uygulaması kullanıyorsanız bir örneği çevrimdışı kaydet. Bağlantı döndüğünde iki cihazın kayıtlarını ve yinelenen satırları kontrol et. Tek elle kullanım için düğme boyunu ve simgeleri karşılaştır.",
+ "mistake": "Hazır bildirim aralıklarını bebeğine özel bir bakım önerisi gibi değerlendirme. Cihazı kayıt aracı olarak kullanırken bakım düzeniyle ilgili sorularını çocuk hekimine danış. Uyarılardan hangilerinin isteğe bağlı değiştirilebildiğini ve kayıt tutarken sesi kapatma seçeneğini öğren.",
+ "cost": "Ortak hesap ve kayıt saklama",
+ "value": "İkinci bakım verenin davet edilmesi, geçmişin dışarı alınması ve rapor paylaşımının hangi pakete girdiğini sor. Fiziksel cihazda pil değişiminden sonra saklanan kayıtları öğren. Uygulamada verileri silme ve erişimi kaldırma menülerini incele.",
+ "seller": "Zamanı sonradan düzelttiğimde iki bakım verenin ekranında hangi kayıt görünüyor ve değişiklik geçmişi tutuluyor mu?",
+ "question": "Gece ekrana bakınca simgeler ayırt edilir mi?",
+ "answer": "Loş ortamda ekran parlaklığını ve yazı büyüklüğünü dene. Farklı etkinlikleri yalnız renklerine bakmadan simgelerinden ayırt edebildiğini kontrol et.",
+ "check1": "Başlangıç ve bitişi ayırdım.",
+ "check2": "Örnek kaydın saatini düzelttim.",
+ "check3": "Paylaşım seçeneklerini inceledim."
+}

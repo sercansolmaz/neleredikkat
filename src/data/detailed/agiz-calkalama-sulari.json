@@ -1,0 +1,14 @@
+{
+ "focus": "Ürün amacını ve etiket açıklamasını ayırma",
+ "trial": "Ağız çalkalama suları arasında karar verirken ürünün ambalajda hangi amaçla tanımlandığını oku. Diş hekimin belirli bir ürün önerdiyse tam adını, içerik bilgisini ve varsa varyantını not et. Aynı rafta benzer şişeler varsa arka etiketleri karşılaştır. İçerikle ilgili sorularını satın almadan önce diş hekimine veya eczacıya yönelt.",
+ "scenario": "Günlük bakım alışverişinde aroma tercihin varsa tam ürün adındaki nane ve benzeri ifadeleri içerik listesiyle birlikte değerlendir. Seyahat için küçük bir şişe arıyorsan aynı serinin küçük boyunda da aradığın içeriğin ve etiket bilgilerinin yer aldığını doğrula. Kapağın çantada kapanış biçimini incele.",
+ "mistake": "Ferahlık hissinin uzun sürdüğünü anlatan bir yorumdan ağız sağlığıyla ilgili sonuç çıkarma. Yaş bilgisi ve üretici uyarılarını oku. Süregelen bir şikâyetin varsa farklı markaları sırayla denemek yerine durumu diş hekimine anlat. Önceki ürünün etiketini görüşmeye götür.",
+ "cost": "Çoklu paket ve ölçü kapağı",
+ "value": "Şişe hacimlerini ortak birime çevirip paket fiyatını toplam hacme böl. Kullanmayacağın aromaları hesaptan ayır. Ambalajın açıldıktan sonraki kullanım süresini ve saklama biçimini öğren. Kapaktaki işaretlerin okunabildiğine bak.",
+ "seller": "Seçtiğim varyantın güncel arka etiketini ve kutudaki farklı şişelerin tam adlarını gösterebilir misiniz?",
+ "question": "Yeni ambalajda içeriğin değişip değişmediğini nasıl öğrenirim?",
+ "answer": "Önceki şişeyle güncel etiketin içerik listelerini karşılaştır. Belirsiz bir adlandırma varsa parti bilgisiyle üreticiden açıklama iste ve hekiminle paylaş.",
+ "check1": "Önerilen varyantı kaydettim.",
+ "check2": "Etiketteki uyarıları okudum.",
+ "check3": "Şişelerin net miktarını topladım."
+}

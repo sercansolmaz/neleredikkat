@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanılabilir uzunluk ve bağlantı parçasının ağırlığı",
+ "trial": "Köpek gezdirme kayışı seçmeden önce mevcut kayışını düz zemine ser. El halkasını her zamanki yerinden tutup klips ucuna kadar olan kullanılabilir mesafeyi ölç. İlanda belirtilen boyun halka ve metal parçayı kapsayıp kapsamadığını sor. Mevcut göğüs tasmasının bağlantı halkasını satıcıya tarif et.",
+ "scenario": "Kalabalık kaldırımlarda yürüyorsan elde kalan fazla kayışın kapladığı alanı ve ikinci tutma halkasının konumunu incele. Açık alan yürüyüşlerinde farklı uzunlukları değerlendirmek istiyorsan köpeğinin alışkanlıklarını bilen bir eğitmenden uygun model konusunda görüş al. Üreticinin kullanım sınırlarını ayrıca oku.",
+ "mistake": "Kalın dokumayı tek başına seçim ölçütü yapma. Hafif bir gövdenin ucunda ağır bir klips bulunabilir. Kayışın toplam ağırlığını ve bağlantı parçasının ölçülerini ayrı ayrı iste. El halkasının iç dikişini mağazada kontrol et.",
+ "cost": "İkinci tutamak ve bakım",
+ "value": "Sık yağmura yakalanıyorsan üreticinin temizlik ve kurutma açıklamasını incele. İhtiyacın olan ikinci tutamak veya ayar halkasının hangi pakette geldiğini öğren. Kullanmayacağın çanta ve kap aksesuarlarını fiyat karşılaştırmasından ayır.",
+ "seller": "Bu boydaki kayışın klips dahil ağırlığıyla kısa tutamağın klipse olan mesafesini paylaşabilir misiniz?",
+ "question": "Kışın eldivenle kullanım için hangi ölçü önemli?",
+ "answer": "Halkanın iç açıklığını kışlık eldiveninle karşılaştır. Teşhir örneğinde elini rahatça yerleştirebildiğini ve kalın dikişlerin parmaklarına denk gelip gelmediğini incele.",
+ "check1": "Eski kayışın kullanılabilir boyunu ölçtüm.",
+ "check2": "Klips ölçüsünü tasmayla karşılaştırdım.",
+ "check3": "Eldivenle el halkasını denedim."
+}

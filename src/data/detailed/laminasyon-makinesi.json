@@ -1,0 +1,14 @@
+{
+ "focus": "Film kalınlığını ve belge enini birlikte okuma",
+ "trial": "Laminasyon makinesi alırken kullanacağın en büyük belgenin bir kopyasını ve düşündüğün film paketini hazırla. Filmin kapalı kenarını ve iki yandaki şeffaf payı ölç. Cihazın kabul ettiği giriş genişliğiyle karşılaştır. Kalınlık değerinin tek film katını mı bütün poşeti mi tarif ettiğini üreticinin açıklamasında bul.",
+ "scenario": "Okulda art arda etkinlik kartları hazırlıyorsan mağaza gösteriminde ilk sayfa hazır olduktan sonra sonraki birkaç belgenin tamamlanmasını bekle. Menü veya fiyat listesi için alıyorsan fotoğrafla küçük yazının yan yana olduğu bir kopya kullan. Parlak ışık altında yansımayı ve kenarlardaki görünümü incele.",
+ "mistake": "Kılavuzdaki film sınırına bakıp kalın bir kartonu da otomatik olarak uygun sayma. Üreticinin belirttiği belge ve toplam malzeme kalınlığını öğren. İlk denemeyi yerine koyamayacağın bir orijinal yerine sıradan bir çıktı üzerinde yaptır.",
+ "cost": "Poşet boyları ve tekrar baskı",
+ "value": "En sık hazırlayacağın kartları bir sayfaya yerleştirip kullanılan poşet adedini hesapla. Küçük hazır poşetlerle büyük boyları karşılaştırırken kesim payını ve hazırlık süresini ekle. Yedek film paketlerinin bulunabilirliğine bak.",
+ "seller": "Bu kâğıt ve film birleşimini destekleyen kalınlık tablosunu ve tamamlanmış bir örneği görebilir miyim?",
+ "question": "Dar bir masada çıkış için ne kadar alan bırakmalıyım?",
+ "answer": "Cihaz çiziminde girişle çıkış yönünü belirle. En uzun poşetin iki tarafta da düz ilerleyebileceği alanı üreticinin yerleşim açıklamalarıyla karşılaştır.",
+ "check1": "Filmin net enini ölçtüm.",
+ "check2": "Kat başına kalınlığı doğruladım.",
+ "check3": "Örnek çıktıyı ışıkta inceledim."
+}

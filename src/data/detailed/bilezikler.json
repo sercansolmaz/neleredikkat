@@ -1,0 +1,14 @@
+{
+ "focus": "Kapalı halkanın elden geçişi ve iç çapı",
+ "trial": "Bilezikler için ölçü almadan önce beğendiğin modelin kilitli mi kapalı halka mı olduğunu belirle. Evde rahat taktığın yuvarlak bir bileziği düz zemine bırak. Cetveli merkezden geçirerek bir iç kenardan karşı iç kenara kadar ölç. Oval bir modelde kısa ve uzun ekseni ayrı kaydet.",
+ "scenario": "Kapalı bir bilezik düşünüyorsan üreticinin tarif ettiği el duruşunda elinin en geniş bölümünü ölçtür. Açılır modelde ise bileğinde durmasını istediğin yeri ve hareket payını değerlendir. Saatle birlikte takacaksan iki parçanın yan yana geldiğinde kapladığı genişliğe ve kilidin konumuna bak.",
+ "mistake": "Bilek çevresini kapalı halkanın çap tablosuna doğrudan taşımak elden geçişi gözden kaçırır. Beden tablosunun hangi ölçüye göre düzenlendiğini öğren. Geniş yüzeyli modellerde dar bir bilezikle aldığın ölçüyü mağaza denemesiyle doğrula.",
+ "cost": "Ölçü değişimi ve yüzey işlemi",
+ "value": "Modelin sonradan büyütülüp küçültülmeye uygun olup olmadığını kuyumcuya sor. Desenin devamlılığına, varsa taş sıralarına ve kaplama yenileme ihtiyacına göre teklif al. Kişiye özel yazı ekletmeden önce bedeni kesinleştir.",
+ "seller": "Bu bileziğin iç çapını, halka genişliğini ve varsa menteşenin içeri doğru çıkıntısını gösterebilir misiniz?",
+ "question": "Üst üste kullanacağım bileziklerin boyları aynı mı olmalı?",
+ "answer": "Parçaları hangi sırayla takacağını belirleyip bilekte farklı yüksekliklerde dene. Birbirinin üzerinden geçmesini istemediğin modellerin iç ve dış ölçülerini birlikte karşılaştır.",
+ "check1": "Referans bileziğin iç çapını ölçtüm.",
+ "check2": "El geçişini mağazada denedim.",
+ "check3": "Kilit konumuna baktım."
+}

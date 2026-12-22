@@ -1,0 +1,14 @@
+{
+ "focus": "Çocuk yüzünde kayma ve çerçeve açıklığı",
+ "trial": "Çocuk güneş gözlüğü seçerken optisyenden çocuğun yüzüne uygun birkaç farklı köprü ve sap boyu göstermesini iste. Çocuk gözlüğü takıp başını aşağı eğsin ve yana baksın. Çerçevenin burunda kayıp kaymadığını, gülümsediğinde yanaklara değip değmediğini gözle. Çocuğun nerede baskı hissettiğini kendi anlatmasına zaman ver.",
+ "scenario": "Okula götürülecek bir gözlükte kutunun çocuk tarafından kolay açılıp kapanmasını ve çantada yer bulmasını kontrol et. Şapka ile takılacak bir modelde siperliğin çerçeveyi aşağı itip itmediğini dene. Numaralı gözlük kullanıyorsa uygun seçeneği göz sağlığı uzmanıyla değerlendir.",
+ "mistake": "Camın koyuluğunu tek seçim ölçütü yapma. Ürünün tam model bilgisiyle üreticinin koruma özelliklerine dair belgelerini optisyene göster. Yaş etiketi benzer iki çerçevede sap uzunluğu ve köprü biçimi farklı olabilir. Gelecekteki kullanım beklentisinden önce bugünkü oturuşu incele.",
+ "cost": "Kılıf ve değişebilen parçalar",
+ "value": "Çocuk çerçevelerinde aynı modelin sapının veya camının ayrı temin edilip edilmediğini öğren. Teslim sonrası optisyen ayarlarının ücretini sor. Kılıf ve bakım bezinin dahil olduğu paketle tekli seçeneği kıyasla.",
+ "seller": "Bu modelin köprü genişliğini, sap uzunluğunu ve camlara ait üretici belgesini birlikte görebilir miyim?",
+ "question": "Mağaza denemesinde çocuğun görüşünü nasıl alabilirim?",
+ "answer": "İki modeli sırayla takmasını iste. Hangisinin kulak çevresinde veya burnunda rahatsızlık verdiğini sor. Çıkardıktan sonra yeniden tek başına takabildiğini gör.",
+ "check1": "Optisyenle köprü boyunu karşılaştırdım.",
+ "check2": "Şapkayla çerçeveyi denettim.",
+ "check3": "Cam belgesini inceledim."
+}

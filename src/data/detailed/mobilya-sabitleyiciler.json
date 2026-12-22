@@ -1,0 +1,14 @@
+{
+ "focus": "Mobilya modeli ve duvar yapısı için yazılı uyum",
+ "trial": "Mobilya sabitleyiciler için araştırmaya mobilyanın arkasındaki model etiketi ve üreticinin kurulum belgesiyle başla. Belgedeki sabitleme takımının kodunu ve içerdiği parçaları listele. Duvar yapısını yetkin bir uygulayıcının yerinde değerlendirmesini iste. Satıcının önerdiği ürünle mobilya üreticisinin açıklamasını kurulum uzmanına birlikte göster.",
+ "scenario": "Yeni aldığın bir kitaplıkta kutudan hangi parçaların çıktığını kontrol edip eksikleri mağazaya bildir. Taşınma sonrası eski dolabın yeniden kurulacaksa önceki yerleşimin fotoğraflarını ve kurulum kaydını hazırla. Yeni duvar ve mobilyanın mevcut durumu için ekipten güncel bir değerlendirme talep et.",
+ "mistake": "Ambalajdaki tek bir yük değerinden belirli bir dolap ve duvar için uygunluk sonucu çıkarma. Ürün görselinde gösterilen yüzeyin evinle aynı olduğunu varsayma. Belge eksikse rastgele bir parça seçmeden mobilya üreticisi ve montaj hizmetinden yazılı açıklama al.",
+ "cost": "Keşif ve montaj işçiliği",
+ "value": "Odada değerlendirilmesini istediğin mobilyaları ayrı ayrı say. Her biri için hangi takımın gerektiğini, yerinde inceleme ücretini ve kurulum sonrası kontrol kapsamını sor. Sonradan değişiklik gerektiğinde hangi servisin destek vereceğini kaydet.",
+ "seller": "Mobilyamın tam koduyla önerilen takımın üretici belgesini ve montaj hizmetinin neleri kapsadığını paylaşabilir misiniz?",
+ "question": "Aynı serinin farklı boyları aynı sabitleme takımını kullanır mı?",
+ "answer": "Yükseklik ve gövde biçimi değişebildiği için her ürünün kendi montaj belgesini kontrol ettir. Üreticiden tam model koduyla parça eşleşmesi iste.",
+ "check1": "Mobilya etiketini kaydettim.",
+ "check2": "Duvar için yerinde değerlendirme istedim.",
+ "check3": "Montaj kapsamını yazılı aldım."
+}

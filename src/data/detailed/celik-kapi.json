@@ -1,0 +1,14 @@
+{
+ "focus": "Kasa ölçüsü ve montaj sonrası net geçiş",
+ "trial": "Çelik kapı için keşif randevusundan önce girişin iç ve dış görünüşünü not et. Mevcut eşiğin yüksekliğini, duvar kaplamasını ve kapı açıldığında karşısına gelen dolabı belirt. Uygulayıcıdan kaba duvar açıklığı, takılacak kasanın dış ölçüsü ve kullanılabilir net geçiş için ayrı değerler içeren bir çizim iste.",
+ "scenario": "Eski bir dairede kapı değişecekse mevcut pervazların altında kalan boya veya seramik işlerinin kapsamını konuş. Yeni döşeme yapılacaksa bitmiş zemin yüksekliğini ustalarla ortak çizimde netleştir. Girişe büyük mobilya taşınacaksa net açıklığın yanında koridordaki dönüş alanını da ölç.",
+ "mistake": "Mağazadaki kanat genişliğini kurulum sonrası geçiş genişliği sanma. Kasa ve kanadın açık konumda kapladığı yeri çizimde incele. İç ve dış yüzeylerin renk kodlarını teklif üzerine yazdır. Apartmanın ortak alanına bakan görünüm için bina yönetimiyle görüş.",
+ "cost": "Söküm, taşıma ve bitiş işleri",
+ "value": "Teklifte eski kapının kaldırılması, kata taşıma, montaj, pervaz ve çevre düzeltme işlerini ayır. Eşik malzemesi ve duvar kalınlığına özel kasa üretimi için ek ücretleri sor. Teslimden sonraki ayar ziyaretinin kapsamını öğren.",
+ "seller": "Keşif çiziminde kapı açıkken kalan net geçişi ve pervazın iki tarafta kapatacağı alanı gösterebilir misiniz?",
+ "question": "İki farklı yüzey örneğini evde nasıl karşılaştırırım?",
+ "answer": "Kaplama numunelerini girişteki doğal ışıkla apartman aydınlatmasında ayrı ayrı incele. Mevcut süpürgelik ve dolap kapaklarıyla yan yana getir.",
+ "check1": "Net açıklığı çizimde gördüm.",
+ "check2": "Zemin yüksekliğini ustaya bildirdim.",
+ "check3": "Bitiş işlerini teklifte ayırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Çok işlevli yazıcının hangi özellikleri paylaşılacak",
+ "trial": "Yazıcı sunucuları için uyum kontrolüne yazıcının tam model kodunu ve bilgisayarların işletim sistemi sürümlerini yazarak başla. Üreticinin desteklediği cihazlar listesinde modelin son harfine kadar eşleşme ara. Baskı, tarama ve sarf malzemesi durumu için hangi işlevlerin desteklendiğini ayrı kaydet.",
+ "scenario": "Evde iki bilgisayardan ara sıra belge basıyorsan yazıcı açıkken ana bilgisayara ihtiyaç duyulup duyulmadığını öğren. Küçük ofiste sırayla çok sayıda iş gönderiliyorsa deneme kurulumunda iki farklı bilgisayardan dosya gönderip baskı kuyruğunun nasıl göründüğünü incele. Yanlış gönderilen dosyanın kimin ekranından iptal edilebildiğini sor.",
+ "mistake": "USB girişinin biçimi uyuyor diye yazıcının bütün işlevlerini kullanabileceğini düşünme. Özellikle tarama yapacaksan kullandığın tarama programını satıcıya bildir. Yazıcının kendi ağ seçeneklerini kontrol ederek gerçekten ilave cihaza ihtiyaç olup olmadığını değerlendir.",
+ "cost": "Kurulum yardımı ve ek yazılım",
+ "value": "Her bilgisayar için ayrı uygulama veya lisans gerekip gerekmediğini sor. Destek ekibinin ilk kurulum hizmetini ve sonraki bilgisayar değişikliğinin ücretini öğren. Güç adaptörüyle bağlantı kablosunun paket içeriğini kontrol et.",
+ "seller": "Yazıcımın bu sürümünde çift taraflı baskı ve tarama için destek kaydını paylaşabilir misiniz?",
+ "question": "Telefonla baskı almak için neyi denemeliyim?",
+ "answer": "Telefonunun standart yazdırma ekranında örnek yazıcının görünüp görünmediğine bak. Kullandığın belge uygulamasından sayfa aralığı ve renk seçiminin yapılıp yapılamadığını gösteren bir deneme iste.",
+ "check1": "Tam yazıcı kodunu eşleştirdim.",
+ "check2": "Tarama desteğini ayrı sordum.",
+ "check3": "İki baskı işini kuyrukta izledim."
+}

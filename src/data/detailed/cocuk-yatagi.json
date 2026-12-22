@@ -1,0 +1,14 @@
+{
+ "focus": "Karyolanın izin verdiği ölçüler ve kılıf bakımı",
+ "trial": "Çocuk yatağı seçerken karyolanın montaj belgesinde belirtilen yatak ölçülerini bul. İç yuvayı ölçüp belgede yazan değerlerle karşılaştır. Kalınlık için ayrıca bir sınır varsa satıcıya aktar. Yatağın kılıfla birlikte bitmiş ölçülerini ve hangi yaş grubu için sunulduğunu üreticiden doğrula.",
+ "scenario": "Çekmeceli ikinci bir yatak alanı kullanıyorsan kapanma sırasında kalan yüksekliği karyola üreticisiyle kontrol et. Günlük kullanılan ana yatakta ise kılıfın hangi taraftan açıldığına ve yıkama için bütün yatağı kaldırman gerekip gerekmediğine bak. Odanın dar tarafında fermuara erişimi planla.",
+ "mistake": "Yalnızca yaş etiketine göre sipariş vermek karyola uyumunu gözden kaçırmana yol açabilir. Aynı isimle satılan farklı uzunlukların ürün kodunu kontrol et. Çocuğuna özgü bir sağlık gereksinimi varsa seçim öncesinde ilgili uzmana danış.",
+ "cost": "Yedek kılıf ve teslimat",
+ "value": "Kılıfın üst parçasının ayrı yıkanıp yıkanmadığını öğren. Üreticinin uyumlu gösterdiği yedek kılıfın fiyatıyla teslim süresini sor. Paketli yatak dar merdivenden geçecekse nakliye firmasına dönüş ölçülerini ilet.",
+ "seller": "Karyolamın belirttiği iç ölçü ve kalınlık sınırı için bu yatağın teknik çizimini gönderebilir misiniz?",
+ "question": "İlanda iki farklı yükseklik görünüyorsa ne sormalıyım?",
+ "answer": "Paket yüksekliğiyle kullanıma hazır ürün yüksekliğini ayırt et. Kılıf dahil ölçünün ne zaman ve nasıl alındığını üreticinin açıklamasından kontrol et.",
+ "check1": "Karyola belgesini buldum.",
+ "check2": "Kılıf dahil kalınlığı doğruladım.",
+ "check3": "Fermuar yönünü odada değerlendirdim."
+}

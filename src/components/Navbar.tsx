@@ -2,11 +2,19 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Search, Compass, Layers, Menu, X, ShieldCheck, Calculator } from 'lucide-react';
-import { CATEGORIES } from '@/data/categories';
+import { Moon, Sun, House, Sparkles, Search, Compass, Layers, Menu, X, ShieldCheck, Calculator, Newspaper } from 'lucide-react';
+import { departments, groupCount } from '@/data/departments';
 import { ReadingList } from './ReadingList';
-import { GUIDES, getGuidesByCategory } from '@/data/guides';
+import { GUIDES } from '@/data/guides';
 import QuickSearchOverlay from '@/components/QuickSearchOverlay';
+
+function ThemeButton() {
+  return <button aria-label="Gece modunu değiştir" className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800" onClick={()=>{
+    const root=document.documentElement;
+    root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+    try {localStorage.setItem('nd-theme',root.dataset.theme)}catch{}
+  }}><Moon className="dark:hidden" size={19}/><Sun className="hidden dark:block" size={19}/></button>
+}
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -26,7 +34,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
+    <><header className="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           
@@ -44,7 +52,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center gap-5 text-sm font-medium">
+          <nav className="hidden xl:flex items-center gap-4 text-sm font-medium">
             <div className="relative" onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) setCatDropdownOpen(false); }}
               onKeyDown={e => { if (e.key === 'Escape') setCatDropdownOpen(false); }}>
               <button
@@ -58,16 +66,17 @@ export default function Navbar() {
 
               {/* Categories Dropdown */}
               {catDropdownOpen && (
-                <div className="absolute top-full left-0 w-72 mt-1 bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 p-2 grid grid-cols-1 gap-1 z-50 animate-in fade-in slide-in-from-top-2">
-                  {CATEGORIES.map(cat => (
+                <div className="absolute top-full -left-16 w-[520px] max-h-[75dvh] overflow-y-auto mt-1 bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 p-2 grid grid-cols-2 gap-1 z-50 animate-in fade-in slide-in-from-top-2">
+                  <Link href="/kategoriler/" onClick={()=>setCatDropdownOpen(false)} className="col-span-2 rounded-xl bg-emerald-100 text-emerald-950 px-3 py-3 font-bold">Tüm kategoriler ({groupCount}) →</Link>
+                  {departments.map(cat => (
                     <Link
                       key={cat.id}
                       onClick={() => setCatDropdownOpen(false)}
-                      href={`/${cat.slug}`}
+                      href={'/kategoriler/#'+cat.id}
                       className="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
                     >
                       <span>{cat.name}</span>
-                      <span className="text-xs text-slate-400 font-normal">{getGuidesByCategory(cat.slug).length} rehber</span>
+                      <span className="text-xs text-slate-400 font-normal">{cat.groups.length}</span>
                     </Link>
                   ))}
                 </div>
@@ -90,6 +99,13 @@ export default function Navbar() {
               <span>Araçlar</span>
             </Link>
 
+            <Link
+              href="/blog/"
+              className="flex items-center gap-1.5 text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 py-2 transition-colors"
+            >
+              <Newspaper aria-hidden="true" className="w-4 h-4 text-emerald-600" />
+              <span>Blog</span>
+            </Link>
             <Link
               href="/yolculuklar"
               className="flex items-center gap-1.5 text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400 py-2 transition-colors"
@@ -117,12 +133,12 @@ export default function Navbar() {
                 ⌘K
               </kbd>
             </button>
-            <ReadingList guides={GUIDES}/>
+            <ThemeButton/><ReadingList guides={GUIDES}/>
           </nav>
 
           {/* Mobile Search & Hamburger */}
           <div className="flex xl:hidden items-center gap-0.5 sm:gap-2">
-            <ReadingList guides={GUIDES} mobile/>
+            <ThemeButton/><div className="hidden sm:block"><ReadingList guides={GUIDES} mobile/></div>
             <button
               onClick={() => setQuickSearchOpen(true)}
               className="p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
@@ -173,6 +189,14 @@ export default function Navbar() {
           </Link>
 
           <Link
+            href="/blog/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex items-center gap-3 p-3 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl font-medium"
+          >
+            <Newspaper aria-hidden="true" className="w-5 h-5 text-emerald-600" />
+            <span>Alışveriş blogu</span>
+          </Link>
+          <Link
             href="/yolculuklar"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 p-3 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl font-medium"
@@ -195,10 +219,11 @@ export default function Navbar() {
               Kategoriler
             </span>
             <div className="grid grid-cols-2 gap-1">
-              {CATEGORIES.map(cat => (
+              <Link href="/kategoriler/" onClick={()=>setMobileMenuOpen(false)} className="col-span-2 text-sm font-bold py-3 px-3">Tüm kategoriler ({groupCount}) →</Link>
+              {departments.map(cat => (
                 <Link
                   key={cat.id}
-                  href={`/${cat.slug}`}
+                  href={'/kategoriler/#'+cat.id}
                   onClick={() => setMobileMenuOpen(false)}
                   className="px-3 py-2 text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
                 >
@@ -213,5 +238,11 @@ export default function Navbar() {
       {/* Hızlı Arama Overlay */}
       <QuickSearchOverlay open={quickSearchOpen} onClose={() => setQuickSearchOpen(false)} />
     </header>
+    {!mobileMenuOpen && !quickSearchOpen && <nav className="nd-dock sm:hidden print:hidden" aria-label="Mobil gezinme">
+      <Link href="/"><House/>Ana sayfa</Link>
+      <button onClick={()=>setQuickSearchOpen(true)}><Search/>Ara</button>
+      <Link href="/#kesfet"><Sparkles/>Keşfet</Link>
+      <ReadingList guides={GUIDES}/>
+    </nav>}</>
   );
 }

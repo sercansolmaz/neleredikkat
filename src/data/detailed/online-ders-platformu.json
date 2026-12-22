@@ -1,0 +1,14 @@
+{
+ "focus": "Örnek dersten ödev geri bildirimine kadar deneme",
+ "trial": "Online ders platformu için deneme hesabına gerçekten çalışmak istediğin bir konu seç. Örnek dersi telefonda başlat, ortasında durdur ve bilgisayardan devam et. Eğitmen bir alıştırma verdiğinde çözümü nereden göndereceğini ve değerlendirmenin hangi ekranda görüneceğini bul. Canlı soru sorma hakkının pakete girip girmediğini kontrol et.",
+ "scenario": "Belirli bir sınava hazırlanıyorsan ders sırasını kendi tarihinden geriye doğru planla. Zorlandığın konuyu tekrar izleyebileceğin son günü not et. Hobi için ders alıyorsan proje dosyalarının indirilebilmesi ve öğretmenin tamamladığın çalışmaya kişisel yorum yapması daha değerli olabilir.",
+ "mistake": "Katalogda görünen toplam ders sayısını yalnızca senin seviyendeki içerik gibi düşünme. Aynı konunun kısa tanıtımlarını, çözüm kayıtlarını ve ana dersleri ayır. Kullanacağın başlıkların son güncellemesini ve eğitmene ait tam bir örneği incele.",
+ "cost": "Ders süresi ve ek değerlendirme",
+ "value": "Kursa eklenen çalışma kitabı, canlı danışma ve proje incelemesi için ayrı ödeme olup olmadığını öğren. Toplam paketi katılabileceğin canlı oturum sayısıyla beraber değerlendir. Uzatma gerekirse yeni ücretin hangi tarihte başlayacağını sor.",
+ "seller": "Ödevi kim değerlendiriyor ve bir düzeltme yaptıktan sonra aynı çalışma için ikinci geri bildirim alabiliyor muyum?",
+ "question": "İnterneti zayıf olan bir yerde nasıl deneme yapabilirim?",
+ "answer": "Sık kullanacağın cihazda farklı görüntü seçeneklerini ve varsa yalnız ses modunu aç. İndirilen örneğin çevrimdışı erişim süresini ve ek dosyaların ayrıca saklanıp saklanmadığını öğren.",
+ "check1": "Derse ikinci cihazdan döndüm.",
+ "check2": "Ödev teslim ekranını buldum.",
+ "check3": "Erişimin son gününü kaydettim."
+}

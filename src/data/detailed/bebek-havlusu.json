@@ -1,0 +1,14 @@
+{
+ "focus": "Kapüşonun iç ölçüsü ve kuruyan kumaşın dokusu",
+ "trial": "Bebek havlusu için ilanlarda verilen kenar uzunluğunun kapüşon dahil mi ölçüldüğünü kontrol et. Düz serilmiş havlunun bir köşesinden karşı köşesine kadar mesafeyi sor. Başlığın iç dikişlerine ve kenar şeridinin birleştiği noktalara yakından bak. Üreticinin yaş ve kullanım bilgisini oku.",
+ "scenario": "Evde sık çamaşır yıkıyorsan kalın bir havlunun kurumasına ayırabileceğin süreyi düşün. Seyahat için kullanacağın modelde katlanınca kapladığı hacim ve başlık altındaki fazla kumaşın kalınlığı önem kazanabilir. İki modeli kıyaslarken aynı boydaki ürünlerin ağırlıklarını iste.",
+ "mistake": "Ön kısımdaki yumuşak nakıştan bütün kumaşın tenle temas eden bölümünü tahmin etme. Kapüşonun içindeki nakış arkasını, etiket yerini ve havlunun iki yüzündeki dokuyu gör. Kumaş bileşimini ve yıkama koşullarını arka etiketten doğrula.",
+ "cost": "Yedek havlu ve set parçaları",
+ "value": "Çoklu takımda verilen küçük bezleri tam boy havlu sayısından ayır. Evdeki kurutma düzenine göre kaç yedek gerekeceğini planla. İsim işleme düşünüyorsan işlemenin yapılacağı yeri, teslim süresini ve değişim koşullarını sor.",
+ "seller": "Kapüşonun iç derinliğini ve yıkama sonrasında beklenen ölçü değişimine ilişkin üretici bilgisini paylaşabilir misiniz?",
+ "question": "Hediye alırken boyu nasıl seçebilirim?",
+ "answer": "Ailenin kullandığı benzer bir havlunun açık ölçüsünü öğren. Paket ölçüsüne bakmadan aynı kenar uzunluğunu ve üreticinin belirttiği kullanım grubunu karşılaştır.",
+ "check1": "Kapüşon dikişlerini inceledim.",
+ "check2": "Kumaş bileşimini okudum.",
+ "check3": "Tam boy parçaları saydım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Prova takvimi ve tadilat payı",
+ "trial": "Gelinlik provasına düşündüğün ayakkabı yüksekliğine yakın bir çift götür. Aynada ayakta durduktan sonra otur, kollarını kaldır ve birkaç adım geri yürü. Eteğin nerede toplandığını ve korsajın oturunca nasıl durduğunu not al. Fotoğraf çekimine izin veriliyorsa aynı elbiseyi arkadan ve yandan da görüntüle.",
+ "scenario": "Törenin büyük kısmı açık havada geçecekse eteğin zemine değen katlarını ve kuyruğun nasıl toplanacağını gör. Dar masaların olduğu bir salonda ise otururken eteğin yan sandalyeye taşıp taşmadığını incele. Uzun bir kuyruk fotoğrafta hoşuna gidiyorsa sökülebilen veya toplanabilen bir seçenekle iki farklı görünümü aynı provada karşılaştır.",
+ "mistake": "Prova örneğinin arkadan mandalla daraltılmış olması, sipariş edilen bedende aynı dökümü garanti etmez. Hangi dikişlerin değiştirileceğini ve motiflerin nasıl birleşeceğini terziyle konuş.",
+ "cost": "Dantel taşıma ve ek prova",
+ "value": "Etek ucundaki işleme yeniden yerleştirilecekse düz paça kısaltma teklifinden farklı bir işçilik çıkabilir. Duvak, iç etek ve son ütünün ayrıca ücretlendirilip ücretlendirilmediğini öğren. Şehir dışındaki bir atölye için prova yolculuklarını da bütçene kat.",
+ "seller": "Son provada etek boyu yeniden değişirse işleme ve teslim tarihi nasıl etkilenir?",
+ "question": "Sipariş vermeden önce hangi ayrıntıları yazılı hale getirmeliyim?",
+ "answer": "Kumaş ve astar renginin örnek kodunu, yaka biçimini, kol boyunu ve çıkarılabilir parçaları listele. Beğendiğin örneğin fotoğrafıyla birlikte prova ve teslim günlerini kaydet. Kiralıyorsan hangi aksesuarların geri verilmesi gerektiğini de yazdır.",
+ "check1": "Ayakkabımla oturup yürüdüğüm bir prova yaptım.",
+ "check2": "Tadilattan etkilenecek dantel ve işleme yerlerini belirledim.",
+ "check3": "Aksesuarların ve son provanın kapsamını yazılı aldım."
+}

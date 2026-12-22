@@ -1,0 +1,14 @@
+{
+ "focus": "Kapalı yakayla hareket ve etek ucunun konumu",
+ "trial": "Kaban denerken alışverişe giderken giydiğin ince üstle yetinme. Kışın kullanacağın orta katmanı ekle. Düğmeleri veya fermuarı kapatıp omuz üzerinden çantana uzanır gibi hareket et. Kol ağzının bilekten ne kadar yukarı çıktığını ve sırt kısmında kumaşın nerede toplandığını aynada gör.",
+ "scenario": "Toplu taşımada sık oturup kalkıyorsan etek boyunun oturak üzerinde nasıl katlandığına bak. Yürüyüşte kapüşon kullanıyorsan atkıyla birlikte yakanın kapanışını ve başını çevirdiğinde görüşünü incele. Kollarını doğal bıraktığında ceplere rahatça ulaşıp ulaşamadığını dene.",
+ "mistake": "Ürünün toplam ağırlığını yalnızca kumaş kalınlığıyla açıklama. İç astar, kapüşon, metal düğme ve diğer ayrıntılar da etkili olabilir. Çıkarılabilir parçaları ayırıp günlük kullanacağın haliyle bir süre üzerinde tut. Bedene göre ağırlık farkını satıcıya sor.",
+ "cost": "Aksesuar yenileme ve kuru temizleme",
+ "value": "Kemer, çıkarılabilir başlık ve astarın ürün fiyatına dahil olduğunu doğrula. Kemer tokası veya özel düğme kaybolduğunda yedek teminini öğren. Bakım etiketine uygun sezon sonu temizlik giderini ve varsa tadilatı bütçele.",
+ "seller": "Bu bedenin omuz dikişleri arasını ve ense altından arka etek ucuna kadar uzunluğu paylaşabilir misiniz?",
+ "question": "Düşük omuzlu kalıpta kol boyunu nasıl kıyaslarım?",
+ "answer": "Omuz dikişi aşağıda başladığı için tek başına kol ölçüsü eksik kalabilir. Satıcıdan ense ortasından manşete kadar ölçmesini iste. Kendi kabanınla aynı noktalar üzerinden karşılaştır.",
+ "check1": "Kazağımla fermuarı kapattım.",
+ "check2": "Atkıyla yaka payını denedim.",
+ "check3": "Etek boyunu otururken gördüm."
+}

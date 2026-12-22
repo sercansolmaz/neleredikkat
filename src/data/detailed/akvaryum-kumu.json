@@ -1,0 +1,14 @@
+{
+ "focus": "Taban alanı, tane dağılımı ve dekorun kapladığı yer",
+ "trial": "Akvaryum kumu alırken tankın iç taban uzunluğunu ve genişliğini ölç. Zemini üstten gösteren basit bir çizimde kayaların oturduğu bölgeleri, açık kalacak yüzeyi ve eğimli olmasını istediğin bölümleri ayır. Her bölüm için alanla hedef kalınlığı çarparak yaklaşık hacmi bul. Hesapta ölçü birimlerini aynı tut.",
+ "scenario": "Ön planda açık renkli bir patika istiyorsan seçtiğin kumun ıslak örneğini mevcut taşlarının yanında gör. Bitkili bir düzen planlıyorsan düşündüğün bitkilerle tabanda yaşayan türlerin ihtiyaçlarını bir akvaryum uzmanıyla konuş. Ürünün bileşimini ve su özellikleriyle ilgili üretici açıklamalarını birlikte incele.",
+ "mistake": "Paketin üzerindeki kilogram değerini aynı sayıda litre olarak yorumlama. Satıcıdan o ürünün yaklaşık hacim karşılığını veya belirli bir taban ölçüsünde verdiği kalınlığı iste. Tane aralığını tek bir yakın çekim yerine cetvel yanına yayılmış örnekte değerlendir.",
+ "cost": "Eksik kalan alan ve ek paket",
+ "value": "Çizimindeki ayrı renklerin her biri için paket ihtiyacını bağımsız hesapla. İkinci siparişte ton farkı yaşanabileceğini düşünerek aynı parti stoklarını sor. Ağır paketlerde kargo ve kata teslim kalemlerini birlikte karşılaştır.",
+ "seller": "Bu serinin ıslak renk örneğini ve bir paketin kapladığı yaklaşık taban hacmini paylaşabilir misiniz?",
+ "question": "Bir paketteki taneler neden fotoğrafta farklı büyüklükte görünüyor?",
+ "answer": "Üreticinin belirttiği alt ve üst tane ölçülerine bak. Farklı bölgelerden alınmış örnekleri aynı cetvel ve ışık altında gösteren görüntüler iste.",
+ "check1": "Tabanı bölgelere ayırdım.",
+ "check2": "Hacmi paket bilgisine çevirdim.",
+ "check3": "Islak renk örneğini inceledim."
+}

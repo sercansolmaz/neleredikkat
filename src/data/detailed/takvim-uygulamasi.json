@@ -1,0 +1,14 @@
+{
+ "focus": "Tekrarlanan toplantının yalnızca bir tarihini değiştirme",
+ "trial": "Takvim uygulaması denemesine örnek bir haftalık toplantı ekle. Serideki tek bir günü farklı saate taşı ve başka bir günün kaydını iptal et. Değişiklikleri bilgisayarında ve telefonunda ayrı ayrı kontrol et. Sonraki haftaların ilk saati koruduğunu ve silinen tarihin tekrar görünmediğini doğrula.",
+ "scenario": "Çalışma saatlerinle aile programını birlikte görmek istiyorsan paylaştığın takvimde diğer hesapların başlıkları mı yoksa yalnızca dolu saatleri mi gördüğünü dene. Farklı ülkelerdeki ekiplerle çalışıyorsan davet ekranında iki saat dilimini bir arada gösterme ve seyahatte yerel saate geçme seçeneklerini incele.",
+ "mistake": "Başka hesaptan etkinlikleri görebilmeyi iki yönlü düzenleme yeteneği sanma. Deneme takviminde bir randevunun başlığını değiştir. İlk oluşturulduğu hizmette güncellenip güncellenmediğine bak. Kopyalanan bir kayıtla asıl kaydı ayırt et.",
+ "cost": "Ortak takvim ve cihaz sınırı",
+ "value": "Tek hesapla bağlayacağın iş ve kişisel takvimleri listele. Ekip arkadaşlarının görüntülemesi ve düzenlemesi için ayrı lisans gerekip gerekmediğini sor. Masaüstü uygulamasının mobil aboneliğe dahil olduğunu kontrol et.",
+ "seller": "Bir takvimi dışarı aktardığımda tekrarlanan etkinlikler, istisna günleri ve hatırlatıcılar hangi biçimde saklanıyor?",
+ "question": "İki kez bildirim gelirse hangi ayrıntıyı incelemeliyim?",
+ "answer": "Örnek etkinliğin hangi hesaplarda ayrı kayıt olarak göründüğüne bak. Telefonun kendi takviminde ve yeni uygulamada aynı hatırlatıcı için hangi bildirimlerin seçildiğini karşılaştır.",
+ "check1": "Seride tek günü değiştirdim.",
+ "check2": "Paylaşımı ikinci hesapta inceledim.",
+ "check3": "Kaynak takvime dönüşü doğruladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Seyahat güzergâhı ve hattın etkin kalacağı süre",
+ "trial": "Uydu telefonları için teklif istemeden önce seyahat tarihlerini, bulunacağın bölgeleri ve planladığın iletişim türünü listele. Hizmet sağlayıcıdan güzergâhını kendi güncel kapsama haritası üzerinde değerlendirmesini iste. Satın alacağın cihazın tam modeliyle sunulan hat paketini eşleştir. Gideceğin ülkelerdeki kullanım koşullarını ilgili resmî mercilerden doğrula.",
+ "scenario": "Tek seferlik bir gezi için kiralıyorsan teslimden önceki hazırlık gününü ve dönüş kargosunu kiralama takvimine ekle. Yıl içinde aralıklı saha çalışmaları yapacaksan kullanılmayan aylardaki sabit ücreti, hattın yeniden etkinleştirilme koşullarını ve paket haklarının son tarihini karşılaştır. Ekibinle görüşme sıklığını önceden belirle.",
+ "mistake": "Yalnızca konuşma dakikasının fiyatına odaklanma. Farklı hedef numaralar, kısa mesajlar ve gelen aramalar için operatörün ücret tablosunda hangi satırların geçerli olduğunu sor. Beklediğin uzunlukta birkaç görüşmeyi örnek bir fatura üzerinden hesaplat.",
+ "cost": "Hat açılışı ve kiralama teminatı",
+ "value": "Kiralama bedelinin yanında teminatı, iade kargosunu ve teslim gecikmesi koşullarını not et. Satın almada batarya, şarj aksesuarı, hat açılışı ve kullanılmayan dönemlerin maliyetini birlikte hesapla.",
+ "seller": "Gezi tarihlerimi kapsayan örnek bir fatura ile paketin geçerlilik başlangıcını yazılı paylaşabilir misiniz?",
+ "question": "İkinci el cihazı mevcut paketimle kullanabilir miyim?",
+ "answer": "Cihazın modelini hizmet sağlayıcıya ilet. Desteklenen hat türünü, cihazın hizmete kabul koşullarını ve gerekebilecek yeni abonelik işlemlerini satın almadan önce öğren.",
+ "check1": "Güzergâhı sağlayıcıya ilettim.",
+ "check2": "Paketin bitiş tarihini kaydettim.",
+ "check3": "Kiralama günlerini dönüşle hesapladım."
+}

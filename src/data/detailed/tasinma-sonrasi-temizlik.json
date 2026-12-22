@@ -1,0 +1,14 @@
+{
+ "focus": "Koli açılmadan önce ve sonra yapılacak işler",
+ "trial": "Taşınma sonrası temizlik randevusu için nakliye ekibinin çıkış saatini ve evde kalacak kolilerin yerini belirle. Her odanın zeminini, camlarını ve sabit mobilyalarını ayrı listele. Dolap içleri temizlenecekse hangi rafların henüz boş olacağını firma sorumlusuna göster. Taşınma gecikirse randevu kaydırma seçeneğini öğren.",
+ "scenario": "Eve yeni eşya kurulacaksa mobilya montajından çıkacak ambalajların ve tozun kim tarafından alınacağını netleştir. Kiradan çıkılan eski ev için ise anahtar tesliminden önce ev sahibiyle yapılacak kontrolü takvime ekle. İki adres için tek firma düşünüyorsan ekiplerin saatlerini ayır.",
+ "mistake": "Tam temizlik paketinin bütün pencereleri, kapalı balkon raylarını ve beyaz eşyaların içini kapsadığını varsayma. Erişimi özel ekipman gerektiren alanları profesyonel firmayla ayrıca görüş. Boya veya tadilat izi varsa standart hizmetle farkını sor.",
+ "cost": "Ekip süresi ve ek hizmetler",
+ "value": "Çalışan sayısı, tahmini bitiş ve temizlik malzemelerinin kimden geleceğini teklif üzerinde gör. Koli taşıma, ambalaj toplama ve dolap içlerini ayrı ücretlendiriyorlarsa maliyeti oda bazında hesapla. Ek sürenin nasıl onaylanacağını belirle.",
+ "seller": "Boş mutfak dolaplarının içleri, pencere rayları ve kapı üstleri bu fiyatta var mı, teslimde hangi listeyi kullanacağız?",
+ "question": "İş bitiminde kısa kontrol nasıl yapılabilir?",
+ "answer": "Sorumluyla her odada başlangıç listesini aç. Çekmece köşeleri, süpürgelik üstleri ve rafları gözden geçir. Eşya nedeniyle ulaşılamayan alanları ayrı yaz.",
+ "check1": "Kolilerin kalacağı yerleri belirledim.",
+ "check2": "Dolap içlerini teklife yazdırdım.",
+ "check3": "Teslim kontrolüne zaman ayırdım."
+}

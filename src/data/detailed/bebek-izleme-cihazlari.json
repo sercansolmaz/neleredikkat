@@ -1,0 +1,14 @@
+{
+ "focus": "Bildirimden canlı görüntüye geçiş",
+ "trial": "Bebek izleme cihazları için mağaza gösteriminde kamerayı bir oyuncak ve desenli örtüye yöneltmelerini iste. Normal ışıkla loş ortam arasındaki geçişte ayrıntılara bak. Telefon ekranı kilitliyken örnek ses bildiriminin nasıl göründüğünü ve dokununca canlı görüntünün hangi ekranda açıldığını incele. Denemede gerçek çocuk görüntüsü kullanmana gerek yok.",
+ "scenario": "Kendi ekranı bulunan modelde evde en çok kullanacağın iki oda arasındaki duvarları düşün. Bağlantı kesildiğinde ebeveyn ünitesinin ne gösterdiğini sor. Telefon üzerinden çalışan sistemde iki bakım verenin ayrı hesaplarla bildirim tercihlerini yönetip yönetemediğini örnek hesaplarla dene.",
+ "mistake": "Kayıt arşivini canlı izleme özelliğiyle karıştırma. Ücretli deneme kapatıldığında bildirim, geçmiş olay görüntüsü ve canlı ses seçeneklerini menüde tek tek kontrol et. Kayıtların nerede tutulduğunu ve paylaşılan erişimin nasıl sonlandırıldığını öğren.",
+ "cost": "Ek kamera ve bulut paketi",
+ "value": "İkinci bir oda için ek kamera düşünüyorsan ana ekranda iki görüntünün aynı anda mı sırayla mı gösterildiğine bak. Aboneliğin kamera başına mı hesap başına mı fiyatlandığını sor. Ebeveyn ünitesi pilinin yenileme bedelini öğren.",
+ "seller": "İnternet bağlantısı olmadığında aynı evde kullanılabilen işlevleri ve ekrandaki bağlantı uyarısını gösterebilir misiniz?",
+ "question": "Ortak bakımda herkes aynı kayıtları mı görür?",
+ "answer": "Hesap rollerini ve davet ekranını incele. Yalnızca canlı izleme yetkisi verilip verilemediğini ve davetin sonlandırılma adımlarını örnek hesapta kontrol et.",
+ "check1": "Kilit ekranındaki bildirimi gördüm.",
+ "check2": "İkinci kullanıcı erişimini denedim.",
+ "check3": "Aboneliksiz görüntü seçeneklerini ayırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Hava ayarı, motor sesi ve hortum erişimi",
+ "trial": "Köpek kurutma makinesi için kuaföründen köpeğinin alışık olduğu başlık ve hava ayarı hakkında bilgi al. Mağazada görevlinin cihazı hayvan olmadan çalıştırdığı bir gösterim iste. En düşük ayardan başlayarak kademeler arasındaki ses farkını aynı uzaklıktan dinle. Hortum ucunun ağırlığını ve sapın kavranışını dene.",
+ "scenario": "Evde az yerin varsa cihazı kaldıracağın rafı, hortumun toplanmış çapını ve aksesuarların kutusunu ölç. Profesyonel bakım alanında arka arkaya randevular için üreticinin çalışma ve mola sürelerini öğren. Filtreye erişimi ve başlıkların değişim biçimini tanıtımda izle.",
+ "mistake": "Telefonla ayrı ortamlarda çekilmiş videoların ses düzeylerini doğrudan karşılaştırma. Kayıt cihazının otomatik ses ayarı sonucu etkileyebilir. Üreticilerin ses ölçümlerinde belirttiği uzaklık ve çalışma kademesine bak. Köpeğinin tepkisiyle ilgili karar için onu tanıyan bakım uzmanına danış.",
+ "cost": "Hortum, filtre ve servis",
+ "value": "Kıvrımlı hortumun bağlantı uçlarıyla birlikte mi satıldığını, filtrelerin bakım koşullarını ve kaç başlığın pakete dahil olduğunu sor. Yedek filtre stoğuyla servis bekleme süresini birlikte değerlendir. Taşıma kolunun yerini incele.",
+ "seller": "Standart başlıkla en düşük ve orta kademeyi aynı mesafeden kaydedip hortumun kullanılabilir boyunu bildirebilir misiniz?",
+ "question": "Tüy tipi için hangi başlığı seçeceğimi nasıl öğrenirim?",
+ "answer": "Köpeğin rutin bakımını yapan uzmana başlıkların ölçülü görsellerini göster. Üreticinin kullanım kapsamıyla uzmanın önerdiği seçeneği karşılaştır.",
+ "check1": "Kuaförden başlık bilgisini aldım.",
+ "check2": "Kademeleri aynı ortamda dinledim.",
+ "check3": "Hortumun saklama yerini ölçtüm."
+}

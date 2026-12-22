@@ -1,0 +1,14 @@
+{
+ "focus": "Direk açıklığı ve file kenarlarının bitişi",
+ "trial": "Tenis fileleri için kort sorumlusundan mevcut direk sisteminin modelini ve içten içe ölçüsünü al. Eski filedeki üst şerit, yan kenarlar ve orta bant bağlantılarını fotoğrafla. Tedarikçinin ölçü çiziminde file gövdesinin eniyle üstteki taşıyıcı bölümün toplam uzunluğunu ayır. Kortun kullanım düzenine uygunluğu tesis uzmanına doğrulat.",
+ "scenario": "Düzenli açık hava kullanımı için satıcıdan iplik, üst şerit ve kenar malzemesine ait üretici açıklamalarını iste. Antrenman sonrası toplanan taşınabilir bir sistemde ise katlı boyu, taşıma çantasını ve setin toplam ağırlığını incele. Direklerle fileyi ayrı saklamaya yeterli alan ayır.",
+ "mistake": "Fotoğrafta tam kort düzeni görülmesi direklerin ve orta bandın gönderileceği anlamına gelmez. Kutu içeriğinde hangi bağlantı parçalarının yer aldığını işaretle. Üst bölümdeki takviyenin kaç sıra boyunca devam ettiğini ve yedek şerit seçeneğini ürün çiziminden öğren.",
+ "cost": "Kenar parçaları ve sezonluk yenileme",
+ "value": "Mevcut donanımla uyumlu bir file için takım bedeliyle yalnız file gövdesinin bedelini karşılaştır. Kurulum hizmetini, dönemsel kontrolü ve yıpranan orta bandın yenilenmesini ayrıca sor. Nakliye için paket boyunu öğren.",
+ "seller": "Üst taşıyıcının uç biçimlerini ve direk tarafındaki kenar dikişini gösteren yakın çekimleri gönderebilir misiniz?",
+ "question": "Bir kulüpte birden fazla kort için nasıl sipariş hazırlanır?",
+ "answer": "Her kortun direk modelini ve ölçüsünü ayrı satıra yaz. Aynı kodla karşılananları gruplayıp yedek parçaların ortak kullanılabildiğini tedarikçiye doğrulat.",
+ "check1": "Direk açıklığını kayıtla eşleştirdim.",
+ "check2": "Üst şeridin yapısını inceledim.",
+ "check3": "Orta bandın kutuya dahil olup olmadığını sordum."
+}

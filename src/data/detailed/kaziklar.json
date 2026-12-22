@@ -1,0 +1,14 @@
+{
+ "focus": "Tesisat projesindeki ölçü ve sevkiyat birimi",
+ "trial": "Tesisat için kazıklar listelenen bir malzeme teklifini incelerken önce projeyi hazırlayan uzmandan kullanım amacını ve onaylı ürün tarifini iste. Satış başlığındaki boyu teknik çizimle karşılaştır. Üst bağlantı dahil toplam uzunluğun ve gövde ölçüsünün nasıl ifade edildiğini satıcıya sor. Zemin uygunluğunu saha sorumlusuna doğrulat.",
+ "scenario": "Tek bir bahçe tesisatı için eksik parçaları tamamlıyorsan elindeki takımın seri koduyla uyumlu tekli ürün bulunması önem kazanır. Birden fazla noktada çalışma yapılacaksa proje listesindeki farklı boyların şantiyede nasıl ayırt edileceğini ve paketlerin hangi kodlarla etiketlendiğini öğren.",
+ "mistake": "Benzer biçimdeki kazıkların farklı işler için listelendiğini görebilirsin. Satıcının önerdiği alternatifin malzeme ve bağlantı özelliklerini proje sorumlusuna ilet. Onaylanan kalemlerden hangilerinin teklif dışı kaldığını sipariş öncesinde belirle.",
+ "cost": "Paket adedi ve uzun yük taşıması",
+ "value": "İhtiyaç listesini satış yapılan paket boyuna göre yuvarlayıp artan miktarı çıkar. Uzun parçaların standart kargoyla mı ayrı araçla mı teslim edildiğini öğren. Bağlantı aksesuarı ve sahaya indirme giderlerini karşılaştırmaya ekle.",
+ "seller": "Sipariş kodunun çiziminde verilen boy hangi uçlar arasında ölçülüyor ve bir pakette hangi bağlantı parçaları geliyor?",
+ "question": "Teslim sırasında farklı boyları nasıl ayırabilirim?",
+ "answer": "Sipariş listende her uzunluğun karşısına üretici kodunu yazdır. Sevkiyat etiketindeki kodu ve adetleri bu listeyle eşleştir. Etiketsiz kalemleri kabul öncesinde sorumlu uzmana göster.",
+ "check1": "Proje tarifini uzmandan aldım.",
+ "check2": "Toplam boyun tanımını öğrendim.",
+ "check3": "Paket kodlarını listeme ekledim."
+}

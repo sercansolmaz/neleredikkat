@@ -1,0 +1,14 @@
+{
+ "focus": "Albüm baskısı ve kayıt sürümü",
+ "trial": "Müzik CD’leri alırken sanatçıyla albüm adının yanına özellikle aradığın parçaları ve sürümlerini yaz. Arka kapakta parça sırasını, süreleri ve varsa canlı kayıt açıklamalarını oku. Katalog numarasını kutunun sırtında ve diskin üzerindeki baskıda bul. Kitapçık, ek disk ve dış karton gibi parçaların fotoğraflarını iste.",
+ "scenario": "Bir albümü ilk kez dinleyeceksen standart baskıyla genişletilmiş baskının farkını parça bazında incele. Koleksiyonundaki bir açığı kapatıyorsan yayınevi veya plak şirketi logosunu, baskı ülkesini ve kitapçığın dilini karşılaştır. Kendi oynatıcının kutudaki her disk türünü destekleyip desteklemediğini kontrol et.",
+ "mistake": "İkinci el ilanda yalnızca kapağın iyi görünmesi diskin oynatma durumunu açıklamaz. Yüzeyi farklı açılardan aydınlatılmış fotoğraflarda incele. Satıcıdan mümkünse baştan sona dinleme sırasında atlama veya kesinti gözleyip gözlemediğini öğren. Çizikli kutuyla eksik kitapçığı ayrı değerlendir.",
+ "cost": "Baskı farkı ve kargo koruması",
+ "value": "Ek ücret ödediğin sürümde hangi kayıtların yalnızca dijital erişimle geldiğine bak. Çok diskli kutuda tutucuların sağlamlığını sor. Kargoda kutu köşelerinin nasıl korunacağını ve gerekirse uygun yedek kutunun bulunabilirliğini araştır.",
+ "seller": "Gönderilecek diskin katalog numarasını, kitapçığın içinden bir sayfayı ve arka parça listesini gösterebilir misiniz?",
+ "question": "Aynı parçanın süresi neden farklı görünüyor olabilir?",
+ "answer": "Albüm, radyo düzenlemesi ve konser kaydı gibi açıklamaları karşılaştır. Giriş konuşmasının veya başka bir parçayla geçişin kayda katılıp katılmadığını sor.",
+ "check1": "Aradığım sürümleri listeledim.",
+ "check2": "Kutu kodunu diskle eşleştirdim.",
+ "check3": "Kitapçığın tamlığını kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Öfonyumda ses geçişi ve piston düzeni",
+ "trial": "Küçük baslar başlığı altında öfonyum arıyorsan ders aldığın öğretmenden çalacağın partinin bir örneğini iste. Kullandığın ağızlığın bağlantı ölçüsünü kaydet. Mağazada görevlinin uyumunu doğruladığı ağızlıkla aynı kısa ezgiyi birkaç çalgıda dene. Pes seslerden orta bölgeye çıkarken hangi geçişlerde daha rahat nefes aldığını not et.",
+ "scenario": "Okul bandosunda kullanacaksan oturarak ve ayakta yapılan provaların süresini düşün. Çalgının ağırlık merkezini ve sağ elin pistonlara erişimini öğretmeninle değerlendir. Toplulukta solo çalacaksan bir arkadaşından salonun orta sıralarında dinlemesini iste. Uzun seslerle kısa vurguların duyuluşunu ayrı konuşun.",
+ "mistake": "Fotoğraftaki piston sayısına bakıp çalgının eline uyacağına karar verme. Ek pistonun yanda veya üstte oluşu tutuş biçimini değiştirebilir. Çalgıyı doğal konumunda tutarken parmaklarının düğmeler üzerindeki yerini ve ağızlığın yüksekliğini kontrol et. Öğretmenine çalışacağın repertuvar için hangi düzeni önerdiğini sor.",
+ "cost": "Ağızlık, kutu ve atölye erişimi",
+ "value": "İlanda görünen ağızlığın denemedekiyle aynı model olduğunu doğrula. Taşıma kutusunu çalgıyla birlikte kaldırıp toplu taşımadaki yerini düşün. Yakındaki bakır üflemeli çalgı ustasından piston bakımı ve parça tedariki için bilgi al.",
+ "seller": "Bu öfonyumun piston yerleşimini, ağızlık yuvasını ve kutuyla birlikte taşıma ağırlığını paylaşabilir misiniz?",
+ "question": "Kendi çaldığım sesi dinleyici açısından nasıl karşılaştırırım?",
+ "answer": "Aynı bölümün iki denemesini izin alarak salonda sabit bir konumdan kaydet. Başlangıçların netliğini ve cümle sonunda sesin devamını dinle.",
+ "check1": "Öğretmenimle partiyi seçtim.",
+ "check2": "Pistonlara erişimi denedim.",
+ "check3": "Çalgıyı kutusuyla taşıdım."
+}

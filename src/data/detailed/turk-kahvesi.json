@@ -1,0 +1,14 @@
+{
+ "focus": "Öğütüm, kavurma ve fincandaki tat",
+ "trial": "Türk kahvesi seçerken en çok kullandığın fincanı ve pişirme yöntemini düşün. İki küçük paketle karşılaştırma yapacaksan ambalajdaki kavurma açıklamasını, öğütüm adını ve paketleme tarihini not et. Aynı fincan ölçüsü, su ve kahve miktarıyla ayrı hazırlıklar yap. İlk yudumdaki aromayla soğudukça öne çıkan tatları kaydet.",
+ "scenario": "Günde bir fincan içiyorsan bir paketi bitirme süreni izleyip açıldıktan sonra kokusunu nasıl koruduğuna bak. Kalabalık misafir ağırlıyorsan mutfakta kullandığın kahve makinesinin istediği öğütümü kılavuzdan öğren. Paket boyunu bir seferde hazırlayacağın fincan sayısıyla karşılaştır.",
+ "mistake": "Köpük kalınlığına bakıp kahve hakkında tek başına karar verme. Aynı kahvenin farklı miktar ve hazırlama biçimlerinde verdiği sonuç değişebilir. Karşılaştırmada cezveyi ve fincanı sabit tut. Sade bir kahve arıyorsan karışımlarda yer alan aromaları içerik listesinden ayır.",
+ "cost": "Küçük paketler ve fincan maliyeti",
+ "value": "Bir fincan için kullandığın kahveyi tart. Paketin net ağırlığını bu miktara bölerek yaklaşık fincan sayısını çıkar. Farklı gramajlarda tek fincan maliyetini, bitiremeden elinde kalan miktarı ve gönderim giderini birlikte düşün.",
+ "seller": "Gönderilecek partinin kavurma veya paketleme tarihini ve Türk kahvesi için belirtilen öğütüm bilgisini görebilir miyim?",
+ "question": "Çekirdek almak istersem hangi örneği karşılaştırabilirim?",
+ "answer": "Aynı çekirdeğin satıcı tarafından Türk kahvesine uygun öğütülmüş küçük bir örneğini iste. Kendi değirmeninin ürettiği dokuyla yan yana incele.",
+ "check1": "Pişirme yöntemimi sabit tuttum.",
+ "check2": "Soğuyan kahvenin tadını karşılaştırdım.",
+ "check3": "Paket başına fincan sayısını hesapladım."
+}

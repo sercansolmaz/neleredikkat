@@ -1,0 +1,14 @@
+{
+ "focus": "Benzer ilanlardan gerekçeli bir fiyat çalışmasına",
+ "trial": "Emlak danışmanı seçerken mahallende seninkine benzer birkaç mülkü hangi özelliklere göre karşılaştıracağını sor. Net kullanım alanı, kat, bina durumu ve yakın çevre farklarını örnek bir raporda gör. Danışmanın ilan fiyatlarıyla doğrulanmış işlem bilgilerini nasıl ayırdığını ve hangi veriye erişebildiğini açıklamasını iste.",
+ "scenario": "Evini kiraya vermek istiyorsan görüşmelerin nasıl planlandığını ve başvuruların hangi aşamada sana iletildiğini öğren. Ev arıyorsan bütçene uyan birkaç örnek için aidat, ulaşım ve ek masrafların birlikte gösterilmesini iste. İhtiyaçlarını dinleyen danışmanın eleyeceği seçenekleri hangi gerekçelerle dışarıda bıraktığına bak.",
+ "mistake": "Bir mülk için en yüksek fiyatı söyleyen kişiyi yalnızca bu rakamla seçme. Önerdiği takvimi, sunum yöntemini ve fiyatın hangi bilgilerle yeniden değerlendirileceğini sor. Sözleşmenin kapsamı ve özel koşulları için gerektiğinde bağımsız profesyonel görüş al.",
+ "cost": "Tanıtım gideri ve hizmet kapsamı",
+ "value": "Fotoğraf, ilan yayını, gösterim ve raporlama hizmetlerinin hangilerinin ücrete girdiğini yazılı iste. Ödeme zamanını ve ek hizmetlerin kim tarafından onaylanacağını teklifte gör. Adaylardan aynı görev listesi için fiyat al.",
+ "seller": "Önceki müşterilerin bilgileri çıkarılmış bir örnek rapor ve ilk ay için planladığınız çalışma takvimini paylaşabilir misiniz?",
+ "question": "Referans görüşmesinde hangi sorular yararlı olur?",
+ "answer": "İzinli bir referansa görüşmelerin ne sıklıkla raporlandığını, beklenmeyen bir değişiklikte nasıl bilgilendirildiğini ve muhatabının süreç boyunca aynı kişi olup olmadığını sor.",
+ "check1": "Karşılaştırma ölçütlerini inceledim.",
+ "check2": "Çalışma takvimini yazılı aldım.",
+ "check3": "Ek giderlerin onayını netleştirdim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Mevcut vana gövdesi ve odalara göre paket seçimi",
+ "trial": "Akıllı radyatör vanası düşünüyorsan odalara göre bir radyatör listesi çıkar. Mevcut vanaların dışarıdan görülen marka ve model işaretlerini not et. Evdeki ısıtma sistemini bilen yetkili uzmandan her gövde için uyumlu ürün ve gerekiyorsa adaptör kodu al. Aynı evdeki tüm bağlantıların eşleştiğini varsayma.",
+ "scenario": "Sadece çalışma odasında farklı saatler belirlemek istiyorsan tek başlığın hangi programları uygulayabildiğini incele. Birden fazla odada düzen kuracaksan aynı merkez üzerinden yönetilebilen başlık sayısını ve odaları gruplama ekranını gör. Başka bir ısıtma kumandası varsa birlikte çalışmayı uzman servise sor.",
+ "mistake": "Başlangıç paketi adından bütün radyatörlere ekipman çıkacağını düşünme. Paket içindeki vana başlıklarını ve haberleşme merkezini ayrı say. Uygulamaya uzaktan erişimle cihaz üzerindeki ayarların hangi koşullarda kullanılabildiğini öğren.",
+ "cost": "Oda başına donanım ve servis",
+ "value": "Her radyatörün yanına gereken başlık, adaptör ve kurulum giderini yaz. Ortak merkez bedelini bir kez ekle. Ek raporlama için üyelik gerekiyorsa dönem maliyetini ve pil yenileme koşullarını hesaba kat.",
+ "seller": "Mevcut sistemim için onaylanan bağlantıları ve kutudaki adaptör kodlarını uzman keşif formunda gösterebilir misiniz?",
+ "question": "Aynı odada iki radyatör varsa ne sormalıyım?",
+ "answer": "İki başlığın ortak bir program altında nasıl yönetildiğini uygulamada gör. Oda sıcaklığının hangi cihazdan okunduğunu ve ek bir aksesuar gerekip gerekmediğini öğren.",
+ "check1": "Odaların radyatörlerini listeledim.",
+ "check2": "Adaptörleri servise doğrulattım.",
+ "check3": "Ortak merkez bedelini ayırdım."
+}

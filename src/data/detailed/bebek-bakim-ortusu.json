@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanılabilir orta alan ve çantaya katlanma biçimi",
+ "trial": "Bebek bakım örtüsü seçerken açılmış toplam boyla günlük bakımda kullanacağın orta bölümün ölçüsünü ayır. Yan ceplerin ve katlanan kenarların başladığı yeri fotoğrafta işaretle. Evde ayırdığın bakım alanını ölçüp aynı boyda temiz bir havluyla kaplanan yüzeyi kontrol et. Üreticinin kullanım sınırlarını incele.",
+ "scenario": "Dışarıda kullanmak için küçük bir çantaya yerleştireceksen bez ve mendil cepleri doluyken oluşan kalınlığı sor. Evde sık yıkanan bir örtü düşünüyorsan üst kumaşla alt katmanın bakım talimatını karşılaştır. Kuruma aralığında kullanabileceğin yedek bir örtüye ihtiyaç duyabilirsin.",
+ "mistake": "Baskılı dış kumaşın açıklamasını örtünün bütün katmanları için geçerli sayma. Üreticinin hangi yüzey için sıvı geçişiyle ilgili bilgi verdiğini ve kenar dikişlerini nasıl tarif ettiğini oku. Tek kullanımlık seçeneklerde paket adediyle açılmış boyutu karıştırma.",
+ "cost": "Yedek yüzey ve paket adedi",
+ "value": "Çıtçıtlı üst parçası olan bir modelde yalnızca bu parçanın yedeğini araştır. Dışarıda tek kullanımlık örtü düşünüyorsan tipik bir haftada yanında götürdüğün adetle paket fiyatını karşılaştır. Kılıfın ayrıca satılıp satılmadığını öğren.",
+ "seller": "Cepler dolu halde katlanmış kalınlığı ve açıldığında cepler arasında kalan düz alanı paylaşabilir misiniz?",
+ "question": "Örtüyü çantada ayrı tutmak için neye bakmalıyım?",
+ "answer": "Katlandığında iki yüzün hangi yönde kaldığını ve kendi tokasının bulunup bulunmadığını gösteren görüntü iste. Çıkarılabilir bir kese varsa bakım etiketini de kontrol et.",
+ "check1": "Orta alanı havluyla denedim.",
+ "check2": "Dolu cep kalınlığını sordum.",
+ "check3": "İki yüzün bakımını karşılaştırdım."
+}

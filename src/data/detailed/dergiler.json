@@ -1,0 +1,14 @@
+{
+ "focus": "Sayı tarihi, dosya konusu ve aboneliğin başlangıcı",
+ "trial": "Dergiler için arama yaparken okumak istediğin yazının başlığını, sayının ayını ve varsa özel sayı ibaresini bir arada not et. Satıcıdan içindekiler sayfasını iste. Kapakta adı geçen konunun kısa bir haber mi kapsamlı bir dosya mı olduğunu sayfa aralığından kontrol et.",
+ "scenario": "Belirli bir röportajı arıyorsan geçmiş sayının tekli satışını veya yayınevinin dijital arşivini incele. Koleksiyon yapıyorsan sırt tasarımına, özel kapak seçeneğine ve birlikte verilen eklerin bulunmasına bak. Aynı ay çıkmış özel sayının normal aboneliğe girip girmediğini öğren.",
+ "mistake": "Bugün başlattığın aboneliğin raftaki sayıyla başlayacağını varsayma. İlk gönderilecek sayının tarihini ve aboneliğin kaç teslim içerdiğini yazılı sor. Birleşik yaz sayıları varsa yıl boyunca kutuna kaç ayrı dergi geleceğini netleştir.",
+ "cost": "Arşiv erişimi ve gönderim",
+ "value": "Basılı abonelik fiyatına kargo ve varsa ek sayı bedellerini ekle. Dijital pakette geçmiş sayıların tamamına mı belirli döneme mi erişebildiğini öğren. Üyelik sona erdiğinde indirdiğin sayıların nasıl açıldığını sor.",
+ "seller": "Gönderilecek ilk sayının numarasıyla birlikte ek poster veya kitapçıkların bu pakette yer alıp almadığını paylaşabilir misiniz?",
+ "question": "İkinci el bir derginin durumunu nasıl inceleyebilirim?",
+ "answer": "Sırt, zımba çevresi, orta sayfa ve varsa kesilebilir eklerin fotoğrafını iste. Özellikle aradığın yazının başlangıç ve bitiş sayfalarını satıcıya doğrulat.",
+ "check1": "İçindekilerde yazıyı buldum.",
+ "check2": "İlk gönderim sayısını öğrendim.",
+ "check3": "Eklerin tamlığını kontrol ettim."
+}

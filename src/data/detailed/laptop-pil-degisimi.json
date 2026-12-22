@@ -1,0 +1,14 @@
+{
+ "focus": "Kasaya uyan pilin tam parça kodu",
+ "trial": "Bilgisayarın altındaki model kodunu ve işletim sisteminin sunduğu pil raporunu servise ilet. Satıcıdan teklif ettiği pilin marka, parça kodu ve kapasitesini aynı satıra yazmasını iste. Rapordaki tasarım kapasitesiyle bugün tam şarjda depolanabilen miktarı birbirine karıştırma. Eski pilin yıpranmış halini yeni pilin referans değeri olarak alma.",
+ "scenario": "Her gün derslikler arasında dolaşıyorsan priz aramadığın bir öğleden sonra senin için anlamlı bir hedef olabilir. Kullandığın uygulamaları ve ekran parlaklığını kaydet, teslimde aynı iş yükünü karşılaştır. Bilgisayarını çoğunlukla harici monitöre bağlı kullanıyorsan servis süresi daha önemli olabilir. Stokta olmayan bir parça için cihazını günlerce bırakmadan önce parçanın siparişinin ayrı açılıp açılamayacağını sor.",
+ "mistake": "Aynı seri adı farklı yıllarda farklı kasalarda kullanılabilir. İlandaki fotoğraf senin bilgisayarına benzese bile servisin teklifindeki parça eşleşmesini yazılı doğrulat.",
+ "cost": "Pil bedeli ve servis işçiliği",
+ "value": "İlk teklifte yalnızca parça, ikincisinde tanılama ve montaj da olabilir. Servis pil dışında bir şarj sorunu tespit ederse hangi işlemlerin onayını bekleyeceğini ve tanılama bedelinin son faturadan düşüp düşmeyeceğini önceden öğren.",
+ "seller": "Takılacak pilin kodunu, üreticisini ve değişim sonrası kontrol sonucunu teslim belgesine ekleyebilir misiniz?",
+ "question": "İlanda yazan çalışma süresini kendi bilgisayarımda bekleyebilir miyim?",
+ "answer": "Aynı pil, görüntülü görüşme ve çevrimdışı metin yazma sırasında farklı hızlarda boşalabilir. Sana en yakın senaryonun nasıl ölçüldüğünü sor. Ekran ayarları ve açık uygulamalar belirtilmemişse ilan süresini günlük planının temeli yapma.",
+ "check1": "Bilgisayarımın alt modelini ve teklif edilen pil kodunu eşleştirdim.",
+ "check2": "Tanılama ve montajın fiyata dahil olup olmadığını öğrendim.",
+ "check3": "Teslim sırasında karşılaştıracağım pil raporunu sakladım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Süzme ağırlık ve sofradaki doku",
+ "trial": "Beyaz peynir alırken salamuralı paketin üzerinde net miktarla süzme ağırlığın yazdığı yerleri bul. Etiketteki süt türünü, içerik sırasını ve üreticinin belirttiği olgunlaştırma bilgisini kaydet. Aynı gramajda görünüp farklı miktarda peynir sunan iki ambalajı karşılaştırmak için fiyatı süzme ağırlığa böl. İkisi için de aynı birimi kullan.",
+ "scenario": "Kahvaltıda düzgün dilimler seviyorsan satıcının aynı kalıbı kestiği örnekte dilim kenarlarına ve ufalanan miktara bak. Börek için tercih ediyorsan küçük bir paketle alıştığın tarifi hazırla. İç harcın kıvamı ve piştikten sonra peynirin nasıl dağıldığı hakkında not al. Sonraki alışverişte parti bilgisini karşılaştırabilirsin.",
+ "mistake": "Ambalajın önündeki yöresel ifadeden süt karışımı veya tuz miktarı çıkarmaya çalışma. Karşılaştırma tablosunda eşit miktar için verilen tuz değerlerini oku. Tadım olanağın varsa aynı servis koşullarındaki küçük örneklerde tuz, koku ve ağızda kalan dokuyu ayrı değerlendir.",
+ "cost": "Kalıp büyüklüğü ve tüketilen miktar",
+ "value": "Haftalık tüketimini tipik bir öğünde kullandığın parçayı tartarak tahmin et. Büyük tenekeyi tamamen bitirebileceğin süreyi ambalajın açıldıktan sonraki saklama talimatıyla birlikte düşün. Küçük paketlerde kargo bedelini paylaştır.",
+ "seller": "Seçtiğim tenekenin süzme ağırlığını ve içindeki peynirin kaç ayrı kalıp hâlinde olduğunu gösterebilir misiniz?",
+ "question": "Aynı markanın iki paketi farklı doku veriyorsa neye bakmalıyım?",
+ "answer": "Ürün adındaki çeşit bilgisini, süt bileşimini, olgunlaştırma açıklamasını ve parti kodlarını not et. Üreticiye bu bilgilerle ulaşarak farkı sor.",
+ "check1": "Süzme ağırlıkları karşılaştırdım.",
+ "check2": "Öğünlük miktarı tarttım.",
+ "check3": "Süt türünü etiketten okudum."
+}

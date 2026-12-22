@@ -1,0 +1,14 @@
+{
+ "focus": "Kartuş yuvası ile sipariş kodunu eşleştirme",
+ "trial": "Buzdolabı su filtresi ararken cihaz etiketindeki tam model adını son harflerine kadar kaydet. Kullanım kılavuzundaki değişim parçası kodunu bul ve önceki siparişin kutusuyla karşılaştır. Üretici yeni bir kod kullanıyorsa eski kartuşla yenisini aynı satırda gösteren uyumluluk kaydını ara.",
+ "scenario": "Sebzelik yakınında özel bir kartuş yuvası bulunan modelde kapakla birlikte verilen parçaları kutu içeriğinde ara. Su hattında ayrı bir filtre bulunan düzende ise önce mevcut filtrenin etiketini bul. Sonradan eklenmiş bu parçanın bilgileri buzdolabı kataloğunda yer almayabilir.",
+ "mistake": "Arama sonucunda cihaz markasının görünmesiyle yetinme. Aynı markanın benzer kasalı iki serisinde bağlantı ucu farklı olabilir. İlandaki çizimi ve parça numarasını cihazın kendi parça listesiyle beraber incele.",
+ "cost": "Değişim başına kartuş gideri",
+ "value": "Çoklu kutunun içindeki bağımsız kartuş sayısını kontrol et. Kılavuzdaki süre ve kapasite bilgilerini kendi tüketim kayıtlarınla birlikte değerlendir. Yedeklerin ambalajında belirtilen saklama koşullarına uygun alanın varsa toplu paketin birim maliyetini hesapla.",
+ "seller": "Kutudaki tam parça kodunu ve cihazımın seri uzantısını içeren üretici uyumluluk tablosunu gönderebilir misiniz?",
+ "question": "Aynı ambalajda görünen iki filtre neden farklı fiyatlanıyor?",
+ "answer": "Kutunun arkasındaki model son eklerini, paketteki bağlantı parçalarını ve üreticinin her bir kartuş için belgelediği özellikleri karşılaştır. İlan başlığında bu ayrıntılar kısaltılmış olabilir.",
+ "check1": "Cihazın model uzantısını yazdım.",
+ "check2": "Kartuşun yerini kılavuzda buldum.",
+ "check3": "Eski kodun karşılığını doğruladım."
+}

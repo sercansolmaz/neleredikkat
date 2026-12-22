@@ -1,0 +1,14 @@
+{
+ "focus": "Rezervasyona dahil odanın gerçek konumu",
+ "trial": "Pansiyonun fotoğraf galerisinden beğendiğin odayı seç ve rezervasyon ekranındaki oda adıyla karşılaştır. Aynı fiyat grubunda farklı katlara veya cephelere bakan odalar olup olmadığını sor. Banyonun oda içinde mi, koridorda yalnızca sana ayrılmış mı, yoksa ortak mı olduğunu yazılı olarak netleştir.",
+ "scenario": "Sabah erkenden yola çıkacaksan kahvaltının başlangıç saati ve anahtar teslimi fiyat farkından daha değerli olabilir. Günün büyük kısmını konaklama yerinde geçireceksen balkonun sadece sana mı ait olduğu, odadaki masa ve gün içinde duyulabilecek sesler öne çıkar. Denize yakın ilanlarda yürüyüş yolunu yokuşlar ve geçiş noktalarıyla birlikte incele.",
+ "mistake": "Tesisin genel özelliklerinde görünen mutfağın veya terasın her oda tipinde özel kullanıma açık olduğunu varsayma. Bazı olanaklar ortak alanda ve belirli saatlerde sunulabilir.",
+ "cost": "Kahvaltı, otopark ve ulaşım",
+ "value": "İki pansiyonu aynı kişi sayısı ve aynı gece aralığıyla fiyatlandır. Dahil olmayan kahvaltının yakın çevredeki alternatifini ve ücretli otoparka yapacağın ödemeyi ekle. Akşam dönüşünde ulaşım seçenekleri azalacaksa merkeze daha yakın odanın fiyat farkını yol maliyetiyle birlikte düşün.",
+ "seller": "Seçtiğim oda tipine ait pencere, banyo ve yatak düzenini gösteren güncel fotoğrafları paylaşabilir misiniz?",
+ "question": "Sessiz bir oda istediğimi söylemem yeterli olur mu?",
+ "answer": "Neyin seni rahatsız ettiğini netleştir. Ortak kahvaltı alanına, merdiven boşluğuna veya caddeye yakınlık farklı saatlerde etkili olabilir. İstediğin cepheyi belirttiğinde bu seçimin garanti edildiğini mi yoksa yalnızca tercih olarak kaydedildiğini mi öğren.",
+ "check1": "Rezervasyon adını fotoğraftaki oda tipiyle eşleştirdim.",
+ "check2": "Banyonun konumunu ve kullanım biçimini doğruladım.",
+ "check3": "Gecelik fiyata ulaşım ve kahvaltıyı ekledim."
+}

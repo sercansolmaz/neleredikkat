@@ -1,0 +1,14 @@
+{
+ "focus": "Proje metrajı ve boya partisi",
+ "trial": "Örgü iplikleri arasında karar verirken örmek istediğin modelin beden tablosunu aç. Örnek projede kullanılan yumak sayısını her yumağın uzunluğuyla çarp. Aday ipliğin etiketindeki metrajla karşılaştırıp tam yumak sayısına yuvarla. Numune örgüsü ve desen tekrarları için gereken payı ayrıca düşün.",
+ "scenario": "Dökümlü bir şal örüyorsan numuneyi bir köşesinden tutup kıvrımlarına ve ışık geçirgenliğine bak. Saç örgülü bir hırkada ise aynı iplikle küçük bir burgu ör. İlmek çizgilerinin özellikle koyu renklerde uzaktan seçilip seçilmediğini değerlendir.",
+ "mistake": "Eşit gramajlı iki yumağın projede aynı alanı kaplayacağını varsayma. Tarifin önerdiği ölçüde bir kare örüp etiketin bakım talimatına göre yıka. Kuruduğunda ortadaki ilmek ve sıra sayılarını tarifte istenen sıklıkla karşılaştır.",
+ "cost": "Aynı partiden yeterli stok",
+ "value": "Büyük bir işte satıcının aynı boya partisinden ayırabileceği yumak sayısını sor. Tekrar siparişte kargo giderini ve artan açılmamış yumakları değiştirme koşullarını hesaba kat. Etiketleri proje bitene kadar sakla.",
+ "seller": "Seçtiğim renkte göndereceğiniz tüm yumakların parti kodlarını sipariş öncesinde kontrol edebilir misiniz?",
+ "question": "Geçişli iplikte iki kolun desenini nasıl kıyaslarım?",
+ "answer": "Renk sırasının tekrar ettiği bölümü numunede işaretle. İkinci kolu aynı renkten başlatmak istersen atlayacağın uzunluk için ne kadar ek ipliğe ihtiyaç duyacağını hesapla.",
+ "check1": "Tarifin toplam metrajını çıkardım.",
+ "check2": "Yıkanmış numunede ilmekleri saydım.",
+ "check3": "Yumakların boya partisini sordum."
+}

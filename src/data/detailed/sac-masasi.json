@@ -1,0 +1,14 @@
+{
+ "focus": "Maşa gövdesinin çapı ve kullanılabilir sarım boyu",
+ "trial": "Saç maşası bakarken beğendiğin bir saç modelinin hemen şekillendirme sonrasındaki ve gün içindeki görünümünü kuaförünle değerlendir. Saç uzunluğuna ve istediğin sonuca uygun görülen gövde çaplarını listele. Aday ürünlerde sap ve uç hariç kullanılabilir bölümün boyunu öğren. Konik modellerde iki uçtaki çapı ayrı yaz.",
+ "scenario": "Uzun saçta geniş bir çalışma yüzeyi arıyorsan gövde üzerindeki klipsin kapladığı bölümü incele. Kısa saçta tutuş rahatlığını karşılaştırmak için mağazada soğuk ve bağlantısız örneği eline al. Düğmelerin parmaklarının altında kalıp kalmadığına ve kablonun hangi taraftan çıktığına bak.",
+ "mistake": "Tanıtım fotoğrafında tek bir bukle görünce her saçta aynı sonucun alınacağını varsayma. Modelin saç uzunluğunu ve gösterilen başlığın paket kodunu sor. Üreticinin saç tipi ve kullanım koşullarıyla ilgili açıklamalarını incele.",
+ "cost": "Başlık seti ve saklama kesesi",
+ "value": "Değişebilir gövdeli pakette en sık tercih edeceğin çapları işaretle. Fazla başlıkların fiyatını ve saklama alanını tekli modelle kıyasla. Yedek bir başlığın ayrıca temin edilebildiğini ve gövde serinle eşleştiğini doğrula.",
+ "seller": "Kullanılabilir silindir uzunluğunu ve kutuya giren her başlığın çapını ayrı paylaşabilir misiniz?",
+ "question": "Maşanın ağırlığına bakarken hangi bilgiyi istemeliyim?",
+ "answer": "Elinde tutacağın sapla takılı başlığın birlikte ağırlığını sor. Soğuk örneği kavradığında ağırlığın öne yığılıp yığılmadığını farklı modellerle karşılaştır.",
+ "check1": "Gövde çaplarını listeledim.",
+ "check2": "Soğuk örneğin dengesini denedim.",
+ "check3": "Başlık kodlarını paketle eşleştirdim."
+}

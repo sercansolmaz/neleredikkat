@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun yüzeyinin konumu ve parçaların yaş bilgisi",
+ "trial": "Bebekler için aktivite merkezleri incelerken ürünü düz bir oyun minderi, oturaklı bir ünite veya masa olarak hangi biçimde kullanmayı düşündüğünü belirle. Her kurulum biçiminin üretici tarafından belirtilen gelişim koşullarını ve kullanım sınırlarını ayrı oku. Çocuğuna uygunluğu hakkında çocuk hekimine danış. Kutunun tam model numarasını kaydet.",
+ "scenario": "Yere serilen bir oyun bölümünde oyuncaklar takılıyken kaplanan genişliği ve temizlenecek kumaşları incele. Masaya dönüşen bir tasarımda ise ikinci düzen için hangi parçaların saklanması gerektiğini çizimden bul. Bu parçalar takıldığında üst yüzeyin nasıl göründüğünü ve ayakların nerede durduğunu gösteren örnek iste.",
+ "mistake": "Kutudaki etkinlik sayısı aynı anda kullanılabilen oyuncak sayısıyla karışabilir. Kitapçıkta her aşama için gösterilen düzeni tek tek kontrol et. Her aksesuarın yaş ve gözetim uyarılarını oku. İkinci el alımda eksik parça ve modelle ilgili geri çağırma bilgisini incele.",
+ "cost": "Yedek oyuncak ve kumaş parçaları",
+ "value": "Sökülebilir kumaşların yıkama talimatını ve yedeklerinin satış durumunu öğren. Sesli modüller varsa pil erişimiyle ilgili üretici açıklamalarını oku. Sonraki aşama için gereken dönüşüm parçaları ayrı satılıyorsa fiyatını ekle.",
+ "seller": "Kutudan çıkan parçaların listesini ve her oyun biçimi için gereken kurulu alanı gösterebilir misiniz?",
+ "question": "Küçük bir salonda ne kadar yer ayırmalıyım?",
+ "answer": "En geniş kurulumun dış sınırlarını zeminde işaretle. Üreticinin istediği çevre boşluklarını ve yetişkinin rahatça ulaşabileceği alanı plana ekle.",
+ "check1": "Kurulum biçimlerini ayırdım.",
+ "check2": "Gelişim koşullarını hekimle konuştum.",
+ "check3": "Dönüşüm parçalarını listede buldum."
+}

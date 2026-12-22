@@ -5,11 +5,11 @@ import BtuCalculator from '@/components/BtuCalculator';
 import { Calculator, ChevronRight, Thermometer, FileText, Wrench, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Klima BTU Hesaplama — Oda Alanına Göre Kaç BTU?',
+  title: 'Klima BTU Hesaplama – Odanız İçin Kaç BTU Gerekir?',
   description: 'Odanın m²si, tavan yüksekliği, güneş durumu, izolasyon ve kat bilgisine göre gereken klima BTU değerini hesaplayın; uygun standart kapasiteyi görün.',
   alternates: { canonical: '/araclar/klima-btu-hesaplama/' },
   openGraph: {
-    title: 'Klima BTU Hesaplama — Oda Alanına Göre Kaç BTU?',
+    title: 'Klima BTU Hesaplama – Odanız İçin Kaç BTU Gerekir?',
     description: 'Odanın m²si ve koşullarına göre gereken klima kapasitesini hesaplayın.',
     url: 'https://neleredikkat.com/araclar/klima-btu-hesaplama/',
     images: [{ url: '/og/ev-yasam/klima-btu-hesaplama.png', width: 1200, height: 630, alt: 'Klima BTU Hesaplama' }]

@@ -1,0 +1,14 @@
+{
+ "focus": "İlk günden son güne kullanılabilen hizmetler",
+ "trial": "Tatil köyü teklifini incelerken uçağının iniş saatiyle dönüş transferinin kalkışını aynı çizelgeye yaz. Odayı teslim alacağın saatten önce hangi alanlara girebileceğini ve çıkıştan sonra hangi öğünlerden yararlanabileceğini tesise sor. Varış akşamında açık olacak yemek seçeneklerini işaretle.",
+ "scenario": "Günün çoğunu tesiste geçireceksen plajdaki yiyecek noktalarının çalışma saatlerine ve temalı restoranların rezervasyon koşullarına bak. Çevre gezilerine çıkacaksan erken kahvaltı olanağı ve tur aracının hangi kapıdan aldığı, geniş bir öğle menüsünden daha kullanışlı olabilir.",
+ "mistake": "Tesis haritasındaki en güzel konumu tüm oda türlerine mal etme. Rezervasyonda yazan blok grubunu bul. Odanla restoran arasında merdiven veya servis aracı gerektiren bir bölüm olup olmadığını öğren. Bebek arabasıyla geçilebilen yolu özellikle sor.",
+ "cost": "Transfer ve özel restoranlar",
+ "value": "Havaalanından gidiş dönüşü, rezervasyon ücreti olan restoranları ve kullanacağın etkinlikleri ekle. Paket yükseltmesi düşünüyorsan dahil edilen deneyimlerin konaklama boyunca kaç kere kullanılabileceğini ve istediğin tarihlerde yer olup olmadığını kontrol et.",
+ "seller": "Konaklayacağım tarihlerde hangi havuzlar ve restoranlar açık olacak, bu bilgiye ait güncel programı gönderebilir misiniz?",
+ "question": "Deniz manzarası plaja yakın olduğum anlamına gelir mi?",
+ "answer": "Yüksekteki bir blok denizi geniş açıyla görebilir. Plaj girişine yürüyüş süresini ve varsa tesis içi servislerin son dönüş saatini ayrıca öğren.",
+ "check1": "İlk akşamın öğününü doğruladım.",
+ "check2": "Oda bloğundan plaja giden yolu buldum.",
+ "check3": "Dönüş günü hizmetlerini öğrendim."
+}

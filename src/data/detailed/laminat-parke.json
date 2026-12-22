@@ -1,0 +1,14 @@
+{
+ "focus": "Döşeme yönü ve paket başına net alan",
+ "trial": "Odayı tepeden görünüşüyle çiz. Kapının içeri giren bölümünü, kolonları ve açık kalan nişleri ayrı dikdörtgenlere ayır. Beğendiğin laminat parkenin tek plaka boyunu çizimin uzun kenarı boyunca işaretle. Aynı çizimi diğer yönde tekrarla. Hangi yönde daha çok kısa parça kaldığını döşemeyi yapacak kişiyle değerlendir.",
+ "scenario": "Uzun bir koridorda ahşap deseninin hangi aralıkla tekrar ettiği hemen göze çarpabilir. Birkaç farklı plakayı yan yana gösteren fotoğraf iste. Küçük bir çalışma odasında ise kapının altındaki boşluk ve bitişik odanın zemin yüksekliği daha belirleyicidir. Parke ile altına gelecek malzemeyi birlikte düşünerek geçiş profilinin nasıl görüneceğini sor.",
+ "mistake": "Teşhirdeki küçük numuneyi mağaza ışığında beğenip hemen bütün evi sipariş etmek risklidir. Mümkünse numuneyi pencere yanında ve odanın en gölgeli köşesinde ayrı ayrı gör.",
+ "cost": "Kesim kaybı ve geçiş profilleri",
+ "value": "Paketin karşıladığı net alanı kendi planındaki döşenecek alana bölmek yerine oda alanını paket alanına böl. Çıkan miktarı tam pakete yuvarla. Kesim planının gerektirdiği ilave paketleri, süpürgelik uzunluğunu ve kapı geçişlerini teklifin ayrı satırlarına eklet.",
+ "seller": "Bütün paketler aynı üretim partisinden mi ve açılmamış fazla paketler hangi koşullarda geri alınabiliyor?",
+ "question": "Sadece en kalın laminat parkeyi seçmek yeterli mi?",
+ "answer": "Kalınlık, kapı açıklığı ve komşu zeminle oluşacak seviye farkını etkiler. Günlük aşınma konusunda ise üreticinin kullanım alanı beyanına ve bakım koşullarına bak. Ofis sandalyesi kullanıyorsan tekerlekli sandalye konusundaki açıklamayı özellikle iste.",
+ "check1": "Kapı ve nişleri ölçülü oda çizimine ekledim.",
+ "check2": "Numuneyi odanın farklı ışıklarında gördüm.",
+ "check3": "Süpürgelik ve geçiş bedellerini toplam fiyata ekledim."
+}

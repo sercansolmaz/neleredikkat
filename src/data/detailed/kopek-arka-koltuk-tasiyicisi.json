@@ -1,0 +1,14 @@
+{
+ "focus": "Taşıyıcı kabinle koltuk örtüsünü ayırma",
+ "trial": "Köpek arka koltuk taşıyıcısı ararken ürünün kapalı bir kabin, koltuk üstü bir yatak veya döşemeyi koruyan bir örtü olarak mı satıldığını belirle. Üreticinin hangi kullanım için belge sunduğunu öğren. Köpeğine uygunluğu veterinerine, araçla teknik uyumunu yetkili servise doğrulat. Kendi araç modelinin kullanım açıklamalarını incele.",
+ "scenario": "Arka sırada bir yolcu da oturacaksa planlanan konumu araç uzmanına göster. Ürün yerindeyken koltukların kullanım koşullarını ve hangi bölümün boş kalması gerektiğini sor. Araçlar arasında sık geçiş yapacaksan her iki otomobilin gövde ve koltuk biçimi için ayrı teyit al.",
+ "mistake": "İlan fotoğrafındaki dolgun minderleri taşıma güvenliğine ilişkin kanıt sayma. İlgili değerlendirme belgesinde hangi model ve ölçünün yer aldığını kontrol et. Yalnızca eşya koruması sağlayan ürünleri hayvan taşımaya yönelik onaylı sistemlerle karıştırma.",
+ "cost": "İç yüzey ve uyumlu donanım",
+ "value": "Üreticinin belirttiği bütün bileşenleri teklif üzerinde gör. Çıkarılabilir iç astarın, yedek kılıfın ve profesyonel uyum kontrolünün ücretini ayrı sor. Kullandığın otomobil değişirse yeni değerlendirme gerekeceğini düşün.",
+ "seller": "Bu ürünün tam sürümü için kullanım belgesini, kabin iç ölçülerini ve araç uyumluluk kaydını gönderebilir misiniz?",
+ "question": "Temizlik açısından hangi bölümler incelenebilir?",
+ "answer": "Boş örnekte kaplamanın hangi parçalarının ayrıldığını gösteren bakım çizimine bak. Birleşimlerde tüy birikebilecek bölümlere ulaşılmasını ve kurutma koşullarını kontrol et.",
+ "check1": "Ürün türünü belgeden okudum.",
+ "check2": "Koltuk uyumunu servise sordum.",
+ "check3": "İç hacmi veterinerimle değerlendirdim."
+}

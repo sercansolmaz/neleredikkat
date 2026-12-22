@@ -1,7 +1,8 @@
+import GiftTopics from './GiftTopics';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ChevronRight, Gift, AlertTriangle, ArrowRight, ExternalLink } from 'lucide-react';
-import { GIFT_GROUPS, GIFT_GUIDE_UPDATED } from '@/data/giftGuide';
+import { GIFT_GROUPS, GIFT_GUIDE_UPDATED, type GiftIdea } from '@/data/giftGuide';
 import { GUIDES } from '@/data/guides';
 import AffiliateLink from '@/components/AffiliateLink';
 import { getGiftSearch } from '@/data/amazonSearches';
@@ -30,12 +31,53 @@ function guideHref(slug: string): string | null {
   return guide ? `/${guide.categorySlug}/${guide.slug}/` : null;
 }
 
+function Ideas({ideas}:{ideas:GiftIdea[]}) {
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {ideas.map(idea => {
+        const href = idea.guideSlug && guideHref(idea.guideSlug);
+        const search = idea.guideSlug && getGiftSearch(idea.guideSlug, idea.amazonQuery);
+        return (
+        <article
+          key={idea.name}
+          className="flex flex-col bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 space-y-3"
+        >
+          <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">{idea.name}</h3>
+          <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{idea.why}</p>
+          <div className="flex gap-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 p-3">
+            <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="text-xs text-amber-900 dark:text-amber-200 leading-relaxed">
+              <span className="font-bold">Alırken dikkat: </span>
+              {idea.checkTip}
+            </p>
+          </div>
+          {href && idea.guideSlug && <div className="mt-auto pt-2 flex flex-wrap items-center gap-3">
+            <Link
+              href={href}
+              className="inline-flex items-center gap-1 text-sm font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
+            >
+              Rehberi oku <ArrowRight className="w-4 h-4" />
+            </Link>
+            {search && (
+              <AffiliateLink guide={idea.guideSlug} item={search} placement="gift"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
+              >
+                Amazon’da ara (iş ortaklığı) <ExternalLink className="w-3.5 h-3.5" />
+              </AffiliateLink>
+            )}
+          </div>}
+        </article>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function GiftGuidePage() {
   const groups = GIFT_GROUPS.map(group => ({
     ...group,
-    ideas: group.ideas
-      .map(idea => ({ ...idea, search: getGiftSearch(idea.guideSlug, idea.amazonQuery), href: guideHref(idea.guideSlug) }))
-      .filter((idea): idea is typeof idea & { href: string } => idea.href !== null)
+    topics: [...new Set(group.ideas.flatMap(idea=>idea.topic ? [idea.topic] : []))],
+    ideas: group.ideas.filter(idea=>!idea.guideSlug || guideHref(idea.guideSlug))
   })).filter(group => group.ideas.length > 0);
 
   const jsonLd = {
@@ -79,7 +121,7 @@ export default function GiftGuidePage() {
         </h1>
         <p className="text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
           İyi hediye, alanın gerçekten kullandığı hediyedir. Aşağıdaki fikirleri kişiye göre grupladık; her birinde
-          alırken en sık atlanan tek kritik noktayı yazdık. Ayrıntılı kriterler ve kontrol listesi için ilgili rehbere geç.
+          alırken en sık atlanan tek kritik noktayı yazdık. Ayrıntılı rehberi olan hediyelerde kontrol listesine de ulaşabilirsin.
         </p>
         <div className="flex flex-wrap gap-2 pt-1">
           {groups.map(group => (
@@ -97,42 +139,21 @@ export default function GiftGuidePage() {
       {groups.map(group => (
         <section key={group.id} id={group.id} className="space-y-4 scroll-mt-24">
           <div className="space-y-1">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">{group.title}</h2>
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">{group.title}{group.topics.length>0 && <span className="inline-block align-middle rounded-full px-3 py-1 bg-emerald-100 text-emerald-900 text-xs ml-2">{group.ideas.length} fikir</span>}</h2>
             <p className="text-sm text-slate-500 dark:text-slate-400">{group.intro}</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {group.ideas.map(idea => (
-              <article
-                key={idea.guideSlug}
-                className="flex flex-col bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200 dark:border-slate-700 p-5 space-y-3"
-              >
-                <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">{idea.name}</h3>
-                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{idea.why}</p>
-                <div className="flex gap-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 p-3">
-                  <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-0.5" aria-hidden="true" />
-                  <p className="text-xs text-amber-900 dark:text-amber-200 leading-relaxed">
-                    <span className="font-bold">Alırken dikkat: </span>
-                    {idea.checkTip}
-                  </p>
-                </div>
-                <div className="mt-auto pt-2 flex flex-wrap items-center gap-3">
-                  <Link
-                    href={idea.href}
-                    className="inline-flex items-center gap-1 text-sm font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
-                  >
-                    Rehberi oku <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  {idea.search && (
-                    <AffiliateLink guide={idea.guideSlug} item={idea.search} placement="gift"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
-                    >
-                      Amazon’da ara (iş ortaklığı) <ExternalLink className="w-3.5 h-3.5" />
-                    </AffiliateLink>
-                  )}
-                </div>
-              </article>
-            ))}
-          </div>
+          {group.topics.length ? <>
+            <a className="inline-flex text-sm font-semibold text-emerald-700 dark:text-emerald-300 hover:underline"
+              href={group.id==='creator'?'#musician':'#creator'}>
+              {group.id==='creator'?'Müzisyen hediyelerine geç ↓':'İçerik üreticisi hediyelerine dön ↑'}
+            </a>
+            <GiftTopics topics={group.topics}>
+              {group.topics.map(topic=><div key={topic} className="space-y-3">
+                <h3 className="text-base font-bold">{topic}</h3>
+                <Ideas ideas={group.ideas.filter(idea=>idea.topic===topic)}/>
+              </div>)}
+            </GiftTopics>
+          </> : <Ideas ideas={group.ideas}/>}
         </section>
       ))}
 

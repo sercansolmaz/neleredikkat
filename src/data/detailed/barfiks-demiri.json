@@ -1,0 +1,14 @@
+{
+ "focus": "Montaj yüzeyi ve kullanılabilir açıklık",
+ "trial": "Barfiks demiri için düşündüğün yerin ölçülü bir çizimini hazırla. Kapı boşluğunu, pervazın dış ölçüsünü ve kapının açıldığı yönü ayrı ayrı işaretle. Teklifteki ölçü aralığının bu çizimde hangi iki nokta arasına karşılık geldiğini sor. Yüzeyin ve bağlantı biçiminin uygunluğu için yetkili bir uzmandan değerlendirme iste.",
+ "scenario": "Ortak kullanılan bir koridorda kalıcı bir gövdenin kapı hareketini ve günlük geçişi etkilemesi önemli olabilir. Ayrı bir egzersiz alanında ise gövdenin duvardan ne kadar öne çıktığı ve tavanda bıraktığı boşluk daha belirleyicidir. İki farklı oda için aynı ürünün uygun olacağını varsaymadan her konumu kendi koşullarıyla ele al.",
+ "mistake": "Yalnızca ilan başlığındaki taşıma değerine bakarak evindeki yüzeyin aynı yükü karşılayacağı sonucuna varma. Ölçümün hangi bağlantı ve montaj koşulları için verildiğini üreticinin belgesinde ara.",
+ "cost": "Yerinde keşif ve profesyonel montaj",
+ "value": "Ürün bedeline dahil bağlantı parçalarının tam listesini iste. Yüzey değerlendirmesi, montaj, teslim kontrolü ve ilerideki söküm hizmetlerini ayrı fiyatlandır. Kiralık bir evde kullanılacaksa mülk sahibinin koşullarını öğrenmeden kalıcı işlem gerektiren seçeneğe ödeme yapma.",
+ "seller": "Çizimimdeki ölçüleri hangi montaj şemasıyla karşılaştırmalıyım ve kurulumdan sonra uygunluğu kim kontrol ediyor?",
+ "question": "Ayaklı bir istasyon dar oda için daha iyi olur mu?",
+ "answer": "Kapıya bağlı kalmak istemiyorsan ayaklı istasyonun taban izini odada işaretle. Üreticinin belirttiği çevre boşluklarıyla birlikte dolap ve kapı geçişinin kaldığını doğrula. Katlanabilir ibaresi her parçanın kolayca kaldırılabileceği anlamına gelmeyebilir.",
+ "check1": "Kapı açıklığı ile pervazın dış ölçüsünü ayırdım.",
+ "check2": "Montaj koşullarını yetkili uzmana sordum.",
+ "check3": "Kurulum ve kontrol bedellerini teklifte gördüm."
+}

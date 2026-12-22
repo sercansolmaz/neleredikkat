@@ -1,0 +1,14 @@
+{
+ "focus": "Kalıbın bitmiş ölçüsü ve dikiş payı işaretleri",
+ "trial": "Dikiş modelleri arasında seçim yaparken kalıbın vücut tablosunu ve bitmiş giysi ölçülerini yan yana aç. Kendi ölçülerini hangi beden çizgilerinin karşıladığını işaretle. Bitmiş ölçüden karşılık gelen vücut ölçüsünü çıkararak modelin o bölgede bıraktığı bolluğu bul. Dikiş payının kalıp çizgisine dahil olup olmadığını açıklamada ara.",
+ "scenario": "İlk kez gömlek dikeceksen yaka, manşet ve pat adımlarının çizimli anlatımını gör. Esnek kumaşla bir etek hazırlıyorsan modelin önerdiği esneme yönünü ve kumaş türünü elindeki numuneyle karşılaştır. Aynı kalıbın kısa ve uzun sürümlerinde değişen parçaları listeden bul.",
+ "mistake": "Hazır giyimde kullandığın bedeni doğrudan kalıp numarası olarak alma. Dijital dosyada kendi beden katmanını açıp önce kontrol karesinin bulunduğu sayfayı gerçek ölçekte yazdır. Karenin hem enini hem boyunu ölçmeden bütün sayfaları basma.",
+ "cost": "Baskı, tela ve kumaş yerleşimi",
+ "value": "Satın alacağın kumaşın enine uygun yerleşim planını seç. Tek yönlü desenin veya çizgi eşlemenin gerektirdiği ek boyu düşün. Baskı sayfası sayısını, tela, fermuar ve düğme giderlerini kalıp fiyatına ekle.",
+ "seller": "Kalıpta dikiş ve etek kıvırma paylarının nasıl gösterildiğini örnek bir parça üzerinden paylaşabilir misiniz?",
+ "question": "Birden çok beden arasında kalırsam hangi bilgiyi aramalıyım?",
+ "answer": "Kalıp hazırlayan kişinin beden geçişi için verdiği çizimleri incele. En fazla hareket gereken bölgede bitmiş ölçüyü benzer bir giysinle karşılaştır.",
+ "check1": "Bitmiş giysi bolluğunu hesapladım.",
+ "check2": "Kontrol karesini iki yönde ölçtüm.",
+ "check3": "Kumaş enime uygun planı seçtim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Takım çekmecesinde sap genişliği ve yuva aralığı",
+ "trial": "Atölye için alet yuvaları seçmeden önce aynı sırada saklayacağın aletleri tezgâha diz. En kalın sapı ve en geniş başlığı ölç. Aday düzenleyicinin teknik çiziminde komşu iki yuvanın merkezleri arasındaki uzaklığı bul. Yan yana gelen sapların üst üste binip binmeyeceğini kâğıtta çizerek gör.",
+ "scenario": "Çekmecede saklama yapıyorsan alet yuvaya oturduğunda ortaya çıkacak toplam yüksekliği çekmecenin kapanma payıyla karşılaştır. Panoda çalışıyorsan kullandığın pano serisini ve delik düzenini ürün açıklamasıyla eşleştir. Alet isimlerinin önden okunabileceği etiket alanı bulunması ortak atölyede işini kolaylaştırabilir.",
+ "mistake": "Kutu üzerindeki yuva sayısını takımındaki parça sayısıyla karşılaştırmak yeterli olmayabilir. Bazı sıralar farklı çaplara ayrılmıştır. Aynı boydan birkaç tornavidan varsa o genişlikte kaç yer olduğunu ayrı say.",
+ "cost": "İlave modüller ve pano bağlantıları",
+ "value": "Başlangıç setinin yanında satın alman gereken taşıyıcı rayların fiyatını araştır. Takımına yeni alet eklendiğinde bütün paneli değiştirmeden tekli yuva alınıp alınamadığını öğren. Yalnızca kullanacağın gözler üzerinden iki seti karşılaştır.",
+ "seller": "Her sıradaki yuva genişliklerini, aralarındaki mesafeyi ve kutuda verilen pano bağlantılarını listeleyebilir misiniz?",
+ "question": "Sabit sıralı mı hareketli yuvalı mı almalıyım?",
+ "answer": "Takımın nadiren değişiyorsa ölçüsü tam uyan sabit sıra eksik aleti görmeyi kolaylaştırabilir. Farklı kalınlıkta sapları sık değiştiriyorsan aralığı ayarlanabilen modülleri incele.",
+ "check1": "En geniş sapı ölçtüm.",
+ "check2": "Aynı çaptaki aletleri saydım.",
+ "check3": "Çekmece kapanma payını hesapladım."
+}

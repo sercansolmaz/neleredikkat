@@ -1,0 +1,14 @@
+{
+ "focus": "Açık partisyonun eni ve sayfa çevirme payı",
+ "trial": "Nota sehpaları için en geniş nota kitabını orta sayfadan açıp iki uç arasını ölç. Kitabın sırt kalınlığını ve sayfaları tutacak alt dudağın derinliğini karşılaştır. Mağazada izin alarak kitabı tablaya koy. Tek elle bir sayfa çevirdiğinde açık kalan bölümün kayıp kaymadığını ve tablanın konumunu gözle.",
+ "scenario": "Oturarak çalışan bir çellist için en düşük tabla konumunda notalar rahat görünmeli ve ayaklar çalgıya yer bırakmalı. Ayakta şarkı söyleyen biriysen en yüksek konumdaki okunabilirliği kendi duruşunla dene. Prova odasında ortak kullanım varsa yükseklik ayarını iki kişi sırayla değiştirsin.",
+ "mistake": "Ürünün toplam yüksekliğiyle notaların başladığı yüksekliği karıştırma. Görevliye alt dudağın zeminden en alçak ve en yüksek mesafesini sor. Ağır bir klasör düşünüyorsan üreticinin taşıma sınırını ve tabla eğimi seçeneklerini kontrol et.",
+ "cost": "Taşıma çantası ve nota lambası",
+ "value": "Katlanmış gövdeyle tablanın aynı kılıfa girip girmediğini öğren. Nota lambası veya sayfa tutucu alacaksan mevcut klipsin tabla kenarına uyumunu ölç. İlk fiyatı karşılaştırırken taşıyacağın tüm parçaların ağırlığını da yaz.",
+ "seller": "Kitap dayama bölümünün iç derinliğini ve açık halde kullanabileceğim net tabla enini paylaşabilir misiniz?",
+ "question": "Delikli ve düz tablaları nasıl karşılaştırabilirim?",
+ "answer": "Tek yaprak üzerine kurşun kalemle bir prova işareti yazmayı dene. Arka desteğin kâğıt üzerindeki hissini ve sayfanın kenardan sarkıp sarkmadığını karşılaştır.",
+ "check1": "Partisyonu açık halde ölçtüm.",
+ "check2": "Sayfayı tek elle çevirdim.",
+ "check3": "Alt dudağın yüksekliğini doğruladım."
+}

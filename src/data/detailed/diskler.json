@@ -1,0 +1,14 @@
+{
+ "focus": "Atletizm kulübünün malzeme listesi ve ürün sınıfı",
+ "trial": "Atletizm diskleri için satın alma kararından önce kulüp sorumlusundan kayıtlı olduğun gruba ait yazılı malzeme listesini al. Ürün ilanındaki ağırlığı ve model kodunu listedeki bilgilerle karşılaştır. Grup değişikliği bekliyorsan sezonun ikinci bölümünde aynı malzemenin istenip istenmeyeceğini sor.",
+ "scenario": "Yeni katıldığın spor okulunda ortak kullanım için ayrılan ekipman varsa önce ödünç alma koşullarını öğren. Organizasyonlara düzenli giden bir sporcuysan hangi etkinliklerin malzemeyi kendisinin sağladığını ve kişisel ekipman kabul sürecini antrenörünle görüş. Satın alma planını gerçek ihtiyaçlarına göre oluştur.",
+ "mistake": "Spor mağazasında aynı başlık altında farklı ağırlık seçenekleri sunulabilir. Varyant değiştirince ürün kodunun ve stok bilgisinin güncellendiğini kontrol et. Görselde birden fazla disk yer alıyorsa fiyatın kaç parçayı kapsadığını yazılı öğren.",
+ "cost": "Kulüp siparişi ve taşıma çantası",
+ "value": "Toplu alım teklifindeki teslim tarihini ve kulübe teslim ücretini bireysel siparişle karşılaştır. Çantanın ürün ölçüsüne uygunluğunu satıcıya sor. Sezon boyunca saklama ve taşıma işlerini kulüp üstleniyorsa aynı hizmete yeniden ödeme yapma.",
+ "seller": "Seçtiğim ağırlığa ait ürün kodunu ve organizasyonun istediği belgelerin üreticide hangi adla geçtiğini paylaşabilir misiniz?",
+ "question": "Çevrim içi ilanda hangi bilgiyi kulübe göndermeliyim?",
+ "answer": "Yalnızca satış başlığını iletmek yerine seçili sürümün kodunu, ağırlık satırını ve teknik açıklamasını birlikte gönder. Eğitmenin teyidini ilgili ürün seçeneği için al.",
+ "check1": "Grubumun malzeme listesini aldım.",
+ "check2": "Seçili ağırlığı kodla eşleştirdim.",
+ "check3": "Kulüp teslim ücretini öğrendim."
+}

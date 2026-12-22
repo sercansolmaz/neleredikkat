@@ -3,10 +3,12 @@
 import { useState, useRef } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, ListChecks, ChevronDown, ChevronUp, X, TriangleAlert } from 'lucide-react';
-import { SaveGuide, useChecks } from './ReadingList';
+import { GUIDES } from '@/data/guides';
+import { useWeekly, Picks } from './Highlights';
+import { Resume, SaveGuide, useChecks } from './ReadingList';
 
 type Item = {
-  slug: string; title: string; hint: string; href: string; count: number; group: string; tile: number;
+  slug: string; title: string; hint: string; href: string; minutes: number; count: number; group: string; tile: number;
   preview: {id: string; text: string}[]; risk?: string;
 };
 
@@ -30,6 +32,7 @@ function Preview({ item, close }: {item: Item; close: () => void}) {
     <div className="flex justify-between mt-6 mb-3 text-sm font-semibold">
       <span>Önce bunları kontrol et</span><span aria-live="polite">{done} / {item.preview.length}</span>
     </div>
+    <div className="h-1.5 bg-slate-200 rounded-full mb-4"><div className="rounded-full h-full bg-emerald-600 motion-safe:transition-all" style={{width:done/item.preview.length*100+'%'}}/></div>
     <div className="space-y-2">
       {item.preview.map(check => <label key={check.id} className="flex items-start gap-3 p-3 rounded-xl cursor-pointer text-sm leading-relaxed border border-slate-200 dark:border-slate-600 has-checked:border-emerald-500 has-checked:bg-emerald-50 dark:has-checked:bg-emerald-950">
         <input type="checkbox" checked={!!checked[check.id]} onChange={() => toggle(check.id)} className="size-5 mt-0.5 shrink-0 accent-emerald-700" />
@@ -47,6 +50,7 @@ function Preview({ item, close }: {item: Item; close: () => void}) {
 }
 
 export default function ProductShelf({ items }: { items: Item[] }) {
+  const top = useWeekly();
   const [group, setGroup] = useState('Tümü');
   const [expanded, setExpanded] = useState(false);
   const [preview, setPreview] = useState<Item | null>(null);
@@ -56,6 +60,8 @@ export default function ProductShelf({ items }: { items: Item[] }) {
 
   return (
     <section id="urunler" className="scroll-mt-24">
+      <Picks top={top}/>
+      <Resume guides={GUIDES}/>
       <div className="flex flex-wrap gap-4 justify-between items-center mb-5">
         <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Ürün rehberleri</h2>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Ürünleri filtrele">
@@ -73,12 +79,15 @@ export default function ProductShelf({ items }: { items: Item[] }) {
             <Link href={item.href} className="group flex flex-1 flex-col">
               <div className="product-stage relative rounded-xl sm:rounded-2xl overflow-hidden flex justify-center items-center" data-tone={item.tile % 4}>
                 <Photo item={item}/>
+                {top.includes(item.slug) ? <span className="nd-badge">Popüler</span> :
+                  item.tile===1 && <span className="nd-badge">Editörün seçimi</span>}
               </div>
               <div className="px-1 sm:px-2 pt-3 sm:pt-4 pb-3">
                 <h3 className="font-bold tracking-tight text-base sm:text-xl leading-tight flex items-center justify-between gap-1 group-hover:text-emerald-700 dark:group-hover:text-emerald-300">
                   {item.title}<ArrowUpRight className="hidden sm:block shrink-0" size={18}/>
                 </h3>
                 <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-slate-600 dark:text-slate-300">{item.hint}</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 dark:text-slate-300 mt-3">{item.count} madde · {item.minutes} dk okuma</p>
               </div>
             </Link>
             <div className="absolute top-3 right-3 sm:top-5 sm:right-5"><SaveGuide slug={item.slug} title={item.title} compact/></div>
@@ -86,7 +95,7 @@ export default function ProductShelf({ items }: { items: Item[] }) {
               onClick={() => { setPreview(item); dialog.current?.showModal(); }}
               className="mx-1 sm:mx-2 flex items-center justify-between py-3 text-xs sm:text-sm font-semibold text-emerald-800 dark:text-emerald-300 hover:underline border-t border-slate-100 dark:border-slate-700">
               <span className="flex items-center gap-1.5"><ListChecks size={17}/>Hızlı kontrol</span>
-              <span className="text-xs text-slate-500 dark:text-slate-300 hidden sm:block">{item.count} madde</span>
+              <ArrowRight size={16}/>
             </button>
           </article>
         ))}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kamerada kalan fon genişliği ve zemine dönüş payı",
+ "trial": "Stüdyo fonu için önce kameranı gerçek çekim mesafesine ve kullanacağın odak uzaklığına getir. Kadrajı yatay ve dikey olarak ayrı kontrol et. Arka duvarda görüntüye giren iki uç noktayı işaretle. Sunucunun yana doğru yaptığı hareketi de deneyerek işaretlerin dışında ne kadar pay istediğini belirle.",
+ "scenario": "Masa üstünde ürün çekiyorsan fonda ufuk çizgisi oluşmaması için arkadan masaya yumuşak dönüş yapacak uzunluğu ölç. Boydan portrede ise duvardan zemine uzanan kısmın ön planda nereye kadar göründüğünü kontrol et. Çekimde giyeceğin renklerle fon numunesini birlikte gör.",
+ "mistake": "Satış başlığındaki büyük sayı rulonun eni yerine toplam boyu olabilir. Kullanılabilir yüzey genişliğini ve varsa yan dikişlerin yerini sor. Kumaşın alttaki duvar desenini ne kadar gösterdiğini kendi ışığına yakın bir düzende incele.",
+ "cost": "Fon askısı ve yenilenen yüzey",
+ "value": "Kâğıt fon seçiyorsan zemin bölümünden ne sıklıkla yeni yüzey açman gerekeceğini düşün. Kumaşta temizlik ve kırışıklık giderme koşullarını oku. Mevcut taşıyıcıya uyumlu en ve ağırlığı üreticiye doğrulatıp gereken ek parçaları fiyatlandır.",
+ "seller": "Kat izi veya birleşim olmayan kullanılabilir eni ve rulonun sevkiyatta kapladığı toplam uzunluğu paylaşabilir misiniz?",
+ "question": "Renk örneğini kamerada nasıl karşılaştırabilirim?",
+ "answer": "Numuneleri aynı ışık, pozlama ve beyaz ayarıyla çek. Son videoyu işleyeceğin ekranda hem aydınlık hem gölgeli bölümlere bak. Sunucunun fon önündeki görüntüsünü de değerlendir.",
+ "check1": "Yatay kadrajın sınırlarını işaretledim.",
+ "check2": "Zemine gereken boyu ölçtüm.",
+ "check3": "Renkleri sabit ayarda çektim."
+}

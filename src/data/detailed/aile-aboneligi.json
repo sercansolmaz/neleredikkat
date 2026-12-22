@@ -1,0 +1,14 @@
+{
+ "focus": "Ayrı hesaplar, eşzamanlı kullanım ve profil taşıma",
+ "trial": "Aile aboneliği için aynı hizmeti kimlerin ne zaman kullanacağını isim yazmadan bir haftalık çizelgeye yerleştir. İki kişinin aynı saatte dinleme, izleme veya çalışma yaptığı aralıkları işaretle. Paketteki davetli sayısını, cihaz kaydı sınırını ve aynı anda açık kalabilecek oturumları ayrı karşılaştır.",
+ "scenario": "Mevcut bireysel hesabını taşımak isteyen biri için kaydedilmiş listelerin ve kişisel geçmişin korunması önemli olabilir. Çocuğun katılacağı bir üyelikte ise ebeveyn panelinde yaşa göre sunulan seçenekleri ve satın alma yetkilerini incele. Hizmetin hane ve bölge koşullarını gerçek kullanım düzeninizle karşılaştır.",
+ "mistake": "Birden çok profil bulunmasını herkesin ayrı giriş bilgisine veya bağımsız depolama alanına sahip olduğu şeklinde yorumlama. Davet ekranında yeni üyenin hangi alanlara erişeceğini oku. Örnek bir kişisel listenin diğer hesapta nasıl göründüğünü dene.",
+ "cost": "Yenileme ve bireysel plandan geçiş",
+ "value": "Yıllık bireysel ödemesi devam eden hesapların bitiş tarihini kaydet. Ortak paketin ilk ücret gününü ve kullanılmamış sürenin nasıl değerlendirileceğini sağlayıcıdan öğren. Gerçekte daveti kabul edecek kişi sayısıyla aylık maliyeti hesapla.",
+ "seller": "Aile planından ayrılan bir üye kendi hesabındaki listeleri ve yüklediği dosyaları hangi koşullarda koruyabilir?",
+ "question": "Toplam depolama alanı herkese eşit mi paylaşılır?",
+ "answer": "Paketteki kotanın kişi başına mı yoksa ortak mı tanımlandığını öğren. Bir üyenin diğerlerinden çok daha fazla alan kullanacağı örnek bir ayı destek ekibine sor.",
+ "check1": "Eşzamanlı saatleri işaretledim.",
+ "check2": "Profil görünürlüğünü kontrol ettim.",
+ "check3": "Mevcut üyelik tarihlerini kaydettim."
+}

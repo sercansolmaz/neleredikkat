@@ -1,0 +1,14 @@
+{
+ "focus": "Parça yapısı ve oyunun devamlılığı",
+ "trial": "Ahşap oyuncak setinin parçalarını tek tek gösteren fotoğrafı aç. Sabit gövde, hareketli bölümler ve ayrı verilen şekilleri ayır. Çocuğun daha önce ilgisini sürdürebildiği bir oyunu düşün. Kutudaki parçalarla aynı oyunun farklı biçimlerini kurabiliyor musun, yoksa yalnızca örnekteki diziliş mi yapılabiliyor?",
+ "scenario": "Şekilleri yuvalarına yerleştirmekten hoşlanan bir çocuk için parçaları yeniden çıkarma ve aynı şekli farklı açıdan tanıma fırsatı önemli olabilir. Hikaye uydurmayı seven bir çocuk ise figürleri mevcut oyuncak evine veya trenine katmak isteyebilir. Bu durumda figür yüksekliğini kapı açıklığıyla, tekerlekli parçaları da oyunun kurulacağı yüzeyle karşılaştır.",
+ "mistake": "Paket üstündeki ahşap ifadesini tek başına yaşa uygunluk göstergesi olarak alma. Üreticinin yaş etiketi, küçük parça uyarıları ve gözetim bilgilerini seçili set üzerinden kontrol et. Eksik bilgi varsa satın almadan önce açıklama iste.",
+ "cost": "Kayıp parçaların yerine yenisini alma",
+ "value": "Tek bir ahşap parçanın kaybolmasının bütün oyunu engelleyip engellemediğini değerlendir. Şekil eşleştirme setinde eksik bir parçanın yedeği önemli olabilirken serbest yapı bloklarında aynı işlevi farklı parçalar görebilir. Satıcının tekil yedek gönderip göndermediğini sor.",
+ "seller": "Kutuda gelen parçaları sayılarıyla gösteren bir çizim ve ayrı alınabilen yedeklerin listesi var mı?",
+ "question": "İki farklı markanın ahşap tren setleri birlikte kullanılabilir mi?",
+ "answer": "Rayların dış görünüşü benzer olsa bile bağlantı uçları ve tekerleklerin iz genişliği değişebilir. Üreticilerin uyum listelerini ara. Özellikle viraj ve köprü gibi ek parçalar için karşılıklı uyum belirtilmemişse yalnızca düz ray fotoğrafına güvenme.",
+ "check1": "Kutunun parça listesini kurulum fotoğrafıyla karşılaştırdım.",
+ "check2": "Üreticinin yaş ve gözetim açıklamalarını okudum.",
+ "check3": "Eksik bir parçanın oyunu nasıl etkileyeceğini değerlendirdim."
+}

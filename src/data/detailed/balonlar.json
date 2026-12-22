@@ -1,0 +1,14 @@
+{
+ "focus": "Paket içindeki renk ve boy dağılımı",
+ "trial": "Balonlar için beğendiğin kutlama fotoğrafında en çok yer kaplayan renkleri belirle. Satıcıdan her renk ve çapın kaç adet geldiğini gösteren paket listesini iste. Kemer veya pano için ayırdığın duvarı ölç. Örnek düzenlemede kullanılan alanla kendi mekânının genişliğini karşılaştır.",
+ "scenario": "Masa arkasında sade bir fotoğraf köşesi hazırlıyorsan küçük renk geçişleri ve arka planın tonu öne çıkabilir. Geniş bir salonun girişinde kullanılacak düzen içinse profesyonel süsleme firmasına mekânın kurulum saatlerini ve izin verdiği bağlantı yöntemlerini bildir. Toplama hizmetini de planla.",
+ "mistake": "Kutudaki parça sayısını balon adedi kabul etme. Şeritler, yazılar ve dekoratif kartlar toplamda sayılmış olabilir. Üreticinin yaş ve kullanım uyarılarını, etkinlik mekânının malzeme kurallarını ve katılımcıların bildirdiği malzeme hassasiyetlerini satın alma öncesinde değerlendir.",
+ "cost": "Kurulum ve söküm bedeli",
+ "value": "Hazır dekor paketiyle yalnızca malzeme satılan kutuları ayrı fiyatlandır. Teslimat, kurulum ekibi, kiralık arka pano ve etkinlik sonrası toplama için tek tek ücret al. Renk değişimi yapılırsa teklifin nasıl etkileneceğini sor.",
+ "seller": "Fotoğraftaki düzenleme kaç paketle hazırlanmış ve görseldeki hangi dekorlar satış fiyatına dahil değil?",
+ "question": "İki yakın tonu seçerken hangi görseli istemeliyim?",
+ "answer": "Aynı renkteki örneklerin kullanılacağı biçimde, yan yana ve filtre uygulanmadan çekilmiş fotoğrafını iste. Salonun ışığına benzeyen bir ortamda beyaz bir fonla karşılaştır.",
+ "check1": "Renk ve boy adetlerini ayırdım.",
+ "check2": "Mekân kurallarını organizatörden öğrendim.",
+ "check3": "Toplama giderini teklife ekledim."
+}

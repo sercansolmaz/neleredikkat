@@ -1,0 +1,14 @@
+{
+ "focus": "Alt ton ve gün ışığında renk geçişi",
+ "trial": "Fondöten ararken elindeki şişenin tam renk kodunu ve seri adını kaydet. Mağazada aynı açıklıkta farklı alt tonlar seçip kişisel numunelerle çene çizgisi boyunca küçük renk örnekleri oluştur. Ürün yerleştikten sonra gün ışığında yüzünle boynun arasındaki geçişi aynada incele.",
+ "scenario": "Günlük makyajda ince bir kat tercih ediyorsan kendi nemlendiricinin üzerinde ürünü normalde kullandığın süngerle nasıl dağıtabildiğine bak. Fotoğraf çekimleri için daha örtücü bir bitiş istiyorsan ikinci katı yalnızca ihtiyaç duyduğun bölgeye ekleyip iki bölgenin sınırını çekimde kontrol et.",
+ "mistake": "Başka bir seride kullandığın renk adını doğrudan sepete ekleme. Aynı markada bile ad benzerliği yanıltabilir. Renk kartelasındaki komşu tonları ve ürünün mat ya da ışıltılı görünümünü aynı ışıkta karşılaştır.",
+ "cost": "Pompa ve kullanılabilir miktar",
+ "value": "Tam boy ürüne geçmeden önce numunenin bir makyajda ne kadarını kullandığına dikkat et. Pompası ayrıca satılan şişeyi karşılaştırırken pompayı fiyata ekle. Seyahat boyunun kapağını ve miktarını da incele.",
+ "seller": "Bu rengin bir sıcak ve bir soğuk alternatifini aynı seriden numune olarak alabilir miyim?",
+ "question": "Telefondaki fotoğrafla aynadaki renk neden farklı görünebilir?",
+ "answer": "Kameranın beyaz ayarı ve güzellik filtreleri renkleri değiştirebilir. Aynı kareye iki ton örneğini birlikte alıp filtresiz görüntüyü aynadaki sonuçla kıyasla.",
+ "check1": "Seriyle renk kodunu kaydettim.",
+ "check2": "Çene çizgisindeki geçişi inceledim.",
+ "check3": "İkinci katın bitişine baktım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Göğüs ve boyun ayarlarının bağımsızlığı",
+ "trial": "Köpek göğüs tasmasının üretici çizimini aç. Boyun ve göğüs çevresi için gösterilen ölçüm noktalarını not et. Her iki ölçünün aynı bedenin ayar aralığına girip girmediğini kontrol et. Eski tasmanın etiketinde yazan bedenle yeni markanın tablosunda aynı harfin karşısındaki ölçüleri ayrıca karşılaştır.",
+ "scenario": "Göğsü geniş ve boynu daha ince bir köpekte sadece göğüs bandı ayarlanan bir model iki bölgede birden uygun olmayabilir. Başından geçirilen ürünlerden rahatsız olan bir köpekte boyun bölümündeki ayrı toka günlük hazırlığı kolaylaştırabilir. Tüylerin uzunluğu mevsimle değişiyorsa ayar payının her iki yönde de kalması seçiminde fark yaratır.",
+ "mistake": "İlan fotoğrafındaki köpeğin ırkına bakarak beden seçmek aynı ırk içindeki vücut farklılıklarını gözden kaçırır. Uyum konusunda emin olamazsan hayvanın hareketini değerlendirebilecek bir veterinerden yardım al.",
+ "cost": "Yedek toka ve değişim kargosu",
+ "value": "Sık kullandığın bir ürünün yıkanma ve kuruma koşullarını öğren. Çamurlu yürüyüşlerden sonra uzun süre kullanamayacaksan ikinci bir takıma ihtiyaç duyabilirsin. Toka, isimlik ve varsa diğer takılabilir parçaların ayrı satılması da ileride bütün ürünü yenileme giderini etkiler.",
+ "seller": "Boyun bandıyla göğüs bandının en dar ve en geniş ayarlarını her beden için ayrı gösterebilir misiniz?",
+ "question": "İki ölçü farklı bedenlere denk geliyorsa hangisini almalıyım?",
+ "answer": "Tek bir ölçüyü yok sayarak karar verme. İki bölgesi de bağımsız ayarlanabilen farklı bir kesime bak. Ölçü tablosunu ve mevcut tasmanın nerede bol ya da sıkı kaldığını satıcıyla paylaşarak uyum konusunda açık yanıt iste.",
+ "check1": "Markanın kendi ölçüm çizimini kullandım.",
+ "check2": "Her iki bandın ayar aralığını karşılaştırdım.",
+ "check3": "Toka ve yıkama bilgilerini kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "En alçak sele konumu ve adım alanı",
+ "trial": "Denge bisikleti için çocuğun iç bacak ölçüsünü markanın gösterdiği yöntemle al. Seçtiğin modelin yerden sele üstüne kadar en düşük yüksekliğini öğren. Görevlinin sabit tuttuğu bisiklette çocuğun ayaklarının zemine nasıl ulaştığını, dizlerinin konumunu ve gidonu tutarken omuzlarını ne kadar kaldırdığını birlikte gözlemle.",
+ "scenario": "Park yolunda bisikleti sık sık sen taşıyacaksan kutu ağırlığı yerine kurulu bisikletin ağırlığını ve elini geçirebileceğin gövde bölümünü kontrol et. Çocuğun ilk kez deneyeceği bir modelde ise kadronun üzerinden geçişini ve seleye otururken ayaklarını nereye koyduğunu mağaza görevlisiyle değerlendir.",
+ "mistake": "Yalnızca yaş etiketine bakıp daha yüksek seleli bir model seçme. Aynı tekerlek boyunda farklı gövde şekilleri olabilir. Çocuğun bugünkü ölçülerini karşılayan seçenekler arasında gidonun ve selenin izin verilen ayar aralığını incele. Üreticinin kullanım sınırlarını oku.",
+ "cost": "Lastik tipi ve servis imkânı",
+ "value": "Evine yakın serviste lastik ve gidon elciği gibi yedeklerin bulunup bulunmadığını sor. Montaj ve ilk uyum ayarının bedelini öğren. Bisikletle birlikte uygun koruyucu ekipman için de ayrı bütçe ayır.",
+ "seller": "En düşük sele konumunu cetvelle gösterip bisikletin kurulu ağırlığını ve kadro geçiş yüksekliğini paylaşabilir misiniz?",
+ "question": "Gidona uzanma mesafesini nasıl karşılaştırabilirim?",
+ "answer": "Çocuğun sele üzerindeki doğal duruşunu iki farklı kadroda yandan gözlemle. Elleri gidondayken ileri kayma ihtiyacını ve kollarının konumunu görevliyle değerlendir.",
+ "check1": "İç bacak uzunluğunu ölçtüm.",
+ "check2": "En düşük sele konumunu gördüm.",
+ "check3": "Kurulu ağırlığı kontrol ettim."
+}

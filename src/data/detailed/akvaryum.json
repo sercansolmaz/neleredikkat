@@ -1,0 +1,14 @@
+{
+ "focus": "Taban ölçüsü ve bakım erişimi",
+ "trial": "Akvaryumu koyacağın yüzeye taban ölçüsü kadar bir kağıt ser. Arkadan çıkacak hortumların yönünü, dış filtrenin yerini ve kapağın açıldığı yüksekliği işaretle. Raf altına yerleştireceksen kapağın kalkmasıyla içindeki büyük bir dekor parçasını dışarı çıkarabilmenin farklı açıklıklar gerektirebileceğini unutma.",
+ "scenario": "Ön cepheden izlenecek bir salonda uzun ve alçak bir tank mobilyanın çizgisine uyabilir. İki oda arasında kullanılacak bir tankta ise kabloların ve filtre girişlerinin hangi tarafta toplanacağı görünümü değiştirebilir. Benzer hacimde iki seçenek arasında karar verirken beslemeyi düşündüğün türün alan ihtiyacını bir uzmana ayrıca doğrulat.",
+ "mistake": "Katalogda yazan dış hacim üzerinden içeride aynı miktarda su kalacağını düşünme. Cam kalınlığı, taban malzemesi, dekor ve üstte bırakılacak boşluk kullanılabilir alanı değiştirir.",
+ "cost": "Uygun sehpa ve filtre sarf malzemeleri",
+ "value": "Hazır setin fiyatını çıplak tankla karşılaştırırken aydınlatma, kapak ve filtrenin ayrı ayrı hangi sürüm olduğunu yaz. Filtrenin değişen parçaları yalnızca set halinde satılıyorsa ileride alacağın paketin tamamını hesaba kat. Sehpaya ilişkin üretici şartlarını teklif istemeden önce öğren.",
+ "seller": "Arkadaki tesisat çıkışları dahil dış ölçüleri ve filtre malzemelerini çıkarmak için gereken üst boşluğu gösterebilir misiniz?",
+ "question": "İkinci el akvaryumda fotoğraflar yeterli olur mu?",
+ "answer": "Fotoğraflar çizikleri ve köşelerin durumunu değerlendirmeye yardımcı olur. Tankın sızdırmazlığı ve sehpanın uygunluğu için ayrıca uzman incelemesi iste. Nakliye teklifine hangi parçaların ayrı paketleneceğini ve eve kadar teslimin dahil olup olmadığını yazdır.",
+ "check1": "Tankın tabanını ve hortum güzergahını planladım.",
+ "check2": "Kapağın üzerindeki bakım boşluğunu ölçtüm.",
+ "check3": "Sehpa ve filtre parçalarının maliyetini çıkardım."
+}

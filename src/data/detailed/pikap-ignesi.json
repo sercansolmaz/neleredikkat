@@ -1,0 +1,14 @@
+{
+ "focus": "Pikap modelinden önce takılı kartuşun kodu",
+ "trial": "Pikap iğnesi ararken cihazın kutusundaki model adının yanında şu anda kullanılan kartuşun tam kodunu öğren. Özellikle ikinci el pikaplarda önceki sahibi kartuşu değiştirmiş olabilir. Satın alma belgesini veya görünen etiketi uzman mağazaya göster. Üreticinin yedek iğne tablosunda mevcut kartuşla eşleşen satırı bul.",
+ "scenario": "Koleksiyonundaki plakları ara sıra dinliyorsan aynı kartuş için önerilen standart yedeğin yerel stok durumunu araştır. Farklı bir seriye geçmeyi düşünüyorsan satıcıdan değişimin iğneyle sınırlı kalıp kalmadığını ve uzman ayarı gerekip gerekmediğini öğren. Plaklarının türünü de mağazaya belirt.",
+ "mistake": "İğne tutucusunun rengi eşleşiyor diye sipariş verme. İlan başlığındaki uyumlu model dizisinin tamamını ve kod sonundaki harfleri kontrol et. Gönderilecek parçanın orijinal üretici ürünü mü başka bir firmanın uyumlu yedeği mi olduğunu sor.",
+ "cost": "İğne değişimi ve kartuş kontrolü",
+ "value": "Yalnızca değişebilir uçla komple kartuş teklifini ayır. Servis gerekiyorsa montaj ve kontrol bedelini toplamın içine al. Gelecekte aynı yedeği bulabilmek için ürün kodunu sakla.",
+ "seller": "Takılı kartuşum için üreticinin belirttiği yedek kodunu ve satış paketinde hangi parçaların bulunduğunu gösterebilir misiniz?",
+ "question": "Mağazada iki seçenek arasında nasıl dinleme yapabilirim?",
+ "answer": "Görevlinin uygun gördüğü aynı kayıt bölümünü aynı ses sistemiyle benzer düzeyde dinle. Kartuş veya diğer ekipman da değişiyorsa duyduğun farkı yalnızca iğneye bağlama.",
+ "check1": "Takılı kartuşun kodunu öğrendim.",
+ "check2": "Üretici tablosunda yedeği buldum.",
+ "check3": "Servis ücretini karşılaştırmaya kattım."
+}

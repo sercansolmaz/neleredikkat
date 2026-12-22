@@ -1,0 +1,14 @@
+{
+ "focus": "Katlı gövdeyi aktarmada taşıma denemesi",
+ "trial": "Katlanır bisiklet seçiminde ev kapısından iş yerine kadar rotanı duraklara ayır. Bisikleti hangi bölümlerde elinde taşıyacağını ve nerelerde yanında yürüteceğini yaz. Mağazada görevlinin hazırladığı katlı örneği kaldırıp birkaç adım yürü. Pedal veya gidonun bacağına denk gelip gelmediğine bak.",
+ "scenario": "Tren aktarmasında merdiven kullanıyorsan taşıma noktasının dengesi ve katlı halde tekerlekler üzerinde ilerleyebilmesi önemli olabilir. Otomobil bagajında saklayacaksan en dar yükleme açıklığını ölç. Bagajın içinde yer olsa da katlı gövdenin girişte hangi açıyla geçebildiğini kontrol et.",
+ "mistake": "Katalogdaki küçük katlanmış ölçünün hangi parçalar takılıyken alındığını öğren. Çamurluk, bagaj demiri veya sonradan taktığın sepet kapalı boyu değiştirebilir. Sürüş boyutunun sana uygunluğunu uzman mağazada ayrıca değerlendir.",
+ "cost": "Taşıma kılıfı ve ilk servis",
+ "value": "Kullandığın ulaşım işletmesinin katlı bisiklet kabul koşullarını incele. Kılıf gerekiyorsa ölçüsünü ve fiyatını öğren. Satıcının teslim öncesi hazırlıkla ilk bakım için verdiği hizmetleri teklife ekle.",
+ "seller": "Mağazadaki donanımla birlikte katlanmış en, boy ve yüksekliği, ayrıca taşımaya hazır ağırlığı ölçebilir misiniz?",
+ "question": "Ofiste saklama alanını nasıl planlarım?",
+ "answer": "Katlı modeli zeminde kapladığı alanla birlikte düşün. Gidon ucunun çıkıntısını ve kendi başına durabilmesi için gereken desteği incele. Dolabın kapı menteşesi yanındaki dar bölümü ölç.",
+ "check1": "Katlı modeli elde taşıdım.",
+ "check2": "Aktarma kurallarını okudum.",
+ "check3": "Kılıflı ölçüyü bagajla karşılaştırdım."
+}

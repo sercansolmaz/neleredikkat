@@ -1,0 +1,14 @@
+{
+ "focus": "Açık bavulun desteklendiği yüzey ve duvar payı",
+ "trial": "Bagaj rafları ve sehpaları için en büyük valizini normalde açtığın biçimde yere koy. Alt gövdenin dayandığı iki dış noktayı ve kapağın açık halde duvara kadar istediği mesafeyi ölç. Aday sehpanın üst kayışlarının konumlarını çizimde bul. Tekerleklerin aralara denk gelip gelmediğini incele.",
+ "scenario": "Misafir odasında sürekli bir valiz alanı istiyorsan duvara dayanan sırt bölümünün yüksekliğini ve kapak açıldığında prizlere erişimi kontrol et. Küçük bir konaklama işletmesinde her oda değişiminde sehpayı kaldıracaksan katlı kalınlığı, boş ağırlığı ve taşıma noktasını karşılaştır. Üreticinin taşıma sınırını dolu valizle kıyasla.",
+ "mistake": "Ayaklar arasındaki en geniş ölçüyü bavula destek veren üst yüzey sanma. Üst şeritlerin genişliği ve aralarındaki mesafeler farklı olabilir. Ortadan iki eşit bölüme açılan valizlerde her iki yarının yerleşimini üreticiye sor.",
+ "cost": "Kayış değişimi ve çoklu teslimat",
+ "value": "Yıpranan kayışın tek başına yenilenebildiği modellerde yedek fiyatı iste. Birkaç odaya alım yapıyorsan örnek bir ürünü önce odada dene. Katlara teslim ve toplu sipariş bedelini birim fiyat hesabına ekle.",
+ "seller": "Üstteki ilk ve son kayış arasında ne kadar açıklık var, sehpa katlandığında kendi başına durabiliyor mu?",
+ "question": "Alt raflı sürüm ne zaman işe yarar?",
+ "answer": "Ayakkabı veya küçük çanta için ayrıca yer yoksa alt rafın kullanılabilir yüksekliğini ölç. Katlanırken ayrılması gerekiyorsa parçayı nerede saklayacağını düşün.",
+ "check1": "Açık bavul boyunu ölçtüm.",
+ "check2": "Tekerleklerle kayışları eşleştirdim.",
+ "check3": "Katlı ürüne yer ayırdım."
+}

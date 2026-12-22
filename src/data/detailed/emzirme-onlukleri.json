@@ -1,0 +1,14 @@
+{
+ "focus": "Otururken örtünün yanlara düşen payı",
+ "trial": "Emzirme önlükleri arasından beğendiğin modelin enini ve yaka merkezinden alt kenara kadar olan mesafeyi öğren. Evde benzer ölçülerde temiz bir kumaşı omuzlarına alıp sık kullandığın koltuğa otur. Kolunu yana uzattığında örtünün kenarının nereye kadar geldiğine ve otururken kumaşın nerede toplandığına bak.",
+ "scenario": "Dışarıda çantandan sık çıkaracağın bir önlükte tek elle ayarlanabilen boyun bandını ve katlı hacmi incele. Evde farklı koltuklarda kullanacaksan kolçaklara takılmadan rahatça konum değiştirebildiğin bir kesimi tercih edebilirsin. Üreticinin kullanım açıklamalarında bebeğini görebilmen için nasıl bir tasarım sunduğunu incele.",
+ "mistake": "Desenli kumaşın fotoğrafta opak görünmesi gün ışığında da aynı sonucu alacağın anlamına gelmez. Kumaş numunesini pencere önünde gör. Varsa sert yaka parçasının katlandıktan sonra kendi biçimini nasıl aldığını sor.",
+ "cost": "Yedek örtü ve yıkama aralığı",
+ "value": "Etiketteki kurutma talimatıyla günlük çamaşır düzenini karşılaştır. Ayrılabilen yaka parçası veya toka için yedek bulunup bulunmadığını öğren. Birden fazla önlük almayı planlıyorsan farklı boydaki modelleri gerçek kullanım yerine göre değerlendir.",
+ "seller": "Boyun bandının ayar aralığını ve örtünün kol hizasındaki genişliğini düz zeminde ölçebilir misiniz?",
+ "question": "Taşıma kesesi önlüğün kendisine dikili olursa ne değişir?",
+ "answer": "Keseyi ayrıca aramana gerek kalmaz. Buna karşılık katlandığında oluşan kalın bölüm otururken koluna denk gelebilir. Cebin açık örtüdeki yerini gösteren bir fotoğraf iste.",
+ "check1": "Otururken yan payı denedim.",
+ "check2": "Kumaşa gün ışığında baktım.",
+ "check3": "Yaka parçasının bakımını öğrendim."
+}

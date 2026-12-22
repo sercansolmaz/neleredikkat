@@ -1,0 +1,14 @@
+{
+ "focus": "Oturma derinliği ve servis erişimi",
+ "trial": "Spaları karşılaştırırken katalogdaki kuş bakışı çizimin yanına bir de kesit çizimi koy. Oturma basamaklarının derinliğini, sırt eğimini ve karşılıklı oturan kişilerin ayaklarına kalan ortak alanı incele. Teşhir salonunda aynı gövdenin farklı koltuklarını görevliden göstermesini iste.",
+ "scenario": "Genellikle iki kişi kullanacaksanız yan yana uzanma yerlerinin ikinizin boyuna da uygun olması önemli. Kalabalık gruplarda uzun bir dinlenme bölümü yerine farklı yükseklikte dik oturma yerleri ve geniş bir ayak havuzu daha kullanışlı olabilir.",
+ "mistake": "Bahçedeki boşluğu yalnızca dış kasa ölçüsüyle eşleştirme. Kapak kaldırma mekanizması arkaya taşabilir. Teknik servis panelinin açılması için gereken boşluğu ve teslimat güzergâhını kurulum ekibine yerinde doğrulat.",
+ "cost": "Nakliye ve filtre yenileme",
+ "value": "Teklifte bahçe kapısına teslimle son konuma yerleştirme arasındaki farkı sor. Uygun filtre kartuşunun kodunu alarak birkaç tedarikçiden fiyat ve teslim süresi iste. Özel sipariş edilen bir parçanın bekleme süresini de değerlendir.",
+ "seller": "Yetkili servis bulunduğum bölgede keşif yapıyor mu ve teklif hangi kurulum hizmetlerini kapsıyor?",
+ "question": "Jet sayısı koltukları karşılaştırmak için yeterli mi?",
+ "answer": "Toplam sayının hangi koltuklara nasıl dağıldığını yerleşim çiziminden incele. En sık oturacağın yerde ayarların bağımsız değiştirilebilmesi, başka bölümdeki ilave jetlerden daha değerli olabilir.",
+ "check1": "Koltukların kesit çizimini inceledim.",
+ "check2": "Kapak için gereken alanı işaretledim.",
+ "check3": "Servisten yerleştirme teklifi aldım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Cihaz kodu, sistem sürümü ve kurtarma ortamı",
+ "trial": "Geri yükleme diskleri için alışverişe bilgisayarın dış etiketindeki tam modelle başla. Cihazın ilk tesliminde bulunan işletim sistemi sürümünü ve dilini mevcut belgelerinden öğren. Üreticinin destek birimine model kodunu bildirerek uygun kurtarma ortamının parça numarasını iste. Siparişten önce resmî indirme veya yeniden temin seçeneklerini sor.",
+ "scenario": "Eski bir dizüstünü özgün yazılımlarıyla arşivlemek istiyorsan üreticinin hangi sürücüleri ve uygulamaları pakete koyduğunu incele. İş bilgisayarında yalnızca kişisel dosyalarına erişmen gerekiyorsa önce destek ekibine durumu anlat. Cihazı ilk kurulumuna döndüren bir paketle dosya kurtarma hizmetinin kapsamını ayrı değerlendir.",
+ "mistake": "Disk üzerinde tanıdık bir işletim sistemi logosu bulunması yeterli eşleşme sağlamaz. Ortamın kaynağını, model listesini ve lisans kapsamını üreticiye doğrulat. Mevcut verileri silebilecek bir işlem planlanıyorsa kullanımdan önce bağımsız yedeklerin okunabildiğini destek ekibiyle kontrol et.",
+ "cost": "Tam takım ve okuyucu ihtiyacı",
+ "value": "Set birden fazla disk içeriyorsa her birinin etiketini ve sıra bilgisini gör. Cihazda uygun okuyucu yoksa üreticinin desteklediği alternatif ortamı ve servis ücretini öğren. Kargo dahil bedelle resmî temin seçeneğini karşılaştır.",
+ "seller": "Cihazımın tam model kodunu kapsayan belgeyi ve pakette yer alan tüm medyanın parça numaralarını gönderebilir misiniz?",
+ "question": "İşletim sistemi lisansı bu kutuyla gelir mi?",
+ "answer": "Ürün açıklamasında kurulum medyasıyla lisansın ayrı kalemler olup olmadığına bak. Cihazına tanımlanmış kullanım hakkını üreticinin destek biriminden doğrula.",
+ "check1": "İlk sistem sürümünü kaydettim.",
+ "check2": "Ortam kodunu üreticiye sordum.",
+ "check3": "Setin disk sırasını inceledim."
+}

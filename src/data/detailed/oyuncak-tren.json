@@ -1,0 +1,14 @@
+{
+ "focus": "Ray ekleri, virajlar ve çalışan bir parkur",
+ "trial": "Oyuncak tren setinde mevcut raylardan bir düz parça ile bir virajı ayır. Uçların üstten ve yandan fotoğrafını çekip iki ray çizgisi arasındaki açıklığı ölç. Aday parçanın hem çıkıntı hem yuva tarafını karşılaştır. Birleşim noktasında tekerleklerin ilerlediği yüzeyin aynı yükseklikte kalıp kalmadığını gör.",
+ "scenario": "Yerde her gün yeni bir rota kuracaksan başlangıç kutusundaki düz ve eğri rayları ayrı say. En basit kapalı parkuru kitapçıktaki çizimden oluşturmak için gereken parçaları işaretle. Sabit bir oyun masasında ise en geniş virajın dış kenarıyla masanın sınırı arasındaki payı ve köprü altından vagon geçişini incele.",
+ "mistake": "Raylar birleştiğinde bütün lokomotif ve vagonların uyacağını düşünme. Bağlantı kancalarının yönünü ve en uzun vagonun dar dönüşlerde izlediği yolu kontrol et. Setin ve sonradan alınacak ek parçaların yaş bilgilerini ambalajdan ayrı ayrı oku.",
+ "cost": "Ek raylar ve kumanda içeriği",
+ "value": "İlandaki toplam parça sayısından ağaç, figür ve bina gibi dekorları ayır. Kurmak istediğin istasyon için gereken makasları, bağlantı adaptörlerini ve motorlu modelin kumandasını tek tek fiyatlandır.",
+ "seller": "Bu kutunun yalnızca kendi raylarıyla kurulmuş kapalı bir parkurunu ve dıştan dışa ölçülerini paylaşır mısınız?",
+ "question": "İki tren aynı anda kullanılabilir mi?",
+ "answer": "Kumandalı modellerde bağımsız seçim özelliğini kılavuzdan kontrol et. İki lokomotifin ayrı komutlara yanıt verdiği bir gösterim iste.",
+ "check1": "Ray uçlarını karşılaştırdım.",
+ "check2": "Kapalı rota parçalarını saydım.",
+ "check3": "Köprü geçiş ölçüsünü öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Burun çevresinde ışık ve başlığa gelen toka",
+ "trial": "Seyahat uyku maskesi için kişisel deneme örneği varsa normal koltukta oturup başını arkaya yasla. Gözlerini kapatıp yüzünü hafifçe sağa sola çevir. Özellikle burun kenarlarında aydınlık kalan yerleri ve başlığın arka tokaya denk gelip gelmediğini değerlendir. Ayarı değiştirdiğinde hissettiğin farkı not et.",
+ "scenario": "Uçakta büyük kulaklık takıyorsan maskenin kayışını kulaklık yastıklarıyla birlikte düşün. Yan dönerek dinlenmeyi seviyorsan kalın kenarın yastığa temas ettiğinde maskeyi kaydırıp kaydırmadığını dene. Kirpiklerin kumaşa değmesinden hoşlanmıyorsan göz bölümü oyuk modellerin iç derinliğini incele.",
+ "mistake": "Kalın ve koyu kumaş tek başına iyi bir yüz uyumu sağlamayabilir. İç kısmın biçimini ve burun kesimini gösteren bir fotoğraf iste. Kayışın yalnızca en uzun boyuna bakmadan ayar tokasının hangi bölgede durduğunu sor.",
+ "cost": "Yıkanabilir kılıf ve saklama kabı",
+ "value": "Sık seyahat ediyorsan makinede yıkama veya elde temizleme koşullarını karşılaştır. Şekilli bir maskenin valizde ezilmemesi için üreticinin önerdiği kabı fiyatlandır. İnce bir modelde kesenin ayrı satılıp satılmadığını öğren.",
+ "seller": "Maskenin iç yüzünü ve baş çevreme göre ayarlandığında tokanın konumunu gösterebilir misiniz?",
+ "question": "Deneme olanağı yoksa hangi bilgileri kullanabilirim?",
+ "answer": "Rahat ettiğin önceki maskenin enini ve burun kesimi yüksekliğini ölç. Satıcıdan aynı iki ölçüyü iste. Ambalaj açıldıktan sonraki değişim koşullarını sipariş öncesi oku.",
+ "check1": "Burun kesiminin biçimini karşılaştırdım.",
+ "check2": "Kulaklıkla kayış yerini denedim.",
+ "check3": "Saklama kabının boyunu öğrendim."
+}

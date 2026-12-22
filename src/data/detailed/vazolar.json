@@ -1,0 +1,14 @@
+{
+ "focus": "Buket saplarının yayıldığı ağız ve taban dengesi",
+ "trial": "Vazolar arasından seçim yaparken sık aldığın buketin saplarını doğal biçimde bir araya getir. Bir kâğıt şeridi sapların çevresinde halka yapıp masada hangi açıklıkta durduklarına bak. Vazonun dış ağız genişliği yerine iç çapını sor. Daralan boynun içeride nerede başladığını incele.",
+ "scenario": "Birkaç uzun dal sergileyeceksen gövdenin alt kısmının genişliğini ve boş vazonun ağırlığını öğren. Yemek masasında alçak bir aranjman için karşılıklı oturanların görüşünü dene. Çiçeklerin vazo üstünde kalan kısmını da hesaba katarak kartondan bir yükseklik örneği hazırla.",
+ "mistake": "Seramik görünümlü dekoratif bir parçanın suyla kullanıma uygun olduğunu varsayma. Canlı çiçek için düşünüyorsan üreticinin açıklamasını kontrol et. İçine ayrı bir kap yerleştirilmesi gerekiyorsa boyundan geçebilecek ölçüyü iste.",
+ "cost": "İç hazne ve temizlik fırçası",
+ "value": "İnce boyunlu modelde tabana ulaşabilecek bir fırçanın fiyatına bak. Çıkarılabilir cam tüplü setlerde tüplerin tek tek satılıp satılmadığını sor. Birden fazla vazolu görselde fiyatın hangi boyu kapsadığını kontrol et.",
+ "seller": "İç ağız çapıyla en dar boğaz ölçüsünü ve masaya oturan tabanın genişliğini paylaşabilir misiniz?",
+ "question": "Sürekli aynı rafta duran bir vazo nasıl ölçülür?",
+ "answer": "Vazoyu yerinden kaldırmadan su eklemek istiyorsan üst rafın altında kalan açıklığı hesapla. Buketi yukarı doğru çıkarmak için gereken alanı da ölç.",
+ "check1": "Sapların kapladığı açıklığı belirledim.",
+ "check2": "Masada görüşü denedim.",
+ "check3": "İç hazne gereksinimini öğrendim."
+}

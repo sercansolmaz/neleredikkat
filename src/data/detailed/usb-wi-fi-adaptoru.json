@@ -1,0 +1,14 @@
+{
+ "focus": "İşletim sistemi sürümü ve komşu bağlantı noktaları",
+ "trial": "USB Wi-Fi adaptörü için bilgisayarındaki işletim sisteminin tam sürümünü ve işlemci mimarisini not et. Üreticinin destek sayfasında almak istediğin donanım sürümünü seç. İndirme listesindeki açıklamayı kontrol etmeden yalnızca model ailesinin adına güvenme. Satıcıdan kutu üzerindeki sürüm etiketini göstermesini iste.",
+ "scenario": "Dizüstü bilgisayarını sık taşıyorsan yan tarafta az çıkıntı yapan bir gövde isteyebilirsin. Masanın altında duran bir kasada ise masa üstüne yerleştirilebilen kablolu bir taban daha kullanışlı olabilir. Seçim yapmadan önce aynı anda bağladığın fare alıcısı ve belleğe kalan yeri ölç.",
+ "mistake": "Kutudaki toplam bağlantı hızını internet paketinin ulaşacağı hız gibi değerlendirme. Evdeki yönlendiricinin desteklediği bağlantı seçeneklerini adaptörün özellikleriyle eşleştir. Normalde çalıştığın odada karşılaştırma yapma imkânın varsa aynı bilgisayarla aynı konumu kullan.",
+ "cost": "Bağlantı tabanı ve dönüştürücü",
+ "value": "Bilgisayarın üzerindeki USB girişinin biçimini ürün fişiyle karşılaştır. Gerekli dönüştürücü veya üreticinin desteklediği uzatma tabanı ayrı satılıyorsa toplam fiyata ekle. Kutu içeriğindeki kablonun masaya yetişip yetişmeyeceğini hesapla.",
+ "seller": "Göndereceğiniz donanım sürümü için işletim sistemime uygun üretici desteğini hangi sayfada görebilirim?",
+ "question": "İlk kurulum sırasında bilgisayarda internet yoksa neye bakmalıyım?",
+ "answer": "Çevrimdışı kurulum dosyasının üretici tarafından sunulup sunulmadığını önceden kontrol et. Gerekiyorsa başka bir cihazdan indirip aktarmanın mümkün olduğunu destek ekibine sor.",
+ "check1": "Donanım sürümünü kutudan doğruladım.",
+ "check2": "Yan girişlerin boşluğunu ölçtüm.",
+ "check3": "Çevrimdışı kurulum seçeneğini araştırdım."
+}

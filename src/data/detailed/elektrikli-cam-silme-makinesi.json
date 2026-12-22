@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeveler arasındaki açıklık ve alt kenara erişim",
+ "trial": "Elektrikli cam silme makinesi için evdeki erişilebilir pencere bölmelerinin en darını ölç. Çerçeveyle cam arasındaki derinliği ve alttaki denizliğin çıkıntısını not et. Başlığın dıştan dışa genişliğiyle suyu alan lastiğin net boyunu ayrı iste. Mağazada düz bir örnekte alt kenara yaklaşırken gövdenin konumunu incele.",
+ "scenario": "Bölmeli pencerelerde küçük başlığı sık kullanacaksan takımın küçük uçla teslim edildiğini doğrula. Geniş balkon camlarında ise bir şarjla çalışılan sürenin yanında kirli su kabının ne sıklıkla boşaltıldığını sor. Kendi cam düzenin için sadece erişebildiğin iç yüzeyleri hesaba kat.",
+ "mistake": "Tanıtımda gösterilen toplam yüzeyi kendi temizlik sürenle doğrudan eşleştirme. Hazırlık, yüzeyin silinmesi ve suyun çekilmesi ayrı aşamalar olabilir. Hangi işlemleri cihazın yaptığını, hangilerinin kutudaki bez veya püskürtücüyle tamamlandığını gör.",
+ "cost": "Lastik şerit ve yedek bez",
+ "value": "Başlık üzerindeki lastik şeridin tek başına satılıp satılmadığını öğren. Standart ve dar başlık için yedek kodları ayrı karşılaştır. Bezlerin yıkama talimatını ve kirli su kabının bakımını kullanım kılavuzunda incele.",
+ "seller": "En dar başlığın gerçek genişliği ve camın altına gelindiğinde gövdenin ihtiyaç duyduğu boşluk nedir?",
+ "question": "Çerçeve çevresinde iz kalmasını mağazada nasıl değerlendirebilirim?",
+ "answer": "Görevlinin aynı cam üzerinde gösterdiği temizliği yandan gelen ışıkta incele. Özellikle iki geçişin birleştiği yerle köşelere bak. Son dokunuş için elde bez gerekip gerekmediğini sor.",
+ "check1": "Dar bölmeyi ölçtüm.",
+ "check2": "Denizlik çıkıntısını kaydettim.",
+ "check3": "Yedek lastik kodunu öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Dolap içindeki servis alanı ve hortum güzergâhı",
+ "trial": "Akvaryum dış filtresi için dolabın iç yüksekliğini ölçerken menteşeleri ve raf altındaki çıkıntıları işaretle. Filtre gövdesi kadar üstteki vana bloğunu da hesaba kat. Kılavuzdaki ölçü çiziminden bağlantıların sökülmesi ve sepetlerin çıkarılması için gereken hareket alanını kontrol et.",
+ "scenario": "Salonun ortasında görünen bir akvaryumda giriş ve çıkış borularının hangi kenardan geçeceğini önceden çizmek görüntüyü planlamanı kolaylaştırır. Dar bir dolapta ise bakım gününde filtreyi dışarı alabileceğin kapı açıklığı ve taşıma kulpunun erişilebilirliği daha belirleyici olabilir.",
+ "mistake": "Kutuda yazan en yüksek debiyi kurulu akvaryumdaki gerçek dolaşım olarak kabul etme. Üreticiden ölçümün filtre malzemeleriyle mi yapıldığını öğren. Kendi kurulumuna ve canlılarına uygunluğu deneyimli bir akvaryum uzmanıyla değerlendir.",
+ "cost": "Sepet dolgusu ve yedek conta",
+ "value": "İlk kurulum için sepetlerin hangilerinin dolu geldiğini ve hangileri için ayrıca malzeme gerektiğini çıkar. Kafa contası ve vana takımının model koduyla bulunabildiğini kontrol et. Paket fiyatlarını içerikleri eşitleyerek karşılaştır.",
+ "seller": "Verdiğiniz toplam yükseklik vana bloğunu kapsıyor mu ve kutudaki hortumların ayrı ayrı uzunlukları nedir?",
+ "question": "Sessizlik için hangi bilgiyi istemeliyim?",
+ "answer": "Tanıtım videosunda müzik olmadan çalışan bir örnek dinle. Kaydın dolap açıkken mi kapalıyken mi yapıldığını sor. Farklı odalarda telefonla alınan ses kayıtlarını kesin ölçüm gibi değerlendirme.",
+ "check1": "Vana bloğuna yer ayırdım.",
+ "check2": "Dolap kapağının net açıklığını ölçtüm.",
+ "check3": "Sepet içeriklerini listeledim."
+}

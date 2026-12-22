@@ -1,0 +1,14 @@
+{
+ "focus": "Minderler yerindeyken oturma derinliği ve yağmurluk payı",
+ "trial": "Bahçe sedirleri için terasta kullanacağın köşeyi ölç. Duvar boyunca uzunluğun yanında saksıların, kapı eşiğinin ve varsa su giderinin konumunu işaretle. Sırt minderi takılı sedirde oturabileceğin düz alanı satıcıdan öğren. Masan varsa minderli oturma yüksekliğiyle tabla altındaki boşluğu karşılaştır.",
+ "scenario": "Üstü kapalı bir balkonda yemek için kullanacaksan sedirin ortasında oturan kişinin masadan nasıl çıkacağını dene. Açık bahçede dinlenme alanı kuruyorsan gün sonunda minderleri götüreceğin kapının genişliğini ölç. Tek uzun minderle ayrı oturakların saklama ihtiyacını karşılaştır.",
+ "mistake": "Suya dayanıklılık açıklamasının gövde, minder kılıfı ve iç dolgunun hangileri için verildiğini oku. Üreticinin dışarıda bırakma ve mevsimlik bakım açıklamalarını incele. Ürünün fotoğrafındaki koruyucu örtüyü kutu listesinde ara.",
+ "cost": "Köşe modülü ve mevsimlik örtü",
+ "value": "Fiyatı düz parça başına mı tüm düzen için mi aldığını netleştir. Köşede ortak kullanılan bölümün iki kez hesaba girmediğini ölçülü planda gör. Uyumlu örtü ve yedek minder kılıflarını ekleyerek takım toplamını hesapla.",
+ "seller": "Minderler çıkarıldığında en uzun parçanın ölçüsü ne kadar ve ayaklarla bağlantı elemanları fiyata dahil mi?",
+ "question": "Modüller yer değiştirince köşe yönü de değişir mi?",
+ "answer": "Sağ ve sol uçtaki kolçakların ayrı birer parça olup olmadığını öğren. Satıcıdan aynı modüllerle oluşturulabilen iki yönün üstten çizimini iste.",
+ "check1": "Terasta geçiş alanını işaretledim.",
+ "check2": "Minderli oturma boyunu ölçtüm.",
+ "check3": "Örtünün kapsamını doğruladım."
+}

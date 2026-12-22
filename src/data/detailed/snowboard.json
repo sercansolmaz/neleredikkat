@@ -1,0 +1,14 @@
+{
+ "focus": "Botun dış boyu ve tahtanın bağlama hizasındaki eni",
+ "trial": "Snowboard seçimi için kullandığın botların dış taban uzunluğunu ölç. Bağlamalarının modelini ve eğitmeninle belirlediğin duruş aralığını not et. Mağazada görevlinin botu uygun bağlama içinde aday tahtaya yerleştirdiği bir gösterim iste. Ön ve arka bağlama hizasında kenarlara göre botun konumunu ayrı incele.",
+ "scenario": "İlk tahtanı alıyorsan derslerde kullandığın kiralık modellerden rahat ettiğinin boyunu ve model adını öğren. Eğitmenle o tahtada sevdiğin dönüş hissini konuş. Farklı kar koşullarında ikinci bir seçenek arıyorsan mevcut tahtanın üretici çizimiyle adayın temas noktalarını ve burun biçimini yan yana getir.",
+ "mistake": "Sadece boyuna bakarak uzunluk seçmek yerine üreticinin model bazındaki ağırlık aralığını kontrol et. Aynı uzunluktaki geniş ve standart sürümleri ayır. Bağlama delikleriyle elindeki sistemin uyumunu ve önerilen ayarları yetkili mağazadan doğrulat.",
+ "cost": "Bağlama uyumu ve sezon bakımı",
+ "value": "Paketteki bağlamanın bedenini ve hangi montaj parçalarının verildiğini öğren. Tahtanın bakım hizmetiyle yeni ekipmanı botuna göre ayarlama ücretini ayrı sor. Taşıma çantasında bağlamalar takılıyken kalan alanı ölç.",
+ "seller": "Seçtiğim boyun bağlama merkezlerindeki genişliklerini ve botumla uyumlu kurulum seçeneklerini gösterebilir misiniz?",
+ "question": "İki farklı üreticinin esneklik puanları doğrudan kıyaslanabilir mi?",
+ "answer": "Önce her üreticinin kendi ölçeğindeki açıklamayı oku. Tanıdığın bir tahtayı referans gösterip mümkünse aynı pistte görevli eşliğinde deneme planla.",
+ "check1": "Bot tabanının dış boyunu ölçtüm.",
+ "check2": "Bağlama sistemini mağazaya doğrulattım.",
+ "check3": "Modelin ağırlık aralığını inceledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Omuz dikişi ve kol kıvrımında hareket",
+ "trial": "Deri ceket denemeye giderken altına en sık giyeceğin katmanı yanında götür. Ceketi kapatıp kollarını öne uzat, ardından otur ve ellerini masaya koy. Omuz arkasında nerede gerilme olduğunu ve manşetin bileğinden ne kadar yükseldiğini gözle. Kolunu indirdiğinde astarın dışarı çıkıp çıkmadığına bak.",
+ "scenario": "Her gün çanta taşıyorsan askıyı omzuna takıp omuz üstündeki fermuar ve dikişlerin konumunu incele. Daha çok akşam giyeceksen iç cebine telefonunu yerleştir. Ceketi kapattığında telefonun gövde çizgisini nasıl etkilediğini aynada gör. Açık ve kapalı duruşu karşılaştır.",
+ "mistake": "Satış açıklamasında deri kelimesini görüp bütün panellerin aynı malzemeden yapıldığını varsayma. Dış yüzey, yan paneller ve astar için malzeme etiketini iste. İleride açılır beklentisiyle bugün hareketini belirgin biçimde kısıtlayan bir bedene karar verme.",
+ "cost": "Manşet tadilatı ve uzman temizliği",
+ "value": "Kolları kısaltmayı düşünüyorsan manşetteki fermuarın ve kapitone dikişlerin nasıl etkileneceğini deri konusunda deneyimli terziye sor. Ürünün bakım etiketi için uygun temizlik hizmetinin fiyatını öğren.",
+ "seller": "Bu bedenin omuzdan manşete boyunu, iki omuz arasındaki eni ve farklı panellerin malzeme bilgisini paylaşabilir misiniz?",
+ "question": "İkinci el cekette hangi fotoğraflar yararlı olur?",
+ "answer": "Yaka içi, dirsek, cep ağızları ve manşetleri gün ışığında yakından görmek iste. Astarın koltuk altı birleşimlerinin ve ana fermuarın durumunu ayrıca sor.",
+ "check1": "Günlük katmanımla hareketi denedim.",
+ "check2": "Dış yüzey etiketini okudum.",
+ "check3": "Manşet işlemini terziye sordum."
+}

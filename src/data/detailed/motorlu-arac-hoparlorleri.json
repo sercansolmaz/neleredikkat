@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı içindeki montaj derinliği ve mevcut donanım",
+ "trial": "Motorlu araç hoparlörleri için aracının marka, üretim yılı, gövde tipi ve ses donanımı paketini uzman mağazaya bildir. Servisten kapıdaki orijinal hoparlörün parça kodunu ve kullanılabilir yuva ölçülerini iste. Teknik uygunluğu uzmanla doğrularken montaj derinliğinin ve bağlantı biçiminin de hesaba katıldığını kontrol et.",
+ "scenario": "Yalnızca ön taraftaki konuşma ve müzik netliğini iyileştirmek istiyorsan aynı kaydın ön koltuktan nasıl duyulduğunu dinle. Arka sırada da sık yolcu taşıyorsan benzer donanımlı bir araçta iki oturma konumundan karşılaştır. Ses ayarlarının ve dinleme seviyesinin benzer olmasını iste.",
+ "mistake": "İlan başlığında aracının adı yazsa bile kapı adedi veya fabrika çıkışlı ses paketi farklı olabilir. Ürün ölçüsünün tek başına yeterli olduğuna karar verme. Yetkili montajcıdan uyumlu parçaları ve gerektiğinde orijinal parçaya geri dönüş koşullarını öğren.",
+ "cost": "Ara halka ve bağlantı takımı",
+ "value": "Kutunun tek hoparlör mü bir çift mi içerdiğini doğrula. Ara halka, bağlantı seti ve uzman işçiliğiyle birlikte toplam bir kapı çifti için fiyat al. Ek ses düzenlemesi tekliflerini ayrı değerlendir.",
+ "seller": "Seçtiğim kapı konumuna ait parça listesini ve montajdan sonra kontrol edeceğiniz mevcut araç işlevlerini paylaşabilir misiniz?",
+ "question": "Teşhir panosunda ne dinlemeliyim?",
+ "answer": "İyi tanıdığın bir vokal ve birkaç farklı çalgının duyulduğu kısa bir kayıt seç. Araç kabininin mağazadan farklı bir ortam olduğunu dikkate alarak mümkünse araç içi örnek de iste.",
+ "check1": "Ses paketi kodunu öğrendim.",
+ "check2": "Yuva derinliğini uzmana doğrulattım.",
+ "check3": "Çift hoparlör fiyatını aldım."
+}

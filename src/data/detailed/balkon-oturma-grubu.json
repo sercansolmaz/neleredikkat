@@ -1,0 +1,14 @@
+{
+ "focus": "Sandalyeler kullanımdayken kalan geçiş",
+ "trial": "Balkon oturma grubu için ölçü alırken yalnızca iki duvar arasındaki mesafeyi yazmakla yetinme. Kapının açıldığı yayı, yağmur giderini, saksıların tabanlarını ve en dışa taşan pencere kolunu plana ekle. Mobilyanın dış ölçülerini karton parçalarıyla yere yerleştir. Mutfaktan balkona elinde bir tepsiyle yürümeyi dene.",
+ "scenario": "İki kişilik kahvaltı köşesi kuruyorsan sandalyeyi geriye çekip oturduğunda arkada kalan mesafeyi ölç. Kitap okuyacağın bir köşe takımı arıyorsan arka minderleri yerlerine koyup net oturum derinliğine bak. Sehpanın üzerine bardağı bırakırken öne ne kadar eğildiğine dikkat et.",
+ "mistake": "Fotoğrafta sağda görünen uzantının balkonda sola alınabileceğini varsayma. Modüllerin bağımsız kullanılıp kullanılamadığını ve kolçakların hangi tarafta kaldığını üstten yerleşim çiziminde gör. En büyük parçanın balkon kapısından geçişini de kontrol et.",
+ "cost": "Minder kılıfları ve kışlık saklama",
+ "value": "Minderleri kaldıracağın alanı kapalı ölçüler üzerinden hesapla. Kılıfların fermuarlı olup olmadığını ve tekli yenileme seçeneklerini öğren. Katlanır parçaların saklama askısı, koruma örtüsü ve eve teslim bedellerini takım fiyatına ekle.",
+ "seller": "Minderler yerindeyken oturma yüzeyinin net enini ve kolçaklarla toplam dış genişliği ölçebilir misiniz?",
+ "question": "Masa yüksekliği koltuğuma uyar mı?",
+ "answer": "Oturduğunda dizlerinin yerden yüksekliğini ölç. Masa altındaki kayıtların ve orta ayağın bacaklarına bırakacağı alanı satıcının çiziminden kontrol et.",
+ "check1": "Kapının açılışını plana ekledim.",
+ "check2": "Tepsiyle geçiş denemesi yaptım.",
+ "check3": "Köşe modülünün yönünü öğrendim."
+}

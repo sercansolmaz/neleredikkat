@@ -1,0 +1,14 @@
+{
+ "focus": "Dolu şişelerle cep erişimi ve hareket",
+ "trial": "Koşu yeleği denemesine yarışta kullanacağın kalınlıkta bir üstle git. Mağaza izin veriyorsa ön ceplere kendi dolu mataralarını ve telefonunu yerleştir. Birkaç adım atıp kollarını normal koşu ritminde hareket ettir. Omuz dikişinin, ön bağlantıların ve şişe kapaklarının nereye geldiğini kontrol et.",
+ "scenario": "Kısa şehir koşularında anahtarla telefonun aynı cepte birbirine sürtünmeden taşınması yeterli olabilir. Uzun parkurlarda yağmurluk, yedek katman ve organizasyonun istediği ekipmanı bir arada düşün. Yeleği çıkarmadan en çok kullandığın malzemeye erişebiliyor musun dene.",
+ "mistake": "Toplam litre bilgisine bakıp arka bölümün tek parça geniş bir göz olduğunu varsayma. Kapasitenin hangi ceplere dağıldığını ve esnek bölmelerin doluyken fermuar erişimini nasıl etkilediğini gör. Telefonunu kılıfıyla birlikte ölç.",
+ "cost": "Matara ve su haznesi",
+ "value": "Ön şişelerin fiyata dahil olup olmadığını, hangi boyun cebe tam oturduğunu ve arka hazne için ayrı bir parça gerekip gerekmediğini sor. Mevcut mataralarını kullanabiliyorsan yalnızca yeleği içeren seçeneği de fiyatlandır.",
+ "seller": "Bu bedenin ön cep ölçülerini ve paketten çıkan şişelerin kapasitesini paylaşabilir misiniz?",
+ "question": "İki beden arasında kaldığımda neyi karşılaştırmalıyım?",
+ "answer": "Her iki bedeni aynı yükle dene. Ayar bantlarının sonuna yaklaşmadan rahat hareket edebildiğine bak. Daha ince ve kalın katmanlar için kalan ayar payını karşılaştır.",
+ "check1": "Mataraları doluyken denedim.",
+ "check2": "Telefonumu kılıfıyla yerleştirdim.",
+ "check3": "Arka bölmeyi yağmurlukla kontrol ettim."
+}

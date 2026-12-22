@@ -1,0 +1,14 @@
+{
+ "focus": "Tam turda açıklığın korunması ve çizgi birleşimi",
+ "trial": "Pergeller arasında karar vermek için çizim defterine sık kullandığın birkaç yarıçapı yaz. Mağaza örneğini bir cetvelle ilk ölçüye getir. İzin verilen deneme kâğıdında bir daire çizip çizginin başladığı noktaya nasıl döndüğüne bak. Ayarı değiştirmeden ikinci bir daire çizerek iki çapı karşılaştır.",
+ "scenario": "Geometri dersinde sık ölçü değiştiriyorsan bacakları açıp kapatırken ayar süresini dene. Teknik çizimde aynı açıklığı art arda kullanıyorsan vidalı ayarın tekrar eden çizgilerde konumu korumasına dikkat et. Uzatma parçası düşünüyorsan takılı halde kutuda saklanıp saklanamadığını incele.",
+ "mistake": "Ürünün toplam kol uzunluğunu çizebileceğin en büyük daire çapı sanma. Üreticinin azami açıklığı hangi aksesuarla verdiğini öğren. Küçük yaylarda ise uçlar birbirine yaklaştığında çizginin gözünün önünde kalıp kalmadığını kontrol et.",
+ "cost": "Uç kutusu ve kalem adaptörü",
+ "value": "Yedek grafit ucun kalınlığını ve tekli tüp fiyatını öğren. Kendi çizim kalemini kullanman gerekiyorsa adaptörün tuttuğu gövde aralığını sor. İlave parçaları ayrı almakla tam kutu seçmek arasındaki farkı hesapla.",
+ "seller": "Uzatma parçası takılmadan çizilebilen en büyük çapı ve kutudaki yedek uçların ölçülerini paylaşabilir misiniz?",
+ "question": "Çizim setinde iki pergel varsa hangisini denemeliyim?",
+ "answer": "Aynı küçük yayı her ikisiyle de çiz. Kısa modelin dar alanda verdiği görüşü ve büyük modelin geniş açıklıkta ayar kolaylığını değerlendir.",
+ "check1": "Daire birleşimlerini karşılaştırdım.",
+ "check2": "Küçük yayı denedim.",
+ "check3": "Yedek uç ölçüsünü öğrendim."
+}

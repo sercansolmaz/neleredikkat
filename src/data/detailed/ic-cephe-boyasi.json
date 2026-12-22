@@ -1,0 +1,14 @@
+{
+ "focus": "Gün ışığında renk ve gerçek duvar alanı",
+ "trial": "İç cephe boyası seçerken renk kartelasından birbirine yakın birkaç tonu ayır. Satıcıdan küçük numune iste. Aynı hazırlıktan geçmiş örnek levhalarda üreticinin önerdiği kuruma süresini bekledikten sonra renkleri pencere yanı, gölge köşe ve mobilya arkasında karşılaştır. Akşam odanın kendi ışığını da kullan.",
+ "scenario": "Sık silinen antre duvarlarında üreticinin yüzey temizliği açıklamalarını ve bitiş türünü incele. Salonda geniş bir duvara yan taraftan ışık geliyorsa örneğe farklı açılardan bak. Parlaklık farkının istediğin rengi ve duvardaki küçük yüzey izlerini nasıl gösterdiğine dikkat et.",
+ "mistake": "Kutunun üzerindeki yayılma alanının tek kata mı bitmiş uygulamaya mı ait olduğunu öğren. Duvarların enleriyle yüksekliklerini çarpıp boyanmayacak kapı ve pencereleri çıkar. Kat sayısını miktar hesabına iki defa eklememeye dikkat et.",
+ "cost": "Astar ve renk hazırlama",
+ "value": "Uygulamacıdan mevcut yüzeyin astar ihtiyacını değerlendirmesini iste. Seçtiğin tonun hazırlanacağı baz boyanın ve renklendirme hizmetinin fiyata dahil olduğunu doğrula. Gereken miktarı farklı kutu birleşimleriyle almanın toplamını hesapla.",
+ "seller": "Bu renk kodu hangi seride hazırlandı ve teknik föydeki sarfiyat hangi yüzey ve kat sayısı için veriliyor?",
+ "question": "İleride aynı renkle rötuş yapmak için neyi saklamalıyım?",
+ "answer": "Kutudaki seri, parlaklık ve renk karışımı etiketinin fotoğrafını çek. Hangi odada hangi ürünün kullanıldığını not et. Eski duvarla yeni numuneyi geniş uygulamadan önce karşılaştır.",
+ "check1": "Numuneyi akşam ışığında gördüm.",
+ "check2": "Net duvar alanını hesapladım.",
+ "check3": "Kat bilgisini teknik föyden okudum."
+}

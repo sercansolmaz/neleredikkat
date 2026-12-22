@@ -1,0 +1,14 @@
+{
+ "focus": "Kumaş metrajı, sünger ve iskelet işçiliğini ayırma",
+ "trial": "Koltuk döşeme için atölyeden fiyat almadan önce koltuğun önünü, yanlarını, arkasını ve minderleri ayrı fotoğraflandır. Sırt yastıklarının çıkarılabildiğini ve kaplanacak arka yüzü belirt. Ustadan yerinde ölçüyle kumaş metrajını çıkarmasını, desenli kumaş seçersen tekrar payını ayrıca göstermesini iste.",
+ "scenario": "Sadece rengi değiştirmek istiyorsan mevcut minderlerin durumunu ustaya kontrol ettirip aynı dolguyla yenileme teklifini al. Oturaklarda çökme varsa döşeme söküldükten sonra iskelet, yay ve dolgu için hangi kararların verileceğini konuş. Ek iş için fotoğraflı onay süreci belirle.",
+ "mistake": "Küçük karteladaki dokuyu bütün kanepeye genelleme. Daha büyük bir parçayı evde oturma ve sırt yüzeyine ayrı yönlerde ser. Işığın değiştiği saatlerde renge bak. Hav yönü olan bir kumaşta yan parçaların nasıl kesileceğini sor.",
+ "cost": "Kumaş enine göre toplam maliyet",
+ "value": "Aynı metre fiyatındaki iki kumaş farklı enlerde olabilir. Ustadan iki aday için ayrı metraj ve kesim teklifi iste. Nakliye, eski döşemenin kaldırılması, fermuarlar ve dekoratif fitilleri bedel listesinde işaretle.",
+ "seller": "İskelet açıldığında çıkabilecek ek masrafları nasıl bildireceksiniz ve artan kumaşı teslim edebiliyor musunuz?",
+ "question": "Teslim sırasında nerelere bakabilirim?",
+ "answer": "Minderleri olağan yönünde yerleştirip desen çizgilerini ve kolçak birleşimlerini kontrol et. Fermuarların çalıştığını ve sökülen ayakların geri takıldığını atölye görevlisiyle doğrula.",
+ "check1": "Minderleri ayrı fotoğrafladım.",
+ "check2": "Metrajı kumaş enine göre aldım.",
+ "check3": "Ek onay sürecini belirledim."
+}

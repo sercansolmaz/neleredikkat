@@ -1,0 +1,14 @@
+{
+ "focus": "Parça kodunun son eki ve paket biçimi",
+ "trial": "Diyotlar için elektronik malzeme listesi hazırlarken proje belgesindeki üretici adını ve tam sipariş kodunu ayrı sütunlara yaz. Satış sayfasında kısaltılmış başlık yerine teknik belge bağlantısını bul. Üreticinin parça çiziminde belirtilen gövde koduyla teklif edilen ürün kodunu karşılaştır. Teknik uygunluğu proje sorumlusuna doğrulat.",
+ "scenario": "Eğitim setindeki eksik parçaları tamamlıyorsan eğitmenden kabul edilen ürün listesini edin. Birden fazla prototip için alım yapıyorsan ürünlerin tekli poşet, kesilmiş şerit veya makara olarak nasıl sunulduğunu öğren. Atölyenin istediği teslim biçimini sipariş notunda belirt.",
+ "mistake": "İki farklı satıcıda benzer fotoğraf görmek aynı parçayı aldığın anlamına gelmez. Stok görseli temsili olabilir. Ürün kodunun sonundaki harfleri üreticinin sipariş tablosunda bul. Satıcı farklı bir kod önerirse teknik eşdeğerlik kararını uzmana bırak.",
+ "cost": "Asgari sipariş ve paketleme",
+ "value": "Birim fiyatın hangi alım adedinde geçerli olduğunu sor. Kesilmiş şerit için ek işlem ücreti veya sipariş alt sınırı varsa hesapla. Tek projede kullanacağın adetle büyük pakette kalan parçaları ayrı değerlendir.",
+ "seller": "Sevk edilecek parçanın üretici etiketindeki tam kodu, gövde tipi ve paket başına miktarı nedir?",
+ "question": "Karma bir kutuda hangi bilgileri aramalıyım?",
+ "answer": "Her grubun tek tek etiketlendiğini ve içerik çizelgesinde grup başına adet verildiğini kontrol et. Ders listendeki kodları karşılayan grupların toplam sayısını hesapla.",
+ "check1": "Sipariş kodunu belgeden aldım.",
+ "check2": "Paket biçimini atölyeye sordum.",
+ "check3": "Adet basamağını teklifte doğruladım."
+}

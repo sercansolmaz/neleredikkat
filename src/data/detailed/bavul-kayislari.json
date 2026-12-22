@@ -1,0 +1,14 @@
+{
+ "focus": "Dolu bavulun çevresi ve tokanın denk geldiği yer",
+ "trial": "Bavul kayışları için ölçü alırken valizini dönüş yolunda olacağı gibi doldur. Genişletme bölümünü kullanıyorsan aç. Mezurayı kayışı geçirmeyi planladığın yönde gövdenin çevresinden dolaştır. Dış ceplerin oluşturduğu çıkıntıları da izleyerek tam çevreyi bul. Aynı ölçümü az dolu bavulda tekrarla.",
+ "scenario": "Bir kayışı farklı boydaki valizlere sırayla takacaksan ayarlanabilen en kısa uzunluk da en uzun değer kadar önemlidir. Çapraz takım düşünüyorsan yatay ve dikey parçaların boylarını ayrı iste. Birleşim noktasının valizin önündeki fermuarı kapatıp kapatmadığını çizimle kontrol et.",
+ "mistake": "Ürün etiketindeki şerit boyunun tamamını bağlandıktan sonra kullanabileceğini varsayma. Tokanın içinde kalan ve ayar için geriye dönen bölüm olabilir. Kapalı halka halinde verilen çevre ölçüsünü sor. Bavulun çekçek sapını deneme sırasında açıp kapat.",
+ "cost": "Tek şerit ve ayarlanabilir takım",
+ "value": "Aile boyu setteki her kayışın ölçüsünü valizlerinle eşleştir. Aynı anda kaç bavulla yola çıktığını düşün. Ek ücretli isimlik yerine elindeki bagaj etiketini kullanabiliyorsan iki paketi bu farkla karşılaştır.",
+ "seller": "Toka kapalıyken ayarlanabilen en kısa ve en uzun çevreyi ve toka genişliğini paylaşabilir misiniz?",
+ "question": "Benzer bavulları uzaktan ayırmak için nasıl desen seçebilirim?",
+ "answer": "Şeridin valizin kendi renginden ayrıldığı bir örnek iste. Bavul yan veya arka yüzü üstte dururken desenin hangi bölümünün göründüğüne bak.",
+ "check1": "Bavulu doluyken çevresinden ölçtüm.",
+ "check2": "Tokayı ceplerle karşılaştırdım.",
+ "check3": "Çekçek sapını denedim."
+}

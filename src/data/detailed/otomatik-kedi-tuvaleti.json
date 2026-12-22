@@ -1,0 +1,14 @@
+{
+ "focus": "İçeride dönüş alanı ve alışılan kum türü",
+ "trial": "Otomatik kedi tuvaleti ararken kedinin bugün rahatça kullandığı kabın iç ölçülerini kaydet. Aday modelin giriş eşiğini, geçiş açıklığını ve içerideki düz kum alanını ayrı ayrı iste. Dış gövdenin büyük görünmesi içeride aynı genişlikte bir alan bulunduğu anlamına gelmez.",
+ "scenario": "Birden fazla kedinin yaşadığı evde her kedinin üreticinin kullanım koşullarına uygunluğunu ayrı kontrol et. Küçük bir banyoda ise atık çekmecesinin tamamen çıkarılabildiği konumu zeminde işaretle. Çekmecenin önüne çamaşır sepeti geliyorsa günlük temizlik zorlaşabilir.",
+ "mistake": "Kedinin kullandığı kumun tam adını satıcıya iletmeden toplu yedek siparişi verme. Üreticinin izin verdiği kum çeşitlerini ve varsa tane yapısına ilişkin açıklamasını incele. Uygunluk konusunda tereddütte kalırsan kedini takip eden veterinerden görüş al.",
+ "cost": "Atık torbası ve koku filtresi",
+ "value": "İlk pakette kaç torba ve filtre olduğunu say. Düzenli alınacak parçaların tek tek satılıp satılmadığına bak. Özel kartuş kullanan seçeneklerde bulunduğun yere teslimat süresini ve paket ücretini karşılaştır.",
+ "seller": "Güncel kullanım kılavuzunu ve uygulama üyeliği olmadan erişilebilen bildirimlerin listesini gönderebilir misiniz?",
+ "question": "Temizlik için ne kadar boşluk ayırmalıyım?",
+ "answer": "Gövde ölçüsüne ek olarak kapağın açıldığı ve iç bölümün çıkarıldığı servis çizimini talep et. Sökülebilir parçaların en büyüğünü yıkamayı düşündüğün alanla karşılaştır.",
+ "check1": "İç kum alanını eski kapla kıyasladım.",
+ "check2": "Kum türünü kılavuzdan doğruladım.",
+ "check3": "Çekmecenin açılacağı alanı ayırdım."
+}

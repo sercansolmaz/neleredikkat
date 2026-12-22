@@ -1,0 +1,14 @@
+{
+ "focus": "Köşe dolgusu ve eşyanın oturduğu iç yuva",
+ "trial": "Korumalı kaplar için taşıyacağın eşyayı kullanacağın biçimde ölç. Üzerinde sürekli duran kılıfı, çıkıntılı düğmeleri, objektif kapağını veya sabit sapı ölçüye ekle. İlandaki boş iç hacimle sünger takılı halde kalan en dar bölümü karşılaştır. Mağazada aynı boyutta karton örnekle kapağı zorlamadan kapatmayı dene.",
+ "scenario": "Hassas bir aksesuarı her gün çantanda taşıyacaksan sert kabın eklediği ağırlığı ve fermuar ucunun içeride nereye denk geldiğini incele. Birkaç küçük cihazı birlikte taşıyorsan hareketli bölücülerin yerini değiştirip kabloları ayrı bir göze almayı dene. Üst cep dolduğunda kalan yüksekliği ölç.",
+ "mistake": "Sert dış gövdeyi her koşul için koruma belgesi gibi değerlendirme. Satıcının iddiasının hangi model ve hangi test koşulları için verildiğini sor. Taşıyacağın ürüne uygunluğu eşya üreticisinin saklama açıklamalarıyla birlikte incele.",
+ "cost": "İç sünger ve değiştirilebilir bölmeler",
+ "value": "Yeni bir cihaz aldığında sadece iç yuvayı değiştirme seçeneği var mı araştır. Özel kesim dolgunun ve boş yedek süngerin fiyatlarını al. Askı, taşıma sapı ve ek ceplerin paketteki yerini kontrol et.",
+ "seller": "Dolgu yerindeyken kullanılabilir iç yüksekliği ve kapağın iç yüzündeki ceplerin derinliğini ölçebilir misiniz?",
+ "question": "İki eşya aynı göze yerleşebilir mi?",
+ "answer": "Karton örneklerle aralarında bölücüye ayrılan kalınlığı ve birbirine temas edecek çıkıntıları işaretle. Kabı kapatırken aksesuarlara baskı oluşuyorsa daha derin bir iç yuva ara.",
+ "check1": "Çıkıntıları ölçüme dahil ettim.",
+ "check2": "Süngerli iç boşluğu doğruladım.",
+ "check3": "Kapağı karton örnekle denedim."
+}

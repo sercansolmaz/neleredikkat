@@ -1,0 +1,14 @@
+{
+ "focus": "Servis teklifinde araçla eşleşen parça kodu",
+ "trial": "Motorlu taşıt freni için teklif toplarken önce aracını inceleyen yetkili veya uzman servisten yazılı parça listesini al. Araç bilgilerini servisle özel olarak paylaşarak doğru üretim sürümünün seçildiğini teyit et. Teklifteki her parça kodunun hangi işlemle ilişkili olduğunu açıklamalarını iste.",
+ "scenario": "Günlük kullandığın tek otomobili servise bırakacaksan parçaların ne zaman hazır olacağını ve teslim için öngörülen günü öğren. Birkaç araçlık işletme için alım yapıyorsan aynı model adıyla kayıtlı araçların her biri için ayrı uyumluluk teyidi ve ayrı iş emri talep et.",
+ "mistake": "Fiyatı düşük olan ilanın diğer teklifle aynı sayıda parça içerdiğini varsayma. Tek parça, çift ve takım açıklamalarını servisle birlikte karşılaştır. Teknik seçim, montaj ve uygunluk değerlendirmesini nitelikli servise bırak.",
+ "cost": "İşçilik ve servis sonrası kontroller",
+ "value": "İki teklifi karşılaştırırken parça bedelini, işçiliği ve servis tarafından yapılacak son kontrolleri ayrı satırlarda göster. Eksik bir kalem olduğunda ek işlem için nasıl onay alınacağını sor. Teslimde verilecek hizmet kaydını önceden öğren.",
+ "seller": "Aracıma uygunluğu doğrulanan ürün kodlarını, paket başına adetleri ve işçilik dahil toplam teklifi yazabilir misiniz?",
+ "question": "Parça numarası önceki faturadakinden farklıysa ne istemeliyim?",
+ "answer": "Servisten iki kod arasındaki farkı üreticinin güncel parça kaydı üzerinden açıklamasını iste. Değişikliğin aracın ilgili sürümü için geçerli olduğunu yazılı teyit ettir.",
+ "check1": "Araç sürümünü servise doğrulattım.",
+ "check2": "Teklifteki takım adetlerini karşılaştırdım.",
+ "check3": "Son kontrol kaydını sordum."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Şişe boğazı ile huni ucunun gerçek çapı",
+ "trial": "Huniler için evde dolduracağın en dar şişenin ağız iç çapını ölç. Satıcıdan huninin alt ucunu yalnızca en ince noktasında değil, şişe ağzına dayanacağı bölümde de ölçmesini iste. Boyun derinliğini ve geniş üst bölümün hangi yükseklikte kalacağını çizim üzerinden incele.",
+ "scenario": "Baharat kavanozlarına kuru malzeme aktarıyorsan parçaların geçeceği en dar iç açıklığa bak. Geniş şişelere sıvı aktarırken ise huninin şişede dengeli durmasına ve boşaltma sırasında havaya yer bırakan tasarıma dikkat et. Gıda için kullanılacak üründe üreticinin kullanım açıklamasını doğrula.",
+ "mistake": "Ağız kısmının büyük görünmesinden akışın rahat olacağını çıkarma. Çıkarılabilir süzgeç veya daralan uç içeride daha küçük bir geçiş bırakabilir. Satıcıdan kendi malzemene benzeyen bir ürünle tanıtım örneği varsa göstermesini iste.",
+ "cost": "Süzgeç ve iç içe geçen set",
+ "value": "Sık kullandığın şişe ağızlarını ölçülerine göre grupla. Aynı boy birkaç kaba tek huni yetiyorsa çoklu setin gereksiz parçalarını ayır. Süzgecin yenisi ayrıca satılıyor mu ve ince kısmı temizleyecek fırça gerekiyor mu araştır.",
+ "seller": "Alt borunun dış çapını, iç geçiş genişliğini ve süzgecin yuvasından ayrılıp ayrılmadığını paylaşabilir misiniz?",
+ "question": "Kısa şişelerde boru boyu neden önemli olabilir?",
+ "answer": "Uzun bir uç tabana yaklaşırken üst gövde şişenin kenarına oturmayabilir. Borunun açıklıktan aşağı sarkacağı mesafeyi ölçerek hangi modelin daha dengeli duracağını karşılaştır.",
+ "check1": "Şişe ağzını içten ölçtüm.",
+ "check2": "Alt uç uzunluğunu öğrendim.",
+ "check3": "Süzgeç yuvasını inceledim."
+}

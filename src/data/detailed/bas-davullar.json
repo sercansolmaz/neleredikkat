@@ -1,0 +1,14 @@
+{
+ "focus": "Gövde derinliği, pedal hissi ve odada duyulan ses",
+ "trial": "Bas davullar arasında seçim yapmadan önce kendi pedalını ve alıştığın tokmağı mağazaya götürüp götüremeyeceğini sor. Görevlinin hazırladığı çalgılarda aynı kısa ritmi önce hafif, sonra normal çalımınla tekrarla. Tekrarlanan vuruşlarda ayağına dönen tepkiyi ve bir sonraki vuruşa kadar uzayan sesi ayrı değerlendir.",
+ "scenario": "Evde prova için yer ayırıyorsan ön kasnaktan taburenin arkasına kadar gereken mesafeyi ölç. Üstüne taktığın tomların yüksekliği de çap seçimini etkileyebilir. Stüdyoda kullanacaksan mikrofonla işlenmemiş bir kaydı dinle. Aynı davulu bas gitarın eşlik ettiği bölümde tekrar duyup vuruşların nasıl seçildiğine bak.",
+ "mistake": "İki modelin ses farkını yalnızca çapla açıklamak zor. Vurulan derinin türünü, ön derinin açıklığını ve içerideki susturma malzemesini karşılaştır. Teşhirde duyduğun düzenle satış paketinde gelen parçalar arasındaki farkları yaz.",
+ "cost": "Kasnak payı ve taşıma çantası",
+ "value": "Katalogdaki gövde derinliği yerine kasnaklar ve dışarı taşan bağlantılarla toplam boyu kullanarak kılıf fiyatı al. İki derinin ayrı maliyetini öğren. Pedalın ve tom bağlantısının ayrıca satılıp satılmadığını sor.",
+ "seller": "Denediğim davulun deri modellerini ve ayaklar kapalıyken taşıma için gereken en büyük ölçüyü iletebilir misiniz?",
+ "question": "Salonun arkasında nasıl duyulduğumu nasıl kontrol ederim?",
+ "answer": "Bir arkadaşından aynı ritmi çalmasını iste. Önce çalgının birkaç adım önünde, sonra salonun arkasında vuruş başlangıcını ve uzayan sesi dinle.",
+ "check1": "Kendi pedal hissimle karşılaştırdım.",
+ "check2": "Kasnaklarla toplam boyu ölçtüm.",
+ "check3": "Ön derinin özelliklerini kaydettim."
+}

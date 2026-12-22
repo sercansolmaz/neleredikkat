@@ -1,0 +1,14 @@
+{
+ "focus": "Mobilya altındaki boşluk ve başlığın dönüşü",
+ "trial": "Moplar için evdeki en alçak dolabın altını ve sandalye ayakları arasındaki en dar mesafeyi ölç. Mağazada başlığı zemine koyup sapı mobilya altına uzanacak açıya getir. Bağlantı ekleminin en yüksek noktasını hesaba kat. Bez takıldığında başlığın iki yanında oluşan payı incele.",
+ "scenario": "Küçük bir mutfakta sandalye ayakları çevresini sık temizliyorsan başlığın yön değiştirdiği dar bir geçişi dene. Geniş bir salonda ise tek geçişte kaplanan alan kadar bezi çıkarmadan durulayabildiğin düzen işini kolaylaştırabilir. Ahşap zeminde bakım talimatına uygunluğu döşeme üreticisinden kontrol et.",
+ "mistake": "Kova ölçüsünü yalnızca litreyle karşılaştırma. Sıkma bölümü takılıyken musluğun altına sığıp sığmadığını ve suyu boşaltırken hangi kenarından tutacağını incele. Saklama dolabında sap ve başlık için de yer ayır.",
+ "cost": "Yedek bez ve sıkma mekanizması",
+ "value": "Yapışkanlı, cepli veya düğmeli bezlerin bağlantı ölçülerini karşılaştır. Orijinal bezin tekli fiyatını ve makinede yıkama açıklamasını öğren. Sıkma bölümü bozulduğunda kovadan ayrı değiştirilebiliyor mu sor.",
+ "seller": "Bez takılı haldeki başlığın enini ve sap yere yaklaştığında eklemin zeminden yüksekliğini ölçebilir misiniz?",
+ "question": "İki ayrı bez türü almak gerekli mi?",
+ "answer": "Evindeki yüzeylerin bakım açıklamalarını ve setin her bez için belirttiği kullanım alanını karşılaştır. Aynı işi yapan birkaç yedekle farklı dokular sunan setin fiyatını ayrı değerlendir.",
+ "check1": "Mobilya altındaki açıklığı ölçtüm.",
+ "check2": "Başlığın dönüşünü mağazada denedim.",
+ "check3": "Yedek bez bağlantısını eşleştirdim."
+}

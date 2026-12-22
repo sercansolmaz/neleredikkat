@@ -1,0 +1,14 @@
+{
+ "focus": "Kumaş üzerinde kalan tüy ve hazne erişimi",
+ "trial": "Tüy toplama makinesi alırken önce rahatsız olduğun görüntünün yakın çekim fotoğrafını çek. Kazak yüzeyinde tutunan küçük topaklarla koltuğa yapışmış gevşek tüyler için ürünlerin hangi işlevi sunduğunu karşılaştır. Satıcıdan aynı dokudaki örnek kumaşın işlem öncesi ve sonrası görüntülerini iste.",
+ "scenario": "Birkaç hırkanın dirseklerini toparlamak istiyorsan küçük başlığın dar bölgelerde bıraktığı izi ve üreticinin önerdiği kumaş listesini incele. Geniş bir örtü için düşünüyorsan tek geçişte ele alınan alanı ve bir örtü boyunca haznenin kaç defa boşaltıldığını gösteren kesintisiz bir tanıtım ara.",
+ "mistake": "Yalnızca sonucun uzaktan çekilmiş fotoğrafıyla karar verme. Yandan gelen ışıkta örgü ilmeklerinin görünümüne, yüzeyde kalan topaklara ve farklı yönlerden bakınca oluşan izlere dikkat et. Kumaşın etiketindeki bakım bilgisiyle ürün kılavuzunu karşılaştır.",
+ "cost": "Yedek başlık ve toplama kabı",
+ "value": "Haznenin gövdeye bağlandığı tırnakları ürün fotoğrafında bul. Şeffaf kap çatladığında ayrı alınabiliyor mu öğren. Başlıkla koruyucu yüzeyin takım mı tekil mi satıldığına göre yenileme maliyetini hesapla.",
+ "seller": "Bu serinin yedek hazne ve başlık kodlarıyla mevcut stok durumunu paylaşabilir misiniz?",
+ "question": "Çantada taşımak için hangi ayrıntılara bakmalıyım?",
+ "answer": "Başlığı örten kapağın ve taşıma kesesinin paket içeriğini incele. Cihazın kapağı takılı boyunu ve şarj kablosuyla birlikte ağırlığını sor.",
+ "check1": "Kumaşın yakın fotoğrafını çektim.",
+ "check2": "Örnek örgünün ilmeklerine baktım.",
+ "check3": "Haznenin parça kodunu buldum."
+}

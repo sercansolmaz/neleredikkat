@@ -1,0 +1,14 @@
+{
+ "focus": "Filtrelerin durumu ve tamamlanmış program kaydı",
+ "trial": "İkinci el kurutma makinesi için ilan sahibinden model etiketinin, filtre yuvasının ve kapı çevresinin güncel fotoğraflarını iste. Kullanım kılavuzunda kullanıcıya gösterilen filtre parçalarını sayıp görüntüdekilerle eşleştir. Servis fişlerinde yazılı model bilgisini ve değişen parçaları kontrol et. Cihazın yerinde incelenmesi için yetkili servisten randevu imkânını öğren.",
+ "scenario": "Hâlen kullanılan bir cihazda satıcıdan benzer kumaşlardan oluşan bir yükle tamamlanan programın süresini ve sonucunu göstermesini iste. Depoda bekleyen makinede son çalışma kaydını, taşınma tarihini ve teslim edilecek aksesuarları araştır. Kurulumdan önce yapılacak servis incelemesini masraf hesabına ekle.",
+ "mistake": "Sadece boş tamburun döndüğü kısa bir video kurutma sonucunu göstermez. Makinenin kendi programının sonuna ulaşması, ekrandaki uyarılar ve yükün özellikleri hakkında bilgi al. Gözlemleyemediğin noktaları satın alma kararında belirsiz olarak işaretle.",
+ "cost": "Nakliye ve filtre yenileme",
+ "value": "Eksik filtreler, su haznesi veya tahliye aksesuarları için parça fiyatı sor. Makinenin kurulacağı yerdeki ölçüleri ve kapı yönünü servisle paylaş. Üst üste yerleşim düşünüyorsan uygun bağlantı takımını ve kurulum ücretini doğrulat.",
+ "seller": "Son tamamlanan programdaki yük türünü, süreyi ve varsa bakım fişindeki değişen parça kodlarını görebilir miyim?",
+ "question": "Çamaşır makinemin üstüne sığacağını nasıl kontrol ederim?",
+ "answer": "İki cihazın tam modelini yetkili servise bildir. Onaylanan yerleşimi, bağlantı setini ve kurulum sonrası toplam yüksekliği yazılı olarak iste.",
+ "check1": "Filtreleri kılavuzla eşleştirdim.",
+ "check2": "Program sonucunu satıcıya sordum.",
+ "check3": "Kurulum giderini teklife ekledim."
+}

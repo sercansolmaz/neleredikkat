@@ -1,0 +1,14 @@
+{
+ "focus": "Kaskla kapüşon hareketi ve katman payı",
+ "trial": "Kayak montu denemesine pistte kullanacağın ara katmanı, eldivenleri ve mümkünse kendi kaskını götür. Montu kapatıp kollarını öne uzat ve hafifçe eğil. Arka eteğin yükseldiği noktayı, manşetlerin eldivenle birleşimini ve omuzlarda kalan hareket alanını kontrol et. Kapüşonun kaskla kullanım açıklamasını incele.",
+ "scenario": "Sık tesis değiştiren biriysen kart cebine eldivenle erişimi ve fermuarların yerini dene. Gün içinde değişen koşullara göre katman ekliyorsan ara katmanla birlikte kol ve gövde genişliğini karşılaştır. Havalandırma açıklıklarının çanta askısı altında kalıp kalmadığını gör.",
+ "mistake": "Suya dayanım başlığındaki tek değeri bütün montun özellikleri olarak okuma. Kumaş, dikişler ve fermuarlar için üreticinin verdiği ayrı açıklamalara bak. İki montun test koşulları belirtilmemişse yalnızca rakamları sıralayarak karar verme.",
+ "cost": "Bakım ve çıkarılabilir parçalar",
+ "value": "Astarın veya kar eteğinin çıkarılabilir olup olmadığını sor. Mevcut pantolonunla birlikte kullanılacağı belirtilen bağlantı parçalarını ürün koduyla karşılaştır. Sezon sonu temizlik ve üreticinin istediği bakım ürünlerinin maliyetini değerlendir.",
+ "seller": "Eldivenle kullanılabilen cep ve ayar noktalarını, ayrıca kask uyumu için verilen ölçüleri paylaşabilir misiniz?",
+ "question": "Mağazada yaka yüksekliğini nasıl denerim?",
+ "answer": "İç katmanların fermuarlarını normalde kullandığın gibi kapat. Mont yakasıyla kaskın aynı anda bulunduğu durumda başını rahatça çevirebildiğini ve görüşünün kısıtlanmadığını kontrol et.",
+ "check1": "Montu ara katmanla denedim.",
+ "check2": "Kart cebine eldivenle ulaştım.",
+ "check3": "Yaka ve kapüşon hareketini kontrol ettim."
+}

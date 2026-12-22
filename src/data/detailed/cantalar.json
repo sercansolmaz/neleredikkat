@@ -1,0 +1,14 @@
+{
+ "focus": "Yük altındayken askı ve bölmelere erişim",
+ "trial": "Çanta bakmaya giderken yanında en sık taşıdığın birkaç eşyayı götür. İzin alarak dolu matarayı, defterini ve gözlük kutunu yerleştir. Çantayı omzuna aldıktan sonra ulaşım kartını çıkarıp yeniden yerine koy. Bunu yapabilmek için çantayı bir yere bırakman gerekip gerekmediğine dikkat et.",
+ "scenario": "Toplu taşımada sık sık bilet veya telefon çıkarıyorsan vücuduna dönük ayrı bir cep işine yarayabilir. Gün içinde farklı masalarda çalışıyorsan kapağı açıldığında dik duran, içindekileri tek bakışta gösteren geniş tabanlı bir gövdeyi tercih edebilirsin.",
+ "mistake": "Broşürdeki askı uzunluğunu çantanın omzundan ne kadar aşağıda duracağıyla karıştırma. Askının tepe noktasıyla gövdenin üst kenarı arasındaki mesafeyi ölç. Kalın paltoyla denediğinde ayar payının yeterli olup olmadığına bak.",
+ "cost": "Askı değişimi ve iç düzenleyici",
+ "value": "Çıkarılabilir bir askının bağlantı genişliğini öğren. Gövdeyi beğenip ayrıca geniş askı veya iç bölme alacaksan bu parçaların fiyatını başlangıçta daha donanımlı bir çantayla karşılaştır.",
+ "seller": "İlan ölçülerine saplar dahil mi ve fermuar tamamen açıkken giriş genişliği nedir?",
+ "question": "Geniş bir çantaya dosya neden sığmaz?",
+ "answer": "Yukarı doğru daralan kesimde ağız tabandan küçük kalabilir. Dosyanın köşelerini bükmeden içeri girdiğini ve üstündeki fermuarın rahatça kapandığını kontrol et.",
+ "check1": "Eşyalarımı koyarak askıyı ayarladım.",
+ "check2": "Kartımı çantayı indirmeden çıkardım.",
+ "check3": "Dosyamla ağız açıklığını sınadım."
+}

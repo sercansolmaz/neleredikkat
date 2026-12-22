@@ -1,0 +1,14 @@
+{
+ "focus": "Etiketteki kullanım alanı ve günlük taşıma biçimi",
+ "trial": "Güneş kremi alırken kutunun ön ve arka yüzündeki ürün adını, kullanım bölgesini ve üretici talimatlarını birlikte oku. İnternet ilanında birden çok sürüm bulunuyorsa seçtiğin renkli veya renksiz seçeneğin güncel etiketini iste. Kişisel cilt ihtiyaçlarına ve koruma özelliklerine ilişkin sorularını dermatoloğuna yönelt.",
+ "scenario": "Gün içinde çantanda taşıyacağın üründe kapağın kapanışını ve ambalajın cebine sığıp sığmadığını incele. Renkli bir ürün düşünüyorsan ton seçeneklerini mağazanın sunduğu uygun örnekler üzerinden gün ışığında karşılaştır. Mevcut makyaj ürünlerinle birlikte görünüşünü değerlendirmek isteyebilirsin.",
+ "mistake": "Aynı serinin farklı pazarlarda satılan kutularının içeriğini yalnızca marka adına bakarak eşitleme. Satın alacağın ambalajdaki içerik listesini ve kullanım uyarılarını esas al. Ürünün orijinal ambalajını, parti bilgisini ve tarih işaretlerini görebileceğin bir satış noktası seç.",
+ "cost": "Paket miktarı ve kullanım takvimi",
+ "value": "Kendi kullanım geçmişinde bir şişenin ne kadar sürdüğünü not et. Çoklu alımda her paketin tarihini ve saklama koşullarını ayrı değerlendir. Birim fiyat hesabına hediye edilen farklı bakım ürünlerini katma.",
+ "seller": "Gönderilecek ürünün tam ton kodunu, net miktarını ve Türkçe kullanım açıklamalarını gösteren bir fotoğraf paylaşabilir misiniz?",
+ "question": "Seyahat boyu ile normal boyu nasıl karşılaştırabilirim?",
+ "answer": "Aynı serinin aynı seçeneğine ait olduklarını doğrula. Seyahat boyunca yanında taşıyacağın ürün miktarını kendi kullanım düzeninle karşılaştır. Ulaşım şirketinin ambalaj koşullarına da bak.",
+ "check1": "Kullanım bölgesini ambalajdan okudum.",
+ "check2": "Ton kodunu siparişle eşleştirdim.",
+ "check3": "Paketlerin tarihlerini karşılaştırdım."
+}

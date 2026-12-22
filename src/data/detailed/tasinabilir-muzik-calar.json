@@ -1,0 +1,14 @@
+{
+ "focus": "Çevrimdışı arşiv ve albüm sırası",
+ "trial": "Taşınabilir müzik çalar denemesine kendi arşivinden farklı biçimlerde birkaç parça hazırla. Aralarında canlı konser kaydından birbirine bağlanan iki parça, Türkçe karakterli bir albüm ve farklı sanatçıların yer aldığı bir derleme olsun. Mağazanın izin verdiği yöntemle yükleyip albüm görünümünü incele.",
+ "scenario": "Uzun yolculukta telefonu kapalı tutmak istiyorsan indirdiğin albümlerin bağlantı yokken açıldığını ve fiziksel tuşlarla parça değiştirebildiğini dene. Evde geniş bir arşivi kulaklıkla dinliyorsan klasörler arasında gezinmenin, belirli bir kaydı bulmanın ve sıraya eklemenin ne kadar sürdüğüne bak.",
+ "mistake": "Bellek kartındaki toplam kapasiteyle çaların kitaplığında gösterebildiği parça sayısını karıştırma. Üreticinin belirttiği kart desteğini ve varsa kitaplık sınırını ayrı oku. Yeni dosya eklenince taramanın nasıl başladığını sor.",
+ "cost": "Bellek kartı ve kulaklık bağlantısı",
+ "value": "Sık dinlediğin birkaç albümün toplam boyutundan bir albüm ortalaması çıkar. Taşımak istediğin arşive göre kart fiyatını hesapla. Kulaklık fişinin cihazla uyumunu kontrol ederek gerekli aksesuarları bütçele.",
+ "seller": "Bu cihazda konser albümlerini parça aralarına sessizlik eklemeden dinleyebilir miyim ve hangi dosya biçimlerinde bu özellik çalışıyor?",
+ "question": "Sesli kitap için müzik çalar seçerken ne deneyebilirim?",
+ "answer": "Uzun bir kaydı ortasında bırakıp başka bir albüm aç. Cihazı kapatıp geri döndüğünde kaldığın noktayı buluyor mu ve bölüm içinde ileri sarma rahat mı incele.",
+ "check1": "Konser kaydının geçişlerini dinledim.",
+ "check2": "Türkçe albüm adlarını aradım.",
+ "check3": "Arşivime göre kart seçtim."
+}

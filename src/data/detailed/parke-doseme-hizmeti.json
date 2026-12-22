@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı altı açıklığı ve zemin hazırlığının kapsamı",
+ "trial": "Parke döşeme hizmeti için keşifte odadan odaya ilerleyerek mevcut zemindeki seviye farklarını, kapı geçişlerini ve sabit dolapları ustaya göster. Uygulama ekibinden seçilen parke ve alt katmanla birlikte bitmiş yüksekliği açıklamasını iste. Özellikle balkon ve giriş kapılarında kalan açıklığı teklifte belirtmelerini sağla.",
+ "scenario": "Boş dairede bütün odaları aynı anda yaptıracaksan malzeme teslimiyle çalışma başlangıcını planla. Eşyalı evde hangi odanın önce boşaltılacağını ve dolapları kimin taşıyacağını yaz. Bir odanın yeniden kullanıma açılacağı zamanı uygulama firmasına sor.",
+ "mistake": "Zemin alanıyla süpürgelik boyunu aynı ölçü üzerinden fiyatlandırma. Duvar boyunca gereken uzunluğu, kapı eşiklerini ve köşe parçalarını ayrı listele. Kesim için ayrılan ilave malzemenin nasıl hesaplandığını ve artan kapalı kutuların ne olacağını öğren.",
+ "cost": "Söküm ve yüzey düzeltme",
+ "value": "Mevcut kaplamayı kaldırma, çıkan malzemeyi götürme ve yüzeyi hazırlama işlerinin fiyatını ayır. Sökümden sonra yeni bir sorun görülürse ek bedelin nasıl belirleneceğini ve onayının ne zaman alınacağını netleştir.",
+ "seller": "Hazırlık dahil oda bazında malzeme miktarını ve eşiklerle süpürgeliklerin ayrı işçilik bedelini paylaşabilir misiniz?",
+ "question": "Teslim randevusunda hangi ayrıntıları gözden geçirebilirim?",
+ "answer": "Ustayla kapıları açıp geçişleri incele. Süpürgelik birleşimleriyle dolap önlerindeki bitişleri birlikte gözden geçir. Sonradan gerekebilecek parça için ürün ve renk kodunu kaydet.",
+ "check1": "Kapı geçişlerini keşifte gösterdim.",
+ "check2": "Süpürgelik boyunu ayrı yazdırdım.",
+ "check3": "Söküm bedelini teklifte buldum."
+}

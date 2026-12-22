@@ -1,0 +1,14 @@
+{
+ "focus": "Otel çekmecesine taşınan günlük paketler",
+ "trial": "Bavul düzenleyicileri için seyahat planındaki her gün kıyafet değiştireceğin ortamları listele. İlk gece kullanacağın giysileri, sabah alacağın temiz parçaları ve dönüşte ayıracağın çamaşırları üç gruba koy. Her grubun katlı yüksekliğini ölç. Düzenleyicilerin ağzı açıldığında hangi parçalara önce erişebildiğini incele.",
+ "scenario": "Bir gezi boyunca birkaç otel değiştireceksen günlük paketleri sırayla çıkarabilmek bavulu tamamen boşaltma ihtiyacını azaltabilir. İki kişinin paylaştığı tek bavulda ise renk veya isim kartıyla ayırt edilen bölümler daha kullanışlı olabilir. Aynı büyüklükte iki çantaya gerçekten ihtiyaç olup olmadığını düşün.",
+ "mistake": "Sıkıştırmalı modelin tek başına uçak bagaj ağırlığını azaltacağını varsayma. Boş düzenleyicileri topluca tart. Fazladan açılan yere yeni eşya eklediğinde oluşacak toplamı kontrol et. Gömlek ve ceket için sıkışma sonrası oluşan kat izlerine bak.",
+ "cost": "Parça sayısı ve yıkanabilirlik",
+ "value": "Ayakkabı, iç giyim ve kirli çamaşır keselerini zaten kullanıyorsan aynı parçaların pakete maliyetini ayır. Ayrı gözlü bir modelde iç bölmenin sabit mi hareketli mi olduğunu sor. Astarı temizleme talimatlarını karşılaştır.",
+ "seller": "Büyük düzenleyicinin kapağı tamamen açılıyor mu ve boş setin tamamının ağırlığı nedir?",
+ "question": "Bavulu açmadan ilk geceye hazırlanmak mümkün mü?",
+ "answer": "İlk gece paketini bavulun erişilebilir kısmına yerleştir. Evde bir prova yapıp diğer çantaları çıkarmadan ihtiyacın olanları alabildiğini gör. Dönüşte boşalan paketin kullanımını da planla.",
+ "check1": "İlk gece eşyalarını ayırdım.",
+ "check2": "Seti boşken tarttım.",
+ "check3": "Günlük pakete erişimi denedim."
+}

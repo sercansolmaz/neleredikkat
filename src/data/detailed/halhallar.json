@@ -1,0 +1,14 @@
+{
+ "focus": "Bilek çevresi ve uzatma zincirinin konumu",
+ "trial": "Halhallar arasında uzunluk seçmek için esnek bir mezurayı takının durmasını istediğin seviyede bileğine dola. Ayağın yerdeyken ve otururken ölçüyü tekrar al. Sonra bir ipi beğendiğin bollukta birleştirip günlük ayakkabının üst kenarına göre nerede kaldığını aynada incele.",
+ "scenario": "Yazın sandaletle kullanıyorsan tokayla süslerin ayakkabı bantlarına denk gelip gelmediğine bak. Spor ayakkabı tercih ediyorsan arka kısımda aşağı sarkan uzatma zincirini hesaba kat. Birden fazla halhalı birlikte takacaksan istediğin kat aralığını iki ayrı iple önceden gör.",
+ "mistake": "İlanda belirtilen toplam zincir uzunluğunu en kısa takılabilir ölçü kabul etme. Klipsin bağlandığı ilk ve son halka arasındaki mesafeyi sor. İri boncuklu modellerde kapalı halkanın iç çevresini de öğren.",
+ "cost": "Kilit değişimi ve kişiye özel ölçü",
+ "value": "Özel boy siparişinde çıkarılan zincir parçasının gönderilip gönderilmediğini sor. Kilidin değişmesi gerektiğinde aynı renkte yedek parça ve işçilik için fiyat al. Çift görünen fotoğraflarda paket adedini teyit et.",
+ "seller": "Klipsi ilk halkaya taktığınızda boşta kalan zincirin uzunluğunu ve uç süsünün boyunu gösterebilir misiniz?",
+ "question": "Sallantılı figürler yürürken hangi yöne döner?",
+ "answer": "Satıcıdan takının bilekte hareket ettiği kısa bir video iste. Figürün iki tarafının işçiliğini, bağlantı halkasının serbestliğini ve zincir üzerindeki kayma payını incele.",
+ "check1": "İple istediğim bolluğu belirledim.",
+ "check2": "İlk kilit halkasını buldum.",
+ "check3": "Sarkan ucun boyunu öğrendim."
+}

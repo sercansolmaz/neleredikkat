@@ -1,0 +1,14 @@
+{
+ "focus": "Parça arşivi, kulaklık ön dinlemesi ve çıkışlar",
+ "trial": "DJ sistemleri arasında karar verirken kullanma hakkına sahip olduğun birkaç parçadan küçük bir deneme listesi oluştur. Parçalara başlangıç işareti, döngü ve kendi notlarını ekle. Yeni cihazda listeyi açıp işaretlerin doğru yerde kaldığını kontrol et. Bir parça salonda çalarken sıradakini kulaklıktan seçmeyi ve seviyesini ayarlamayı dene.",
+ "scenario": "Evde miks kaydı hazırlıyorsan kullandığın yazılımın deneme sürümünde kısa bir geçişi kaydedip dosyayı yeniden dinle. Etkinliklere gidiyorsan mekânın ses sorumlusundan kabul edilen bağlantıları öğren. Ana çıkış, kabin monitörü ve mikrofon için gereken kanalların aynı anda kullanılabildiğini gösteren bağlantı çizimini iste.",
+ "mistake": "Cihaz fotoğrafında ekran bulunması bütün işlevlerin bilgisayarsız çalışacağı anlamına gelmez. Kütüphane hazırlama, parça arama ve efekt seçme adımlarında hangi cihazın gerektiğini ayır. Yazılım hesabınla açılan özellikleri denetleyiciye bağlı olanlardan ayrı kaydet.",
+ "cost": "Yazılım planı ve taşıma kasası",
+ "value": "Kullanacağın kayıt ve ek kanal özelliklerini kapsayan lisansın ücretini öğren. Taşıma kasasını seçerken düğmelerin yüksekliğini, arka kablo payını ve dizüstü standını hesaba kat. İkinci el cihazda lisans devrini sağlayıcıya sor.",
+ "seller": "Kendi parça listemi getirip ön dinlemeyi ve işaret noktalarının aktarımını mağazada deneyebilir miyim?",
+ "question": "İki denetleyicide geçiş faderini nasıl karşılaştırırım?",
+ "answer": "Aynı iki parçayla bildiğin bir geçişi yap. Sürgünün eline karşı direncini, iki kanalın birlikte duyulduğu aralığı ve yakın düğmelere erişimi değerlendir.",
+ "check1": "Parça işaretlerini yeni cihazda açtım.",
+ "check2": "Kulaklık ön dinlemesini denedim.",
+ "check3": "Mekânın bağlantı listesini aldım."
+}

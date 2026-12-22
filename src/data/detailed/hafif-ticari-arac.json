@@ -1,0 +1,14 @@
+{
+ "focus": "Yükleme eşiği ve kapıdan geçen net ölçü",
+ "trial": "Hafif ticari araç seçerken sürekli taşıdığın en büyük kolinin paketli ölçülerini al. Bayide arka kapı açıklığının en dar yerini, tekerlek yuvaları arasını ve yerden yükleme eşiğine kadar olan yüksekliği ölçtür. Bagaj zemininde aynı taban ölçüsünde kaç kutunun yan yana duracağını çiz.",
+ "scenario": "Şehir içinde sık teslimat yapıyorsan kaldırım tarafındaki sürgülü kapının açıklığına ve arka köşedeki kutuya erişim mesafesine bak. Fuar ekipmanı taşıyorsan uzun parçanın koltuklar normal kullanım konumundayken sığıp sığmadığını kontrol et. Aracın gireceği otoparkın yükseklik sınırını da kaydet.",
+ "mistake": "Broşürdeki en yüksek hacimle showroomdaki aracı eşleştirmeden önce gövde uzunluğunu, tavan seçeneğini ve koltuk düzenini doğrula. İşine ait tipik yük listesini bayiye verip ilgili versiyonun taşıma kapasitesini resmî teknik tablodan öğren.",
+ "cost": "Zemin kaplaması ve iş kaybı",
+ "value": "İç raf ve zemin kaplaması düşünüyorsan montaj sonrasında kalan net ölçüleri ve kullanılabilir yük kapasitesini firmaya hesaplat. Serviste geçecek günlerde benzer araç temini için sunulan koşulları tekliflere ekle.",
+ "seller": "Siparişteki gövde kodu için yan kapının net geçiş ölçüsünü ve eşik yüksekliğini paylaşır mısınız?",
+ "question": "Arka kapılar dar bir depoda tam açılır mı?",
+ "answer": "Kapı kanatlarının açılırken taradığı alanı gösteren ölçülü çizimi iste. Depoda duvara, kolona ve yükleme platformuna kalan mesafeyi ayrı ayrı karşılaştır.",
+ "check1": "Paketli kolinin ölçülerini aldım.",
+ "check2": "Tekerlek yuvaları arasını ölçtürdüm.",
+ "check3": "Siparişin gövde kodunu doğruladım."
+}

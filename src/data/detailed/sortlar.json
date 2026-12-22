@@ -1,0 +1,14 @@
+{
+ "focus": "İç bacak boyu ve oturunca kalan cep derinliği",
+ "trial": "Şortlar için beden tablosuna geçmeden önce sevdiğin bir şortu düz zemine ser. İç bacak dikişinin birleşiminden paçanın altına kadar ölç. Ardından bel bandının üstünden aynı paçaya dıştan ölçü al. Mağazanın boy bilgisini hangi noktalar arasında verdiğini sor.",
+ "scenario": "Uzun yolculukta giyeceksen oturup kalkarken paçanın ne kadar toplandığına ve telefonun cep ağzından dışarı çıkıp çıkmadığına bak. Tatilde plajdan sonra giyeceğin bir modelde açık renk kumaşın gün ışığındaki görünüşü ve astarın paçada nerede bittiği daha önemli olabilir.",
+ "mistake": "Lastikli belin en fazla açıldığı ölçüye göre beden seçme. Rahat kullandığın şortun belini germeden ölç ve aday modelin aynı durumdaki genişliğiyle karşılaştır. Kalça ve üst bacak için verilen ölçülerin vücuda mı giysiye mi ait olduğunu da öğren.",
+ "cost": "Paça tadilatı ve bakım",
+ "value": "Boyu uzun gelen bir modelde paçaya yakın cep, baskı veya yırtmaç varsa kısaltıldığında nasıl görüneceğini terziyle konuş. Tadilat bedelini doğrudan istediğin iç boyda satılan şortun fiyatıyla karşılaştır.",
+ "seller": "Bu bedenin iç bacak uzunluğunu, tek paça genişliğini ve ön cep derinliğini ölçebilir misiniz?",
+ "question": "Paça genişliğini evde nasıl karşılaştırabilirim?",
+ "answer": "Paça ağzını çekiştirmeden düzleştirip bir uçtan diğerine ölç. Satıcı çevre ölçüsü veriyorsa düz genişlik yerine çevreyi istediğini belirterek iki bilgiyi aynı biçime getir.",
+ "check1": "İç bacak dikişini ölçtüm.",
+ "check2": "Cep derinliğini telefonumla denedim.",
+ "check3": "Bel ölçüsünün nasıl alındığını öğrendim."
+}

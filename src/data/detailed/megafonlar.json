@@ -1,0 +1,14 @@
+{
+ "focus": "Anons sırasında mikrofonun ve kumandanın konumu",
+ "trial": "Megafonları karşılaştırırken kullanacağın kısa bir duyuru hazırla. İçine birbirine benzeyen isimler ve bir buluşma yeri ekle. İzinli bir deneme alanında uygun ses düzeyinde yapılan gösterimde dinleyen kişinin hangi kelimeleri ayırt edebildiğini sor. Sadece tek bir sesin duyulduğu mesafeyi konuşmanın anlaşıldığı mesafeyle karıştırma.",
+ "scenario": "Okul etkinliğinde kağıttan isim okuyorsan elinde not tutarken mikrofona ve konuşma düğmesine erişmek önemli olabilir. Gezi grubunda aynı buluşma bilgisini sık tekrarlıyorsan kayıtlı duyuruyu yeniden çalabilen bir model zaman kazandırabilir. Ancak kayıt değiştirmenin ne kadar sürdüğünü ve cihaz kapandığında kaydın korunup korunmadığını da öğren.",
+ "mistake": "Katalogdaki menzil ifadesine bakarak kalabalık bir ortamda aynı sonucu bekleme. Boş alan ile yankılı bir salon farklı deneyimler sunabilir. Satıcıdan kaydın hangi ortamda ve hangi mesafede alındığını açıklamasını iste.",
+ "cost": "Pil takımı ve taşıma askısı",
+ "value": "Etkinlik boyunca cihazı kaç kişinin taşıyacağını ve aralarda şarj imkanı bulunup bulunmadığını yaz. Gövdenin boş ağırlığı yerine piller dahil ağırlığını karşılaştır. Çıkarılabilir bir mikrofon varsa kablonun ve bağlantı parçasının ayrı temin edilebilmesi de maliyet kararını etkileyebilir.",
+ "seller": "Piller takılı durumdaki ağırlığı ve el mikrofonuyla hangi kumandalara erişilebildiğini gösterebilir misiniz?",
+ "question": "Kağıttan okuyacağım anonslarda kayıt özelliği gerekli mi?",
+ "answer": "Metin sürekli değişiyorsa kayıt hazırlamak yerine el mikrofonu ve taşıma askısına öncelik vermek daha kullanışlı olabilir. Aynı bilginin tekrarlandığı etkinliklerde kayıt işlevini örnek bir duyurunun tamamı sığıyor mu diye kontrol et.",
+ "check1": "Duyurunun anlaşılmasını örnek bir metinle değerlendirdim.",
+ "check2": "Not tutarken kumanda düğmesine erişimi kontrol ettim.",
+ "check3": "Pil dahil ağırlığı ve yedek mikrofon bedelini öğrendim."
+}

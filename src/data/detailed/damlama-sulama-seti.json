@@ -1,0 +1,14 @@
+{
+ "focus": "Toplam hortum boyu ve bitki başına çıkış",
+ "trial": "Damlama sulama seti almadan önce musluktan son saksıya kadar izleyeceğin güzergâhı kâğıda çiz. Ana yolun uzunluğunu ve buradan her saksıya ayrılan mesafeleri ayrı topla. Köşeleri, sıra değişimlerini ve bitki sayısını işaretle. Planını mağazaya göstererek kutudaki bağlantı türleriyle eşleştir.",
+ "scenario": "Yan yana dizilmiş balkon saksılarında birbirine yakın noktalara ulaşan kısa hatlar önemli olabilir. Bahçenin iki ayrı bölümünde farklı bitki grupların varsa bu bölümlerin bağımsız programlanıp programlanamayacağını araştır. Su kaynağının uygunluğunu ve bitki ihtiyaçlarını ilgili uzmanla değerlendir.",
+ "mistake": "Ürün başlığındaki metre bilgisinin tek bir hortumu anlattığını varsayma. Farklı çaplarda hatların uzunlukları toplanmış olabilir. Her çap için miktarı ayrı öğren. Sulama noktasını sayarken kör tapalarla bağlantı aparatlarını damlatıcı sayısına ekleme.",
+ "cost": "Zamanlayıcı ve ilave bağlantılar",
+ "value": "Muslukla eşleşen adaptörü, filtreyi ve üreticinin önerdiği diğer parçaları listele. Tatil programı için zamanlayıcı istiyorsan kutuda gerçekten bulunduğunu doğrula. Eksik parçalar ve yedek damlatıcılarla birlikte toplamı daha büyük setle karşılaştır.",
+ "seller": "Çizimimdeki her sıraya yetecek ana hat ve ince bağlantı hortumu ayrı ayrı kaç metre geliyor?",
+ "question": "Hazır paketin büyütülebileceğini nasıl anlayabilirim?",
+ "answer": "Üreticinin aynı seri için sunduğu genişletme paketini ve desteklediği çalışma koşullarını öğren. Gelecekte eklemeyi düşündüğün saksıları da plana koyup uyumluluğu uzmana sor.",
+ "check1": "Hat uzunluklarını ayrı topladım.",
+ "check2": "Damlatıcı adetlerini saydım.",
+ "check3": "Musluk uyumunu doğruladım."
+}

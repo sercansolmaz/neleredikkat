@@ -1,0 +1,14 @@
+{
+ "focus": "İç çevre ölçüsü ve toka payı",
+ "trial": "Evcil hayvan tasmaları için verilen uzunluğun kayışın uçtan uca boyu mu yoksa kapalı iç çevresi mi olduğunu öğren. Üreticinin hayvanın türüne ve tasma biçimine göre verdiği ölçüm çizimini incele. Aynı ölçüyü kullandığı mevcut tasmanın kapalı haliyle karşılaştır. Uygun oturuş konusunda veterinerden görüş al.",
+ "scenario": "Üzerine bir isimlik ekleyeceksen isimliğin kayış genişliğine ve ayar tokasına göre konumunu önceden kontrol et. Gün içinde sık kirlenen bir tasma içinse bakım etiketini, kaplamanın temizleme koşullarını ve varsa çıkarılabilir kumaş bölümünün kuruma süresini karşılaştır.",
+ "mistake": "Küçük veya orta gibi beden adlarını başka bir markaya doğrudan taşıma. Kalın astar iç açıklığı etkileyebilir. Birbirine yakın iki beden arasında kalırsan hangi ölçünün ayar aralığının neresine düştüğünü satıcıdan göstermesini iste.",
+ "cost": "İsim işleme ve beden değişimi",
+ "value": "İsim baskısı siparişi vermeden önce aynı modelin yazısız örneğini incele. Kişiselleştirme sonrasındaki beden değişim koşullarını öğren. Kayış yenilendiğinde tekrar kullanılabilecek ayrı bir isimliğin maliyetini doğrudan baskıyla karşılaştır.",
+ "seller": "En dar ve en geniş ayardaki iç çevreyi ve tokayla birlikte toplam ağırlığı paylaşabilir misiniz?",
+ "question": "Tasma kayışı üzerindeki halka sayısı neden önemli olabilir?",
+ "answer": "Her halkanın işlevini üreticinin açıklamasında bul. İsimlik için ayrılan yerle diğer bağlantıları karıştırmadan hangi aksesuarın desteklendiğini kontrol et.",
+ "check1": "Ölçü çizimini türle eşleştirdim.",
+ "check2": "Kapalı iç çevreyi karşılaştırdım.",
+ "check3": "İşleme öncesi değişim koşullarını okudum."
+}

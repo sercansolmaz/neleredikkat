@@ -1,0 +1,14 @@
+{
+ "focus": "Düz pişirme yüzeyi ve kenara yaklaşan spatula",
+ "trial": "Krep tavası için sevdiğin krep boyunu bir servis tabağı üzerinde belirle. Aynı çapta bir kâğıt kesip mağazada soğuk tavaya yerleştir. Kâğıdın kenarı eğimli bölüme çıkıyorsa düz yüzey istediğinden küçük kalabilir. Kendi spatulanın genişliğini kenar yüksekliğiyle birlikte düşün.",
+ "scenario": "İnce hamuru tavayı çevirerek yayıyorsan sapı kavradığında bileğine gelen ağırlığı boş üründe hisset. Tezgâhta hamur yayıcı kullanmayı seviyorsan aracın döneceği düz alanı ve sap bağlantısının içeride oluşturduğu çıkıntıyı kontrol et. Çok sayıda küçük krep için yerleşimi kâğıt dairelerle dene.",
+ "mistake": "Üst kenar çapıyla ocağa temas eden taban çapını aynı kabul etme. Ocağın kullanım belgesinden uygun kap ölçülerini bul. İndüksiyon desteğini seçili ürünün kendi etiketinde doğrula. Aynı serinin başka bir boyuna ait açıklamaya dayanma.",
+ "cost": "Uygun gereç ve saklama",
+ "value": "Yüzey bakım talimatına göre mevcut spatulanı kullanıp kullanamayacağını kontrol et. Ayrı bir yayıcı gerekiyorsa fiyatına bak. Sap dahil uzunluğun çekmeceye uyduğunu ve tavayı kaldırırken diğer kaplarla nasıl yerleştireceğini düşün.",
+ "seller": "Düz iç yüzeyin çapını, kenar yüksekliğini ve sapla birlikte boş ağırlığı paylaşabilir misiniz?",
+ "question": "Sap açısı neden önemli olabilir?",
+ "answer": "Tezgâh yanında boş tavayı tuttuğunda dirseğinin konumuna bak. Dolapta ise yukarı eğilen sap raf aralığını doldurabilir. Ürünün en yüksek noktasını ölç.",
+ "check1": "Kâğıtla krep çapını denedim.",
+ "check2": "Tabanı ocakla karşılaştırdım.",
+ "check3": "Saplı uzunluğu çekmecede kontrol ettim."
+}

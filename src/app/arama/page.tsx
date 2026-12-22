@@ -1,37 +1,21 @@
 'use client';
 
-import React, { useEffect, Suspense, useRef } from 'react';
+import React, { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import SearchBar from '@/components/SearchBar';
 import GuideCard from '@/components/GuideCard';
 import { searchDecisionContent, DecisionSearchResult } from '@/lib/search';
 import { getPopularGuides } from '@/data/guides';
 import DecisionSearchCard from '@/components/DecisionSearchCard';
-import { Search, ShieldAlert, Sparkles, Inbox } from 'lucide-react';
+import Link from "next/link";
+import { Search, Sparkles, Inbox } from 'lucide-react';
 
 function SearchContent() {
   const searchParams = useSearchParams();
   const rawQuery = searchParams.get('q') || '';
   const query = rawQuery.trim();
-  const results: DecisionSearchResult[] = query ? searchDecisionContent(query) : [];
+  const results: DecisionSearchResult[] = React.useMemo(()=>query ? searchDecisionContent(query,Infinity) : [],[query]);
   const hasSearched = query.length > 0;
-  const lastLoggedQuery = useRef('');
-
-  useEffect(() => {
-    if (!query || lastLoggedQuery.current === query) return;
-
-    fetch('/api/log-search', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        query,
-        resultFound: results.length > 0,
-        resultCount: results.length
-      })
-    }).catch(err => console.warn('Search logging error:', err));
-    lastLoggedQuery.current = query;
-  }, [query, results.length]);
-
   const popularGuides = getPopularGuides(6);
 
   return (
@@ -54,20 +38,7 @@ function SearchContent() {
       {/* Results Display */}
       {hasSearched ? (
         results.length > 0 ? (
-          <section className="space-y-6">
-            <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
-              <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Search className="w-5 h-5 text-emerald-600" />
-                "{rawQuery}" için {results.length} Sonuç Bulundu
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {results.map(result => (
-                <DecisionSearchCard key={`${result.type}-${result.href}`} result={result} />
-              ))}
-            </div>
-          </section>
+          <Results key={query} results={results} query={query}/>
         ) : (
           /* Requirement #14: Bulunamayan Arama UI */
           <section className="space-y-10">
@@ -81,14 +52,10 @@ function SearchContent() {
                   Bu konuda henüz rehberimiz yok.
                 </h2>
                 <p className="text-sm text-slate-600 dark:text-slate-300 max-w-lg mx-auto leading-relaxed">
-                  <strong>"{rawQuery}"</strong> başlığı içerik ekibimizin sırasına otomatik olarak eklenmiştir. Talebe göre en kısa sürede yayınlanacaktır.
+                  “{query}” için daha kısa bir ifade dene veya aradığın konuyu bize gönder.
                 </p>
               </div>
-
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-200 text-xs font-semibold">
-                <ShieldAlert className="w-4 h-4 text-amber-600" />
-                <span>Anonim Arama Talebiniz Kaydedildi</span>
-              </div>
+              <Link className="nd-go" href="/rehber-talep-et/">Rehber talep et →</Link>
             </div>
 
             {/* Yakın / Popüler Öneriler */}
@@ -130,4 +97,24 @@ export default function SearchPage() {
       <SearchContent />
     </Suspense>
   );
+}
+
+function kind(r:DecisionSearchResult){
+ if(r.href.startsWith('/hediye-rehberi/#'))return 'Hediye';
+ if(r.href.startsWith('/rehberler/')&&r.type==='guide')return r.description.includes('Ayrıntılı seçim')?'Ayrıntılı rehber':'Kısa rehber';
+ if(r.type==='tool'&&!r.href.startsWith('/araclar/'))return 'Sayfa';
+ return {tool:'Araç',hub:'Konu',post:'Blog',journey:'Yolculuk',guide:'Ayrıntılı rehber'}[r.type];
+}
+function Results({results,query}:{results:DecisionSearchResult[];query:string}){
+ const [filter,choose]=React.useState('Tümü');
+ const [limit,more]=React.useState(24);
+ const counts=new Map([['Tümü',results.length]]);
+ for(const x of results)counts.set(kind(x),(counts.get(kind(x))||0)+1);
+ const visible=filter==='Tümü'?results:results.filter(x=>kind(x)===filter);
+ return <section className="space-y-6">
+ <h2 role="status" className="text-xl font-bold flex gap-2 items-center [overflow-wrap:anywhere]"><Search size={19}/>“{query}” için {visible.length} sonuç</h2>
+ <div className="flex flex-wrap gap-2">{[...counts].map(([label,count])=><button key={label} aria-pressed={filter===label} onClick={()=>{choose(label);more(24)}} className="rounded-full px-4 py-2 text-sm border aria-pressed:bg-emerald-800 aria-pressed:text-white">{label} · {count}</button>)}</div>
+ <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">{visible.slice(0,limit).map(result=><DecisionSearchCard key={result.href} result={result}/>)}</div>
+ {visible.length>limit&&<button className="nd-go" onClick={()=>more(limit+24)}>Daha fazla sonuç</button>}
+ </section>
 }

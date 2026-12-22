@@ -1,0 +1,14 @@
+{
+ "focus": "Telefondan diske aktarım ve doğrudan kayıt",
+ "trial": "Telefon için harici SSD seçerken kullanacağın uygulamayı ve telefonunun tam modelini not et. Deneme olanağın varsa kişisel bilgi içermeyen kısa bir video ile birkaç fotoğrafı dosya yöneticisinden diske kopyala. Aktarım tamamlanınca kopyaları bilgisayarda açıp sürelerini, dosya adlarını ve görüntü boyutlarını karşılaştır.",
+ "scenario": "Tatilde fotoğrafları yedekleyeceksen tarih sırasına göre klasör açmayı ve seçili dosyaları telefona geri almayı dene. Çekim sırasında videoyu doğrudan diske kaydetmek istiyorsan kamera uygulamasında hedef seçimini gör. Planladığın görüntü ayarlarında kesintisiz bir çekim örneği iste.",
+ "mistake": "Telefonun diski dosyalar arasında göstermesi kamera uygulamasının onu kayıt hedefi olarak kabul edeceği anlamına gelmez. Uygulamanın sürümünü, desteklenen disk biçimini ve güç gereksinimini birlikte kontrol et. Kullanacağın kabloyu telefon kılıfı takılıyken dene.",
+ "cost": "Kısa veri kablosu ve sabitleme aparatı",
+ "value": "Kamerayı elde veya bir kafeste kullanacaksan diskin takılı hâlde kapladığı alanı çiz. Veri aktarımını destekleyen kısa bir kablo, tutucu ve gerekiyorsa üreticinin önerdiği güç bağlantısını paket fiyatına ekle.",
+ "seller": "Telefonumla aynı modelde bu disk ve kutudaki kabloyla doğrudan kayıt yapılan bir örnek gösterebilir misiniz?",
+ "question": "Bir çekim günü için ne kadar boş alan ayırmalıyım?",
+ "answer": "Kendi ayarlarınla çektiğin birkaç temsilî videonun toplam boyutunu sürelerine böl. Dakika başına çıkan yaklaşık miktarı planladığın kayıt süresiyle çarpıp tekrar çekimlerine pay bırak.",
+ "check1": "Kopyalanan videoyu bilgisayarda açtım.",
+ "check2": "Kameranın kayıt hedefini gördüm.",
+ "check3": "Çekim süresine göre alan hesapladım."
+}

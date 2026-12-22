@@ -1,0 +1,14 @@
+{
+ "focus": "Porte aralığı ve ölçü başına yazı alanı",
+ "trial": "Nota kâğıtları seçerken sık yazdığın bir ezginin birkaç ölçüsünü örnek sayfaya aktar. En tiz ve en pes notalardaki ek çizgileri, akor adlarını ve altına yazacağın sözleri de ekle. Porteler arasında kalan boşlukta işaretlerin birbirine karışıp karışmadığına bak.",
+ "scenario": "Piyano için iki porteyi birlikte kullanıyorsan üst ve alt dizek arasına yazacağın işaretlere alan bırakan sayfaları incele. Tek sesli bir çalgıyla prova yapıyorsan aynı sayfada daha çok satır bulunması sayfa çevirme ihtiyacını azaltabilir. Yazıyı nota sehpasındaki normal mesafeden okumayı dene.",
+ "mistake": "Çok sayıda porte gördüğün bir defterde daha çok müzik yazabileceğini hemen varsayma. Anahtar, ölçü bilgisi ve kenar boşlukları kullanılabilir satır uzunluğunu etkiler. Kendi el yazınla bir satıra kaç ölçü yerleştirebildiğini say.",
+ "cost": "Yaprak ve kullanılabilir sayfa",
+ "value": "Sevdiğin kalemle bir örnek yazıp arka sayfayı çevir. Mürekkep görünüyorsa iki tarafı rahat kullanamayabilirsin. Defterin yaprak sayısını tek veya çift taraflı kullanımına göre değerlendirerek yazılabilir sayfa maliyetini çıkar.",
+ "seller": "Porte yüksekliğini ve iki porte arasında kalan net boşluğu cetvelli bir örnekte gösterebilir misiniz?",
+ "question": "Spiralli defter mi tek yaprak mı daha rahat?",
+ "answer": "Beste sırasını sık değiştiriyorsan tek yaprakları yeniden dizmek kolaydır. Prova notlarını tarih sırasıyla saklıyorsan sehpa üzerinde kendiliğinden kapanmayan bir defteri dene.",
+ "check1": "Akorları ve sözleri birlikte yazdım.",
+ "check2": "Sehpadan okunabilirliği denedim.",
+ "check3": "Arka yüze geçen izi kontrol ettim."
+}

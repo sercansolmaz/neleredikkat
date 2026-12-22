@@ -1,0 +1,14 @@
+{
+ "focus": "Teklifteki güç tanımı ve yerinde servis kapsamı",
+ "trial": "Jeneratörler için fiyat istemeden önce elektrik kesildiğinde çalışmasını beklediğin cihazların adlarını ve etiket fotoğraflarını yetkili elektrik uzmanına ilet. Aynı anda ihtiyaç duyacaklarını ayrı belirt. Uzmandan kullanım süreni de dikkate alan bir ihtiyaç listesi hazırlamasını iste ve bütün teklifleri bu liste üzerinden al.",
+ "scenario": "Seyrek yaşanan kesintiler için yedek kaynak arayan bir işletmeyle düzenli çalışma planlayan bir işletmenin servis ihtiyacı farklı olabilir. İlki için bekleme dönemindeki kontrollerin kim tarafından yapılacağını öğren. İkincisi için planlı bakım sırasında işin ne kadar süre aksayacağını teklif görüşmesine ekle.",
+ "mistake": "Ürün başlığında en büyük yazılan güç değerini her çalışma koşulunda elde edilecek değer sayma. Üretici tablosundaki kullanım sınıfını ve koşulları projeyi değerlendiren uzmanla incele. Kurulum yerinin uygunluğunu siparişten önce yetkili ekibe doğrulat.",
+ "cost": "Keşif ve bakım sözleşmesi",
+ "value": "Nakliye, yerleştirme, yetkili kurulum ve devreye alma bedellerini tek listede topla. Servisin bölgen için yol ücreti isteyip istemediğini sor. Yakıt tüketimi tekliflerini karşılaştırırken hangi yük koşulunun esas alındığını öğren.",
+ "seller": "Önerdiğiniz model için bulunduğum ilçeye hizmet veren ekip hangisi ve yıllık bakım teklifinde hangi parçalar var?",
+ "question": "İki katalogdaki ses değerlerini nasıl karşılaştırabilirim?",
+ "answer": "Ölçüm mesafesi, çalışma yükü ve kabin sürümünü birlikte kontrol et. Bu bilgiler eksikse aynı koşullardaki üretici ölçümlerini satıcıdan talep et.",
+ "check1": "İhtiyaç listesini uzmana hazırlattım.",
+ "check2": "Keşif sonucunu tekliflerle karşılaştırdım.",
+ "check3": "Servis yol ücretini öğrendim."
+}

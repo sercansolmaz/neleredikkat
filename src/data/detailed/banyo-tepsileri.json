@@ -1,0 +1,14 @@
+{
+ "focus": "Küvet kenarındaki düz temas alanı",
+ "trial": "Banyo tepsileri için küvetin içten içe açıklığıyla iki dış kenar arasındaki boyu ayrı ölç. Kenarlarda düz kalan şeritleri, duvar birleşimini ve bataryanın konumunu çiz. Tepsinin uçlarının oturacağı iki noktayı bu çizimde göster. Satıcının verdiği ayar aralığını destek noktalarına göre kontrol et.",
+ "scenario": "Kısa süreli kullanım sonrası tepsiyi dolaba kaldıracaksan kolları kapalı boyuyla bakım talimatını incele. Sürekli kişisel bakım ürünlerini düzenlemek istiyorsan lavabo üstüne uygun küçük bir tepsinin taban ölçülerini değerlendir. Şişelerin en geniş noktalarını kâğıt üzerinde yan yana diz.",
+ "mistake": "Katalogda yazan en uzun ölçüyü her küvette desteklenebilen açıklık sanma. Uçlarda hangi genişlikte yüzey gerektiğini kılavuzdan öğren. Eğri veya kademeli kenara sahipsen üreticiden o biçim için uygunluk teyidi iste.",
+ "cost": "Çıkarılabilir bölümler ve yedek pedler",
+ "value": "Üzerinde görünen kapların, sabunluğun ve küçük bölücülerin gerçekten pakette olup olmadığını kontrol et. Taban pedleri ayrı satılıyorsa fiyatını sor. Bakım gerektiren bir yüzey seçtiğinde üreticinin önerdiği malzemeyi de bütçele.",
+ "seller": "Uçlardaki kaydırmaz bölümlerin net genişliği ve tepsi kapatıldığında toplam kalınlığı ne kadar?",
+ "question": "Suyun birikeceği noktaları nasıl anlayabilirim?",
+ "answer": "Ürünün üstten ve alttan çekilmiş fotoğraflarını iste. Özellikle açılır kollarla çıkarılabilir kapların birleştiği yerlerde temizlik için nasıl erişim sağlandığını incele.",
+ "check1": "Düz kenarları ayrı ölçtüm.",
+ "check2": "Bataryanın konumunu çizdim.",
+ "check3": "Çıkarılabilir parçaları listede buldum."
+}

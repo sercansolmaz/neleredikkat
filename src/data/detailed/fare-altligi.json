@@ -1,0 +1,14 @@
+{
+ "focus": "Fare hareketinin masada kapladığı alan",
+ "trial": "Fare altlığı seçmeden önce normal ekran ve imleç ayarlarınla bir süre çalış. Farenin masada ulaştığı en sol, sağ, ön ve arka noktaları küçük kâğıtlarla işaretle. Bu sınırların dışına fare gövdesinin taşan kısmını da ekle. Klavyeni alıştığın açıya geri koyarak boşluğu yeniden ölç.",
+ "scenario": "Düşük hassasiyetle oyun oynarken geniş kol hareketleri yapıyorsan klavye köşesinin hareket alanını kesmemesine dikkat et. Çizim programında küçük düzeltmeler yapıyorsan imleci kısa bir mesafe hareket ettirip durdururken yüzeyin verdiği hissi kendi farenle değerlendir.",
+ "mistake": "Masanın bütün enini kullanılabilir alan kabul etme. Monitör ayağı bir kenarı yukarı kaldırabilir, masa kelepçesi altlığın düz durmasını engelleyebilir. Satın alacağın boyda bir kâğıt yerleştirip kablo geçişlerinin açık kaldığını gör.",
+ "cost": "Dikişli kenar ve değişim maliyeti",
+ "value": "Büyük masa örtüsü biçimindeki bir modelde yalnızca fare tarafı aşındığında bütün yüzeyi yenilemen gerekebilir. Küçük altlığın ayrı değiştirilebildiği düzenin maliyetini de hesapla. Bileğine gelen kenar dikişini mağazada hisset.",
+ "seller": "Belirtilen ölçü dış dikişleri kapsıyor mu ve ürün düz mü yoksa rulo halinde mi gönderiliyor?",
+ "question": "Kumaş yüzeyin hızını fotoğraftan anlayabilir miyim?",
+ "answer": "Dokuma görüntüsü tek başına yeterli fikir vermeyebilir. Aynı fareyle aday yüzeylerde bir klasörü kısa bir mesafeye sürükleyip bırak. Harekete başlarken ve dururken hissettiğin farkı karşılaştır.",
+ "check1": "Fare hareketimin sınırlarını işaretledim.",
+ "check2": "Klavyeme yer bıraktım.",
+ "check3": "Kenar dikişini bileğimle denedim."
+}

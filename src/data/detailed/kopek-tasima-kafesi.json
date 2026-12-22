@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı açıklığı ve yolculuk için belge teyidi",
+ "trial": "Köpek taşıma kafesi ararken köpeğinin doğal duruşunu ve yattığında kapladığı yeri veterinerinle değerlendir. Aday ürünlerde tabanın iç ölçüsünü, kapının en dar açıklığını ve iç yüksekliği ayrı bul. Eğimli kenar varsa tavan yakınında kalan genişliği sor. Hayvanına uygunluğu uzman görüşüyle netleştir.",
+ "scenario": "Hava yolculuğunda kullanacaksan uçuşu gerçekleştiren firmanın ilgili sefer ve evcil hayvan için istediği güncel taşıma koşullarını yazılı al. Otomobilde kullanım için aracın bagaj açıklığını ve planlanan yerleşimi üreticinin onayladığı kullanım biçimiyle karşılaştır. Uzman desteğiyle uyumluluğu doğrula.",
+ "mistake": "Satış başlığındaki uçuşa uygun ifadesinin her seferde kabul anlamına geldiğini düşünme. Kapı biçimi, dış ölçüler ve tekerlekler gibi ayrıntıları taşıyıcıya tam model koduyla bildir. Rezervasyona bağımsız bir ürün gibi değil, kendi yolculuğunun koşulları üzerinden bak.",
+ "cost": "Aksesuarlar ve teslim öncesi değerlendirme",
+ "value": "Uyumlu su kabı, taban malzemesi ve taşımada gereken parçaların hangilerinin pakette bulunduğunu öğren. Kafesin boş ağırlığını toplam taşıma hesabına kat. Taşıma şirketinin ölçü veya ağırlık sınıfına göre ücretini teyit et.",
+ "seller": "Kapı tamamen açıkken net geçişi ve dışarı taşan bütün parçalar dahil boyutları gösteren çizim var mı?",
+ "question": "İki parçalı kafesi evde nasıl saklayabilirim?",
+ "answer": "Üreticinin depolama için ayırmaya izin verdiği parçaları ve iç içe geçen boyutlarını öğren. Dolapta kapının ve taban tepsisinin kapladığı alanı ayrıca hesapla.",
+ "check1": "İç ölçüleri veterinerle görüştüm.",
+ "check2": "Taşıyıcıdan sefer koşullarını aldım.",
+ "check3": "Boş kafes ağırlığını kaydettim."
+}

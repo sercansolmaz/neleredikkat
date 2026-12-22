@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak açıklığı ve askının gövdede duruşu",
+ "trial": "Postacı çantaları için evden çıkarken aldığın eşyaları tek bir yüzeyde topla. En büyük dosyayı veya dizüstünü kendi kılıfıyla ölç. Satıcıdan çantanın alt tabanını ve fermuar açıldığında kalan gerçek ağız genişliğini ayrı iste. Kapağın dolu gövde üzerinden geçip tokaya ulaşacağı payı kontrol et.",
+ "scenario": "Bisikletle veya yürüyerek işe gidiyorsan omuz askısını günlük montunun üzerinden geçirip yüklü çantanın kalçanın neresine geldiğine bak. Toplu taşımada ise çantayı öne döndürüp ulaşım kartını ana kapağı kaldırmadan çıkarabilmeyi dene. Sapla elde taşırken uzun askının nerede kaldığını incele.",
+ "mistake": "Dışarıdan geniş görünen bir modelde iç ayırıcıların ve kalın dolgunun kapladığı yeri hesaba kat. Kapağın altındaki küçük cepler doluyken ana gözün nasıl daraldığını görmek için kendi şarj cihazına yakın boyda bir örnek yerleştir.",
+ "cost": "Omuz pedi ve değişebilir toka",
+ "value": "Omuz pedinin askı üzerinde kayıp kaymadığını ve çıkarılabildiğini kontrol et. Yedek tokaların ölçüsünü ve satıcıdaki renklerini öğren. Dosya bölmesini korumak için ek bir kılıf gerekecekse maliyetini ve kalınlığını birlikte değerlendir.",
+ "seller": "Askının en kısa ve en uzun hâlini, ayrıca kapak kapalıyken yan körüğün derinliğini ölçebilir misiniz?",
+ "question": "Çanta koltukta yanıma sığar mı?",
+ "answer": "Dolu çantanın taban ölçülerini ve dışa taşan cep kalınlığını kaydet. Oturduğunda kapağı tamamen kaldırmak için gereken üst boşluğu da dene.",
+ "check1": "Dosyamı kılıfıyla ölçtüm.",
+ "check2": "Mont üzerinde askıyı ayarladım.",
+ "check3": "Kapağı dolu çantada kapattım."
+}

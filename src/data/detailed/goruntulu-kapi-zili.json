@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı önündeki kadraj ve kayıt erişimi",
+ "trial": "Görüntülü kapı zili seçerken giriş kapının girintisini, mevcut zilin konumunu ve paketlerin bırakıldığı alanı bir krokide göster. Satıcıdan benzer bir girişte çekilmiş gündüz ve akşam örnekleri iste. Ekranda ziyaretçinin durduğu yerle eşiğin aynı kareye girip girmediğine bak.",
+ "scenario": "Çalışma odasından kapıyı yanıtlayacaksan iç mekân zilinin duyulmasını ve telefondaki bildirimden konuşma ekranına geçiş süresini mağazada dene. Kargoları daha sonra kontrol etmek istiyorsan örnek bir olay kaydını tarih üzerinden bul. Abonelik olmadan hangi geçmiş görüntülere ulaşabileceğini ayrıca öğren.",
+ "mistake": "Geniş görüş açısı sayısını tek başına kullanma. Dikey kadraj ile yatay kadrajın kapsadığı alanı ayrı gör. Komşu kapılarının ve ortak alanların gereksiz yere görüntüye girmemesi için kurulum öncesi kadrajı ve gizlilik bölgesi seçeneklerini değerlendir.",
+ "cost": "Kayıt planı ve iç zil",
+ "value": "Deneme aboneliği bittiğinde kalan özellikleri listele. Saklama süresi, ikinci cihaz ekleme bedeli ve ev içinde duyulacak alıcının fiyata dahil olup olmadığını sor. Mevcut zil altyapısının uyumunu kurulum firmasına doğrulat.",
+ "seller": "Ücretli deneme kapalı bir hesapta canlı görüşmeyle eski kayıt ekranını ayrı ayrı gösterebilir misiniz?",
+ "question": "Evdeki herkes aynı bildirimleri almak zorunda mı?",
+ "answer": "Aile üyeleri için ayrı kullanıcı davetlerini ve kişi başına bildirim seçeneklerini menüde ara. Geçmiş kayıtları kimlerin görebildiğini örnek hesapta kontrol et.",
+ "check1": "Kapı girintisini krokide gösterdim.",
+ "check2": "Akşam kadrajını inceledim.",
+ "check3": "Aboneliksiz özellikleri ayırdım."
+}

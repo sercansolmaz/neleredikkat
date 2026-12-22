@@ -1,0 +1,14 @@
+{
+ "focus": "Yoğun ayda paket dışı kullanım",
+ "trial": "Telefonundaki veri kullanım dönemini fatura kesim tarihine göre ayarla. Son birkaç faturada hattın internet, konuşma ve mesaj kullanımını ayrı satırlara yaz. Mobil erişim noktasıyla bilgisayarına aktardığın veriyi özellikle işaretle. Tarife tanımında paylaşıma ayrılan miktarın ana paketten farklı olup olmadığını sor.",
+ "scenario": "Normalde evde kablosuz ağa bağlanıyor ama bazı aylarda uzun yolculuk yapıyorsan yalnızca yoğun ayda alınabilen ek paket işine yarayabilir. Haftanın çoğunu sahada geçiriyor ve toplantılara telefondan bağlanıyorsan her ay aynı ek paketi satın almak yerine daha geniş bir ana tarife düşünebilirsin. İkisini de geçmiş kullanımına uygulayarak karşılaştır.",
+ "mistake": "Sosyal medya için sunulan ek interneti tüm uygulamalarda geçerli kabul etme. Uygulamadan açılan harici bağlantılar ve görüntülü görüşmeler için kampanya açıklamasındaki kapsamı kontrol et.",
+ "cost": "Aşım ve ek internet paketi",
+ "value": "Her aday için geçmişteki en sakin ayı ve en yoğun ayı yeniden fiyatlandır. Paket bitince bağlantının durmasıyla otomatik ek paket açılması arasındaki farkı ayrı yaz. İndirimli dönem bittikten sonraki bedeli bilmeden bugünkü faturaya göre uzun dönemli karar verme.",
+ "seller": "İnternetim biterse hangi işlem otomatik gerçekleşiyor ve ek ücret başlamadan bağlantıyı durdurma seçeneği var mı?",
+ "question": "Kullanmadığım internet devrediyorsa daha büyük paket seçmeli miyim?",
+ "answer": "Devreden miktarın ne kadar süre geçerli olduğunu ve önce hangi bakiyeden düşüldüğünü öğren. Yoğun kullandığın aylar peş peşe geliyorsa hiç devreden bakiyen olmayabilir. Faturalardaki gerçek sırayı koruyarak hesap yap.",
+ "check1": "Telefonun ölçüm dönemini faturamla eşleştirdim.",
+ "check2": "Paylaşımlı internetin hangi kotadan düştüğünü öğrendim.",
+ "check3": "Yoğun ay için ek paketli ve geniş tarifeli toplamları karşılaştırdım."
+}

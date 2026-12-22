@@ -1,0 +1,14 @@
+{
+ "focus": "Kasa içinde kablo payı ve kutudaki bağlantılar",
+ "trial": "Bilgisayar güç kaynağı seçerken kasa, anakart, ekran kartı ve kullanacağın diğer bileşenlerin tam model kodlarını listele. Kasa üreticisinin güç kaynağı için ayırdığı uzunluğu bul. Disk kafesi takılı durumdaki boşluğu teknik çizimden kontrol et. Bileşenlerin güç ve bağlantı gereksinimlerini uzman satıcıyla değerlendirmeye al.",
+ "scenario": "Küçük bir masaüstü kasasında gövde uzunluğuna ek olarak kabloların kaplayacağı alanı doğrulat. Yüksek bir kasada ise güç kaynağından anakartın üst tarafına kadar gereken kablo boyunu sor. İleride belirli bir ekran kartına geçmeyi planlıyorsan o modelin gereksinimlerini ayrı bir teklif olarak incele.",
+ "mistake": "Yalnızca toplam güç değerine bakıp bağlantıların yeterli olacağını varsayma. Kutudaki kablo listesini tam ürün sürümüyle eşleştir. Önceki cihazdan kalan modüler kabloları uyumlu kabul etmeden üreticinin açıklamasına başvur. Montajı yetkin bir uzmana bırak.",
+ "cost": "Kablo takımı ve kasa düzenlemesi",
+ "value": "Teklifte gerekli üretici onaylı kabloların, montaj işinin ve varsa ek kasa parçalarının bulunmasını iste. Eski donanımı değiştirmeden sığan bir seçenekle karşılaştır. Servis sürecinde ürünün hangi parçalarla birlikte teslim edilmesi gerektiğini öğren.",
+ "seller": "Bu kasa ve disk kafesiyle uyumlu olduğunu gösteren ölçüyü ve sevk edilen kutunun kablo dökümünü paylaşabilir misiniz?",
+ "question": "Sessiz bir bilgisayar için hangi veriye bakmalıyım?",
+ "answer": "Kendi kullanımına yakın yükte ölçüm koşulları belirtilmiş ses karşılaştırmalarını ara. İki ürünün aynı ortamda değerlendirildiğini kontrol et. Kasanın diğer fanlarını da hesaba kat.",
+ "check1": "Bileşen kodlarını listeledim.",
+ "check2": "Disk kafesi boşluğunu doğrulattım.",
+ "check3": "Kablo setini teklifte gördüm."
+}

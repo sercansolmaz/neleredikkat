@@ -1,0 +1,14 @@
+{
+ "focus": "Maşa uçlarının kapanışı ve sapın yay direnci",
+ "trial": "Mutfak maşaları arasından bir model seçerken mağazadaki temiz örneği izin alarak birkaç kez açıp kapat. Uçlara yandan bakarak iki kenarın birbirine aynı anda değip değmediğini gör. Katlanmış ince bir kâğıt şeridi ucundan kavrayıp bıraktığında takılma olup olmadığını gözle.",
+ "scenario": "Salata servisinde geniş ve kaşık biçimli uçlar küçük parçaları birlikte almayı kolaylaştırabilir. Dar kavanozdan tek tek zeytin çıkaracaksan maşanın açık haldeki genişliği kavanoz ağzına sığmalı. Derin bir kâse için sapın uzunluğunu kâsenin kenarıyla karşılaştır.",
+ "mistake": "Uzun bir sapın her elde rahat olacağını düşünme. Elini doğal tuttuğunda maşanın açılabildiği mesafeye bak. Arka kilidin avucuna denk gelip gelmediğini ve art arda kavramalarda yayın seni ne kadar zorladığını hisset.",
+ "cost": "Değiştirilebilir uçlar ve takım fiyatı",
+ "value": "Yumuşak uçlu bir maşa düşünüyorsan kullandığın tencere yüzeyiyle uyum açıklamasını üreticiden kontrol et. Yedek uç ayrı satılıyorsa bedelini öğren. Farklı boylu bir sette sık kullanacağın uzunlukların gerçekten bulunduğuna bak.",
+ "seller": "Kapalı kilitli durumda en geniş noktanın ölçüsü nedir ve uçların bakım talimatını paylaşabilir misiniz?",
+ "question": "Çekmecede açılmayan bir modeli nasıl seçebilirim?",
+ "answer": "Kilidi devreye aldıktan sonra sapı bırakıp açılmadan durduğunu gözle. Arka halkayı da toplam boya ekle. Çekmece içindeki bölmenin derinliğini bu ölçüyle karşılaştır.",
+ "check1": "Uçların kapanışını yandan izledim.",
+ "check2": "Yayın direncini elimle denedim.",
+ "check3": "Kilitle birlikte boyunu ölçtüm."
+}

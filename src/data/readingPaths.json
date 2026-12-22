@@ -1,0 +1,768 @@
+{
+ "laptop-mu-tablet-mi": {
+  "tip": "Tablet bütçesinde kalemle klavyenin aynı anda taşınıp şarj edilebildiğini de hesaba kat.",
+  "slugs": [
+   "tablet-klavyesi",
+   "tablet-kalemi"
+  ]
+ },
+ "robot-supurge-mi-dikey-supurge-mi": {
+  "tip": "İkinci el robotla küçük bir el süpürgesinin birlikte çözeceği işleri ayrı listele.",
+  "slugs": [
+   "ikinci-el-robot-supurge",
+   "sarjli-el-supurgesi"
+  ]
+ },
+ "indirimli-urun-gercekten-ucuz-mu": {
+  "tip": "İlk alışverişteki indirimin kaç paket kapsül sonra eridiğini hesapla.",
+  "slugs": [
+   "kapsullu-kahve-makinesi"
+  ]
+ },
+ "ikinci-el-laptop-ilani": {
+  "tip": "Teklifler arasında bellek farkı varsa yükseltme için sökülecek parçayı da fiyatlandır.",
+  "slugs": [
+   "yenilenmis-bilgisayar",
+   "ram"
+  ]
+ },
+ "kabin-valizi-mi-sirt-cantasi-mi": {
+  "tip": "Gidişte boş bırakacağın payı dönüşte alışverişle doldurup tekrar ölç.",
+  "slugs": [
+   "kabin-boy-valiz",
+   "kabin-sirt-cantasi"
+  ]
+ },
+ "telefon-hafizasi-ne-kadar-olmali": {
+  "tip": "Telefonda yer açmadan önce arşivin bilgisayarda orijinal çözünürlükte açıldığını dene.",
+  "slugs": [
+   "aile-fotograf-arsivi-uygulamasi",
+   "bulut-depolama"
+  ]
+ },
+ "camasir-kurutma-makinesi-kapasitesi": {
+  "tip": "Yıkama ve kurutmayı tek gövdede birleştirmek ikinci yükü bekletir mi, bir haftalık programa bak.",
+  "slugs": [
+   "kurutmali-camasir-makinesi"
+  ]
+ },
+ "urun-yorumlari-nasil-okunur": {
+  "tip": "Kullanıcıların kulaklık hakkındaki yorumlarında uç boyu ve kulak yapısını anlatan örneklere özellikle bak.",
+  "slugs": [
+   "kablosuz-kulak-ici-kulaklik"
+  ]
+ },
+ "ikinci-el-telefon-pil-masrafi": {
+  "tip": "Pil masrafı eklediğin ikinci el teklifini yenilenmiş seçeneğin toplamıyla aynı satırda karşılaştır.",
+  "slugs": [
+   "yenilenmis-telefon"
+  ]
+ },
+ "calisma-masasi-derinligi": {
+  "tip": "Monitörü yukarı taşıyınca masadan kazandığın alanın ne kadarını kelepçe ve kabloların aldığını ölç.",
+  "slugs": [
+   "monitor-kolu",
+   "monitor-isigi"
+  ]
+ },
+ "televizyon-mu-projeksiyon-mu": {
+  "tip": "Ekranın görünen sınırlarını ve altında kalacak ses sistemini aynı duvarda işaretle.",
+  "slugs": [
+   "projeksiyon-perdesi",
+   "tv-unitesi"
+  ]
+ },
+ "buzdolabi-kapidan-gecer-mi": {
+  "tip": "Mutfağa ulaştıktan sonra dolap içine girme ve kapıyı sonuna kadar açma aşamalarını ayrı kontrol et.",
+  "slugs": [
+   "ankastre-buzdolabi",
+   "mini-buzdolabi"
+  ]
+ },
+ "yazici-sayfa-maliyeti": {
+  "tip": "Evde fotoğraf da basacaksan belge ve fotoğraf maliyetini tek ortalamada birleştirme.",
+  "slugs": [
+   "fotograf-yazicisi"
+  ]
+ },
+ "ikinci-el-kamera-mi-lens-mi": {
+  "tip": "İkinci el ilanına karar vermeden aynı lensi bir gün kiralamanın maliyetine bak.",
+  "slugs": [
+   "kamera-lens-kiralama"
+  ]
+ },
+ "bebek-arabasi-bagaja-sigar-mi": {
+  "tip": "Bagajda bebek arabasına ek olarak her seyahatte taşıdığın valizi de aynı anda yerleştir.",
+  "slugs": [
+   "kabin-boy-valiz"
+  ]
+ },
+ "mesh-mi-router-mi": {
+  "tip": "En zayıf noktayı ve mevcut modeme giden hattı birlikte değerlendir.",
+  "slugs": [
+   "modem",
+   "wi-fi-sinyal-guclendirici"
+  ]
+ },
+ "airfryer-mi-firin-mi": {
+  "tip": "Haftada kaç öğünün ikinci parti gerektirdiğini sayarak tezgâhta ikinci cihaza ihtiyaç olup olmadığını gör.",
+  "slugs": [
+   "mini-firin",
+   "elektrikli-izgara"
+  ]
+ },
+ "model-kodu-nasil-karsilastirilir": {
+  "tip": "Tablet aksesuarlarında satış adının yanına uyumlu nesil ve kamera açıklığını da yaz.",
+  "slugs": [
+   "tablet-kalemi",
+   "tablet-kilifi"
+  ]
+ },
+ "ikinci-el-konsol-paketi": {
+  "tip": "Kutuda çıkan ikinci kumandayı ana kumanda kadar uzun dene.",
+  "slugs": [
+   "oyun-kolu",
+   "ikinci-el-el-konsolu"
+  ]
+ },
+ "kulaklik-gozlukle-nasil-denenir": {
+  "tip": "Gözlük sapının oluşturduğu boşlukta hem dışarıdan gelen sesi hem dışarı kaçan konuşmayı kontrol et.",
+  "slugs": [
+   "podcast-kulakligi",
+   "aktif-gurultu-onleyici-kulaklik"
+  ]
+ },
+ "e-kitap-okuyucu-kac-kitapta-kendini-amorti-eder": {
+  "tip": "Bir kitabı yolda dinleyip evde okuma ihtimalin varsa iki formatın ücretlerini ayrı yaz.",
+  "slugs": [
+   "sesli-kitap-uygulamasi"
+  ]
+ },
+ "tek-genis-monitor-mu-yan-yana-iki-ekran-mi": {
+  "tip": "İki ekranın ayrı görüntü verebildiğini doğrulamadan ikinci kolu sipariş etme.",
+  "slugs": [
+   "monitor-kolu",
+   "usb-baglanti-istasyonu"
+  ]
+ },
+ "tek-kablolu-calisma-masasi-icin-hangi-baglantilar-gerekli": {
+  "tip": "Tek kabloya geçince hangi bağlantıların istasyonda sürekli takılı kalacağını çiz.",
+  "slugs": [
+   "usb-baglanti-istasyonu",
+   "usb-c-sarj-kablosu"
+  ]
+ },
+ "fotograf-arsivi-icin-ne-buyuklukte-harici-disk-gerekir": {
+  "tip": "Çekim arşivinde her yıl oluşan yeni klasörler kadar ikinci kopyaya da alan ayır.",
+  "slugs": [
+   "harici-sabit-disk",
+   "nas-depolama"
+  ]
+ },
+ "pdf-okurken-tablet-mi-e-kitap-okuyucu-mu-daha-rahat": {
+  "tip": "Ders PDF’sini bir sayfaya not alıp sonra başka cihazda tekrar açarak karşılaştır.",
+  "slugs": [
+   "e-murekkep-not-defteri",
+   "yenilenmis-tablet"
+  ]
+ },
+ "akilli-saatte-hangi-bildirimlere-gercekten-ihtiyacin-var": {
+  "tip": "Spor sırasında ihtiyaç duyduğun bildirimle ofiste seni bölen uyarıyı ayır.",
+  "slugs": [
+   "akilli-bileklik",
+   "spor-saati"
+  ]
+ },
+ "salonda-iki-kisi-oyun-oynarken-hangi-ekran-duzeni-ise-yarar": {
+  "tip": "İki kumanda bağlıyken oyun sesi ve konuşmayı aynı koltuktan test et.",
+  "slugs": [
+   "oyun-kolu",
+   "soundbar"
+  ]
+ },
+ "gunluk-cantada-buyuk-powerbank-tasimaya-deger-mi": {
+  "tip": "Gün içinde priz bulabiliyorsan aynı ağırlığa denk gelen adaptör ve kablo seçeneğini de tart.",
+  "slugs": [
+   "telefon-sarj-adaptoru",
+   "usb-c-sarj-kablosu"
+  ]
+ },
+ "daha-hizli-internet-paketi-goruntulu-gorusmeyi-duzeltir-mi": {
+  "tip": "Görüşme kalitesi düşüyorsa aynı toplantıyı başka bir uygulama ve kablolu bağlantıyla tekrarla.",
+  "slugs": [
+   "online-toplanti-platformu",
+   "modem"
+  ]
+ },
+ "yeni-bilgisayara-gecerken-eski-dosyalari-nasil-sayarsin": {
+  "tip": "Kopyalama bitince yeni cihazda birkaç eski projeyi açmadan kaynak diski kaldırma.",
+  "slugs": [
+   "dahili-ssd",
+   "harici-sabit-disk"
+  ]
+ },
+ "yuvarlak-mi-dikdortgen-masa-mi-sandalyelerle-olc": {
+  "tip": "Masayı değil sandalyeleri geriye çektiğin anı yerleşim planına aktar.",
+  "slugs": [
+   "yemek-sandalyesi"
+  ]
+ },
+ "surgulu-gardirop-mu-menteseli-kapak-mi": {
+  "tip": "Dolabın yanında bir şifonyer varsa kapak ve çekmecenin aynı anda açıldığı konumu çiz.",
+  "slugs": [
+   "sifonyer"
+  ]
+ },
+ "perde-ve-hali-rengini-magaza-isiginda-secmeden-once": {
+  "tip": "Akşam ışık rengini değiştirdiğinde aynı kumaşın duvara göre nasıl göründüğünü kaydet.",
+  "slugs": [
+   "karartma-perdesi",
+   "led-ampul"
+  ]
+ },
+ "bulasik-makinesinde-buyuk-tabak-sorunu-nasil-onlenir": {
+  "tip": "Takımdan yalnızca yemek tabağını değil yüksek servis kâsesini de sepette dene.",
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi",
+   "yemek-takimi"
+  ]
+ },
+ "kahve-kosesi-icin-tezgahta-ne-kadar-alan-ayirmali": {
+  "tip": "Öğütücü haznesini doldurmak ve sürahiyi öne çekmek için gereken boşlukları üst üste çiz.",
+  "slugs": [
+   "kahve-ogutucu",
+   "filtre-kahve-makinesi"
+  ]
+ },
+ "moduler-koltuk-tasinirken-hangi-parca-sorun-cikarir": {
+  "tip": "Birleşim aparatlarını kimin sökeceğini ve yeni salonda yönün değişip değişmeyeceğini sor.",
+  "slugs": [
+   "kose-koltuk",
+   "mobilya-montaji"
+  ]
+ },
+ "avizeyi-odanin-mi-masanin-mi-ortasina-yerlestirmeli": {
+  "tip": "Tavan noktası sabitse yemek alanında eksik kalan ışığı hareketli bir kaynakla önce prova et.",
+  "slugs": [
+   "lambader",
+   "aplik"
+  ]
+ },
+ "ankastre-mutfakta-ayni-seri-urunler-neden-sigmayabilir": {
+  "tip": "Aynı seride bile her cihazın montaj çizimini mutfak planına ayrı yerleştir.",
+  "slugs": [
+   "ankastre-ocak",
+   "ankastre-buzdolabi"
+  ]
+ },
+ "yedek-filtre-fiyati-uc-yilda-ne-kadar-fark-yaratir": {
+  "tip": "Kartuş değişim aralığına göre üç yıllık tam paket sayısını yukarı yuvarla.",
+  "slugs": [
+   "aritmali-surahi",
+   "kedi-su-pinari"
+  ]
+ },
+ "balkonda-katlanir-masa-mi-sabit-masa-mi": {
+  "tip": "Sandalyeler masanın altına giremiyorsa katlı masanın yanında nerede duracaklarını belirle.",
+  "slugs": [
+   "kamp-masasi",
+   "kamp-sandalyesi"
+  ]
+ },
+ "erken-ucus-icin-havaalani-oteli-mantikli-mi": {
+  "tip": "Havalimanı otelinin transfer saati erken uçuşuna yetişmezse ikinci bir yol bedeli ekle.",
+  "slugs": [
+   "havalimani-transferi"
+  ]
+ },
+ "kalabalik-tatilde-villa-mi-ayri-odalar-mi": {
+  "tip": "Ortak mutfaktan tasarruf hesabı yaparken herkese aynı anda yetecek oturma yerini de sor.",
+  "slugs": [
+   "apart-otel"
+  ]
+ },
+ "tur-programinda-gercekten-kac-saat-serbestsin": {
+  "tip": "Programdaki serbest saatleri birleştirmek yerine kesintisiz en uzun boşluğu bul.",
+  "slugs": [
+   "yurt-disi-turu",
+   "gunubirlik-tur"
+  ]
+ },
+ "yurt-disi-interneti-icin-kac-gb-gerekir": {
+  "tip": "Çevrimdışı hazırlayabildiğin haritaları indirip kalan veri ihtiyacını yeniden tahmin et.",
+  "slugs": [
+   "tasinabilir-modem",
+   "cevrimdisi-harita-uygulamasi"
+  ]
+ },
+ "kiralik-aracta-dort-valiz-nasil-planlanir": {
+  "tip": "Yumuşak çantaların doluyken kaplayacağı çıkıntıları bagaj şablonunda göster.",
+  "slugs": [
+   "kabin-boy-valiz",
+   "tekerlekli-seyahat-cantasi"
+  ]
+ },
+ "bagaj-dahil-bilet-mi-sonradan-ekleme-mi": {
+  "tip": "Dönüşte ikinci parça eklemek zorunda kalırsan iki ayrı tarifenin toplamını karşılaştır.",
+  "slugs": [
+   "kabin-sirt-cantasi",
+   "kabin-boy-valiz"
+  ]
+ },
+ "kamp-yerinde-cadirin-kapladigi-alan-nasil-hesaplanir": {
+  "tip": "Uyku alanı dışında kapı önünde masa kurduğunda kalan geçişi de ölç.",
+  "slugs": [
+   "sisme-yatak",
+   "kamp-masasi"
+  ]
+ },
+ "bungalov-fotografinda-hangi-alanlar-sana-ait": {
+  "tip": "Fotoğraftaki ortak terasın hangi saatlerde kullanılabildiğini oda tanımıyla doğrula.",
+  "slugs": [
+   "apart-otel"
+  ]
+ },
+ "gezi-cantasinda-kameraya-mi-gunluk-esyalara-mi-yer-acmali": {
+  "tip": "Kamerayı çıkarmak için diğer eşyaları yere koymadan erişebildiğin bölmeyi belirle.",
+  "slugs": [
+   "kamera-cantasi",
+   "trekking-cantasi"
+  ]
+ },
+ "otelde-kahvalti-paketi-hangi-gunlerde-ise-yarar": {
+  "tip": "Kahvaltıdan yararlanamadığın günlerde mutfakta kendi öğününü hazırlamanın mümkün olup olmadığını sor.",
+  "slugs": [
+   "apart-otel"
+  ]
+ },
+ "masa-mikrofonu-mu-yaka-mikrofonu-mu-ayni-metni-uc-kez-oku": {
+  "tip": "Aynı cümleyi masa başında ve yürürken kaydet. Kayıt yerin değişiyorsa mikrofonun konumu da değişir.",
+  "slugs": [
+   "usb-mikrofon",
+   "yaka-mikrofonu"
+  ]
+ },
+ "iki-kisilik-podcast-icin-kac-giris-ve-cikis-gerekir": {
+  "tip": "İkinci kişi için yalnızca giriş değil bağımsız dinleme ve kayıt kanalı da planla.",
+  "slugs": [
+   "ses-kayit-cihazi",
+   "miks-konsolu"
+  ]
+ },
+ "tripod-secerken-govdeye-hangi-parcalari-eklemelisin": {
+  "tip": "Kafes ve mikrofon takılı ağırlığı hem tripod hem hareketli çekim düzeneği için kullan.",
+  "slugs": [
+   "kamera-kafesi",
+   "kamera-gimbali"
+  ]
+ },
+ "urun-videosunda-ikinci-isik-mi-yansitici-mi": {
+  "tip": "İkinci ışığı almadan önce gölgede kalan tarafı beyaz bir yüzeyle aydınlatmayı dene.",
+  "slugs": [
+   "reflektor",
+   "softbox"
+  ]
+ },
+ "teleprompter-icin-mevcut-tabletin-yeterli-mi": {
+  "tip": "Metni uzaktan durdururken elini kadraja sokman gerekiyor mu kontrol et.",
+  "slugs": [
+   "prompter-kumandasi",
+   "tablet-kilifi"
+  ]
+ },
+ "gece-kurgu-yapanlar-icin-kulaklik-mi-studyo-monitoru-mu": {
+  "tip": "Hoparlörleri gündüz, kulaklığı gece kullanacaksan aynı konuşmanın sesini iki düzende karşılaştır.",
+  "slugs": [
+   "podcast-kulakligi",
+   "raf-tipi-hoparlor"
+  ]
+ },
+ "midi-klavye-mi-dijital-piyano-mu-ilk-parcani-dusun": {
+  "tip": "Yazılıma bağlanmadan beş dakika prova yapıp hangi seslerin cihazın içinde bulunduğunu öğren.",
+  "slugs": [
+   "muzik-produksiyon-klavyesi",
+   "dijital-piyano"
+  ]
+ },
+ "kisa-urun-videolarinda-telefonu-ne-zaman-degistirmeli": {
+  "tip": "Telefonu değiştirmeden düzeltebildiğin iki unsuru ayrı ayrı dene. Önce kadrajı sabitle, sonra konuşmayı yakından kaydet.",
+  "slugs": [
+   "telefon-gimbali",
+   "yaka-mikrofonu"
+  ]
+ },
+ "cevrim-ici-derste-yanki-mi-klavye-sesi-mi-daha-baskin": {
+  "tip": "Masa titreşimiyle odaya yayılan sesi ayrı kayıtlarda dinle.",
+  "slugs": [
+   "akustik-panel",
+   "mikrofon-kolu"
+  ]
+ },
+ "yemek-fotografinda-yeni-lens-almadan-kadraji-nasil-denersin": {
+  "tip": "Yemek fotoğrafında cam yüzeylerin yansımasını değiştirmek için ışığın açısını dene.",
+  "slugs": [
+   "reflektor",
+   "masaustu-urun-cekim-cadiri"
+  ]
+ },
+ "ikinci-el-gitar-ilanindaki-ses-kaydi-ne-anlatir": {
+  "tip": "İlandaki kaydı dinledikten sonra aynı bölümü kendi oturuşunda çalmaya çalış.",
+  "slugs": [
+   "klasik-gitar",
+   "akustik-gitar"
+  ]
+ },
+ "ikinci-el-piyanoda-stand-ve-pedal-fiyata-dahil-mi": {
+  "tip": "Sahne modelini ev piyanosuyla karşılaştırırken ayrı satılan ayağın ve ses çıkışının maliyetini ekle.",
+  "slugs": [
+   "dijital-sahne-piyanosu",
+   "dijital-piyano"
+  ]
+ },
+ "ikinci-el-monitor-icin-yanina-hangi-dosyalari-almalisin": {
+  "tip": "Paneli kontrol etmenin yanında masanda kullanacağın kola bağlanabileceğini doğrula.",
+  "slugs": [
+   "monitor-kolu"
+  ]
+ },
+ "ikinci-el-projeksiyonda-saticinin-odasi-seni-yaniltmasin": {
+  "tip": "Görüntü boyunu evde kuracağın perdenin gerçek alanına göre ayarla.",
+  "slugs": [
+   "projeksiyon-perdesi"
+  ]
+ },
+ "ikinci-el-lenste-ornek-kareleri-nasil-karsilastirirsin": {
+  "tip": "Filtre takılı ve çıkarılmış iki örnek iste. Kenar farklılığının kaynağını ayırman kolaylaşır.",
+  "slugs": [
+   "nd-filtre",
+   "kamera-lens-kiralama"
+  ]
+ },
+ "ikinci-el-bilgisayarda-uygulama-uyumunu-nasil-dogrularsin": {
+  "tip": "Kendi dosyanı iki bilgisayarda açıp biçim ve yazı tipi değişikliklerini ayrı not et.",
+  "slugs": [
+   "yenilenmis-bilgisayar",
+   "ofis-yazilimi"
+  ]
+ },
+ "ikinci-el-telefon-kamerasini-ilan-fotografindan-nasil-ayirirsin": {
+  "tip": "Ekran değişimi yapılmışsa fotoğraf renklerine başka bir ekranda da bak.",
+  "slugs": [
+   "yenilenmis-telefon",
+   "telefon-ekran-degisimi"
+  ]
+ },
+ "iki-arac-ilanindaki-donanim-farki-nasil-dogrulanir": {
+  "tip": "Kullanmadığın bir donanım için ilan fiyatındaki farkın ne kadarını ödemeyi kabul edersin? Aynı özelliğin bulunmadığı bir üçüncü ilanı da karşılaştır.",
+  "slugs": []
+ },
+ "ikinci-el-kumandayi-kendi-oyun-tarzinla-nasil-denersin": {
+  "tip": "İkinci kumandada aynı hareketi tekrarlarken oyunun hassasiyet ayarını sabit tut.",
+  "slugs": [
+   "oyun-kolu"
+  ]
+ },
+ "ikinci-el-fotograf-makinesinde-cekim-sayisi-yeterli-mi": {
+  "tip": "İkinci el gövdede pil ve kayıt kartı maliyetini kalan çekim bütçesinden düş.",
+  "slugs": [
+   "kamera-bataryasi",
+   "hafiza-karti"
+  ]
+ },
+ "kagit-ajanda-mi-dijital-takvim-mi-bir-haftalik-deney": {
+  "tip": "El yazısıyla aldığın randevuyu sonradan ortak takvime aktarmak kaç dakika sürüyor ölç.",
+  "slugs": [
+   "e-murekkep-not-defteri",
+   "randevu-programi"
+  ]
+ },
+ "aile-bulusmasi-icin-kutu-oyunu-mu-ortak-yapboz-mu": {
+  "tip": "Oyunda sıranın kaç dakikada döndüğünü ölç. Ailede çocuklar da varsa ilk turun bitiminde kuralları yardım almadan anlatabilmelerini dene.",
+  "slugs": []
+ },
+ "hediye-kitapta-ozel-baskiya-ne-zaman-deger": {
+  "tip": "Özel baskı almadan önce hediye edeceğin kişinin son birkaç kitabı hangi formatta tükettiğini öğren.",
+  "slugs": [
+   "sesli-kitap-uygulamasi"
+  ]
+ },
+ "evcil-hayvan-yataginin-temizligi-haftana-nasil-sigar": {
+  "tip": "Yatağın üstündeki tüyü toplarken kumaşın dikiş yerlerine de bak. Minderi ayırdığında alt yüzeyi temizlemek için kaç parça daha açmak gerekiyor?",
+  "slugs": []
+ },
+ "kedi-tirmalama-tahtasina-salonun-neresinde-yer-var": {
+  "tip": "Tırmalama köşesinde yere dökülen parçaları toplamak için tabanın etrafında boşluk bırak.",
+  "slugs": [
+   "kedi-agaci",
+   "kedi-kumu-paspasi"
+  ]
+ },
+ "otelin-sac-kurutma-makinesi-yeterli-olur-mu": {
+  "tip": "Otele gidişinden bir gün önce oda hazırlığını teyit et. Cihaz ortak alandaysa sabah açılış saatini öğren.",
+  "slugs": []
+ },
+ "seyahat-icin-tek-tiras-seti-nasil-olusturulur": {
+  "tip": "Çantadaki başlıkları temiz ve kullanılmış olarak ayır. Dönüşte hangi parçanın kuruması için ayrıca zaman ayırman gerektiğini not et.",
+  "slugs": []
+ },
+ "bakim-cantasinda-tek-buyuk-goz-mu-cok-bolme-mi": {
+  "tip": "Islak parçalar da taşınacaksa dış çantadaki bölmenin ayrı bir bakım çantası ihtiyacını giderip gidermediğini dene.",
+  "slugs": [
+   "spor-cantasi"
+  ]
+ },
+ "ise-giderken-omuz-cantasi-mi-sirt-cantasi-mi": {
+  "tip": "Bilgisayarın yanında kalın evrak ve şarj cihazı taşıdığın gün için omuzdaki dengeyi dene.",
+  "slugs": [
+   "laptop-cantasi",
+   "evrak-sirt-cantasi"
+  ]
+ },
+ "internetten-pantolon-alirken-kendi-olcu-tablonu-olustur": {
+  "tip": "Satıcıdan pantolonu düz zeminde gösteren ölçülü bir fotoğraf iste. Bel ölçüsünün lastik gevşekken mi gerilmişken mi verildiğini öğren.",
+  "slugs": []
+ },
+ "kullanim-basina-maliyetle-heves-alisverisini-nasil-sinarsin": {
+  "tip": "Yeni bir hobiye başlarken bir örnek üretimin malzeme bedelini kullanım hesabına ekle.",
+  "slugs": [
+   "3d-yazici"
+  ]
+ },
+ "kutudan-ciktigi-gun-kullanmak-icin-ne-kadar-odersin": {
+  "tip": "Gövdenin yanında işi başlatmaya yetecek batarya ve uçların gelip gelmediğini kontrol et.",
+  "slugs": [
+   "sarjli-matkap",
+   "akulu-vidalama"
+  ]
+ },
+ "yedek-parca-bulunabilirligi-nasil-arastirilir": {
+  "tip": "Yedeği almak için yalnızca model ailesiyle arama yapma. Aşınan parçanın kodunu ayrıca öğren.",
+  "slugs": [
+   "kahve-ogutucu",
+   "islak-kuru-zemin-temizleyici"
+  ]
+ },
+ "ayni-isimli-iki-baski-arasinda-ne-fark-olabilir": {
+  "tip": "İki baskıdan aynı bölümün son sayfasını aç. Son paragrafın ardından gelen kaynakça, çözüm ve ek dosyaların kapsamını karşılaştır.",
+  "slugs": []
+ },
+ "magaza-denemesinde-yanina-alman-gereken-uc-esya": {
+  "tip": "Çantayı boş ağırlığıyla seçmeden önce taşıdığın üç büyük parçayı birlikte yerleştir.",
+  "slugs": [
+   "okul-cantasi",
+   "laptop-cantasi"
+  ]
+ },
+ "kumas-ve-dolgu-ornegi-tam-urunu-ne-kadar-anlatir": {
+  "tip": "Aynı dolguyu koltukta otururken ve yatak açılmışken ayrı değerlendir.",
+  "slugs": [
+   "berjer",
+   "yatakli-kanepe"
+  ]
+ },
+ "ekran-boyutunda-fiyat-farkini-santimetreyle-karsilastir": {
+  "tip": "Ekranın iki yanında kalacak boşluğu ünite ve perde kasasıyla birlikte hesapla.",
+  "slugs": [
+   "tv-unitesi",
+   "projeksiyon-perdesi"
+  ]
+ },
+ "kablosuz-aksesuarin-uyumunu-siparisten-once-nasil-sinarsin": {
+  "tip": "Kablosuz bağlantı kurulsa bile kullandığın uygulamadaki özel işlevleri tek tek dene.",
+  "slugs": [
+   "kablosuz-fare",
+   "tablet-kalemi"
+  ]
+ },
+ "katlanir-urunde-saticidan-nasil-olcu-istemeli": {
+  "tip": "Katlanmış iki parçayı bagaja aynı anda koyup kalan hacmi gözle.",
+  "slugs": [
+   "kamp-sandalyesi",
+   "kamp-masasi"
+  ]
+ },
+ "sezonluk-ekipmani-satin-almak-mi-kiralamak-mi": {
+  "tip": "Kiralama için teslim ve geri verme günlerinin ücretli olup olmadığını öğren.",
+  "slugs": [
+   "kamera-lens-kiralama",
+   "karavan-kiralama"
+  ]
+ },
+ "tasinma-teklifi-alirken-esya-listesini-nasil-hazirlarsin": {
+  "tip": "Yeni eve doğrudan gidemeyen eşyalar için ara depolama ve tekrar montajı da fiyatlandır.",
+  "slugs": [
+   "esya-depolama",
+   "mobilya-montaji"
+  ]
+ },
+ "boya-tekliflerinde-oda-sayisi-neden-yetmez": {
+  "tip": "Teklifteki ölçülerin hangi duvarları içerdiğini aynı ölçüm başlangıcıyla doğrula.",
+  "slugs": [
+   "lazer-metre"
+  ]
+ },
+ "tasinma-temizligini-hangi-gune-koymali": {
+  "tip": "Halılar yıkamadan dönerken koltukların kuruması için yeterli aralık bırak.",
+  "slugs": [
+   "hali-yikama-hizmeti",
+   "koltuk-temizligi-hizmeti"
+  ]
+ },
+ "kiraya-cikarken-eski-perdeler-yeni-eve-uyar-mi": {
+  "tip": "Yeni ray ölçüsünü perde diktirmeden önce elindeki kumaşın pile payıyla karşılaştır.",
+  "slugs": [
+   "karartma-perdesi",
+   "perde-diktirme"
+  ]
+ },
+ "mutfak-planinda-bulasik-makinesini-nereye-koymali": {
+  "tip": "Tezgâh üstündeki yerleşimde kapak açıldığında kalan servis alanını işaretle.",
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi"
+  ]
+ },
+ "banyo-dolabi-secerken-cekmece-nereye-kadar-acilir": {
+  "tip": "Çekmeceye engel olabilecek küçük raf ve kovaları da plana ekle.",
+  "slugs": [
+   "banyo-rafi",
+   "cop-kutusu"
+  ]
+ },
+ "kolcaklar-masanin-altina-girer-mi-iki-olcuyle-bak": {
+  "tip": "Sandalyeyi yükseltmeden masanın altına yaklaştırabildiğin son noktayı bul.",
+  "slugs": [
+   "oyun-koltugu",
+   "yemek-sandalyesi"
+  ]
+ },
+ "evden-calisirken-yeni-dairede-interneti-nasil-degerlendirirsin": {
+  "tip": "Evin uzak odasında gerçek iş akışını dosya yükleyerek ve görüşme yaparak birlikte dene.",
+  "slugs": [
+   "modem",
+   "online-toplanti-platformu"
+  ]
+ },
+ "klima-teklifinde-standart-montaj-neleri-kapsiyor": {
+  "tip": "Montaj yerinin değiştiği ikinci bir senaryo için metrajı yeniden yazdır. İlk teklifteki sabit bedelin hangi kalemleri kapsadığını işaretle.",
+  "slugs": []
+ },
+ "yeni-evde-mobilya-alisverisine-hangi-parcadan-baslamali": {
+  "tip": "Salonda gece ve gündüz düzenini ayrı çiz. Önce iki çizimde de yerini koruyan parçayı seç.",
+  "slugs": [
+   "kose-koltuk",
+   "yatakli-kanepe"
+  ]
+ },
+ "acik-mutfak-buzdolabi-kac-db": {
+  "slugs": [
+   "ankastre-buzdolabi",
+   "mini-buzdolabi"
+  ],
+  "tip": "Gürültü kadar yerleşimi de hesaba kat. Küçük hacim veya ankastre seçeneklerini aynı koşullarda değerlendir."
+ },
+ "kurutma-makinesi-mi-askida-kurutma-mi": {
+  "slugs": [
+   "camasir-kurutmaligi",
+   "kurutmali-camasir-makinesi"
+  ],
+  "tip": "Çamaşır asma alanın ve makine için ayırdığın yer, elektrik hesabından sonra seçimi değiştirebilir."
+ },
+ "kurutucuda-havlu-ve-gomlek": {
+  "slugs": [
+   "camasir-sepeti",
+   "camasir-kurutmaligi"
+  ],
+  "tip": "Ayırdığın hassas parçaların kurutma alanını sepette kapladıkları yerle karıştırma."
+ },
+ "kurutmali-makine-mi-ayri-cihaz-mi": {
+  "slugs": [
+   "kurutmali-camasir-makinesi",
+   "camasir-makinesi-kurutucu-ara-aparati"
+  ],
+  "tip": "İki makineyi üst üste yerleştirmeyi düşünüyorsan bağlantı aparatının ücretini ayrıca iste."
+ },
+ "kurutucu-su-haznesi-mi-gider-mi": {
+  "slugs": [
+   "camasir-makinesi-kurutucu-ara-aparati",
+   "ikinci-el-kurutma-makinesi"
+  ],
+  "tip": "İkinci el alımda hortum, tapa ve bağlantı parçalarının eksiksiz olduğunu satıcıya doğrulat."
+ },
+ "buzdolabi-net-hacim-raf-duzeni": {
+  "slugs": [
+   "ankastre-buzdolabi",
+   "mini-buzdolabi"
+  ],
+  "tip": "Sabit bir dolap içine yerleşecek cihaz ile küçük ikinci dolabın kullanılabilir raflarını ayrı ölç."
+ },
+ "derin-dondurucu-cekmeceli-mi-sandik-mi": {
+  "slugs": [
+   "derin-dondurucu",
+   "ikinci-el-derin-dondurucu"
+  ],
+  "tip": "Kullanılmış cihazda eksik çekmecelerin yenileme maliyetini de sor."
+ },
+ "buzdolabi-yillik-elektrik-farki": {
+  "slugs": [
+   "mini-buzdolabi",
+   "ikinci-el-buzdolabi"
+  ],
+  "tip": "İkinci dolabı yalnızca belirli aylarda kullanacaksan karşılaştırdığın süreleri eşitle."
+ },
+ "bulasik-makinesi-eco-programi": {
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi",
+   "ikinci-el-bulasik-makinesi"
+  ],
+  "tip": "Küçük makinenin daha sık çalışması toplam çevrim sayısını değiştirebilir."
+ },
+ "bulasik-makinesi-cekmeceli-mi-sepetli-mi": {
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi",
+   "mutfak-dolabi-yenileme"
+  ],
+  "tip": "Sepet düzeni kadar kapak açıldığında kalan koridor da boşaltma süresini etkiler."
+ },
+ "camasir-makinesi-derinlik-olcusu": {
+  "slugs": [
+   "ikinci-el-camasir-makinesi",
+   "kurutmali-camasir-makinesi"
+  ],
+  "tip": "İkinci elde arka hortumları ve kapaktaki çıkıntıyı aynı karede gösteren fotoğraf iste."
+ },
+ "camasir-makinesi-devir-secimi": {
+  "slugs": [
+   "ikinci-el-camasir-makinesi",
+   "camasir-kurutmaligi"
+  ],
+  "tip": "Sıkma sonrasında bekleyen çamaşırların kaplayacağı askı alanını ölç."
+ },
+ "ankastre-firin-tepsi-olcusu": {
+  "slugs": [
+   "cam-firin-kabi",
+   "mini-firin"
+  ],
+  "tip": "Kabı soğukken kaldırabiliyor olsan bile tutamak için fazladan alan gerekebilir."
+ },
+ "mikrodalga-tabak-capini-secme": {
+  "slugs": [
+   "mini-firin",
+   "mutfak-tartisi"
+  ],
+  "tip": "Tezgâh üzerinde her gün kullandığın diğer aletlere de ölçü planında yer ayır."
+ },
+ "bulasik-makinesi-su-tuketimi": {
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi",
+   "ikinci-el-bulasik-makinesi"
+  ],
+  "tip": "Küçük bir makine ile ikinci el tam boy bir makineyi aynı haftalık yük üzerinden denkleştir."
+ },
+ "ankastre-mi-solo-bulasik-makinesi-mi": {
+  "slugs": [
+   "tezgah-ustu-bulasik-makinesi",
+   "mutfak-dolabi-yenileme"
+  ],
+  "tip": "Dolap yenilemesi yapacaksan montaj çizimini mobilya siparişinden önce paylaş."
+ }
+}

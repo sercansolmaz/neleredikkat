@@ -1,0 +1,14 @@
+{
+ "focus": "Çene açıklığı ve tezgâh altında kalan gövde",
+ "trial": "Ahşap mengenesi ararken sık çalıştığın en geniş ve en kalın iki parçayı ölç. Tezgâhının üstten ve alttan fotoğrafını çek. Kenara yakın çekmece, ayak ve kayıtların konumunu çizimde belirt. Satıcıdan mengenenin kapalı durumdaki alt gövde ölçülerini ve tam açıldığında kapladığı alanı iste.",
+ "scenario": "İnce yüzeyli mobilya parçalarıyla çalışıyorsan çenelere takılacak koruyucu ahşapların kalınlığını açıklıktan düş. Geniş tablaların kenarları için düşünüyorsan çene genişliğini ve tezgâhın üzerinde kalan çalışma alanını birlikte değerlendir. Kolun dönüşü sırasında çekmece kulplarına ne kadar mesafe kalacağını şablon üzerinden kontrol et.",
+ "mistake": "Azami çene açıklığını her noktada kullanılabilir derinlik sayma. Kılavuz millerin ve vidanın çene üst kenarına uzaklığını teknik resimden bul. Örnek parçanın çeneler arasında ne kadar aşağı inebildiğini mağazada boş bir maketle gör.",
+ "cost": "Ahşap çenelik ve montaj hizmeti",
+ "value": "Montaj deliklerinin şablonunu tezgâhı hazırlayan ustaya ilet. Çenelikler, bağlantı parçaları ve gerekiyorsa tezgâh uyarlaması için ayrı fiyat al. Hareket kolunun pakette olup olmadığını ve yedek parça satışı bulunan serileri sor.",
+ "seller": "Çene üst kenarından kılavuz millere olan uzaklığı ve tezgâh altında gereken derinliği çizimde gösterebilir misiniz?",
+ "question": "İki farklı kol tasarımını nasıl karşılaştırırım?",
+ "answer": "Mağazada boş mengenenin açılıp kapanmasını izleyip kolun en dış konumunu ölçtür. Tezgâh önünde durduğun noktaya ve çekmecelere göre bu alanı işaretle.",
+ "check1": "İş parçalarının kalınlığını ölçtüm.",
+ "check2": "Çenelik payını açıklıktan düştüm.",
+ "check3": "Tezgâh altı yerleşimini çizdim."
+}

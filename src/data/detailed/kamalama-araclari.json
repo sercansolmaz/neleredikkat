@@ -1,0 +1,14 @@
+{
+ "focus": "İnce uç kalınlığı ve eğim boyunca ölçü değişimi",
+ "trial": "Atölyede mobilya parçalarının hizasını prova etmek için kamalama araçları arıyorsan önce örnek parçalar arasındaki boşluğun en dar ve en geniş yerlerini ölç. Satıcıdan kamanın yandan çizimini iste. İnce ucun başlangıç kalınlığını, kullanılabilir eğimli yüzeyin uzunluğunu ve kalın uca doğru ölçünün nasıl değiştiğini incele.",
+ "scenario": "Kapak aralıklarını maket üzerinde karşılaştırırken aynı ölçüde birkaç parçaya ve kolay okunur işaretlere ihtiyaç duyabilirsin. Cilalı numunelerle çalışan bir mobilya atölyesinde ise temas yüzeyinin kenarlarını yakından gör. Kendi işinden artan bir yüzey örneğinde iz bırakıp bırakmadığını mağazada değerlendir.",
+ "mistake": "Yalnızca açı değerine bakmak kamanın elindeki örneğe sığıp sığmayacağını açıklamaz. Uçta düz bir bölüm varsa eğimin başladığı noktayı öğren. Kalıp ve mobilya provaları için sunulan farklı boyları ölçülü çizim üzerinden karşılaştır. İlanın kullanım alanını üretici tanımıyla eşleştir.",
+ "cost": "Boy başına adet ve tekli yedek",
+ "value": "Karışık kutudaki ince, orta ve kalın parçaları ayrı say. Aynı anda karşılıklı iki köşede kullanmayı düşündüğün boydan yeterli adet bulunup bulunmadığını kontrol et. En sık kullanacağın ölçünün tekli yenileme fiyatını sor.",
+ "seller": "İnce uçtan itibaren kalınlık değişimini ve düz kalan kısmı gösteren kesit çizimini paylaşabilir misiniz?",
+ "question": "İki markadaki aynı renk işaretine güvenebilir miyim?",
+ "answer": "Her markanın kendi ölçü anahtarına bak. Renklerin hangi kalınlıkları belirttiğini kutu etiketinden kontrol edip örneklerin gerçek ölçülerini karşılaştır.",
+ "check1": "Numune aralığını ölçtüm.",
+ "check2": "Eğimin başlangıcını çizimde buldum.",
+ "check3": "Aynı boydaki kamaları saydım."
+}

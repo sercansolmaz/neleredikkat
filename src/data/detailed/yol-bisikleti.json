@@ -1,0 +1,14 @@
+{
+ "focus": "Gidona uzanma mesafesi ve kadro geometrisi",
+ "trial": "Yol bisikleti ararken uzun süre rahat sürdüğün bir bisiklet varsa kadro modelini, bedenini ve üzerindeki gidon boğazının uzunluğunu kaydet. Yeni adayların geometri tablolarını mağazaya götür. Kadronun yatay erişim ve düşey yükseklik ölçülerini aynı çizim üzerinde karşılaştırmasını iste. Sabit bir deneme düzeneğinde farklı tutuşlara erişimini değerlendir.",
+ "scenario": "Hafta sonu uzun turlara çıkıyorsan normalde kullandığın el konumunda omuzlarının duruşuna ve boynunu ne kadar kaldırdığına dikkat et. Yarış antrenmanında alt tutuşa sık geçiyorsan iki tutuş arasında geçiş yaparken kollarının yerini incele. Farklı gidon biçimlerini denemeye zaman ayır.",
+ "mistake": "İki markadaki aynı beden harfini eşit kabul etmek yanıltıcı olabilir. Denediğin bisikletin standart donanımdan farklı bir sele veya gidonla hazırlanıp hazırlanmadığını sor. Rahat ettiğin deneme kurulumundaki parçaları teslim edilecek listeyle eşleştir.",
+ "cost": "Kişisel uyum ayarı ve teslim parçaları",
+ "value": "Bisiklet uyum ölçümü, pedal ve kendi ayakkabınla eşleşen parçaların ücretlerini öğren. Gidon boğazı değişimi gerekirse bunun satışa dahil olup olmadığını sor. Bütünleşik gidon seçeneğinde farklı genişliğe geçişin maliyetini ayrıca araştır.",
+ "seller": "İki komşu bedenin geometri çizimini ve her birinde standart gelen gidon genişliğini paylaşır mısınız?",
+ "question": "İkinci el bisiklette ölçü bilgisi eksikse ne yapabilirim?",
+ "answer": "Kadro üzerindeki seri ve model bilgisiyle ilgili yılın kataloğunu iste. Sonradan değişen temas noktalarını bir bisiklet mağazasında ölçtürüp deneme kaydına ekle.",
+ "check1": "Geometri tablolarını yan yana koydum.",
+ "check2": "Alt tutuşa erişimi denedim.",
+ "check3": "Teslim edilecek parçaları doğruladım."
+}

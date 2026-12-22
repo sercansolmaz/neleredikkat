@@ -1,0 +1,14 @@
+{
+ "focus": "Sırt minderinden sonra kalan oturma derinliği",
+ "trial": "Sedirler için ilan edilen toplam derinlikten sırt iskeletinin ve minderin kapladığı yeri ayır. Sırt minderinin ön kenarından oturma yüzeyinin ucuna kadar ölçü iste. Beğendiğin bir sandalyenin veya koltuğun aynı mesafesini ölç. Teşhirde oturduğunda minderin ne kadar çöktüğünü gözle.",
+ "scenario": "Yemek masası yanında bir sedir kullanacaksan dizlerini masanın altına alıp köşede oturan birinin nasıl çıkabileceğini dene. Pencere önünde kitap okumak için düşünüyorsan yan duvara dayanacak yastıkları da yerleşime ekle. Pencere koluna erişimi ve açılan kanadı kontrol et.",
+ "mistake": "Sandıklı modelde depolama hacmini dış ölçüyle tahmin etme. Menteşeler ve ara bölücüler uzun eşyaların sığmasını önleyebilir. Kapağın açılması için sediri öne çekmek veya sırt minderlerini tamamen kaldırmak gerekip gerekmediğine bak.",
+ "cost": "Kumaş seçimi ve duvara göre ölçü",
+ "value": "Özel üretimde duvarın iki ucunu ve süpürgelik çıkıntısını ölçü alacak ekibe göster. Kumaş farkını, çıkarılabilir minder kılıfını ve köşe modülünü ayrı fiyatlandır. En uzun parçanın merdivenden geçeceğini teslimat ekibiyle doğrula.",
+ "seller": "Minderler yerindeyken net oturma derinliği ve sandık kapağı açıkken toplam yükseklik nedir?",
+ "question": "Köşe sediri sağ veya sol diye seçerken ne yapabilirim?",
+ "answer": "Duvarları üstten gösteren bir çizime masayı ve pencereyi ekle. Kısa kolun yerini işaretleyip satıcıdan sipariş koduyla birlikte çizim üzerinde teyit iste.",
+ "check1": "Sırt minderini ölçüye kattım.",
+ "check2": "Köşeden kalkmayı denedim.",
+ "check3": "Sandığın iç bölümlerini inceledim."
+}

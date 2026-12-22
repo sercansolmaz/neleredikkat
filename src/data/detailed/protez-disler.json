@@ -1,0 +1,14 @@
+{
+ "focus": "Tedavi teklifinde provalar ve teslim sonrası görüşmeler",
+ "trial": "Protez dişler hakkında ilk görüşmene giderken beklentilerini kendi günlük hayatından örneklerle yaz. Diş hekiminden muayene sonrasında uygun bulduğu seçenekleri bir model üzerinden açıklamasını iste. Her öneri için işlem kapsamını, beklenen randevu sayısını ve kontrol planını aynı notta topla. Klinik kararı hekiminle birlikte ver.",
+ "scenario": "Başka bir şehirden gidiyorsan provaların hangi aralıklarla yapılacağını ve beklenmeyen ek randevularda nereye başvuracağını önceden öğren. Mevcut bir protezin değerlendirilmesini istiyorsan önceki işlemin tarihini ve elindeki belgeleri görüşmeye götür. Hekime hangi kayıtların güncel plan için gerekli olduğunu sor.",
+ "mistake": "İnternetteki fotoğrafları kendi sonucun için örnek kabul etme. Ücretleri karşılaştırırken iki teklifin de aynı kapsamı içerip içermediğini diş hekimlerine açıklat. Belirsiz işlem adlarını yazılı plana eklet.",
+ "cost": "Laboratuvar ve takip giderleri",
+ "value": "Teklifte ölçü, laboratuvar çalışması, provalar ve teslim sonrası kontrollerin ayrı ücretlendirilip ücretlendirilmediğine bak. Önerilen malzemelerin hangi belgelerle kayda geçtiğini öğren. Ek bir işlem gündeme gelirse ücret bilgisini hangi aşamada alacağını sor.",
+ "seller": "Teslimde kullanılan malzemeleri ve sonraki kontrol tarihlerini gösteren hangi belgeleri alabilirim?",
+ "question": "İlk randevuda hangi soruları not etmek yararlı olur?",
+ "answer": "Seçenekler arasındaki farkların günlük yaşamına nasıl yansıyabileceğini, takip görüşmelerinin nerede yapılacağını ve soru çıktığında kime ulaşacağını hekiminden öğren. Yanıtları randevu planına ekle.",
+ "check1": "Beklentilerimi hekimime anlattım.",
+ "check2": "Prova takvimini yazılı aldım.",
+ "check3": "Kontrol ücretlerini teklifte buldum."
+}

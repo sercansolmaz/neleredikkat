@@ -1,0 +1,14 @@
+{
+ "focus": "Bağlama yerine göre toplam boy ve genişlik",
+ "trial": "Yatları karşılaştırırken aday teknenin teknik çizimini bağlamayı düşündüğün marinaya ilet. İlan başlığındaki boyun hangi uçlar arasında ölçüldüğünü öğren. Platform ve dışarı taşan sabit parçaların ücret hesabına nasıl katıldığını marina işletmesine sor. Teknenin genişliği ve su çekimine ilişkin kayıtları da yetkili uzmanla doğrula.",
+ "scenario": "Günübirlik gezilerde sık misafir ağırlayacaksan açık oturma alanını ve herkesin eşyasını koyabileceği bölmeleri yerinde gör. Uzun süre teknede kalmayı düşünüyorsan yatakların gerçek uzunluğunu, mutfak depolamasını ve kapalı havada içeride kullanılabilecek alanı değerlendir. İlanda yazan yatak sayısının ne kadarı her akşam salonu dönüştürmeyi gerektiriyor incele.",
+ "mistake": "Yeni döşemeleri yakın zamanda yapılmış kapsamlı bakımın işareti sayma. Donanım listesini bakım faturaları ve tarihli servis kayıtlarıyla eşleştir. Teknenin teknik durumunu satın alma öncesinde satıcıdan bağımsız bir deniz ekspertiz uzmanına incelet.",
+ "cost": "Bağlama ve karaya alma giderleri",
+ "value": "Yıllık marina teklifinde hangi hizmetlerin ayrıca fiyatlandığını tek tek işaretle. Karaya alma ve indirme, bakım süresince karada kalma ve gerekli profesyonel hizmetler için aynı dönem üzerinden teklif iste. Uzak bir marinayı değerlendirirken tekneye ulaşmak için yapacağın yolculukları da bütçele.",
+ "seller": "Satış bedeline dahil donanım listesini son servis kayıtlarıyla birlikte paylaşabilir misiniz ve hangi kişisel ekipman tekneden çıkarılacak?",
+ "question": "Benzer fiyatlı iki yatın yıllık gideri neden farklı olabilir?",
+ "answer": "Teknenin gerçek boyutları, motor ve donanım çeşitleri, bulunduğu liman ve geçmişten ertelenmiş işler birbirinden farklı olabilir. Ekspertiz raporundaki ilk dönem işleri düzenli yıllık bakımdan ayrı yaz. Her iki aday için aynı kullanım takvimini esas al.",
+ "check1": "Marinadan tekneye özel yazılı fiyat aldım.",
+ "check2": "Dönüşen yatakları sabit kabinlerden ayırdım.",
+ "check3": "Bağımsız incelemeyle bakım kayıtlarını karşılaştırdım."
+}

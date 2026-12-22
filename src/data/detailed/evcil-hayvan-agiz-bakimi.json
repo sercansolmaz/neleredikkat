@@ -1,0 +1,14 @@
+{
+ "focus": "Veterinerin önerdiği ürün biçimini etikette bulma",
+ "trial": "Evcil hayvan ağız bakımı için veterinerinle görüşürken önerilen ürünün hangi türe, yaş grubuna ve kullanım amacına ait olduğunu not et. Mağazada aynı markanın farklı ürün biçimlerini ayır. Kutunun arka etiketindeki tür bilgisini ve uygulama açıklamasını kontrol et. Ürün değişikliği konusunda veterinerinden bilgi al.",
+ "scenario": "Fırça içeren bir set düşünüyorsan baş kısmının ve sapın ölçülerini ayrı öğren. Daha önce uygunluğu değerlendirilmiş bir ürünün yedeğini alıyorsan eski ambalajı karşılaştırma için kullan. Birden fazla hayvanın varsa her birine ait malzemeleri ayrı saklamaya yardımcı olacak renk ve etiket seçeneklerini incele.",
+ "mistake": "İlan başlığındaki bakım seti ifadesini bütün parçaların hayvanına uygun olduğu şeklinde yorumlama. Örnek boydaki ürünlerin tam adını ve tarihlerini öğren. Bir ürüne ait kullanım bilgisini paketteki diğer parçalara genelleme. Belirsiz kalan noktaları uzmanına göster.",
+ "cost": "Sarf ürünleri ve yedek başlık",
+ "value": "Pakette tekrar satın alınacak kalemleri bir kez temin edilen sap ve kutu gibi parçalardan ayır. Veterinerin uygun gördüğü yedek başlıkların tekli bedelini araştır. Kullanılmayacak ek ürünleri birim maliyet hesabına dahil etme.",
+ "seller": "Bu setin her bir parçasına ait tür bilgisini, içerik etiketini ve yedek başlık kodunu paylaşabilir misiniz?",
+ "question": "Ürünün yeni ambalajında miktar değişmişse nasıl kıyaslarım?",
+ "answer": "Eski ve yeni kutudaki net miktarı aynı birime getir. Tekli ambalajlarda kaç parça verildiğini kontrol et. İçerik değişmişse tekrar almadan önce veterinerine danış.",
+ "check1": "Ürün biçimini veterinerimle belirledim.",
+ "check2": "Setin parçalarını tek tek okudum.",
+ "check3": "Yedeklerin fiyatını öğrendim."
+}

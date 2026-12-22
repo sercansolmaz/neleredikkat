@@ -1,0 +1,14 @@
+{
+ "focus": "İstediğin oyunların sürümü ve kayıt ilerlemesi",
+ "trial": "Oyun aboneliği için önümüzdeki ay gerçekten oynayacağın birkaç oyunu yaz. Cihazında açılan mağazadan her birini ara. Tam sürüm, süreli deneme ve yalnızca indirim sunulan sonuçları ayrı kaydet. Arkadaşlarınla oynayacaksan aynı platform ve sürüme erişebildiğinizi doğrula. Ek paketlerin hangi üyeliğe girdiğini kontrol et.",
+ "scenario": "Evde iki kişi farklı hesaplarla oynuyorsanız her profilin kendi kaydını tutabildiğini ve eşzamanlı kullanımı inceleyin. Seyahat sırasında çevrimdışı oynamak istiyorsan indirilen bir örnekte bağlantı koşullarını kontrol et. Yayın üzerinden çalışan seçenekleri yerel kurulumdan ayrı değerlendir.",
+ "mistake": "Katalogdaki toplam oyun sayısını her oyuna kalıcı erişim gibi yorumlama. Oyun listeden çıkarsa mevcut kaydını satın aldığın sürümde kullanıp kullanamayacağını hizmetin açıklamasından öğren. Ücretli ek içeriklerin hangi temel oyuna bağlı olduğunu sor.",
+ "cost": "Yenileme bedeli ve tekil satın alma",
+ "value": "İlk dönem kampanyasından sonraki toplam ücretle aynı oyunların tekil fiyatlarını karşılaştır. Bir oyunda ne kadar süre geçirmek istediğini düşün. Kullanmadığın aylarda otomatik yenilemenin ve ara verme seçeneğinin nasıl yönetildiğini hesabında bul.",
+ "seller": "Abonelikteki sürümle mağazadaki sürüm arasında dil, ek içerik ve kayıt uyumu bakımından hangi farklar bulunuyor?",
+ "question": "Kısa süreli denemede neyi kontrol edebilirim?",
+ "answer": "Gerçekte kullanacağın kumanda ve ekranla bir oturum aç. Kaydet, oyundan çık ve tekrar başlat. İkinci cihazda devam etmek istiyorsan kaydın oraya geçişini de dene.",
+ "check1": "Oyunları sürümüne göre ayırdım.",
+ "check2": "Kaydı yeniden açtım.",
+ "check3": "Yenileme fiyatını karşılaştırdım."
+}

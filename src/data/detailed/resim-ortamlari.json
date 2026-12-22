@@ -1,0 +1,14 @@
+{
+ "focus": "Boyanın kuruduktan sonra bıraktığı doku ve parlaklık",
+ "trial": "Resim ortamları ve boya yardımcıları arasından seçim yaparken kullanacağın boyanın tam serisini ve çalışacağın yüzeyi not al. Üreticinin uyumluluk açıklamasında bu ikisini ara. Mağazadan aynı boya tonunun yardımcı ürünle ve tek başına uygulanmış kuru örneklerini göstermesini iste.",
+ "scenario": "Katmanlı bir resimde alttaki çizgilerin görünmesini istiyorsan örneğin açık ve koyu zemin üzerindeki saydamlık farkını incele. Fırça veya spatula izlerini korumak istiyorsan numuneye yandan ışık verildiğinde dokunun nasıl göründüğüne bak. Bitmiş eseri fotoğraflayacaksan parlak alanlarda oluşan yansımayı da değerlendir.",
+ "mistake": "Kavanoz içindeki ıslak görünüme bakıp son yüzeyin aynı olacağına karar verme. Ürün açıklamasında kuruma sonrası için kullanılan ifadeleri ara. Son kat kaplamasıyla boyaya katılması amaçlanan ürünlerin etiketlerini birbirinden ayır.",
+ "cost": "Numune boyu ve proje miktarı",
+ "value": "Büyük tuvale geçmeden önce küçük ambalajın aynı seriden olup olmadığını kontrol et. Üreticinin örnek çalışmalarında belirtilen yüzey boyunu ve tüketimi öğren. Yalnızca belirli bölümlerde doku istiyorsan tüm tuval alanı üzerinden alışveriş yapma.",
+ "seller": "Kullandığım boya serisiyle hazırlanmış kuru bir örneği karşıdan ve yan ışıkta gösterebilir misiniz?",
+ "question": "İki mat yüzeyi karşılaştırırken neye bakabilirim?",
+ "answer": "Aynı koyu tonun iki örneğini gerçek çalışmanın sergileneceği ışıkta incele. Bakış açını değiştirerek fırça yönünün ve rengin ne kadar seçildiğini değerlendir.",
+ "check1": "Boya serimin uyumunu doğruladım.",
+ "check2": "Kuru dokuyu yandan inceledim.",
+ "check3": "Uygulama alanını ayrı hesapladım."
+}

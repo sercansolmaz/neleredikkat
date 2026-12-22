@@ -1,0 +1,14 @@
+{
+ "focus": "Hazır içecek, karışım ve servis miktarı",
+ "trial": "Eggnog adıyla satılan kutunun ön yüzüne ek olarak hazırlama açıklamasını oku. Doğrudan bardağa konan bir içecek, başka malzemelerle hazırlanan toz veya yalnızca bu aromayı taşıyan bir şurup olabilir. İçindekiler, alerjen ve alkol bilgilerini üretici etiketinde ayrı ayrı kontrol et. Belirsiz bilgi varsa satın almadan önce üreticiye sor.",
+ "scenario": "Bir davette küçük tadım bardakları sunmayı planlıyorsan önce kullanacağın bardağın hacmini ölç. Evde kahveye tat vermek için ürün arıyorsan markanın önerdiği servis biçimini ve tadım boyu olup olmadığını incele. Aynı isimle listelenen içecek ve aromayı kendi kullanımına göre ayır.",
+ "mistake": "Büyük görünen kuru karışım paketinin gram bilgisini şişedeki hazır içecek hacmiyle kıyaslama. Etikette hazırlanınca kaç porsiyon elde edildiğini bul. İthal bir ürünün güncel Türkçe açıklamasını ve teslimdeki saklama koşullarını satıcıdan iste.",
+ "cost": "Ek malzemeler ve servis başına maliyet",
+ "value": "Toz üründe tarifin gerektirdiği diğer malzemeleri alışveriş hesabına kat. Hazır seçenekte kullanacağın bardakla kaç servis çıktığını hesapla. Açılan ambalajın saklama açıklamalarını ve etkinlikten sonra kalacak miktarı birlikte değerlendir.",
+ "seller": "Satıştaki ürünün tam türünü, hazırlama talimatını ve içerik listesini aynı etiket fotoğrafında görebilir miyim?",
+ "question": "Bir kutunun misafirlerime yetip yetmeyeceğini nasıl hesaplarım?",
+ "answer": "Servis bardağını sunmayı düşündüğün seviyeye kadar suyla doldurup ölç. Bu miktarı planladığın bardak adediyle çarp. Etikette verilen hazırlanmış toplam hacimle karşılaştır.",
+ "check1": "Ürün biçimini etiketten ayırdım.",
+ "check2": "İçerik açıklamasını okudum.",
+ "check3": "Servis bardağımı ölçtüm."
+}

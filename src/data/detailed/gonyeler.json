@@ -1,0 +1,14 @@
+{
+ "focus": "Dayama kenarı ve ters çizgi kontrolü",
+ "trial": "Gönyeler arasında seçim yaparken mağazada düz kenarlı bir deneme levhası ve ince uçlu bir kalem iste. Gönyenin dayamasını kenara oturtup çizgiyi çek. Gönyeyi ters çevirerek aynı başlangıç noktasından ikinci bir çizgi çiz. Uçlarda ayrılma görürsen dayamayı ve levha kenarını kontrol edip denemeyi tekrarla.",
+ "scenario": "Mobilya panelinde geniş bir yüzeye çizgi taşıyacaksan cetvel kolunun kullanılabilir boyunu işleyeceğin parçayla karşılaştır. Küçük çerçevelerin iç köşelerini kontrol ederken ise uzun bir kol karşı kenara çarpabilir. Atölyede sık yaptığın en küçük parçanın ölçüsünü de yanında bulundur.",
+ "mistake": "Kalın dayama bloğu cetvelin bir bölümünü kapatıyorsa dış uzunluğun tamamı çizim için kullanılamayabilir. Ölçeğin başlangıç noktasını ve çizimi yapacağın taraftaki işaretlerin yönünü incele.",
+ "cost": "Hareketli başlık ve yedek cetvel",
+ "value": "Sürgülü bir model seçiyorsan kilidi açıp aynı ölçüye birkaç kez geri getir. Yalnızca sabit dik açı kontrolü yapıyorsan ek başlıklara ödeyeceğin tutarı farklı boylarda iki sabit gönyeyle karşılaştır.",
+ "seller": "Dayama yüzeyinden cetvelin ucuna kadar net çizim uzunluğunu ve ölçeğin arka yüzünü gösterebilir misiniz?",
+ "question": "İnce çizgileri okumakta zorlanıyorsam neye bakmalıyım?",
+ "answer": "Cetveli atölyendeki ışığa benzeyen bir ortamda farklı açılardan incele. Parlamanın hangi yönde rakamları gizlediğine ve küçük bölmelerin seçilip seçilmediğine bak.",
+ "check1": "Ters çizgileri aynı noktadan başlattım.",
+ "check2": "Net kol boyunu ölçtüm.",
+ "check3": "Ölçeği iki yönde okudum."
+}

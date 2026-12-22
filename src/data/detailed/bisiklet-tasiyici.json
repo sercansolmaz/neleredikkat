@@ -1,0 +1,14 @@
+{
+ "focus": "Araç ve bisiklet ölçülerini aynı tabloda buluşturma",
+ "trial": "Bisiklet taşıyıcı alırken önce otomobilin model yılını, kasa biçimini ve mevcut taşıma donanımını kaydet. Her bisikletin ağırlığını, akslar arasındaki mesafeyi ve lastik genişliğini ayrı satıra yaz. Taşıyıcı üreticisinin araca özel uyum listesiyle bisikletler için belirttiği ölçü aralıklarını yetkili uygulayıcıya birlikte kontrol ettir.",
+ "scenario": "Farklı boylarda aile bisikletleri götüreceksen küçük kadronun bağlantı biçimini ve geniş gidonların birbirine göre konumunu mağaza gösteriminde incele. Elektrik destekli bir bisiklette üreticinin belirttiği taşıma koşullarını öğren. Tek bisiklet için izin verilen ağırlığı ve tüm sistemin sınırlarını ayrı ayrı uzmana doğrulat.",
+ "mistake": "Üç bisiklet çizimi bulunan bir kutudan elindeki üç bisikletin her koşulda uygun olacağını çıkarma. Taşıyıcının kendi ağırlığını ve araç üreticisinin ilgili bağlantı için verdiği sınırları hesaba katmak gerekir. Yazılı uyum bilgisi belirsizse siparişten önce açıklama al.",
+ "cost": "Araca özel parçalar ve depolama",
+ "value": "Bağlantı takımları, adaptörler ve profesyonel kurulum için tek tek fiyat iste. Otomobilde bulunması gereken ek donanımları firmaya sor. Kullanmadığın dönemde taşıyıcının katlı boyutunu ve kaldırmak için gereken alanı ölç.",
+ "seller": "Aracımın tam kasa koduyla bu bisikletlerin ölçülerini içeren bir uyum değerlendirmesi paylaşabilir misiniz?",
+ "question": "Bagaj erişimini nasıl karşılaştırabilirim?",
+ "answer": "Seçtiğin araç ve taşıyıcı birleşiminde üreticinin izin verdiği bagaj kullanım biçimini öğren. Mağaza görevlisinden aynı kasada park hâlinde bir gösterim iste.",
+ "check1": "Bisikletleri ayrı ayrı tarttım.",
+ "check2": "Lastik genişliklerini listeledim.",
+ "check3": "Araç uyumunu firmaya doğrulattım."
+}

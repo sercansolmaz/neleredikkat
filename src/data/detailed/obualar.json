@@ -1,0 +1,14 @@
+{
+ "focus": "Öğretmenin kullandığı perde düzeni ve bakım erişimi",
+ "trial": "Obualar için bir deneme randevusu almadan önce öğretmeninden derslerde hangi perde düzeniyle ilerleyeceğinizi öğren. Aday çalgıların tam model kodlarını ve mekanizma çizimlerini paylaş. Denemede öğretmenin uygun gördüğü aynı kısa pasajı her çalgıda tekrarla. Hangi geçişlerde parmaklarının rahat hareket ettiğini not al.",
+ "scenario": "İlk döneminde okuldan bir obua kiralayabiliyorsan teslim öncesi bakımın kapsamını ve dönem sonunda satın alma seçeneğini öğren. Düzenli orkestra provası yapan bir müzisyensen yerel atölyenin bu model için randevu süresini ve parça tedarikini araştır. Çalgının serviste kalacağı dönemde yedek seçeneklerini sor.",
+ "mistake": "Farklı kamışlarla dinlediğin iki örnekte duyduğun her ayrımı obuanın gövdesine bağlama. Eğitmeninle kişisel kamışın için uygun bir karşılaştırma düzeni belirle. İkinci el bir örnekte mekanik durumu bağımsız bir üflemeli çalgı teknisyenine incelet.",
+ "cost": "Kamış, kutu ve atölye gideri",
+ "value": "Satın alma bedeline ek olarak eğitmeninle belirleyeceğin kamış ihtiyacını, uygun saklama kutusunu ve dönemlik kontrol ücretini yaz. Kutunun içinde kamışlık için yer olup olmadığını gör. Çalgıyı göndermek gerekiyorsa taşıma bedelini öğren.",
+ "seller": "Derslerde istenen perde düzeni bu sürümde bulunuyor mu ve teslimden sonra ilk ayarı hangi atölye yapıyor?",
+ "question": "Deneme notlarını nasıl tutabilirim?",
+ "answer": "Model kodunun yanına kullandığın kamışı, denediğin pasajı ve öğretmenin uzaktan duyduğu tınıyı yaz. Aynı geçişi yeniden deneyerek ilk izleniminin değişip değişmediğini kontrol et.",
+ "check1": "Perde düzenini eğitmenle eşleştirdim.",
+ "check2": "Pasajı aynı ortamda tekrarladım.",
+ "check3": "Atölye randevusunu sordum."
+}

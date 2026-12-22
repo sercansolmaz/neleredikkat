@@ -1,0 +1,14 @@
+{
+ "focus": "Sepet tabanında tek seferlik porsiyon",
+ "trial": "Fritözler için önce mutfağında en sık hazırlayacağın yiyeceğin normal porsiyonunu tart. Satıcıdan sepetin alt ve üst iç ölçülerini iste. Üreticinin örnek tarif tablosunda aynı yiyecek için verilen miktarı ara. Ailece aynı anda servis edilecek yemeğin kaç turda hazırlanacağını hesapla.",
+ "scenario": "İki farklı yemeğin aynı zamanda hazır olmasını istiyorsan çift sepetli modelde iki bölümün bağımsız ayarlarını incele. Tek parça geniş bir yiyecek hazırlıyorsan bölmesiz sepetin düz tabanını ölç. Yağ hazneli ve sıcak hava ile çalışan ürünleri kendi tarifine göre ayrı değerlendir.",
+ "mistake": "İki sepetin toplam litresini bir tarafın kapasitesi sanma. Sepetlerin eşit boyda olup olmadığına ve aksesuar yerleştirildiğinde kalan yüksekliğe bak. Cihazın önünde çekmeceyi tamamen çıkarabileceğin tezgâh alanını kontrol et.",
+ "cost": "Yedek sepet ve temizlik",
+ "value": "İç ızgara, filtre veya sepetin ayrı sipariş kodlarını öğren. Üreticinin hangi parçaların makinede yıkanmasına izin verdiğini oku. Yağ kullanılan bir modelde yağ haznesinin bakımını ve sarf giderlerini ayrıca değerlendir.",
+ "seller": "Sık hazırladığım yemek için tek sepetin önerilen miktarını ve çıkarılabilir parçaların ölçülerini paylaşabilir misiniz?",
+ "question": "Pişirme süresini iki modelde nasıl kıyaslayabilirim?",
+ "answer": "Aynı yiyecek ve benzer başlangıç miktarıyla hazırlanmış örnekleri karşılaştır. Ön ısıtma, sepet değişimi ve ikinci tura geçiş için gereken süreyi toplam plana ekle.",
+ "check1": "Evdeki porsiyonu tarttım.",
+ "check2": "Sepetleri ayrı ölçülerle karşılaştırdım.",
+ "check3": "Çekmece önüne yer ayırdım."
+}

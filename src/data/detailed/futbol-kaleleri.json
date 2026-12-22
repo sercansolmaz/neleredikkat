@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun alanına uygun ölçü ve teslimde istenecek belgeler",
+ "trial": "Futbol kaleleri için teklif istemeden önce antrenörle hangi yaş grubunun hangi oyun düzenini kullanacağını belirle. Tesis yöneticisinden sahanın ölçülü planını ve zemin bilgisini al. Kaleyi konumlandırmayı düşündüğünüz yerde ağın geriye doğru kapladığı alanı da çizime eklet. Uygun ürün ve kurulum değerlendirmesini uzman firmadan iste.",
+ "scenario": "Bir okul sahası farklı etkinlikler arasında dönüşüyorsa kalelerin taşınması ve saklanması için yetkili ekibin planını öğren. Sabit bir tesisteyse sezon boyunca yapılacak profesyonel kontrolleri, yedek ağ teminini ve sorumlu servis bilgisini tekliflere dahil et. Antrenmanın türüne göre gerekli kale sayısını yaz.",
+ "mistake": "İlanda ön cepheden görünen iki ölçüyle karar verme. Tüm gövdenin derinliğini ve üreticinin belirttiği alan gereksinimini tesis çizimiyle karşılaştır. Zeminle uyum ve sabitleme düzeni için üretici belgelerini uygulama ekibine doğrulat. Profesyonel teslim kontrolleri tamamlanmadan kullanım planlama.",
+ "cost": "Ağ, kurulum ve servis",
+ "value": "Teklifin tek kaleye mi saha çiftine mi ait olduğunu sor. Ağlar, bağlantı takımları, nakliye ve yetkili kurulumun hangi satırlarda bulunduğunu işaretle. Dönemsel kontrol ve yıpranan ağı değiştirme hizmetinin fiyatını öğren.",
+ "seller": "Teklifteki kalenin dış ölçülerini, ağ biçimini ve tesisimize uygunluk değerlendirmesinde kullanacağınız belgeleri paylaşabilir misiniz?",
+ "question": "Mevcut kaleye yedek ağ alırken neyi karşılaştırmalıyım?",
+ "answer": "Kale modelini, üst ve alt derinlikleri ve ağın kenar biçimini servis kaydından öğren. Uyumlu ağ kodunu üreticiye doğrulat.",
+ "check1": "Oyun grubunu antrenörle belirledim.",
+ "check2": "Gövde derinliğini plana eklettim.",
+ "check3": "Kurulum belgelerini firmadan istedim."
+}

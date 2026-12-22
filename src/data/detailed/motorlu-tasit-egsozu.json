@@ -1,0 +1,14 @@
+{
+ "focus": "Motor kodu ve değiştirilecek bölümün servis kaydı",
+ "trial": "Motorlu taşıt egzozu için teklif almadan önce aracını yetkili veya uzman servise incelet. Servis raporunda hangi bölüm için işlem önerildiğini ve uygun üretici parça kodunu yazdır. Aynı aracın üretim yılı, motor sürümü ve gövde seçeneğini teklifle karşılaştır. Araç kimlik bilgilerini yalnızca ilgili servisle özel olarak paylaş.",
+ "scenario": "Tek bir bölümün yenilenmesi önerildiyse o parçanın yanı sıra hangi bağlantı ve montaj kalemlerinin teklif edildiğini sor. Birden fazla bölüm içeren bir fiyat aldıysan her kalemin neden belirtildiğini açıklat. Servis dışında sipariş düşündüğünde seçilen parçanın kabul edilme koşullarını önceden öğren.",
+ "mistake": "Mağazadaki genel araç listesinde marka adını görmek uyumluluğu kesinleştirmez. Satıcının önerdiği eşdeğer kodun teknik uygunluğunu ve ilgili belgeleri uzman servise doğrulat. Yalnızca dış görünüşü veya tanıtımdaki sesi temel alarak ürün seçme.",
+ "cost": "İşçilik ve ek bağlantı parçaları",
+ "value": "Eski parçanın alınması, yeni parçanın profesyonel montajı ve iş bitimindeki kontrolleri ayrı yazdır. Ürün siparişle gelecekse beklenen teslimi ve aracın serviste kalacağı süreyi öğren. Aynı hizmetleri kapsayan teklifleri karşılaştır.",
+ "seller": "Teklifte her parçanın üretici kodunu, aracım için uyum teyidini ve montaj sonrası kontrol kapsamını gösterebilir misiniz?",
+ "question": "Daha önce parça değişmişse hangi belge yararlı olur?",
+ "answer": "Önceki servis formunu ve varsa değişen parçanın fatura satırını uzmana göster. Mevcut araçtaki sürümle yeni önerinin nasıl eşleştiğini açıklamasını iste.",
+ "check1": "İnceleme raporunu aldım.",
+ "check2": "Motor sürümünü servise doğrulattım.",
+ "check3": "Montaj kalemlerini karşılaştırdım."
+}

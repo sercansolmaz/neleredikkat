@@ -1,0 +1,14 @@
+{
+ "focus": "Satış vaadinin kapsamı ve doğrulama belgeleri",
+ "trial": "Deprem alarmları ilanında dikkatini çeken iddiayı kelimesi kelimesine not al. Ardından aynı modelin üretici kılavuzunda bu ifadenin karşılığını ara. Satıcıdan ürünün hangi hizmeti sunduğunu ve kapsam dışında kalan durumları anlatan yazılı açıklama iste. Belgesi bulunmayan zamanlama vaatlerini satın alma gerekçesi yapma.",
+ "scenario": "Bir apartman adına teklif topluyorsan ortak hizmet bedeliyle daire başına eklenen ücretlerin ayrı gösterilmesini iste. Bireysel abonelikte aynı aileden kaç kişinin hesaba dahil olabildiğini ve adres değişikliğinde yeniden ücret alınıp alınmadığını incele. Teknik uygunluğu bağımsız bir uzmana değerlendirt.",
+ "mistake": "Başka bir model için hazırlanmış raporu satın alacağın sürümün kanıtı kabul etme. Rapordaki cihaz adını, tarihi ve incelemenin kapsamını kontrol et. Belgeyi düzenleyen kuruluşun kendi kayıtlarından doğrulama imkânını sor.",
+ "cost": "Hizmet yenileme ve teknik destek",
+ "value": "Donanım ve ilk kurulum ücretinin yanında takip eden dönemlerdeki hizmet bedelini ayrı öğren. Abonelik sona erdiğinde hangi hizmetlerin devam edeceğini yazılı iste. Teknik destek ziyaretleri için yol ve işçilik tarifesini karşılaştır.",
+ "seller": "Teklifteki tam modelle eşleşen bağımsız değerlendirme raporunu ve devam eden hizmetlerin sözleşme metnini paylaşabilir misiniz?",
+ "question": "Tanıtım videosu ürünleri kıyaslamak için yeterli mi?",
+ "answer": "Bir gösterim yalnızca kayda alınan örneği anlatır. İki ürün için de iddiaların hangi koşullarda değerlendirildiğini gösteren belgeleri iste ve uzman görüşüyle birlikte incele.",
+ "check1": "İddiaları kılavuzla karşılaştırdım.",
+ "check2": "Raporun model kodunu doğruladım.",
+ "check3": "Devam eden ücretleri öğrendim."
+}

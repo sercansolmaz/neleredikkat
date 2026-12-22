@@ -1,0 +1,14 @@
+{
+ "focus": "Perde yerleşimi ve denemede aynı müzik cümlesi",
+ "trial": "Flütler arasında seçim yaparken müzik öğretmenine ders programında kullanacağınız çalgı türünü ve model seçeneklerini sor. Mağazada görevlinin hazırladığı deneme çalgılarında aynı kısa ezgiyi çal. Parmaklarının hangi perdelere doğal biçimde ulaştığını ve hangi geçişlerde elini yeniden konumlandırdığını öğretmeninle gözden geçir.",
+ "scenario": "İlk derslerine hazırlanıyorsan okulun kiralama programında hangi boy ve başlık seçeneklerinin bulunduğunu öğren. Topluluk provalarına düzenli katılıyorsan kendi notalarından alçak ve yüksek ses bölgelerini içeren bir bölüm getir. Farklı ses şiddetlerinde aldığın sonucu aynı odada karşılaştır.",
+ "mistake": "Parlak kaplamadan yola çıkarak ikinci el bir flütün mekanik durumuna karar verme. Son bakım belgesini iste. Satın almadan önce üflemeli çalgılar konusunda deneyimli bir teknisyenden değerlendirme ve gerekirse bakım teklifi al.",
+ "cost": "Kutu, bakım ve deneme bedeli",
+ "value": "Sert kutu ve dış taşıma çantasını ayrı fiyatlandır. Mağazada denediğin başlığın satılan çalgının kendi parçası olduğunu doğrula. İlk kontrol hizmetinin hangi tarihe kadar ücretsiz olduğunu ve servis için kargo ücreti alınıp alınmadığını öğren.",
+ "seller": "Bu çalgının tam model kodunu, perde düzenini ve okul için kiralamadan satın almaya geçiş koşullarını paylaşabilir misiniz?",
+ "question": "Birden çok flüt denerken notları nasıl ayırabilirim?",
+ "answer": "Her çalgıya kısa bir etiket verip denemenin hemen sonunda parmak rahatlığı, ezgi geçişleri ve öğretmeninin duyduğu tınıyı yaz. Son iki adayı ters sırada tekrar dene.",
+ "check1": "Öğretmenimle perde düzenine baktım.",
+ "check2": "Aynı ezgiyi farklı çalgılarda denedim.",
+ "check3": "Teslimde verilecek başlığı doğruladım."
+}

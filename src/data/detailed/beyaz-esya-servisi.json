@@ -1,0 +1,14 @@
+{
+ "focus": "Arıza tespitinden onarım onayına kadar ücretler",
+ "trial": "Beyaz eşya servisi ararken cihazın modelini, ekranda gördüğün uyarıyı ve sorunun ne zaman ortaya çıktığını kaydet. Randevu öncesinde yalnızca inceleme yapılırsa ödeyeceğin tutarı sor. Ardından aynı gün onarım kabul ettiğinde bu bedelin faturaya nasıl yansıyacağını örnek bir teklifle açıklamalarını iste.",
+ "scenario": "Kirada oturduğun evde demirbaş bir makine için servis çağırıyorsan onarım kararını verecek kişiyle teklifin nasıl paylaşılacağını baştan belirle. Kendi cihazın için farklı servisleri değerlendiriyorsan üreticinin yetkili servis listesinde işletmenin tam adını ve şubesini kontrol et.",
+ "mistake": "Telefonda verilen yaklaşık ücretin bütün parçaları içerdiğini düşünme. Arıza tespitinden sonra parça kodu, işçilik ve ek ziyaret bedelinin ayrı göründüğü bir teklif iste. Ek işlem çıkarsa kimin onay vereceğini servis kaydına eklet.",
+ "cost": "Atölyeye taşıma ve ikinci ziyaret",
+ "value": "Yerinde tamamlanamayacak işlerde gidiş dönüş taşımasını kimin üstlendiğini sor. Parçanın beklenmesi gerekiyorsa ikinci ziyaretle ilgili ücretleri öğren. Cihazı kullanamayacağın sürede ihtiyaç duyacağın geçici hizmetlerin bedelini de karşılaştırmana ekle.",
+ "seller": "Onarımı kabul etmezsem keşif ve yol dahil toplam ne öderim, kabul edersem bu tutarın hangi kısmı düşülür?",
+ "question": "Cihaz atölyeye götürülürken teslim formunda neyi kontrol edebilirim?",
+ "answer": "Model ve seri bilgisini cihazla karşılaştır. Birlikte gönderilen raf, tepsi veya hortum gibi ayrılabilir parçaların ve görünen yüzey izlerinin forma yazılmasını iste. Kendi nüshanı sakla.",
+ "check1": "Servisin şube kaydını doğruladım.",
+ "check2": "Onarımsız ziyaret ücretini öğrendim.",
+ "check3": "Ek işlem onayını netleştirdim."
+}

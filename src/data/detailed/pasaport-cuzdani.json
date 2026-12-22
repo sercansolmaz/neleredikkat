@@ -1,0 +1,14 @@
+{
+ "focus": "Pasaportu açmadan çıkarabileceğin cep düzeni",
+ "trial": "Pasaport cüzdanı seçerken kapalı pasaportunun enini, boyunu ve sırt kalınlığını ölç. Aynı boyda birkaç kat kartonla mağazada deneme yap. Fermuarı sonuna kadar açıp belgeyi köşelerini kıvırmadan tek hareketle çıkarabiliyor musun bak. Cüzdanın kapağına kart ekleyince denemeyi tekrarla.",
+ "scenario": "Tek başına kısa aktarmalarda seyahat ediyorsan biniş kartının üstten göründüğü ayrı bir bölme pratik olabilir. Aileyle yola çıkıyorsan her pasaportun kendi cebinde bulunması ve dışarıdan renkli bir ayraçla ayırt edilmesi kontrol sırasında doğru belgeye ulaşmayı kolaylaştırır.",
+ "mistake": "Cep sayısını pasaport kapasitesiyle eşitleme. Bazı bölmeler yalnızca kart boyundadır. Satıcıdan belirtilen sayıda belgeyle dolu cüzdanın yandan fotoğrafını iste. Ortadaki kalem halkası veya bozuk para cebi kapanmayı etkileyebilir.",
+ "cost": "Tek aile cüzdanı ve ayrı kılıflar",
+ "value": "Seyahat grubunun farklı saatlerde hareket ettiği günleri düşün. Belgeleri bölüştürmen gerektiğinde ayrı ince kılıfların toplam fiyatını büyük bir aile düzenleyicisiyle karşılaştır. Her iki çözümün de günlük çantanda kapladığı alanı ölç.",
+ "seller": "Tüm pasaport cepleri doluyken kapalı cüzdanın kalınlığı ve fermuarın net açıklığı nedir?",
+ "question": "Pasaport kapağına geçirilen bir kılıf mı bağımsız cep mi?",
+ "answer": "Belgeyi sık sık kılıfından ayırman gerekiyorsa bağımsız cebi dene. Kapaklı modelde pasaportu çıkarmak için önce diğer kartların boşaltılması gerekip gerekmediğine bak.",
+ "check1": "Kartonla belge kalınlığını canlandırdım.",
+ "check2": "Pasaport gözlerini ayrı saydım.",
+ "check3": "Dolu cüzdanı çantamla karşılaştırdım."
+}

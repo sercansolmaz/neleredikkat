@@ -1,0 +1,14 @@
+{
+ "focus": "Kapalı gövdenin depodan çıkış yolu",
+ "trial": "Katlanır merdiveni saklayacağın dolabın yalnızca yüksekliğini ölçme. Kapı menteşelerinin arasındaki net eni, içeri uzanan rafı ve kapandığında kalan derinliği de yaz. Aynı uzunlukta hafif bir karton şeridi dolaptan çıkarır gibi hareket ettirerek karşı duvarın veya avizenin dönüşü engelleyip engellemeyeceğini gör.",
+ "scenario": "Merdiveni her kullanımda dar bir kilerden çıkaracaksan kapalı haldeki kalınlık ve taşıma ağırlığı öne çıkar. Yer sıkıntısı bulunmayan bir depoda ise hangi iş için tasarlandığı ve açık konumdaki taban ölçüsü daha belirleyici olabilir. İşin gerektirdiği erişimi satıcıya tarif et ve üreticinin belirttiği kullanım sınırlarına uygunluğu uzmanla doğrula.",
+ "mistake": "İlanlardaki toplam boy, platform yüksekliği ve erişim yüksekliği farklı ölçüler olabilir. Aynı isimle verilmeyen iki değeri yan yana getirerek karar verme. Teknik çizimde her ölçünün başlangıç ve bitiş noktasını ara.",
+ "cost": "Teslimat ve üretici onaylı yedekler",
+ "value": "Uzun paketlerin tesliminde bina kapısı ile daire kapısı arasında ücret farkı olup olmadığını öğren. Yıpranabilecek ayak parçaları için üreticinin satış sonrası destek verdiği modeli ve servis noktasını sor. Belgelenemeyen bir uyum varsayımı üzerine yedek parça bütçesi kurma.",
+ "seller": "Kapalı ölçüye dışarı taşan kilitler ve ayak uçları dahil mi, açık konumun taban ölçüsünü de paylaşabilir misiniz?",
+ "question": "Fotoğrafta aynı basamak sayısına sahip modeller neden farklı boyda görünüyor?",
+ "answer": "Üst tutamağın uzunluğu, gövdenin biçimi ve platformun sayım şekli değişebilir. İki modelin üretici çiziminde aynı referans noktalarını bulup karşılaştır. Basamak sayısından hareketle kullanılabilir yüksekliği kendin tahmin etme.",
+ "check1": "Dolap ağzını ve dönüş mesafesini ölçtüm.",
+ "check2": "Kapalı boy ile platform yüksekliğini ayrı yazdım.",
+ "check3": "Kullanım amacı ve üretici sınırlarını kontrol ettim."
+}

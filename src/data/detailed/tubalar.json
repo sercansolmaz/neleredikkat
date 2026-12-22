@@ -1,0 +1,14 @@
+{
+ "focus": "Çalgının oturuşu ve topluluğun istediği ses düzeni",
+ "trial": "Tubaları denemeye gitmeden önce birlikte çalacağın topluluğun şefinden örnek bir parti iste. Öğretmeninle hangi akorttaki çalgıların ders programına ve elindeki notalara uygun olduğunu konuş. Mağazaya bu listeyi götürerek boyutları birbirine benzeyen modelleri doğru grupta karşılaştır.",
+ "scenario": "Provalara toplu taşımayla gidiyorsan kılıfın içindeki çalgıyla birlikte toplam ağırlığını ve omuz askılarının yerini incele. Prova salonunda kalan bir çalgı içinse kendi sandalye yüksekliğinde oturduğunda ağızlığın geldiği konumu ve elinin düğmelere rahat uzanmasını öğretmeninle değerlendir.",
+ "mistake": "Katalogdaki boy sınıfını tek başına gövde ölçüsü olarak kullanma. Kalak çapını, toplam yüksekliği ve taşıma kutusunun en geniş noktasını ayrı ayrı iste. Özellikle okul dolabının kapı açıklığını iç hacimden ayrı ölç.",
+ "cost": "Taşıma kutusu ve atölye bakımı",
+ "value": "İkinci el bir tuba için üflemeli çalgı atölyesinden durum değerlendirmesi iste. İlk bakım bedelini, ihtiyaç duyacağın ağızlığı ve uygun kutuyu ekleyerek kiralık okul çalgısının dönemlik ücretiyle karşılaştır.",
+ "seller": "Bu modelin kendi kutusuyla toplam ağırlığını ve yakın çevrede bakım hizmeti veren atölyeyi paylaşabilir misiniz?",
+ "question": "İki çalgıyı dinlerken nasıl daha tutarlı bir karşılaştırma yaparım?",
+ "answer": "Aynı salonda aynı müzisyenden kısa bir parçayı iki çalgıyla da çalmasını rica et. Dinleme yerini değiştirmeden hem yumuşak hem güçlü bölümleri dinle.",
+ "check1": "Şefimden örnek parti aldım.",
+ "check2": "Ağızlık konumunu oturarak değerlendirdim.",
+ "check3": "Kutunun en geniş yerini ölçtüm."
+}

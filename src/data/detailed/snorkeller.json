@@ -1,0 +1,14 @@
+{
+ "focus": "Ağızlık boyu ve maske kayışına bağlantı",
+ "trial": "Şnorkeller arasında seçim yapmaya mevcut maskenin kayış genişliğini ölçerek başla. Adayın klipsini yandan gösteren bir çizim iste. Kayışın geçtiği boşluğu, klipsin boru üzerinde ayarlanabildiği mesafeyi ve ağızlığın değiştirilebilir kısmını belirle. Mağazada kendi maskenle bağlantıyı görevliye kontrol ettir.",
+ "scenario": "Seyahatte az yer kaplayacak bir seçenek arıyorsan ürünün üretici tarafından gösterilen taşıma biçimini ve kutudaki kapalı boyunu incele. Düzenli eğitimlerde kullanacaksan eğitmenin önerdiği şnorkel tipini ve ağızlık ölçüsünü not et. Açıklamada belirtilen kullanım amacının ders içeriğinle örtüştüğünü doğrula.",
+ "mistake": "Maske ve paletle aynı renkte satılan bir setin her parçası sana uygun olmayabilir. Şnorkelin beden bilgisini ve ağızlık şekillerini ayrı incele. Ağız temaslı bir ürün için kişiye özel deneme imkânı ve ambalaj açıldığında geçerli değişim koşullarını önceden sor.",
+ "cost": "Yedek ağızlık ve maske klipsi",
+ "value": "Aynı seri için satılan ağızlıkların boy seçeneklerini ve bağlantı kodlarını bul. Klips kaybolduğunda tek başına alınabiliyorsa fiyatını öğren. Saklama kutusunu ve üreticinin bakım için belirttiği malzemeleri de hesaba kat.",
+ "seller": "Maskemin kayış genişliğine uygun klipsin açıklığını ve bu modele ait ağızlık seçeneklerini gösterebilir misiniz?",
+ "question": "İki benzer modelin alt bölümleri neden farklı görünüyor?",
+ "answer": "Üreticinin parça çiziminde esnek bağlantı ve ağızlık bölümlerini ayrı incele. Hangi biçimin eğitimine uygun olduğunu kendi maskenle birlikte eğitmenine danış.",
+ "check1": "Maske kayışını ölçtüm.",
+ "check2": "Ağızlık boyunu eğitmenime danıştım.",
+ "check3": "Klipse ait kodu kaydettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük porsiyon, tane ölçüsü ve teslim sıklığı",
+ "trial": "Köpek maması alırken veterinerinin köpeğin için önerdiği özellikleri ve günlük porsiyon bilgisini not et. Seçtiğin ürünün yaşam evresi, tam adı ve içerik etiketini kontrol et. Aynı seri içinde birden fazla tane boyutu varsa üreticiden cetvel yanında çekilmiş güncel bir örnek görseli iste.",
+ "scenario": "Tek köpeğin için büyük bir çuval düşünüyorsan net miktarı günlük tüketimle karşılaştır. Paketin açıldıktan sonra saklanması için verilen koşullara evinde yer olup olmadığını incele. Farklı ihtiyaçları olan birkaç köpekle yaşıyorsan paketleri ve her birinin tüketim süresini ayrı hesapla.",
+ "mistake": "Ambalajdaki ırk görseline bakarak tanenin boyunu veya ürünün köpeğine uygunluğunu belirleme. Ürün kodu ile etiketin ön ve arka yüzlerini karşılaştır. Tarif değişmişse eski paketin kaydını veterinerine gösterip değişikliği değerlendir.",
+ "cost": "Günlük maliyet ve abonelik aralığı",
+ "value": "Paketin kaç gün yeteceğini hesapladıktan sonra kargo dahil tutarı bu süreye böl. Abonelik düşünüyorsan teslimler arasında kalan günleri ve siparişi erteleyebilme koşullarını öğren. Yalnızca ilk çuvala verilen indirimi sonraki alımlardan ayır.",
+ "seller": "Gönderilecek ürünün tane ölçüsünü, üretici etiketini ve partiye ait tarih bilgisini paylaşabilir misiniz?",
+ "question": "Saklama yeri için hangi ölçüler gerekli?",
+ "answer": "Dolu paketin taban genişliğini ve kapalı yüksekliğini iste. Üreticinin saklama talimatını dikkate alarak paketi açıp tekrar kapatabileceğin boşluğu ve erişimi kontrol et.",
+ "check1": "Günlük porsiyonu veterinerimle belirledim.",
+ "check2": "Tane boyunu görselde karşılaştırdım.",
+ "check3": "Teslim aralığını tüketimle eşleştirdim."
+}

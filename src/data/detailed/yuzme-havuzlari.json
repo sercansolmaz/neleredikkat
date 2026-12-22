@@ -1,0 +1,14 @@
+{
+ "focus": "Kurulum alanı ve sezon boyunca bakım hizmetleri",
+ "trial": "Yüzme havuzları için firma keşfine hazırlanırken kullanmak istediğin alanın krokisini çıkar. Bahçe girişini, zemin özelliklerini ve çevredeki sabit yapıları ekle. Katalogdaki su alanından ayrı olarak taşıyıcılar ve teknik donanımla birlikte gereken toplam alanı sor. Projenin uygunluğunu ilgili uzmanlara yerinde değerlendirt.",
+ "scenario": "Sezon sonunda toplanacak bir model düşünüyorsan profesyonel söküm ve kuru saklama hizmeti için ayrı teklif iste. Kalıcı bir havuzda ise teknik bölümün yeri, bakım ekibinin erişimi ve mevsim geçişlerindeki hizmet programı önem kazanır. İlgili yerel koşulları ve gerekli izinleri yetkili mercilerle doğrula.",
+ "mistake": "Bahçenin boş bölümünü sadece havuzun nominal eni ve boyuyla karşılaştırma. Keşif ekibinden çevre düzeni, erişim ve güvenlik gereksinimlerini de içeren çizim iste. Çocukların bulunacağı bir alanda uzman güvenlik değerlendirmesini teklifin başında ele al.",
+ "cost": "İlk teslim ve işletme bütçesi",
+ "value": "Zemin hazırlığı, nakliye, kurulum ve teknik teslimi ayır. Sezon için bakım hizmeti, tüketim tahminleri ve değişecek parçaların maliyetini öğren. Teklifleri aynı çalışma dönemi üzerinden kıyasla. İlk yıl ile sonraki yılları ayrı hesapla.",
+ "seller": "Ürün bedelinin dışında kalan saha işlerini ve sezon içinde bakım ekibinin ziyaret takvimini paylaşabilir misiniz?",
+ "question": "Tanıtım fotoğrafındaki görünümü nasıl bütçelerim?",
+ "answer": "Basamak, çevre kaplaması ve peyzaj gibi öğeleri görsel üzerinde işaretle. Firma temsilcisinden bunların hangilerinin teslim çiziminde ve toplam fiyatta bulunduğunu ayrı belirtmesini iste.",
+ "check1": "Keşif için kroki hazırladım.",
+ "check2": "Toplam kurulum alanını öğrendim.",
+ "check3": "Sezon hizmetlerini listeledim."
+}

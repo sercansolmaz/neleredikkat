@@ -1,9 +1,13 @@
+import {quick,library} from './catalog';
+import {departments} from '@/data/departments';
+import {GIFT_GROUPS,giftId} from '@/data/giftGuide';
+import { POSTS, postUrl } from '@/data/posts';
 import { Guide } from '@/types/guide';
 import { GUIDES } from '@/data/guides';
 import { DECISION_HUBS } from '@/data/hubs';
 import { DECISION_JOURNEYS } from '@/data/journeys';
 
-export type DecisionSearchType = 'guide' | 'tool' | 'hub' | 'journey';
+export type DecisionSearchType = 'guide' | 'tool' | 'hub' | 'journey' | 'post';
 
 export interface DecisionSearchResult {
   type: DecisionSearchType;
@@ -61,39 +65,12 @@ function alternatives(token: string): string[] {
   return SYNONYM_GROUPS.find(items => items.includes(token)) || [token];
 }
 
-function entityHaystack(entity: Omit<DecisionSearchResult, 'score'>): string {
-  return normalizeTurkish([entity.title, entity.description, entity.category || '', ...entity.aliases].join(' '));
-}
-
-function rank(entity: Omit<DecisionSearchResult, 'score'>, query: string): number | null {
-  const normalizedQuery = normalizeTurkish(query);
-  const tokens = tokenize(query);
-  if (!normalizedQuery || tokens.length === 0) return null;
-
-  const title = normalizeTurkish(entity.title);
-  const titleTokens = title.split(' ');
-  const aliases = entity.aliases.map(normalizeTurkish);
-  const haystack = entityHaystack(entity);
-  if (!tokens.every(token => alternatives(token).some(alt => haystack.includes(alt)))) return null;
-
-  let score = tokens.reduce((total, token) => {
-    const variants = alternatives(token);
-    if (variants.some(alt => titleTokens.includes(alt))) return total + 12;
-    if (variants.some(alt => title.includes(alt))) return total + 8;
-    if (variants.some(alt => aliases.some(alias => alias.includes(alt)))) return total + 5;
-    return total + 1;
-  }, 0);
-
-  if (title === normalizedQuery) score += 100;
-  else if (title.includes(normalizedQuery)) score += 40;
-  if (aliases.some(alias => alias === normalizedQuery)) score += 50;
-  if (entity.type === 'hub') score += 4;
-  if (entity.type === 'tool') score += 3;
-  return score;
-}
-
 const SEARCH_ENTITIES: Omit<DecisionSearchResult, 'score'>[] = [
-  ...GUIDES.map(guide => ({
+  ...POSTS.map(p=>({
+    type:'post' as const,title:p.title,description:p.description,href:postUrl(p),
+    aliases:['blog',p.topic,p.slug.replaceAll('-',' ')]
+  })),
+  ...GUIDES.filter(g=>g.status==='published').map(guide => ({
     type: 'guide' as const,
     title: guide.shortTitle,
     description: guide.description,
@@ -119,15 +96,71 @@ const SEARCH_ENTITIES: Omit<DecisionSearchResult, 'score'>[] = [
   ...TOOLS
 ];
 
-export function searchDecisionContent(query: string, limit = 12): DecisionSearchResult[] {
-  return SEARCH_ENTITIES
-    .map(entity => ({ entity, score: rank(entity, query) }))
-    .filter((item): item is { entity: Omit<DecisionSearchResult, 'score'>; score: number } => item.score !== null)
-    .sort((a, b) => b.score - a.score || a.entity.title.localeCompare(b.entity.title, 'tr-TR'))
-    .slice(0, limit)
-    .map(({ entity, score }) => ({ ...entity, score }));
+type Entry=Omit<DecisionSearchResult,'score'>;
+const pathFor=(slug:string)=> {
+ const guide=GUIDES.find(g=>g.status==='published'&&g.slug===slug);
+ return guide ? '/'+guide.categorySlug+'/'+guide.slug+'/' : '';
+};
+const extra:Entry[]=[
+ ...library.map(([slug,title,description]):Entry=>({type:'tool',title,description,href:'/'+slug+'/',aliases:[slug]})),
+ ...departments.flatMap(d=>[d.name,...d.groups.map(g=>g.title)].map((title):Entry=>({
+   type:'hub',title,description:d.name+' bölümündeki rehberleri incele.',href:'/kategoriler/#'+d.id,aliases:[title.replace(/ ve /g,' ')]
+ }))),
+ ...GIFT_GROUPS.flatMap(d=>d.ideas.map((i):Entry=>({
+  type:i.guideSlug?'guide':'tool', title:i.name,description:i.checkTip,
+  aliases:[i.name.replace('Masa tipi ',''),i.name.replace('Klipli ',''),i.name.replace('Katlanır ',''),i.name.replace('Dijital ',''),i.name.replace('Gitar ','')],
+  href:i.guideSlug ? pathFor(i.guideSlug) : '/hediye-rehberi/#'+giftId(i.name)
+ }))),
+ ...quick.map((q):Entry=>({title:q.name,description:q.topic+(q.expanded||q.written?' · Ayrıntılı seçim rehberi':' · Uygulamalı seçim rehberi'),href:q.href,type:'guide',aliases:[]})),
+ ...Array.from(new Set(quick.map(q=>q.topic)),(title):Entry=>({title,type:'hub',href:'/rehberler/?konu='+encodeURIComponent(title),description:'Seçim rehberleri',aliases:[]})),
+];
+const lexicon:Record<string,string[]>={
+ 'gitar':['Klasik gitar','Akustik gitar','Elektro gitar'], 'piyano':['Dijital piyano'],
+ 'gimbal':['Telefon gimbalı','Kamera gimbalı'],'sd kart':['Video hafıza kartı','Hafıza kartı'],
+ 'sarj aleti':['Telefon şarj adaptörü'],'matkap':['Şarjlı matkap'],'tuner':['Klipli akort cihazı'],
+ 'mikrofon standi':['Bom kollu mikrofon sehpası'],'oyuncu mouse':['Oyuncu faresi'],'mouse':['Kablosuz fare','Oyuncu faresi'],'synthesizer':['Müzik prodüksiyon klavyesi'],
+ 'sac sekillendirici':['Saç düzleştirici'],'akilli ev':['Akıllı priz','Akıllı ampul'],
+ 'gunluk':['Ajanda'],'blender':['Blender seti'],'wireless mikrofon':['Kablosuz mikrofon']
+};
+const prepared=[...SEARCH_ENTITIES,...extra].map(entity=>{
+ const title=normalizeTurkish(entity.title);
+ const bare=title.replace(/ (alirken|secerken|kiralarken|yaptirirken)$/,'');
+ const aliases=[...entity.aliases.map(normalizeTurkish),...Object.keys(lexicon).filter(k=>lexicon[k].some(n=>normalizeTurkish(n)===bare))];
+ return {entity,title,bare,aliases,hay:[title,...aliases,normalizeTurkish(entity.description),normalizeTurkish(entity.category||'')].join(' ')};
+});
+const exact=new Map<string,typeof prepared>();
+for(const item of prepared){
+ for(const value of new Set([item.title,item.bare,...item.aliases])){
+  if(!value)continue;
+  if(!exact.has(value))exact.set(value,[]);
+  exact.get(value)!.push(item)
+ }
+}
+export function searchDecisionContent(query:string,limit=12):DecisionSearchResult[]{
+ const q=normalizeTurkish(query);
+ if(!q)return [];
+ const tokens=tokenize(q).filter(w=>!['ve','ile','icin'].includes(w)).map(alternatives);
+ const hits=new Map<string,DecisionSearchResult>();
+ function consider(item:typeof prepared[number],match:boolean){
+   const {entity,title,bare,aliases,hay}=item;
+   if(!match&&(!tokens.length||!tokens.every(variants=>variants.some(v=>hay.includes(v)))))return;
+   let score=bare===q||title===q?200:aliases.includes(q)?155:title.startsWith(q)?115:title.includes(q)?85:0;
+   if(entity.guide)score+=12;
+   if(entity.type==='hub'&&title===q)score+=25;
+   if(entity.href.startsWith('/rehberler/')&&bare===q)score+=4;
+   for(const variants of tokens)if(variants.some(t=>title.split(' ').includes(t)))score+=9;
+   if((hits.get(entity.href)?.score??-1)<score)hits.set(entity.href,{...entity,score})
+ }
+ for(const e of exact.get(q)??[])consider(e,true);
+ for(const e of prepared)consider(e,false);
+ return [...hits.values()].sort((a,b)=>b.score-a.score||a.title.localeCompare(b.title,'tr')).slice(0,limit);
 }
 
+export function recordChoice(href:string){
+ const route=href.split('#')[0];
+ if(!/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(route)||route.startsWith('/blog/'))return;
+ fetch('/api/popular',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({route}),keepalive:true}).catch(()=>{});
+}
 /** Geriye dönük rehber arama API'si. */
 export function searchGuides(query: string): SearchResult[] {
   return searchDecisionContent(query)

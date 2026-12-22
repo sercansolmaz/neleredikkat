@@ -1,0 +1,14 @@
+{
+ "focus": "Ders süresi içinde sana kalan konuşma payı",
+ "trial": "Yabancı dil konuşma platformu için deneme dersine küçük bir hedefle gir. Örneğin bir otel rezervasyonundaki değişikliği anlatmayı seç. Ders boyunca kendi konuştuğun, eğitmeni dinlediğin ve bağlantı için beklediğin süreleri kabaca ayır. Sonunda aynı durumu daha rahat anlatıp anlatamadığını değerlendir.",
+ "scenario": "İş görüşmesine hazırlanıyorsan aynı eğitmenle birkaç oturum ayarlayabilmek ve cevaplarınla ilgili yazılı not almak önemli olabilir. Farklı aksanlara alışmak istiyorsan aynı konuyu birkaç konuşmacıyla çalışabileceğin bir planı seç. Gerçekte ders alacağın akşamların takvimini açarak boş saatleri incele.",
+ "mistake": "Grup dersinin ilan edilen toplam süresini kişisel konuşma süresi kabul etme. Katılımcı sayısını, ikili çalışmaya ayrılan zamanı ve eğitmenin herkese nasıl dönüş yaptığını sor. Denemenin özel ders, aboneliğin grup dersi olup olmadığını kontrol et.",
+ "cost": "Kullanılmayan dakika ve ders iptali",
+ "value": "Yalnızca katılabileceğin dersleri bir aylık takvime yerleştir. Resmî tatil veya vardiya değişiminde kullanamadığın hakların devredilip devredilmediğini öğren. Paket bedelini denemede tahmin ettiğin toplam aktif konuşma dakikasına böl.",
+ "seller": "Dersi eğitmen iptal ederse aynı hafta yeni saat bulamazsam hakkım nasıl geri veriliyor?",
+ "question": "Düzeltmeleri ders sırasında mı sonrasında mı istemeliyim?",
+ "answer": "Akıcılık çalışırken sık kesilmek seni zorluyorsa eğitmenden örnekleri ders sonuna saklamasını iste. Telaffuz çalıştığın bölümde anlık geri bildirimi deneyerek iki yaklaşımı karşılaştır.",
+ "check1": "Denemede konuştuğum süreyi ölçtüm.",
+ "check2": "Akşam takvimindeki boşluklara baktım.",
+ "check3": "İptal durumunda haklarımı öğrendim."
+}

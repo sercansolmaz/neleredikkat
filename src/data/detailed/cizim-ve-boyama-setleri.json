@@ -1,0 +1,14 @@
+{
+ "focus": "Renk çeşitliliği ve tek tek yenilenebilen malzemeler",
+ "trial": "Çizim ve boyama setleri incelerken kutudaki toplam parça sayısını kalem, boya, fırça, kâğıt ve diğer aksesuarlar olarak ayır. Sık çizdiğin bir konuyu seçip ihtiyaç duyduğun tonları bir kenara yaz. Üreticinin renk kartında bu tonları bul. Aynı rengin farklı malzemelerde tekrarlandığı yerleri işaretle.",
+ "scenario": "Defterde şehir eskizleri çiziyorsan en açık griyle en koyu tonu kullanarak ince çizgi ve küçük bir gölge denemesi yap. Büyük yüzey boyayacaksan kutudan çıkan fırçanın enini ve boya miktarını incele. Kendi kullandığın kâğıtta birkaç kat uygulandığında dokunun nasıl göründüğüne bak.",
+ "mistake": "Renk kartındaki baskıyla boyanın kâğıt üzerinde kurumuş tonunu birebir kabul etme. Satıcıdan gerçek malzemeyle hazırlanmış bir deneme sayfası iste. Sarı ve açık mavi gibi açık renklerin beyaz ve renkli kâğıt üzerindeki görünümünü karşılaştır.",
+ "cost": "Yedek kalem ve kâğıt gideri",
+ "value": "En hızlı tüketeceğin koyu çizim kaleminin veya ana renk boyanın tekil satış kodunu öğren. Kutuyla verilen kâğıt türünün tekniğine uygunluğunu kontrol et. Yeni blok, yedek fırça ve taşıma dosyasını toplam bedeline ekle.",
+ "seller": "Kutudaki her malzeme türünün ayrı renk listesini ve tek başına satılan tonların kodlarını paylaşabilir misiniz?",
+ "question": "Taşınabilir bir setin kullanımını nasıl denemeliyim?",
+ "answer": "Kutuyu defterinin yanında tamamen açıp masada kalan çizim alanını ölç. Kalemleri yuvalarından tek elle çıkarabildiğini ve kapandığında yerlerinde kaldıklarını kontrol et.",
+ "check1": "Malzemeleri türlerine ayırdım.",
+ "check2": "Kendi kâğıdımda tonları denedim.",
+ "check3": "Tekli satılan renkleri buldum."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Katlı sap ve gömlek yakasına erişen taban",
+ "trial": "Seyahat tipi ütü bakarken valizindeki boş bölümün derinliğini ve genişliğini ölç. Ürünün sapı kapalıyken kablosuyla birlikte çantaya yerleştiği görünüşü iste. Mağazada soğuk teşhir modelini kavrayıp sapın eline oturduğu açıyı ve tabanın ucunun gömlek düğmeleri arasına sığıp sığmadığını incele.",
+ "scenario": "Kısa iş seyahatinde yalnızca yaka ve manşet düzeltmeyi planlıyorsan dar uç ve düşük paket ağırlığı öncelikli olabilir. Birkaç gömleği art arda hazırlayacaksan su haznesinin kullanılabilir hacmini, dolum yöntemini ve üreticinin belirttiği çalışma özelliklerini değerlendir. Konaklama yerinin ütü hizmetini de öğren.",
+ "mistake": "Üzerinde seyahat ifadesi bulunmasını her ülkedeki elektrik sistemiyle uygunluk sayma. Ürün etiketindeki bilgiyi gideceğin yerdeki koşullarla karşılaştırması için üretici desteğine danış. Uygunluğu belirsiz bir ürünü sipariş etme.",
+ "cost": "Kılıf ve konaklama hizmeti",
+ "value": "Kutunun ağırlığıyla cihazın kablo dahil taşıma ağırlığını ayrı öğren. Uyumlu kılıfın maliyetini ve bagajında kaplayacağı alanı düşün. Yılda yalnızca birkaç gömlek için kullanacaksan otelin parça başına ütü bedelini sor.",
+ "seller": "Sap kapalıyken tabandan en yüksek noktaya ölçüyü ve tabanın düz yüzey genişliğini paylaşabilir misiniz?",
+ "question": "Katlanır sapın rahatlığını mağazada nasıl anlayabilirim?",
+ "answer": "Görevliden sapı kullanım konumunda göstermesini iste. Elini yerleştirdiğinde ayar düğmelerine istemeden dokunup dokunmadığına ve kablonun bileğinin hangi tarafında kaldığına bak.",
+ "check1": "Valizimdeki boşluğu ölçtüm.",
+ "check2": "Soğuk örneğin sapını denedim.",
+ "check3": "Elektrik uyumunu üreticiye sordum."
+}

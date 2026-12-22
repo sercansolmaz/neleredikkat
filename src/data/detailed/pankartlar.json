@@ -1,0 +1,14 @@
+{
+ "focus": "Gerçek okuma mesafesi ve bitmiş baskı boyu",
+ "trial": "Pankartlar için baskıdan önce metnin en uzun satırını gerçek harf yüksekliğinde birkaç kâğıda bölerek yazdır. İzin verilen alanda hedeflediğin okuma mesafesinden kontrol et. Bir kişiden kısa bir bakışta ne okuduğunu söylemesini iste. Tarih ve yer gibi ayrıntıların da seçilebildiğini gör.",
+ "scenario": "Kapalı bir salonda sahne arkasına asılacak tasarımda kürsü, konuşmacı ve kamera kadrajının kapatacağı alanları fotoğraf üzerinde işaretle. Açık bir etkinlikte kullanılacak ürünün malzeme ve montaj gereksinimlerini mekân sorumlusu ve profesyonel kurulum firmasıyla değerlendir. Bitmiş boyu onlara yazılı teyit ettir.",
+ "mistake": "Tasarım dosyasının kenarına kadar yazı yerleştirmeden önce baskıcının kıvırma, dikiş ve bağlantı paylarını gösteren şablonunu iste. Renk ve yazı kontrolünü son dosya üzerinden yap. Önizlemede satır atlamış sözcükleri ve Türkçe karakterleri tek tek oku.",
+ "cost": "Prova baskı ve teslim biçimi",
+ "value": "Tekrar kullanılacak bir pankart için rulo taşıma ve saklama maliyetini öğren. Katlı gönderimin yüzeyde bırakabileceği izlere dair örnek iste. Fiyata tasarım düzenlemesi, prova ve alanda kurulumun girip girmediğini kontrol et.",
+ "seller": "Ölçüsü bitmiş ürüne ait olan çizimi ve kenar işlemlerinden sonra yazıya kalan alanı paylaşabilir misiniz?",
+ "question": "Uzaktan okunmayan bir tasarımı nasıl sadeleştirebilirim?",
+ "answer": "Ana mesajı tek satırda deneyip daha az önemli bilgileri küçültmeden önce kısalt. Aynı mesafeden ikinci bir okuma denemesi yap ve karışan harfleri not et.",
+ "check1": "Harfleri gerçek ölçüde bastım.",
+ "check2": "Kadrajda kalan alanı işaretledim.",
+ "check3": "Kenar paylarını doğruladım."
+}

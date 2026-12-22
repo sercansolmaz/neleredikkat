@@ -58,11 +58,11 @@ export const CATEGORIES: Category[] = [
   {
     id: 'hobi',
     slug: 'hobi',
-    name: 'Hobi',
-    description: 'Koleksiyon, kutu oyunları, el sanatları ve hobi gereçleri.',
+    name: 'Kitap, Hobi ve Ofis',
+    description: 'Kitap, kutu oyunu, yapboz ve ofis malzemeleri.',
     iconName: 'Gamepad2',
     color: 'indigo',
-    popularTopics: ['Kutu oyunu alırken', 'Drone alırken', 'Fotoğraf makinesi alırken']
+    popularTopics: ['Kutu oyunu alırken', 'Ajanda alırken', 'Basılı kitap alırken']
   },
   {
     id: 'seyahat',
@@ -90,7 +90,31 @@ export const CATEGORIES: Category[] = [
     iconName: 'Mic',
     color: 'orange',
     popularTopics: ['Mikrofon alırken', 'Ses kartı alırken', 'Referans kulaklığı alırken']
-  }
+  },
+{
+  "id": "kisisel-bakim",
+  "slug": "kisisel-bakim",
+  "name": "Kişisel Bakım",
+  "description": "Saç kurutma, sakal şekillendirme ve kişisel bakım cihazlarında başlık ve aksesuar seçimi.",
+  "iconName": "Sparkles",
+  "color": "teal",
+  "popularTopics": [
+    "Saç kurutma makinesi",
+    "Tıraş makinesi"
+  ]
+},
+{
+  "id": "evcil-hayvan",
+  "slug": "evcil-hayvan",
+  "name": "Evcil Hayvan",
+  "description": "Kedi ve köpekler için yatak, tırmalama yüzeyi ve ev düzeni.",
+  "iconName": "PawPrint",
+  "color": "teal",
+  "popularTopics": [
+    "Köpek yatağı",
+    "Kedi tırmalama tahtası"
+  ]
+}
 ];
 
 export function getCategoryBySlug(slug: string): Category | undefined {

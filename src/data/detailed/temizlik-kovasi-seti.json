@@ -1,0 +1,14 @@
+{
+ "focus": "Paspas başlığının sıkma bölümüne oturuşu",
+ "trial": "Temizlik kovası seti alırken mevcut paspasını kullanmayı düşünüyorsan başlığın enini, kalınlığını ve sapa bağlandığı parçayı ölç. Adayın süzgeç veya sıkma yuvasının iç ölçülerini öğren. Mağazada görevlinin boş kova üzerinde başlığı yerleştirmesini izle. Başlığın kenarlarının hazneye takılmadan hareket edebildiğini kontrol et.",
+ "scenario": "Sık sık oda değiştiriyorsan taşıma sapının kovayı hangi yönde tuttuğunu ve tekerleklerle oluşan genişliği ölç. Temiz ve kullanılmış suyu ayıran bir modelde ise her bölmenin tek başına nasıl boşaltıldığını incele. Lavabonun altındaki boşluğa kovanın hangi açıda sığdığını değerlendir.",
+ "mistake": "Kutudaki toplam litre değerinden tek yıkama bölmesinin kapasitesini çıkarmak yanıltıcıdır. Aparatlar yerindeyken kullanılabilen seviyeyi çizimde bul. Satıcıdan katlanır veya teleskopik sapın açık boyunu ve saklarken çıkarmak gereken parçaları göstermesini iste.",
+ "cost": "Yedek paspas ve sıkma aparatı",
+ "value": "Bir paket yedek bezde kendi başlığına uygun kaç parça olduğunu öğren. Sıkma bölümünün kovanın tamamından ayrı yenilenip yenilenmediğine bak. Döner sistemlerde sapla başlığın satış kodlarını kaydedip setin yenileme maliyetini çıkar.",
+ "seller": "Elimdeki başlığın bu sıkma bölümüne uygunluğunu doğrulayabilir ve aparat takılı dolum çizgisini gösterebilir misiniz?",
+ "question": "Dar banyoda paspasla kovayı birlikte saklayabilir miyim?",
+ "answer": "Sapın sabitlendiği yerle duvara en uzak çıkıntıyı ölçtür. Süpürgelik ve lavabo borularını da hesaba katarak dolap içini kontrol et.",
+ "check1": "Paspas başlığımı ölçtüm.",
+ "check2": "Sıkma yuvasını yerinde gördüm.",
+ "check3": "Bölmelerin kapasitelerini ayırdım."
+}

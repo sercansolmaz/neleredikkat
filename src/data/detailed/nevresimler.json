@@ -1,0 +1,14 @@
+{
+ "focus": "Yorganın dört köşesi ve kapanış biçimi",
+ "trial": "Nevresimler arasında beden seçmeden önce yorganını düz bir yüzeye ser. Kenarlarını çekiştirmeden enini ve boyunu iki ayrı noktadan ölç. Etiketteki değerlerle karşılaştır. Beğendiğin nevresimin ölçü çiziminde dekoratif kenarların ve kapanış payının iç hacme katılıp katılmadığını sor. Yorganın köşelerinde bağlantı halkası olup olmadığına bak.",
+ "scenario": "Tek başına büyük yorganı kılıfa geçiriyorsan alt açıklığın genişliğini ve içeride bağcık bulunup bulunmadığını incele. Sık değiştirdiğin bir misafir odası için düşünüyorsan benzer renklerdeki farklı bedenleri ayırmana yardımcı olacak iç etiketleri kontrol et. Yastık kılıflarının adetlerini ve kapak yönünü not et.",
+ "mistake": "Çift kişilik ifadesiyle sipariş vermek yatağın genişliği ile yorganın boyutunu karıştırmaya yol açabilir. Paket üzerinde nevresim, çarşaf ve yastık kılıfı için yazılan ölçüleri ayrı oku. Lastikli çarşaf varsa yatağın yüksekliğini de hesaba kat.",
+ "cost": "Tek nevresim ve takım içeriği",
+ "value": "Elindeki çarşafı kullanacaksan tek nevresimle tam takımın bedelini karşılaştır. Yıkama ve kurutma talimatlarının evindeki programa uygunluğuna bak. Desenli yüzeyle arka yüzün kumaş bileşimini ve ilave yastık kılıfı fiyatını sor.",
+ "seller": "Alt açıklığın net genişliğini, köşe bağlarını ve dekoratif şerit hariç iç ölçüleri öğrenebilir miyim?",
+ "question": "Kumaşın hissini internetten nasıl değerlendirebilirim?",
+ "answer": "Aynı koleksiyondan küçük bir kumaş numunesi veya mağazadaki yıkanmış teşhir örneğini sor. Dokuma yüzeyini ve elde bıraktığı hissi kendi nevresiminle karşılaştır.",
+ "check1": "Yorganı düz zeminde ölçtüm.",
+ "check2": "Köşe bağlarını karşılaştırdım.",
+ "check3": "Kılıf adetlerini paketten doğruladım."
+}

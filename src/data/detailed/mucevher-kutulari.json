@@ -1,0 +1,14 @@
+{
+ "focus": "Bölmelerin iç yüksekliği ve zincir askısı",
+ "trial": "Mücevher kutuları arasından seçim yaparken takılarını bir bezin üzerinde türlerine göre ayır. En yüksek yüzüğün taşla birlikte boyunu, geniş bileziğinin çapını ve sık kullandığın kolyenin açık uzunluğunu ölç. Çekmeceler kapalıyken iç bölmelerde kalan net yüksekliği satıcıdan iste.",
+ "scenario": "Her sabah aynı birkaç parçayı kullanıyorsan kapağı açtığında doğrudan ulaşabileceğin bölümler daha pratik olabilir. Günlere göre farklı kombinler hazırlıyorsan bölücüleri çıkarılabilen tepsilerle yüzük ve küpeleri birlikte düzenlemeyi düşün. Uzun zincirler için askıyla alt cep arasındaki mesafeyi kontrol et.",
+ "mistake": "Kapağın içindeki aynayı veya kolye askısını boş alan sayma. Kutu kapandığında yüksek taşların üstüne denk gelebilir. Teşhirde kendi takıların yerine aynı boyutta kâğıttan bir örnek kullanarak kapanma payını incele.",
+ "cost": "Yedek iç tepsi ve seyahat modülü",
+ "value": "Küçük kutunun ana gövdeden ayrılabilmesi sık seyahatte ikinci bir düzenleyici ihtiyacını azaltabilir. Takı sayın artarsa aynı seriye özel tepsilerin fiyatını öğren. Kullanmayacağın çekmeceler için dolapta ne kadar yer ayıracağına bak.",
+ "seller": "Üst tepsideki en derin bölmenin ölçüsünü ve çekmeceler tamamen açıkken kutunun toplam derinliğini paylaşabilir misiniz?",
+ "question": "Çift küpeleri dizerken neyi kontrol etmeliyim?",
+ "answer": "Delikli kartların arkasında küpe kilitleri için boşluk olup olmadığına bak. Halka küpelerin yanındaki bölmeye taşmaması için delik aralıklarını en geniş çiftinle karşılaştır.",
+ "check1": "En yüksek yüzüğümü ölçtüm.",
+ "check2": "Zincir askısının boyuna baktım.",
+ "check3": "Küpe arkalarının boşluğunu kontrol ettim."
+}

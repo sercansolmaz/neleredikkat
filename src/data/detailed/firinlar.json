@@ -1,0 +1,14 @@
+{
+ "focus": "Tepsi rayları arasında kullanılabilen genişlik",
+ "trial": "Fırınlar için mutfaktaki boşluğu ölçtükten sonra en sık kullandığın kabın kulplar dahil enini ve derinliğini kaydet. Mağazadan tel ızgaranın düz bölümünü ve raflar arasındaki mesafeyi ölçmesini iste. Yüksek bir kek kalıbının üstünde ne kadar alan kalacağını kılavuzdaki raf çizimiyle karşılaştır.",
+ "scenario": "Hafta sonu aynı anda birkaç tepsi kurabiye hazırlıyorsan üreticinin birden fazla rafta pişirmeyi desteklediği programları incele. Büyük bir döküm tencere kullanıyorsan kapağıyla birlikte yüksekliğini ve raf için belirtilen yük sınırını kontrol et. İlgili aksesuarın seçtiğin pakette bulunduğunu doğrula.",
+ "mistake": "Toplam litre bilgisinden mevcut tepsinin raylara uyacağını varsayma. Gövde içindeki çıkıntılar ve ray biçimi farklı olabilir. Mutfağın karşı tarafındaki çekmeceleri de düşünerek fırın kapağı tam açıldığında kalan mesafeyi ölç.",
+ "cost": "İlave tepsi ve dolap düzenlemesi",
+ "value": "Satıcıdan kutudaki düz tepsi, derin tepsi ve rayların sayısını al. Kullanacağın ek parçaları model koduyla fiyatlandır. Ankastre dolabın uygunluğunu yetkili montaj ekibine doğrulatıp gerekiyorsa mobilya işini bütçeye dahil et.",
+ "seller": "Standart tel ızgaranın kullanılabilir alanını ve kapağın tam açık halde öne ne kadar uzandığını paylaşabilir misiniz?",
+ "question": "İki benzer modelin programlarını nasıl kıyaslayabilirim?",
+ "answer": "En sık yaptığın üç tarif için kılavuzdaki önerilen raf konumlarını ve kullanılabilen aksesuarları bul. İsimleri farklı olan programların senin tarifinde neyi değiştireceğine bak.",
+ "check1": "Kabımın kulplarını ölçüye ekledim.",
+ "check2": "Raf açıklığını kalıbımla karşılaştırdım.",
+ "check3": "Kapak önündeki boşluğu ölçtüm."
+}

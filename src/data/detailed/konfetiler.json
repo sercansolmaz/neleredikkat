@@ -1,0 +1,14 @@
+{
+ "focus": "Mekânın izin verdiği malzeme ve toplama planı",
+ "trial": "Konfetiler için sipariş vermeden önce etkinlik sorumlusuna kullanmak istediğin kâğıt süslemenin bir fotoğrafını gönder. Masa üzerinde, fotoğraf fonunda ve açık alanda hangi malzemelere izin verildiğini ayrı ayrı sor. Kullanacağın alanı ve toplama sorumluluğunu yazılı olarak netleştir. İzin verilmeyen bölümleri yerleşim planında işaretle.",
+ "scenario": "Davet masasında isim kartlarının çevresini süsleyeceksen aynı renkte bir örtü üstünde birkaç büyük kâğıt parçasını yan yana koy. Yazıların uzaktan rahat okunmasına bak. Fotoğraf köşesinde ise kameranın göreceği mesafeden örnek bir kare alıp metalik yüzeylerin ışıkta nasıl göründüğünü kontrol et.",
+ "mistake": "Paketin ağırlığına bakarak kaç masaya yeteceğini hesaplamak zor olabilir. Parça boyları ve kâğıt kalınlığı değişir. Küçük bir paketi tek masa üzerinde istediğin yoğunlukta dağıtıp artan kısmı tart. Gerçek masa sayısıyla kullanacağın miktarı tahmin et.",
+ "cost": "Temizlik bedeli ve renk dağılımı",
+ "value": "Karışık paketteki renklerden yalnız bir kısmını kullanacaksan tek renkli poşetlerle maliyet karşılaştırması yap. Etkinlik sonundaki toplama süresini, mekânın ek temizlik ücretini ve kullanılamayan alanlar için alternatif masa süsünü hesaba kat.",
+ "seller": "Bir paketin tamamını düz bir zemine yayarak parça büyüklüğünü ve renk oranlarını gösterebilir misiniz?",
+ "question": "Koyu örtüde hangi renkleri denemeliyim?",
+ "answer": "Etkinlikte kullanacağın peçete ve davetiye örneğini örtünün üzerine koy. Seçtiğin renkleri hem ortam ışığında hem fotoğraf karesinde metinlerle birlikte değerlendir.",
+ "check1": "Mekânın malzeme koşullarını öğrendim.",
+ "check2": "Tek masada miktarı denedim.",
+ "check3": "Toplama ücretini ayrıca sordum."
+}

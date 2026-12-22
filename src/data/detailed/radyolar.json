@@ -1,0 +1,14 @@
+{
+ "focus": "Favori istasyonlara bakmadan erişim",
+ "trial": "Radyolar için özellik tablosunu açmadan önce sık dinlediğin istasyonların adlarını ve bulunduğun yerdeki yayın bilgilerini not al. Mağazada bir istasyonu bulup hafızaya kaydet. Başka bir istasyona geçtikten sonra ilkine dönmek için kaç düğmeye basman gerektiğini say. Cihazı kapatıp hafızanın korunduğunu kontrol et.",
+ "scenario": "Mutfakta yemek yaparken ses düzeyini sık değiştiriyorsan büyük bir çevirme düğmesini dene. Gece komodinde dinleyeceksen ekranın en düşük parlaklığını ve uyku zamanlayıcısının kaç adımda ayarlandığını incele. Erken saatlerde açılış sesinin ayrıca ayarlanabilmesi işine yarayabilir.",
+ "mistake": "Kablosuz hoparlör ifadesini telefon olmadan radyo dinleyebileceğin şeklinde yorumlama. Cihazın kendi alıcısının hangi bantları desteklediğini ve internet istasyonlarına erişmek için hangi bağlantının gerektiğini sor.",
+ "cost": "Pil takımı ve güç adaptörü",
+ "value": "Taşınabilir modelde kutudan adaptör mü yoksa yalnızca şarj kablosu mu çıktığını öğren. Pil süresi örneğinin ekran açıkken mi verildiğine bak. Sık seyahatte dahili pil değişim ücretini ve standart pilli seçeneğin giderini karşılaştır.",
+ "seller": "Favori istasyonları doğrudan ön panelden seçebiliyor muyum ve güç kesildikten sonra saatle kayıtlar korunuyor mu?",
+ "question": "Konuşma yayını için sesi nasıl kıyaslayabilirim?",
+ "answer": "İki radyoda aynı haber bültenini benzer ses düzeyinde dinle. Birkaç adım uzaklaşıp konuşmacının kelimelerini ne kadar rahat seçebildiğini değerlendir.",
+ "check1": "Sevdiğim istasyonu hafızaya aldım.",
+ "check2": "Ön panelden geri çağırdım.",
+ "check3": "Adaptörün kutuda olduğunu kontrol ettim."
+}

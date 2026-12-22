@@ -1,0 +1,14 @@
+{
+ "focus": "Gerçek kablo yolu ve soket başındaki boşluk",
+ "trial": "Ağ kabloları için cihazlar arasını düz çizgide ölçmek yerine düşündüğün güzergâhı bir iple takip et. Masa arkasındaki dönüşleri, süpürgelik boyunca giden bölümü ve cihazın raf dışına çekilmesine gereken payı ekle. Hazır uçların geçeceği mobilya deliğini ölç.",
+ "scenario": "Masanın üstünde yan yana duran cihazlarda uzun bir kabloyu toplamak yerine uygun kısa boy ve ince bir uç gövdesi işine yarayabilir. Birden fazla odaya kalıcı hat düşünüyorsan güzergâh ve ürün uygunluğunu ağ kurulum uzmanına değerlendirterek malzeme listesini tekliften önce netleştir.",
+ "mistake": "Kategorisi daha yüksek yazan kablonun tek başına bağlantı hızını artıracağını düşünme. Bilgisayar ve ağ cihazlarının desteklediği bağlantıları kontrol et. Üreticinin sunduğu belgeyle seçtiğin kablo uzunluğunun ve ürün kodunun eşleştiğini doğrula.",
+ "cost": "Hazır uçlu kablo ve kurulum hizmeti",
+ "value": "Toplu alımda rulo fiyatına uçlandırma, hatların etiketlenmesi ve ölçüm hizmetinin dahil olup olmadığını öğren. Kısa hatlar için hazır kablo seçeneklerini tek tek fiyatlandır. Fazla metrajı saklama alanıyla birlikte düşün.",
+ "seller": "Kilit koruyucusu dahil fişin en geniş yerini ve seçili uzunluğa ait teknik ürün kodunu paylaşabilir misiniz?",
+ "question": "Birden fazla kabloyu sonradan nasıl ayırt edebilirim?",
+ "answer": "Aynı rengin farklı boylarını alıyorsan her iki uçta yazı için alan bulunup bulunmadığını incele. Oda veya cihaz adını taşıyan küçük etiketlerin maliyetini hesaba kat.",
+ "check1": "Güzergâhı dönüşlerle ölçtüm.",
+ "check2": "Fiş genişliğini delikle karşılaştırdım.",
+ "check3": "İki uç için etiket planladım."
+}

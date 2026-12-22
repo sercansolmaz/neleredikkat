@@ -1,0 +1,14 @@
+{
+ "focus": "Çerçeveyle birlikte cam örneğini değerlendirme",
+ "trial": "Gözlük camları için teklif almaya giderken güncel gözlük reçeteni ve kullanacağın çerçeveyi optisyene götür. Mevcut gözlüğünde memnun olduğun ve zorlandığın durumları anlat. Optisyenin çerçeve yüzündeyken yaptığı ölçümlerin sipariş formuna nasıl aktarıldığını sor. Cam seçeneklerinin kenar görünümünü seçtiğin çerçeve üzerinden değerlendirmesini iste.",
+ "scenario": "Gün boyu çizim ekranıyla basılı belge arasında geçiş yapıyorsan masanın düzenini ve gözünle ekran arasındaki mesafeyi not et. Gün içinde farklı mesafelerde kullandığın gözlükler varsa onları da yanında bulundur. Beklentilerini göz hekiminle konuşup önerilen seçenekleri optisyenin örnekleriyle karşılaştır.",
+ "mistake": "Sadece incelik oranı veya kaplama adından sonuç çıkarmak zor. Camın tam ticari adı, tasarımı, malzemesi ve kaplama serisini teklif üzerinde ayrı ayrı gör. Benzer bir çerçevedeki örneğin kendi reçetene göre üretilecek camdan hangi yönleriyle ayrılabileceğini sor.",
+ "cost": "Çift cam, montaj ve uyum hizmeti",
+ "value": "Fiyatın tek camı mı iki camı mı kapsadığını teyit et. Çerçevenin ayarlanması, montaj, teslim sonrası kontrol ve gerekirse yeniden değerlendirme koşullarını yazılı al. Bakım için önerilen aksesuarları paket içeriğinden ayır.",
+ "seller": "Bu iki teklifteki cam kodlarını, kaplama adlarını ve montaj dahil çift fiyatlarını aynı formda gösterebilir misiniz?",
+ "question": "Mevcut çerçevemi kullanmayı düşünüyorsam neyi öğrenmeliyim?",
+ "answer": "Optisyene çerçevenin yuvalarını, menteşelerini ve genel durumunu incelet. Önerilen camla uyumu ve montaj sürecinde gözlüğün ne kadar süre kalacağını sor.",
+ "check1": "Reçetemi ve çerçevemi götürdüm.",
+ "check2": "Cam kodlarını teklifte gördüm.",
+ "check3": "Teslim sonrası kontrolü öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "En küçük tarif ve kutudaki ölçü kabı",
+ "trial": "Pirinç pişirici seçerken evde bir öğün için ayırdığın kuru pirinci alıştığın bardakla ölçüp tart. Üreticinin tarif tablosunda paketten çıkan ölçeğin hacmini ve en düşük pişirme miktarını bul. İkisini aynı birimde karşılaştır. Sık kullandığın pirinç türüne ait açıklamayı özellikle oku.",
+ "scenario": "Hafta içi tek kişilik porsiyon hazırlıyorsan küçük miktarın haznede nasıl dağıldığını görmek için örnek bir pişirme videosu iste. Kalabalık sofralarda ise hazırlık, program ve dinlendirme aşamalarının tamamına ayrılan süreyi menünle karşılaştır. Buhar sepetiyle birlikte kullanımda kapasite değişiyor mu sor.",
+ "mistake": "Kutudaki bardak sayısının kuru pirinci mi yoksa pişmiş ürünü mü anlattığını bilmeden modelleri sıralama. Standart su bardağıyla cihazın ölçeği de farklı olabilir. Hazne içindeki çizgilerin hangi program için geçerli olduğuna kılavuzdan bak.",
+ "cost": "Yedek iç kap ve bakım parçaları",
+ "value": "Hazne kaplaması için verilen bakım talimatını incele. Aynı modelin yedek iç kabını ve varsa çıkarılabilir iç kapak parçasını ayrı fiyatlandır. Üst dolaba çarpmadan kapağı kaldırabileceğin alanı ölç.",
+ "seller": "En düşük porsiyonu kendi ölçeğinizle nasıl tarif ediyorsunuz ve bu ölçü kabının hacmi ne kadar?",
+ "question": "Küçük mutfakta hangi parçaları hesaba katmalıyım?",
+ "answer": "Cihazın açık yüksekliğine ek olarak kaşık tutucusunun yana taşmasını ve çıkarılan haznenin kaplayacağı yeri düşün. Saklama sırasında sepetin hazne içine yerleşip yerleşmediğini sor.",
+ "check1": "Kuru pirinci tarttım.",
+ "check2": "Ölçek hacmini doğruladım.",
+ "check3": "Yedek hazne kodunu öğrendim."
+}

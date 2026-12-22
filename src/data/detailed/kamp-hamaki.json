@@ -1,0 +1,14 @@
+{
+ "focus": "Tam setin paket boyu ve kullanım alanı",
+ "trial": "Kamp hamakı seçerken yalnızca kumaşın kendi kesesini ölçme. Üreticinin gerekli gördüğü tüm parçaları, düşünüyorsan cibinliği ve uyumlu örtüyü listele. Mağazadan bu parçaların bir arada kapladığı hacmi ve eksiksiz setin ağırlığını iste. Çantanda ayırdığın bölmeye aynı ölçüde bir paket yerleştirerek dene.",
+ "scenario": "Günübirlik gezide dinlenmek için bir ürün arıyorsan toplama kolaylığı ve üreticinin izin verdiği kullanım koşullarını değerlendir. Organize bir kampta daha uzun süre kalacaksan tesisin hamakla ilgili kurallarını ve sunduğu uygun alanları yetkili kişiden öğren. Seçiminin amacına uygunluğunu deneyimli bir açık hava uzmanıyla doğrula.",
+ "mistake": "İlanda çift kişilik yazmasını tüm parçalar için teknik uygunluk belgesi sayma. Üreticinin kullanıcı sayısına ve taşıma sınırlarına ilişkin açıklamasını incele. Birlikte alınan farklı aksesuarların uyumunu satıcıya yazılı doğrulat. Kurulum için uzman desteği al.",
+ "cost": "Cibinlik ve ayrı taşıma keseleri",
+ "value": "Cibinliğin gövdeye sabit olduğu modelle ayrı takıma ait fiyatları karşılaştır. Pakette görünmeyen üretici aksesuarlarını ekle. Dönüşte kuru ve nemli parçaların ayrı saklanması için gereken taşıma alanını da değerlendir.",
+ "seller": "Kutudan çıkan parçaların tam adlarını ve tüm aksesuarlar dahil katlanmış setin ağırlığını paylaşabilir misiniz?",
+ "question": "Kamp alanı seçimi satın alma kararını nasıl etkiler?",
+ "answer": "Tesis bazı bölümlerde yalnızca kendi ekipmanını kabul edebilir. Rezervasyondan önce kullanım şartlarını ve mevcut kiralama hizmetini sor. Uygun alan bulunmuyorsa gezi bütçesini buna göre düzenle.",
+ "check1": "Tesis koşullarını öğrendim.",
+ "check2": "Tam seti ölçüyle karşılaştırdım.",
+ "check3": "Aksesuar uyumunu doğrulattım."
+}

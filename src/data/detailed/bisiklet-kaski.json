@@ -1,0 +1,14 @@
+{
+ "focus": "Baş biçimi ve sürüş pozisyonunda görüş",
+ "trial": "Bisiklet kaskı seçerken üreticinin çiziminde gösterilen hattan baş çevreni ölç. Aday modelin beden tablosuna bakıp kesişen seçenekleri aynı mağazada denemek için ayır. Görevliye kaskın oturuşunu ve kayış ayarını kendi kılavuzuna göre kontrol ettir. Bir süre takıp belirli bir noktada baskı hissedip hissetmediğini değerlendir.",
+ "scenario": "Şehir içinde gözlükle sürüyorsan kendi çerçeveni götürüp gözlük saplarının kulak çevresinde nasıl durduğunu incele. Yol bisikletinde öne eğildiğin bir pozisyon kullanıyorsan mağazadaki sabit deneme düzeneğinde üst görüş alanına bak. Siperlikli modelde üreticinin izin verdiği konumları görevliyle gözden geçir.",
+ "mistake": "Aynı çevre aralığında iki kaskın iç biçimi farklı olabilir. Beden etiketini tek başına yeterli sayma. Kullanım amacının bisiklet türünle eşleştiğini ürün belgesinden doğrula. Geçmişi belirsiz bir ürünün durumunu yalnızca dış yüzeye bakarak değerlendirme.",
+ "cost": "İç ped takımı ve yedek siperlik",
+ "value": "Yedek pedlerin belirli bir bedene özgü olup olmadığını ve değişim hizmetini sor. Üreticinin bakım ve yenileme açıklamalarını oku. Kaskla kullanılmasını düşündüğün aksesuarların destek listesinde yer aldığını doğrula.",
+ "seller": "Seçtiğim bedenin iç etiketini, kullanım kılavuzunu ve uyumlu yedek pedlerin parça kodunu görebilir miyim?",
+ "question": "Denemede iki beden de rahat gelirse hangisine bakayım?",
+ "answer": "Her iki modelin üretici uyum kontrollerini görevliyle ayrı uygula. Sabit oturuşu, görüş alanını ve baskı noktalarını birlikte değerlendir.",
+ "check1": "Baş çevremi çizime göre aldım.",
+ "check2": "Gözlüğümle oturuşu denedim.",
+ "check3": "Kullanım amacını belgeden okudum."
+}

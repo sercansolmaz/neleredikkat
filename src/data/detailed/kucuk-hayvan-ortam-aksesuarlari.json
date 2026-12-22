@@ -1,0 +1,14 @@
+{
+ "focus": "Yaşam alanında aksesuarların kapladığı taban",
+ "trial": "Küçük hayvan ortam aksesuarları için mevcut yaşam alanının iç ölçülerini kâğıda geçir. Su ve yem noktalarını, kapıların açıldığı yerleri ve temizlik için çıkarılan bölümleri işaretle. Alacağın aksesuarın tabanını aynı ölçekte kesip farklı konumlara taşı. Hayvanının türüne uygun malzeme ve biçimi veterinerine doğrulat.",
+ "scenario": "Saklanma alanı arıyorsan yalnızca dış boyu değil, giriş açıklığının en dar noktasını ve iç dönüş alanını öğren. Mevcut bir bölüme takılan ek parçalar düşünüyorsan üreticinin hangi seriyle uyumlu olduğunu incele. Bağlantıların temizlik için ayrılıp ayrılamadığını sor.",
+ "mistake": "Ürün fotoğrafındaki küçük hayvanın görüntüsünden uygunluk sonucu çıkarma. Ölçüleri, kullanım amacını ve malzemeyi yazılı açıklamada bul. Birden fazla parçalı sette aynı görevi gören aksesuarları ayır. Yaşam alanında serbest kalan bölümü yeniden değerlendir.",
+ "cost": "Yedek taban ve bağlantı seti",
+ "value": "Sık temizlenen alt bölümün ayrı satılıp satılmadığını öğren. Mevcut sisteme uyum için gereken üretici bağlantıları pakete dahil değilse fiyatlarını ekle. Aksesuarın kapıdan çıkarılamadığı durumda temizlik için gereken ek işlemleri satıcıya sor.",
+ "seller": "İç bölüm ve giriş açıklığının ölçülerini, ayrıca bağlantıların hangi yaşam alanı serileriyle eşleştiğini paylaşabilir misiniz?",
+ "question": "Kutu setiyle tekli aksesuarları nasıl kıyaslayabilirim?",
+ "answer": "Veterinerin uygun gördüğü ve plana gerçekten sığan parçaları işaretle. Bu parçaların ayrı fiyatını topla. Setin tamamında ihtiyaç dışı kaç parça kaldığını gör.",
+ "check1": "Taban planını çizdim.",
+ "check2": "Giriş ölçülerini doğruladım.",
+ "check3": "Bağlantı türünü listeyle eşleştirdim."
+}

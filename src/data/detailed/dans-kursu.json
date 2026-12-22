@@ -1,0 +1,14 @@
+{
+ "focus": "Seviye grubunun temposu ve ders içi eşleşme",
+ "trial": "Dans kursu seçerken kaydolacağın grubun yakın zamanda hangi adımları çalıştığını öğren. Deneme dersinde eğitmenin yeni hareketi anlattığı, grubun müzikle tekrarladığı ve katılımcıların bireysel geri bildirim aldığı süreleri gözle. Dersin sonunda zorlandığın bir geçişin nasıl tekrar edildiğini sor.",
+ "scenario": "Eşli bir dansa tek başına başlayacaksan derste eşlerin nasıl belirlendiğini ve katılım dengesiz olduğunda uygulamanın nasıl yürüdüğünü öğren. Sahne koreografisi çalışmak istiyorsan gösteri tarihlerini ve normal ders dışında yapılacak provaları programınla karşılaştır.",
+ "mistake": "Başlangıç etiketi taşıyan grubun o hafta sıfırdan başladığını düşünme. Dönemin kaçıncı dersine katılacağını ve önceki adımlar için telafi oturumu bulunup bulunmadığını sor. Mümkünse düzenli eğitmenin verdiği bir deneme dersi seç.",
+ "cost": "Pratik geceleri ve gösteri masrafları",
+ "value": "Aylık paket dışında kalan serbest çalışma saatlerini ve stüdyo girişlerini listele. Gösteriye katılım isteğe bağlıysa kostüm, ek prova ve çekim bedellerini ayrı hesapla. İki kursu gerçekten katılabileceğin ders sayısı üzerinden karşılaştır.",
+ "seller": "Bir dersi kaçırırsam aynı konuyu işleyen başka bir gruba hangi gün ve hangi koşullarda katılabilirim?",
+ "question": "Ders videosu pakete dahilse neyi sormalıyım?",
+ "answer": "Kaydın eğitmenin tekrarından mı yoksa sınıf görüntüsünden mi oluştuğunu öğren. Görüntüde yer almak istemediğinde nasıl bir seçenek sunulduğunu ve kayıtların ne kadar süre erişilebilir kaldığını sor.",
+ "check1": "Grubun başladığı tarihi öğrendim.",
+ "check2": "Eşleşme düzenini derste gözledim.",
+ "check3": "Ek prova günlerini takvimime yazdım."
+}

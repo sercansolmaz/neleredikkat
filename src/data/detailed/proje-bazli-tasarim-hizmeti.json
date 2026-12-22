@@ -1,0 +1,14 @@
+{
+ "focus": "Tasarım teslimleri ve revizyon turunun sınırı",
+ "trial": "Proje bazlı tasarım hizmeti için teklif toplamadan önce yayına çıkacak işleri tek tek yaz. Örneğin bir etkinliğin afişi, davetiyesi ve dikey ekran duyurusu için metin uzunluklarını ve boyutları belirt. Tasarımcıdan ilk sunumda kaç farklı görsel yaklaşım göreceğini ve seçilen yaklaşımın hangi mecralara uyarlanacağını öğren.",
+ "scenario": "Tek seferlik bir konser afişinde baskı merkezinin dosyayı kabul edeceği son tarih takvimi belirleyebilir. Her ay yenilenecek bir etkinlik dizisinde ise ekibinin isim ve fotoğrafları kendisi değiştirebilmesi için düzenlenebilir dosyayı örnek verilerle açmasını iste. Kullanılacak yazı tiplerinin ekipte bulunup bulunmadığını kontrol et.",
+ "mistake": "Sınırsız değişiklik ifadesine güvenip onay sürecini boş bırakma. Metin düzeltmesi, renk değişimi ve seçilmiş çalışmanın baştan ele alınması için ayrı örnekler ver. Hangilerinin aynı geri bildirim turunda değerlendirildiğini yazılı olarak öğren.",
+ "cost": "Ek uyarlama ve görsel lisansları",
+ "value": "Teklifte stok fotoğraf, çizim, ücretli yazı tipi ve baskı provasını ayrı satırlarda gör. Sonradan istenecek dil sürümü veya yeni pano ölçüsü için birim ücretle teslim süresini birlikte sor.",
+ "seller": "Onaydan sonra bir sponsor logosu eklenirse hangi dosyaları yenilersiniz ve bu değişiklik nasıl ücretlendirilir?",
+ "question": "Portfolyoda benim işime benzeyen bir tasarım göremezsem ne sorabilirim?",
+ "answer": "Bir projenin ilk taslağından son teslimine kadar geçirdiği değişiklikleri anlatmasını iste. Tasarımcının katkısını ve başka ekiplerden aldığı hazır malzemeleri ayrı ayrı öğren.",
+ "check1": "Teslim edilecek boyutları listeledim.",
+ "check2": "Revizyon örneklerini yazılı netleştirdim.",
+ "check3": "Düzenlenebilir dosyanın kapsamını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Ölçekten bitmiş boyuta ve sergileme rafına",
+ "trial": "Maketler arasında seçim yaparken kutu ölçüsünden önce tamamlanmış modelin boyunu bul. Bir otomobil maketi düşünüyorsan gerçek aracın uzunluğunu aynı birime çevirip ölçek oranındaki bölenle hesapla. Yan aynalar, sergileme zemini ve şeffaf kapak için gereken genişliği de raf planına işle.",
+ "scenario": "İlk koleksiyon parçanı kendin birleştireceksen örnek kılavuzda parçaların ne kadarının önceden hazırlandığını incele. Doğrudan vitrinde sergilenecek bir parça istiyorsan modelin hangi bölümlerinin hareketli olduğunu ve kutudaki kaidenin seçtiğin rafa sığıp sığmadığını öğren. Aynı seriyi büyütmek için komşu rafı da ölç.",
+ "mistake": "Kutu önündeki tamamlanmış sahnenin bütün ayrıntılarının pakette olduğunu düşünme. Arka plan, figürler ve çevre düzenlemesi ayrı satılabilir. Paket içeriği çiziminde tek tek bulunan parçalarla tanıtım fotoğrafını karşılaştır.",
+ "cost": "Boya seti ve vitrin kapağı",
+ "value": "Kılavuzda belirtilen renkleri evdeki malzemelerle karşılaştır. Sadece bu model için gereken ilave renkleri, uygun yardımcı ürünleri ve koruyucu vitrini fiyatlandır. Hazır boyalı sürümle toplam gideri yan yana getir.",
+ "seller": "Kutu açılımında yer alan parçaları, baskı etiketlerini ve bitmiş modelin kaide dahil ölçülerini gösterebilir misiniz?",
+ "question": "Benzer araçları aynı rafta nasıl kıyaslayabilirim?",
+ "answer": "Modellerin aynı ölçekte üretildiğini kontrol et. Aynı gerçek aracın farklı yıllardaki gövde biçimleri değişebileceği için ölçeğin yanında temsil edilen sürüm bilgisini de not et.",
+ "check1": "Bitmiş modelin boyunu hesapladım.",
+ "check2": "Kaide alanını rafa ekledim.",
+ "check3": "Ek renkleri listeden ayırdım."
+}

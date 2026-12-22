@@ -1,0 +1,14 @@
+{
+ "focus": "Bitmiş ölçü, kenar kıvrımı ve kaplanacak yüzey",
+ "trial": "Brandalar için teklif isterken örteceğin eşyanın yalnızca üstünü ölçme. Önden, arkadan ve iki yandan ne kadar aşağı inmesini istediğini belirle. Basit bir açınım çizerek her yöndeki toplam kumaş boyunu hesapla. Satıcıya ilandaki ölçülerin kenarlar dikilmeden önce mi sonra mı alındığını sor.",
+ "scenario": "Bahçe mobilyasına mevsimlik örtü arıyorsan sivri çıkıntıların ve yüksek sırtlıkların oluşturduğu fazladan mesafeyi bir iple ölç. Atölyede toza karşı örtü düşünüyorsan her gün açıp toplama kolaylığı, katlı ağırlık ve yüzeyin nasıl temizlendiği daha belirleyici olabilir.",
+ "mistake": "Metrekare ağırlığından tek başına dış mekân dayanımı sonucu çıkarma. Üreticinin kullanım amacını, kaplama malzemesini ve dikişlere dair açıklamalarını incele. Özellikle geniş veya sabit uygulamalar için uygunluk ve kurulum değerlendirmesini yetkin bir firmaya bırak.",
+ "cost": "Özel kesim ve kenar işçiliği",
+ "value": "Standart örtüyle aynı bitmiş ölçüde özel dikim fiyatını karşılaştır. Köşe takviyesi, kenar halkaları ve taşıma çantasının temel bedele girip girmediğini öğren. Büyük rulonun kargo ücretini ayrıca iste.",
+ "seller": "Dikim tamamlandıktan sonra net en ve boy ne kadar olacak, kenar halkalarının yerlerini çizimde gösterebilir misiniz?",
+ "question": "Katlı hacmi neden siparişten önce öğrenmeliyim?",
+ "answer": "Sık kullanmadığın bir örtünün depoda kapladığı alan beklediğinden büyük olabilir. Paket ölçüsüyle normal katlama sonrası saklama boyunu ayrı iste. Saplı bir çantaya gereksinimini değerlendir.",
+ "check1": "Yanlara düşen payı ölçtüm.",
+ "check2": "Bitmiş boyu doğruladım.",
+ "check3": "Kenar işçiliğini teklifte gördüm."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Konsol çerçevesi ve mevcut araç ekranları",
+ "trial": "Oto multimedya sistemi için aracın model yılıyla birlikte donanım seviyesini ve mevcut ekranın seri bilgisini uzman montaj firmasına ilet. Şu anda ekrandan yönettiğin işlevlerin listesini çıkar. Teklifte her işlevin yeni cihazda korunup korunmadığını ve hangi parçaya ihtiyaç duyduğunu ayrı işaretlet.",
+ "scenario": "Günlük kullanımında telefon haritası öne çıkıyorsa kendi telefonunla mağazada örnek rota açıp ekran yazılarını oturma mesafenden incele. Ailece aynı aracı kullanıyorsanız kayıtlı iki telefon arasında seçim yapmayı ve ayrı ses tercihlerini dene. Bu denemeleri araç park halindeyken yap.",
+ "mistake": "Parlak tanıtım ekranına bakarak aracının konsoluyla uyumu varsayma. Çerçevenin havalandırma çıkışları ve kumanda düğmeleriyle ilişkisini gösteren, aynı iç donanımda çekilmiş bir fotoğraf iste. Geri görüş görüntüsü dahil mevcut işlevleri yetkili servise doğrulat.",
+ "cost": "Arayüz, çerçeve ve teslim kontrolü",
+ "value": "Fabrika kumandalarını korumak için gereken ek modülleri, mikrofonu ve bağlantıları fiyat listesinde gör. Cihazın tesliminde işçilik, güncelleme desteği ve ilk ayarların yapılıp yapılmadığını öğren. Orijinal parçaların teslimini görüş.",
+ "seller": "Mevcut sistemimdeki işlevlerden hangileri ek parça gerektiriyor ve montaj sonunda hangi ekranları birlikte kontrol edeceğiz?",
+ "question": "Ekran boyu kadar hangi görüntü özelliği önemlidir?",
+ "answer": "Gündüz yansımayı ve akşam parlaklığının ne kadar azaltılabildiğini incele. Sık kullandığın haritanın ve medya ekranının yazı boyunu değiştirme seçeneğine bak.",
+ "check1": "Donanım sürümünü firmaya bildirdim.",
+ "check2": "Mevcut ekran işlevlerini listeledim.",
+ "check3": "Ek modülleri teklifte doğruladım."
+}

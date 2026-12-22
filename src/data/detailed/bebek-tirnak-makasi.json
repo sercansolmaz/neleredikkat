@@ -1,0 +1,14 @@
+{
+ "focus": "Sap kavrayışı ve uçların görünürlüğü",
+ "trial": "Bebek tırnak makası seçeneklerini incelerken ürünün yetişkin elinde tutulduğu üstten ve yandan fotoğrafları iste. Sap halkalarının iç ölçülerine ve gövdenin parmaklara göre nerede kaldığına bak. Mağazada varsa kapalı teşhir örneğinin sapını eline alıp uç kısmını ne kadar görebildiğini değerlendir.",
+ "scenario": "Evde ürünü farklı kişiler kullanacaksa geniş ve dar halkalı modelleri her yetişkin kendi eliyle karşılaştırsın. Sol elini kullanan biri için sapın yönünü ve üreticinin el tercihine ilişkin açıklamasını incele. Seyahat çantasında taşıyacaksan muhafazanın kapladığı yeri ve kapanma biçimini ayrıca kontrol et.",
+ "mistake": "Bebek bakım setindeki bütün parçaların aynı yaş grubuna yönelik olduğunu düşünme. Makasın kendi ambalajında belirtilen kullanım aralığını ve üretici açıklamasını oku. İlandaki fotoğrafta başka bir boyun gösterilip gösterilmediğini ürün kodundan doğrula.",
+ "cost": "Tekil makas ve saklama kutusu",
+ "value": "Setteki her parçanın adını yazıp evde bulunanları işaretle. Yalnızca makasa ihtiyacın varsa kılıflı tek ürünün fiyatını karşılaştır. Kılıf kaybolduğunda aynı modele uygun kapağın ayrıca bulunup bulunmadığını öğren.",
+ "seller": "Kapak çıkarıldığında sap halkalarını ve uçların biçimini ölçü yanında gösteren ürün fotoğrafını gönderebilir misiniz?",
+ "question": "İnternette iki benzer boyu nasıl ayırt ederim?",
+ "answer": "Toplam uzunluğun yanında sapın bittiği noktadan uçlara kadar olan ölçüyü iste. Kutudaki seri adını üreticinin boy seçenekleriyle eşleştir.",
+ "check1": "Sapın iç ölçüsünü öğrendim.",
+ "check2": "Kapalı örnekte görüşü değerlendirdim.",
+ "check3": "Ambalajdaki yaş bilgisini okudum."
+}

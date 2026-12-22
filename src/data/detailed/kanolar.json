@@ -1,0 +1,14 @@
+{
+ "focus": "Taşıma rotası ve bagajla birlikte kapasite",
+ "trial": "Kanolar arasında seçim yapmadan önce evde saklayacağın noktadan su sporları merkezine kadar yolculuğu düşün. Depo kapısını, merdiven dönüşünü ve araçtaki taşıma alanını ölç. Ürünün yalnızca gövde ağırlığını değil, taşıma çantasıyla birlikte toplam ağırlığını da öğren. Ulaşım düzenini yetkili satıcıyla değerlendir.",
+ "scenario": "Bir kulüp tesisinde düzenli eğitim alacaksan kulübün kabul ettiği modelleri ders sorumlusuna sor. Farklı yerlere seyahat edeceksen paketli boyut ve teslim noktasından etkinlik alanına mesafe önem kazanır. İlk satın alma öncesinde eğitmen eşliğinde aynı modeli deneyebileceğin bir kiralama seçeneği ara.",
+ "mistake": "Ürün başlığındaki kişi sayısını yanındaki bütün çantalarla birlikte kapasite hesabı yerine kullanma. Üreticinin toplam yük tanımını oku. Kendi kullanım koşullarına uygunluğu ve gerekli ekipmanı eğitim aldığın su sporları uzmanıyla netleştir.",
+ "cost": "Taşıyıcı ve sezonluk saklama",
+ "value": "Araca özel taşıma çözümü için fiyat al. Yerel kulüpte saklama hizmeti varsa erişim saatlerini, dönem ücretini ve hangi aksesuarları kabul ettiğini sor. Yılda kaç defa kullanabileceğini hesaplayıp kiralama toplamıyla karşılaştır.",
+ "seller": "Kutudan çıkan ekipmanın tam listesini, paketlenmiş dış ölçüleri ve bu model için sunulan servis hizmetlerini paylaşabilir misiniz?",
+ "question": "Deneme randevusunda hangi satın alma ayrıntılarını kaydedebilirim?",
+ "answer": "Denediğin gövdenin tam modelini, koltuk sürümünü ve beraberinde verilen ekipmanı not al. Mağaza paketindeki parçaların denemede gördüklerinle aynı olup olmadığını karşılaştır.",
+ "check1": "Depo girişini ölçtüm.",
+ "check2": "Kapasite tanımını eğitmenle inceledim.",
+ "check3": "Kulüp saklama ücretini sordum."
+}

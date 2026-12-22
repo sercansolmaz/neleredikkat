@@ -1,0 +1,14 @@
+{
+ "focus": "Masa başında kol boyu ve ön kapanış",
+ "trial": "Okul önlüğü için önce okulun istediği renk, yaka biçimi ve arma yerini öğren. Çocuğun gün içinde giyeceği gömlek veya kazak üzerinden omuz genişliğiyle kol boyunu ölç. Deneme sırasında masaya oturup deftere birkaç sözcük yazmasını iste. Manşetin el üzerine ne kadar indiğini ve omuzdaki çekmeyi gözlemle.",
+ "scenario": "Çocuğun önlüğü kendi başına giyip çıkarması gerekiyorsa düğmelerin iliklere girişini veya fermuarın başlangıcını denemesine fırsat ver. Resim ve el işi derslerinde kullanacağı bir modelde kollar sıvandığında manşetin yerinde kalmasına ve ceplerin kalem kutusuna erişim sırasında nasıl durduğuna bak.",
+ "mistake": "Bir sonraki dönemi de düşünerek büyük beden seçerken bugünkü hareket payını kontrol etmeyi unutma. Askıda uygun görünen boy otururken katlanabilir. İki komşu bedenin omuz, sırt ve kol ölçülerini evde kullandığınız benzer bir üstlükle kıyasla.",
+ "cost": "Arma, yaka ve yedek önlük",
+ "value": "Armanın dikili gelip gelmediğini, çıkarılabilir yakanın ayrıca satılıp satılmadığını sor. Yıkama etiketindeki kurutma koşullarını okul günleri arasındaki zamanla karşılaştır. İkinci önlük veya yalnızca yedek yaka maliyetini ayrı hesapla.",
+ "seller": "Seçtiğimiz bedenin manşet dahil kol boyunu ve okul armasının yerini ölçülü bir fotoğrafta paylaşabilir misiniz?",
+ "question": "İnternetten alırken sırttaki bolluk nasıl anlaşılır?",
+ "answer": "Omuzların arasındaki ölçüyle koltuk altı genişliğini birlikte iste. Sırtta pile varsa ölçünün pile açık mı kapalı mı alındığını öğren.",
+ "check1": "Okulun arma bilgisini aldım.",
+ "check2": "Manşeti yazı yazarken kontrol ettim.",
+ "check3": "Kapanışı çocuğumla denedim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Yoğun saatte masa bulma ve görüşme odası süresi",
+ "trial": "Ortak çalışma alanı için tanıtım turunu genellikle çalışacağın saatlere denk getir. Günlük geçişle birkaç saat normal işini yap. Dizüstü bilgisayarını koyduktan sonra ikinci ekran veya not defteri için kalan yeri gör. Çalışırken yakın masalardaki konuşmaların toplantına nasıl yansıdığını kendi kulaklığınla dene.",
+ "scenario": "Gün içinde arka arkaya görüşmeler yapıyorsan telefon kabinlerinin rezervasyon süresini ve doluluk ekranını kontrol et. Haftada birkaç kez ekipçe buluşuyorsan yan yana masa ayırma seçeneğini ve toplantı odasına misafir kabul koşullarını sor. Aynı adreste etkinlik düzenlenen günlerin takvimine bak.",
+ "mistake": "Yirmi dört saat erişim ifadesini bütün hizmetlerin gece de açık olacağı biçiminde okuma. Kayıt masası, toplantı salonu, mutfak ve ziyaretçi giriş saatlerini ayrı öğren. Tatil günlerinde geçişin hangi üyeliklerde bulunduğunu doğrula.",
+ "cost": "Oda kredisi ve dolap gideri",
+ "value": "Ayda kaç gün geleceğini ve toplam görüşme süreni yaz. Ücretsiz oda kredilerini gerçek toplantılarına dağıt. Aşan süreyi, dolap ücretini ve varsa günlük misafir bedelini ekleyerek sabit masayla esnek üyeliği karşılaştır.",
+ "seller": "Çalışacağım gün sabah geldiğimde boş masa kalmazsa hangi alternatif alanı kullanabiliyorum ve oda kredisi nasıl düşülüyor?",
+ "question": "Deneme gününde interneti nasıl değerlendirebilirim?",
+ "answer": "Aynı saatte kullandığın görüntülü görüşmeyi ve örnek bir dosya aktarımını dene. Masadan kabine geçtiğinde bağlantının nasıl davrandığını ve destek personeline nasıl ulaşacağını kontrol et.",
+ "check1": "Yoğun saatte masaları gördüm.",
+ "check2": "Kabinde görüşme yaptım.",
+ "check3": "Oda kredilerini takvime dağıttım."
+}

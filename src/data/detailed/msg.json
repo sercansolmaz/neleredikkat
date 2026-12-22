@@ -1,0 +1,14 @@
+{
+ "focus": "Tek bileşenli ürünle çeşni karışımını ayırma",
+ "trial": "MSG ararken ürün adının yanındaki açıklamayla yetinmeden paketin içindekiler bölümünü oku. Monosodyum glutamat dışında tuz, şeker veya başka aroma verici bileşenlerin listelenip listelenmediğine bak. Seçtiğin tarifin malzeme satırını ambalajla karşılaştır. Satıcının birden fazla gramaj sunduğu ilanda sepetteki net miktarı tekrar kontrol et.",
+ "scenario": "Farklı tarifleri kendi ölçülerinle karşılaştırmayı seviyorsan küçük miktarları alabileceğin geniş ağızlı bir ambalaj işine yarayabilir. Hep aynı çeşni karışımını kullanıyorsan karışımdaki diğer bileşenleri de değerlendirmeye kat. Tarif defterine ürünün tam adını yazmak daha sonra aynı tadı ararken yardımcı olur.",
+ "mistake": "Fotoğraftaki kaşık doluluğunu başka bir ürünün ölçüsüne doğrudan aktarma. Tane boyu ve karışımın yapısı değişebilir. Kullanacağın tarifin hangi ürünü ve hangi ölçü birimini tarif ettiğini incele. Paket üzerindeki kullanım bilgisiyle karşılaştır.",
+ "cost": "Net ağırlık ve yeniden kapanma",
+ "value": "Küçük poşetlerle büyük kutuları aynı ağırlık üzerinden fiyatlandır. Evde ayırdığın rafın derinliğini, ürünün tarih bilgisini ve paketin açıldıktan sonra kapanma biçimini birlikte düşün. Ayrı saklama kabı alacaksan giderini ekle.",
+ "seller": "Seçtiğim gramaj için tam içerik listesini ve ambalajın ağzındaki kapatma biçimini gösterebilir misiniz?",
+ "question": "İki ilan aynı ürünü farklı adlarla gösteriyorsa neyi kontrol ederim?",
+ "answer": "Ön yüzdeki ticari adın yanında üretici bilgisini, barkodu, net miktarı ve arka etiketteki bileşen sırasını karşılaştır. Fark kalan noktaları satıcıdan yazılı iste.",
+ "check1": "Tarifteki malzeme adını kontrol ettim.",
+ "check2": "Karışımdaki diğer bileşenleri okudum.",
+ "check3": "Gramajları aynı birime çevirdim."
+}

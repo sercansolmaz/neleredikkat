@@ -27,12 +27,12 @@ export const SEO_OVERRIDES: Record<string, { title: string; description: string 
       'Kaç kurset yeter, yarım yük ve sessiz program gerçekten işe yarar mı? Abartılan kapasite ve belirsiz kurutma performansına karşı kontrol listesi.'
   },
   'kurutma-makinesi-alirken': {
-    title: 'Çamaşır Kurutma Makinesi Alırken: Isı Pompası mı?',
+    title: 'Kurutma Makinesi Kaç kg Olmalı? Isı Pompası ve Kapasite',
     description:
       'Isı pompalı, kondenserli ve havalandırmalı modellerin elektrik farkı, kaç kg yeter, nem sensörü neden şart? Alım öncesi kontrol listesi.'
   },
   'oto-koltugu-alirken': {
-    title: 'Oto Koltuğu Alırken: i-Size, Isofix, ADAC Testi',
+    title: 'Oto Koltuğu Seçimi – ADAC Puanı Nasıl Okunur?',
     description:
       'ADAC çarpışma testi puanı nasıl okunur, i-Size neden önemli, arkaya dönük ne kadar kullanılmalı? İkinci el koltuk riskiyle birlikte kontrol listesi.'
   },
@@ -57,7 +57,7 @@ export const SEO_OVERRIDES: Record<string, { title: string; description: string 
       'Kaç mm su kolonu yeter, nefes değeri neden önemli, bantlı dikiş nasıl anlaşılır? Ucuz kaplama modellere karşı kontrol listesi.'
   },
   'paten-alirken': {
-    title: 'Paten Alırken: Numara, Tekerlek ve Rulman Seçimi',
+    title: 'Paten Numarası ve Tekerlek Boyu Nasıl Seçilir?',
     description:
       'Büyüyen ayarlı patenler yanlış ayarlanabilir. Bot sertliği, tekerlek çapı ve sertliği, ABEC rulman ve fren için yaşa göre kontrol listesi.'
   },
@@ -67,9 +67,13 @@ export const SEO_OVERRIDES: Record<string, { title: string; description: string 
       'Ucuz yazıcının kartuşu pahalıya gelir. Sayfa başı maliyet, bölge kilitli kartuş ve başlangıç kartuşu tuzağına karşı kontrol listesi.'
   },
   'televizyon-alirken': {
-    title: 'Televizyon Alırken Nelere Dikkat Edilmeli? (2026)',
+    title: 'TV Alırken Nelere Dikkat Edilmeli? Ekran Türü ve Boyutu',
     description:
       'Oturma mesafene göre kaç inç TV almalısın, OLED mi Mini-LED mi, gerçek 120 Hz nasıl anlaşılır? Ekran boyutu hesaplayıcısı ve kontrol listesi.'
+  },
+  'yastik-alirken': {
+    title: 'Uyku Pozisyonuna Göre Yastık Nasıl Seçilir?',
+    description: 'Yan, sırtüstü veya yüzüstü yatarken hangi yastık yüksekliği uygun? Dolgu, sertlik ve yatak yapısına göre seçenekleri karşılaştır.'
   },
   'laptop-alirken': {
     title: 'Laptop Alırken Nelere Dikkat Edilmeli? (2026)',

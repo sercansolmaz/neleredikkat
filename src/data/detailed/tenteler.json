@@ -1,0 +1,14 @@
+{
+ "focus": "Araç kapıları açıldığında kalan gölgelik alan",
+ "trial": "Araç tenteleri arasında seçim yaparken aracının tam kasa tipini ve varsa tavan taşıyıcısının modelini listele. Satıcıdan aynı gövde üzerinde çekilmiş bir yan görünüş iste. Sürgülü kapı, yukarı açılan bagaj kapağı ve yan camların konumlarını bu görüntüyle karşılaştır.",
+ "scenario": "Kamp mutfağını bagajın arkasında kuruyorsan yalnızca yana açılan bir tente çalışma bölümünü dışarıda bırakabilir. Yan kapıdan inip doğrudan masaya geçiyorsan masa ve sandalyelerin kapladığı dikdörtgeni ölç. Üreticinin üstten görünüş çiziminde bu alanın nereye denk geldiğini işaretle.",
+ "mistake": "Kumaşın ilandaki toplam alanını gün boyu gölgede kalacak oturma alanıyla eş tutma. Güneşin geliş yönüyle gölgenin yeri değişir. Sık konakladığın yerlerde aracı hangi yönde park edebildiğini düşün.",
+ "cost": "Araca özel bağlantı ve kapalı otopark",
+ "value": "Yetkili montaj firmasından uyumlu taşıyıcıları ve işçiliği kapsayan teklif al. Tente kapalıyken aracın yeni dış ölçülerini firmaya doğrulat. Kullandığın otoparka erişimi değiştiriyorsa alternatif park masrafını da hesaba kat.",
+ "seller": "Bu araç ve taşıyıcı birleşimi için üretici onayını ve kapalı haldeki ölçü çizimini paylaşabilir misiniz?",
+ "question": "Yan duvar paneli her tente serisine uyar mı?",
+ "answer": "Aynı uzunlukta bile bağlantı çizgisi ve panel kesimi farklı olabilir. Satın almayı düşündüğün yan panelin ürün kodunu tentenin seri ve model yılıyla birlikte üreticiye sor.",
+ "check1": "Kapı hareketlerini çizimde kontrol ettim.",
+ "check2": "Masa alanını plana yerleştirdim.",
+ "check3": "Montaj dahil fiyatı öğrendim."
+}

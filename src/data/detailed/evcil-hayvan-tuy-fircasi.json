@@ -1,0 +1,14 @@
+{
+ "focus": "Tüy yapısı ve tarama yüzeyinin genişliği",
+ "trial": "Evcil hayvan tüy fırçası için kuaförüne hayvanının sırtındaki, boyun çevresindeki ve bacaklarındaki tüy yapısını göster. Önerdiği fırçanın diş uzunluğunu, aralığını ve uç biçimini kaydet. Mağazada aynı özelliklere sahip örneklerin başlık genişliğini ve sapın avucuna oturuşunu karşılaştır. Fırçanın arka yüzündeki çıkıntılara da bak.",
+ "scenario": "Geniş gövdeli bir köpek için uzun tarama seanslarında elinin rahat ettiği sapı ve biriken tüylerin çıkarılma biçimini değerlendir. Küçük bir kedide ise başlığın kıvrımlı bölgelere göre boyunu kuaförle konuş. Hayvanın daha önce rahat kabul ettiği bakım araçlarını örnek göster.",
+ "mistake": "Reklamda toplanan büyük tüy yumağını tek başarı ölçütü olarak kullanma. Gevşek tüyleri toplamaya yönelik araçlarla düğüm açma amacıyla sunulanları ayır. Belirgin keçeleşme varsa yeni bir ürünle zorlamadan önce profesyonel bakım desteği iste.",
+ "cost": "Yenilenebilir başlık ve temizleme parçası",
+ "value": "Düğmeyle tüy boşaltan modelde plakayla dişler arasına kalan liflerin nasıl çıkarıldığını görmek iste. Değişen parçaların kodlarını, sapla uyumunu ve fiyatını bütün fırçanın bedeliyle karşılaştır.",
+ "seller": "Fırçanın dişlerini yandan, başlığın tamamını ise cetvel yanında gösteren bir fotoğraf gönderebilir misiniz?",
+ "question": "Aynı evdeki farklı tüylere sahip hayvanlar için ne almalıyım?",
+ "answer": "Her hayvanın tüy yapısını ve bakım amacını ayrı ayrı listele. Kuaförün önerdiği başlıklar farklıysa set içeriğini bu iki liste üzerinden incele.",
+ "check1": "Tüy bölgelerini kuaföre gösterdim.",
+ "check2": "Diş aralığını örnekle karşılaştırdım.",
+ "check3": "Tüy boşaltma bölümünü inceledim."
+}

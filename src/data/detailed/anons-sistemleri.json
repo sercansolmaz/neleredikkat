@@ -1,0 +1,14 @@
+{
+ "focus": "Alanlara göre konuşma anlaşılabilirliği ve kullanıcı paneli",
+ "trial": "Anons sistemleri için fiyat istemeden önce işyerinin krokisinde aynı anda farklı duyuru gerektiren alanları işaretle. Bir örnek karşılama mesajı hazırla. Yetkili ses sistemleri firmasından keşifte giriş bölümünde, hareketli koridorda ve en uzaktaki çalışma alanında bu mesajın anlaşılabilirliğini değerlendirmesini iste.",
+ "scenario": "Gün içinde birkaç defa isim duyurulan küçük bir bekleme salonunda görevlinin kolayca kullanabildiği mikrofon ve panel yeterli olabilir. Farklı katlarda etkinlik düzenlenen bir merkezde aynı anda hangi salonların seçilebildiğini, önceden kaydedilmiş program değişikliklerinin nasıl güncellendiğini ve kullanıcı eğitimini incele.",
+ "mistake": "Teklifte yazan hoparlör sayısını alanların ayrı yönetilebildiği anlamına getirme. Her bölümün paneldeki karşılığını gösteren yerleşim çizimi iste. Günlük bilgilendirme dışındaki özel bina ihtiyaçlarını ilgili proje uzmanına ayrıca değerlendir.",
+ "cost": "Kablolama, ayar ve eğitim",
+ "value": "Malzeme teklifini yerinde montaj, kablo güzergâhı hazırlığı, ses ayarı ve çalışanlara verilecek eğitimden ayrı incele. Yeni bir salon açılırsa mevcut sistemin genişleme seçeneklerini ve istenecek hizmet bedelini sor.",
+ "seller": "Kat seçimlerini deneme panelinde gösterebilir misiniz ve proje tesliminde hangi alanlarda dinleme kontrolü yapılacak?",
+ "question": "Ses örneğini kimler değerlendirmeli?",
+ "answer": "Duyuruyu yapan görevliyle salonda çalışan birkaç kişiden aynı kısa mesajı dinlemelerini iste. Özellikle benzer isimlerin ve saat bilgisinin farklı noktalardan anlaşılmasına bak.",
+ "check1": "Duyuru alanlarını krokide ayırdım.",
+ "check2": "Mesajı uzak noktadan dinledim.",
+ "check3": "Panel eğitimini teklife eklettim."
+}

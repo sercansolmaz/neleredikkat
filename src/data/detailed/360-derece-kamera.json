@@ -1,0 +1,14 @@
+{
+ "focus": "Küre görüntüsünden çıkan son video",
+ "trial": "Üç yüz altmış derece kamera seçerken örnek videonun yalnızca hazır kurgusunu izlemekle yetinme. Satıcının paylaştığı özgün bir çekimi kendi telefonunda desteklenen düzenleyiciyle aç. Önce geniş bir sahne seç, sonra uzak bir tabelayı kadraja al. Sonuçları paylaşacağın ekran boyutunda izle.",
+ "scenario": "Yürüyüş kaydından dikey kısa videolar hazırlıyorsan kişiyi takip eden kadrajın yön değiştirdiğinde nasıl davrandığını incele. Bir mekânı sanal olarak gezdirmek istiyorsan duvar çizgilerinin ve kapı kenarlarının görüntülerin birleştiği bölgede nasıl göründüğünü kontrol et. Kendi yayın platformunda bir deneme dosyasını önizle.",
+ "mistake": "Kürenin tamamı için belirtilen çözünürlüğü kırptığın küçük bölümde de bekleme. İlginç bulduğun sahneyi dışarı aktarırken seçtiğin görüş açısını, çıktı boyutunu ve dosyanın kapladığı alanı birlikte kaydet.",
+ "cost": "Lens koruması ve kurgu depolaması",
+ "value": "Koruyucu aksesuarların görüntüde kaldığı bir örnekle korumasız örneği karşılaştır. Bir günlük çekim sürene göre özgün dosyaların, geçici kurgu dosyalarının ve son videoların birlikte gerektirdiği depolamayı bütçele.",
+ "seller": "Bu modelin iki lens arasındaki geçişi gösteren indirilebilir bir örneği ve desteklenen telefon listesini paylaşabilir misiniz?",
+ "question": "Bilgisayara geçmeden bütün kurguyu telefonda bitirebilir miyim?",
+ "answer": "Örnek çekimde bakış yönünü değiştirip birkaç kesme işlemi yap. İstediğin biçimde dışarı aktarırken üyelik, filigran veya süre sınırı çıkıp çıkmadığına bak.",
+ "check1": "Kırpılmış görüntüyü telefonda izledim.",
+ "check2": "Birleşim bölgesindeki çizgileri inceledim.",
+ "check3": "Kurgu için boş alanı hesapladım."
+}

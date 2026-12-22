@@ -1,0 +1,14 @@
+{
+ "focus": "Kablo demetinin kesiti ve köşe dönüşleri",
+ "trial": "Kablo kanalı için masaya bağlı kabloların tamamını güzergâhtan geçecekleri sırayla yan yana koy. Birleşecekleri ve birbirlerinden ayrılacakları noktaları basit bir çizimde işaretle. Demetin en geniş ve en yüksek bölümünü ölçüp kanal kapağının altında kalan net iç ölçülerle karşılaştır.",
+ "scenario": "Yüksekliği değişen bir çalışma masasında masa hareket ederken kabloların izlediği yolu gözlemle. Hareketli bölümle sabit duvar güzergâhını planda ayır. Televizyon arkasında ise bağlantı uçlarının nerede dışarı çıkacağını ve kapağa daha sonra erişebilmek için mobilyayla arasında kalacak boşluğu ölç.",
+ "mistake": "Duvar boyunca yalnızca düz mesafeleri toplayarak sipariş verirsen köşelerde eksik parça çıkabilir. İç köşe, dış köşe ve düz ek noktalarını ayrı say. Hazır dönüş parçalarının düz kanalın ne kadarını kapladığını üreticinin ölçülü çiziminden öğren.",
+ "cost": "Boy başına kesim kaybı ve ekler",
+ "value": "Satılan kanalın tek parça uzunluğunu öğrenip her duvar parçasının hangi boydan kesileceğini kâğıtta planla. Kalan kısa parçaların işe yarayabileceği yerleri belirle. Sonlandırma kapaklarını, bağlantı elemanlarını ve varsa ayırıcı bölmeleri fiyata ekle.",
+ "seller": "Bu kanalın kapağı oturduktan sonraki iç yüksekliğini ve uyumlu köşe parçalarının kodlarını paylaşabilir misiniz?",
+ "question": "Geniş fişli kablolar için hangi ayrıntı önemli?",
+ "answer": "Kapağın güzergâh boyunca tamamen çıkarılabildiğini ve çıkış parçasının açıldığını kontrol et. Sabit açıklıklarda en geniş bağlantı ucunun boyunu da hesaba kat.",
+ "check1": "Demetin kesitini ölçtüm.",
+ "check2": "İç ve dış köşeleri saydım.",
+ "check3": "Parçaların kesim planını çıkardım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kumanda nesli ve şarj temasının oturuşu",
+ "trial": "Konsol şarj yuvası bakarken kumandanın arka etiketindeki model kodunu not et. Birden fazla kumandan varsa her birinin kodunu ayrı kaydet. Yuvanın destek tablosunda kumanda neslini ve kullanılan pil türünü ara. Ürünle gelen küçük bağlantı parçalarının sayısını kutu içeriği üzerinden doğrula.",
+ "scenario": "Kumandayı silikon kılıfla kullanıyorsan aynı kalınlıktaki bir örneğin yuvaya nasıl yerleştiğini görmek iste. İki oyunculu bir evde iki kumanda aynı anda takılıyken şarj durumlarının nasıl ayırt edildiğini kontrol et. Konsol kapalıyken kullanım beklentin varsa yuvanın desteklenen güç kaynağını ve koşullarını kılavuzdan öğren.",
+ "mistake": "Konsolun ismini taşıyan her istasyon aynı kumandayı kabul etmeyebilir. Değiştirilebilir pil kullanan bir tasarımda paket içindeki pil takımıyla arka kapağın uyumunu teyit et. Özel kumanda sürümlerinde çıkıntı yapan arka düğmelerin yuvaya denk gelip gelmediğine bak.",
+ "cost": "Pil takımı ve ek bağlantı parçaları",
+ "value": "Gerekli pil paketlerini, uyumlu kapakları ve güç adaptörünü ayrı ayrı say. Kaybolabilecek küçük bağlantı uçlarının yedeklerini fiyatlandır. Yuvayı koyacağın rafın üstünde kumandayı kaldırmak için gereken boşluğu ölç.",
+ "seller": "Bu iki kumanda kodunu aynı anda şarj etmek için kutu dışında almam gereken parçalar var mı?",
+ "question": "Şarjın bittiğini uzaktan anlayabilir miyim?",
+ "answer": "Satıcıdan bekleme, devam eden şarj ve tamamlanma göstergelerini aynı çekimde göstermesini iste. İşaretlerin koltuğundan görünmesini sağlayacak raf açısını değerlendir.",
+ "check1": "Kumandaların kodlarını ayırdım.",
+ "check2": "Kılıfla oturuşu kontrol ettim.",
+ "check3": "İki yuvanın ışıklarını karşılaştırdım."
+}

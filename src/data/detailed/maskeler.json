@@ -1,0 +1,14 @@
+{
+ "focus": "Kostüm maskesinde göz açıklığı ve gözlük alanı",
+ "trial": "Kostüm için maskeler arasından seçim yaparken göz açıklıklarının merkezleri arasındaki uzaklığı ve burun köprüsünün biçimini öğren. Gerçek ölçekte kâğıt bir şekli yüzünün önünde tutarak hangi bölümlerin görüşüne denk geldiğine bak. Satıcıdan fotoğraftaki dekorun yüzeyden ne kadar çıktığını göstermesini iste.",
+ "scenario": "Sahne fotoğrafı çektireceksen ışık altında parlak süslemelerin göz çevresine düşürdüğü gölgeyi incele. Uzun süre katılacağın bir davet için gözlük saplarıyla çakışmayan, gerektiğinde kolayca çıkarabileceğin bir model ara. Görüşü veya nefes almayı kısıtlayan bir seçeneği ele.",
+ "mistake": "Paket üzerindeki yetişkin ibaresini tek başına yüz ölçüsü yerine kullanma. Lastik uzunluğunun ayarlanıp ayarlanamadığını ve arka düğümün saç aksesuarına denk gelip gelmediğini kontrol et. Kostümün başlığı varsa denemeyi ikisi birlikte yap.",
+ "cost": "Aksesuarlar ve taşıma kutusu",
+ "value": "Fotoğraftaki tüy, taç veya yan süslerin hangilerinin maskeyle geldiğini öğren. Sabit çıkıntıları olan bir modeli etkinliğe götürürken kutu gerekip gerekmediğini düşün. Tek gecelik kullanımda kostüm kiralama paketinin kapsamını da karşılaştır.",
+ "seller": "Maskenin iç derinliğini, iki göz açıklığının enini ve arka bağın ayar aralığını paylaşabilir misiniz?",
+ "question": "Fotoğrafta rengi kıyafetimle nasıl karşılaştırabilirim?",
+ "answer": "Aynı maskenin hem gün ışığında hem etkinlik salonuna yakın ışıkta çekilen görüntüsünü iste. Kumaş numunesini yanında tutarak metalik süslerin tonunu ve yüzeyin parlaklığını değerlendir.",
+ "check1": "Göz açıklığını kâğıtla denedim.",
+ "check2": "Gözlüğüm için boşluğu kontrol ettim.",
+ "check3": "Taç ve süsleri pakette aradım."
+}

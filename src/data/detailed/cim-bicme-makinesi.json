@@ -1,0 +1,14 @@
+{
+ "focus": "Çim alanına erişen gerçek gövde genişliği",
+ "trial": "Çim biçme makinesini saklayacağın yerden bahçenin en uzak noktasına kadar izleyeceğin yolu çiz. Depo kapısı, iki saksı arasındaki geçit ve çiçekliklerin daraldığı noktaları ölç. Katalogdaki kesim genişliğiyle yetinme. Tekerlekler ve toplama sepeti dahil dış ölçüyü bulup planına yerleştir.",
+ "scenario": "Geniş ve kesintisiz bir alanda her geçişte daha fazla çim alan bir gövde toplam tur sayısını azaltabilir. Meyve ağaçları ve kıvrımlı kenarlarla dolu küçük bir alanda ise dönüş yapabildiğin boşluklar daha belirleyicidir. Sepetin hangi yönden çıkarıldığını da öğren. Her boşaltmada makineyi geniş bir alana geri çekmen gerekiyorsa kağıt üzerindeki hız avantajı küçülür.",
+ "mistake": "Akülü bir modelin fiyatını karşılaştırırken kutuda sadece gövde olup olmadığını atlama. Ürün görselinde takılı görünen batarya ve şarj cihazı seçtiğin paketle gelmeyebilir.",
+ "cost": "Batarya ve mevsimlik servis",
+ "value": "Mevcut bahçe aletlerindeki bataryaları paylaşacağını düşünüyorsan iki ürünün tam seri kodunu üreticinin uyum çizelgesinde eşleştir. Yeni bir sisteme geçiyorsan ilk batarya, şarj cihazı ve yerel servis ücretini ayrı satırlara yaz. Bakım için taşıma gerekecekse cihazın katlı haldeki boyunu da karşılaştır.",
+ "seller": "Sap katlandığında makinenin toplam boyunu ve toplama sepetinin tek başına saklama ölçüsünü paylaşabilir misiniz?",
+ "question": "Bahçemin toplam metrekaresini bilmek makine seçmek için yeterli mi?",
+ "answer": "Ön ve arka bahçe arasında basamaklar varsa çim alanları kadar bu iki alan arasındaki taşıma da kararını etkiler. Çimdeki eğim ve yüzey koşullarını üreticinin kullanım sınırlarıyla karşılaştır. Erişimi zor kenarları ayrıca planla.",
+ "check1": "Depo kapısını ve çiçeklikler arasındaki geçişi ölçtüm.",
+ "check2": "Kesim eni ile dış gövde ölçüsünü ayırdım.",
+ "check3": "Pakette batarya ve şarj cihazı olduğunu doğruladım."
+}

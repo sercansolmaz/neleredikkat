@@ -1,0 +1,14 @@
+{
+ "focus": "Hekimin önerdiği ürün tipi ve yedek uç",
+ "trial": "Diş eti uyarıcılar adıyla listelenen ürünlerden birini arıyorsan önce diş hekiminin önerdiği araç türünü ve varsa model bilgisini not et. İlanda gösterilen ucun yakın çekimiyle ambalajdaki ürün tarifini karşılaştır. Farklı isimle satılan bir seçenek gördüğünde fotoğrafını hekime gösterip aynı amaçla önerilip önerilmediğini öğren.",
+ "scenario": "Elinde bir sap bulunuyorsa üzerindeki seri işaretini kaydet. Yedek uçların bağlantı çizimini ve uyumluluk listesini üreticiden iste. İlk kez bir set alıyorsan kutudan çıkan uçların sayısını, biçimlerini ve malzeme açıklamalarını ayrı incele. Hekimin önerdiği tipten kaç adet bulunduğunu belirle.",
+ "mistake": "Ürün fotoğrafında yan yana gösterilen farklı renkleri aynı malzemenin dekoratif çeşitleri sanma. Üreticinin renk açıklamasını oku. Uçların sertliği veya boyu farklıysa kendi kendine bir sıralama yapmak yerine ihtiyacın olan seçeneği hekiminle netleştir.",
+ "cost": "Yedek uç paketi ve muhafaza",
+ "value": "Aynı sapla kullanılabilen yedeklerin yerel satış durumunu kontrol et. Koruyucu kapakların tek tek mi ortak mı verildiğini öğren. Üreticinin bakım ve yenileme açıklamalarına göre ayrı uç paketiyle yeni set maliyetini kıyasla.",
+ "seller": "Paketteki her uç için malzeme bilgisini ve uyumlu sap kodlarını gösteren orijinal etiketi paylaşabilir misiniz?",
+ "question": "Kullanım amacından emin değilsem hangi bilgileri hazırlamalıyım?",
+ "answer": "Ürünün tam adını, ambalaj arkasını ve varsa daha önce önerilen modelin kodunu diş hekimine ilet. Kullanıma ilişkin sorularını görüşmede netleştir.",
+ "check1": "Önerilen araç tipini yazdım.",
+ "check2": "Uç malzemelerini etiketten okudum.",
+ "check3": "Sap kodunu listeyle karşılaştırdım."
+}

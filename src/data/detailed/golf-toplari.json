@@ -1,0 +1,14 @@
+{
+ "focus": "Kısa vuruş hissi ve sahada topu ayırt etme",
+ "trial": "Golf topları arasında karar verirken aynı antrenman alanında birkaç modeli kısa mesafeden karşılaştır. Her modelle aynı noktadan birkaç kez vuruş yap. Topun temas anındaki sesini, yuvarlanma mesafesini ve hedef çizgisinde ne kadar rahat hizaladığını not et. Tek bir başarılı denemeyi ölçü alma.",
+ "scenario": "Yeni bir parkurda sık top kaybediyorsan çim üzerinde uzaktan seçebildiğin renk ve tek top maliyeti ilk sıraya geçebilir. Kısa oyununu düzenli çalışan biriysen alıştığın yüzeyde duruş farkını ve kullandığın hizalama işaretinin genişliğini değerlendir. İki durumda da küçük paketle deneme yapabilirsin.",
+ "mistake": "Karma kullanılmış top paketindeki tüm parçaların aynı seri ve üretim döneminden olduğunu varsayma. Satıcıdan gövde baskılarının ve yüzeydeki aşınmanın görülebildiği yakın plan fotoğraf iste. Yeniden boyanmış ürünlerin nasıl belirtildiğini öğren.",
+ "cost": "Tur başına yenileme gideri",
+ "value": "Birkaç tur sonunda kaç top kaybettiğini ve kaçını yüzey aşınması nedeniyle ayırdığını kaydet. Paket bedelini içindeki gerçek adet üzerinden bölüp bu sayı ile çarp. Büyük kutu indirimini sık kullandığın modelde değerlendir.",
+ "seller": "Bu kutunun tamamı aynı model ve sürümden mi oluşuyor, kutu içindeki küçük paketlerin adedi nedir?",
+ "question": "Renk seçimini mağazada yapabilir miyim?",
+ "answer": "Mağaza ışığı ilk fikir verir. Mümkünse açık havada kendi sahanın çim rengine ve mevsime yakın bir zeminde farklı renkleri yan yana gör.",
+ "check1": "Kısa vuruşları aynı noktadan denedim.",
+ "check2": "Topları gün ışığında karşılaştırdım.",
+ "check3": "Tur başına kaybımı hesapladım."
+}

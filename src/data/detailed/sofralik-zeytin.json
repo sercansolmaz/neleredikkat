@@ -1,0 +1,14 @@
+{
+ "focus": "Süzme ağırlığı ve tane iriliğini birlikte okuma",
+ "trial": "Sofralık zeytin alırken kavanozun net miktarıyla süzme ağırlığını ayrı kaydet. Salamura içindeki iki seçeneği karşılaştırıyorsan fiyatı süzme ağırlığına böl. İrilik için etiketteki sayının hangi ağırlıktaki tane adedini anlattığını oku. Aynı birimi kullanmayan paketleri önce aynı ölçüye getir.",
+ "scenario": "Kahvaltıda bütün zeytin sunuyorsan çekirdekli bir örneğin etli bölümünü ve dokusunu tadımda değerlendir. Salata hazırlarken dilimli seçenek düşünüyorsan kavanozun altında biriken küçük parçaları ve dilim kalınlığını incele. Çekirdekli ve çekirdeksiz ürünleri karşılaştırırken tarifte kullandığın miktarı esas al.",
+ "mistake": "İki kutu aynı büyüklükte diye içlerinden aynı sayıda servis çıkacağını varsayma. Zeytinin yanında biber, limon veya başka garnitürler varsa içerik listesini oku. Açıldıktan sonraki saklama koşullarını etiketten öğren. Büyük boyu tüketebileceğin süreyi düşün.",
+ "cost": "Kahvaltı başına maliyet",
+ "value": "Bir hafta sonu sofraya koyduğun zeytini süzdükten sonra tart. Paketlerin kaç benzer porsiyona karşılık geldiğini hesapla. Deneme paketiyle büyük kavanoz aynı seri ve irilikteyse toplam maliyeti bu porsiyon üzerinden karşılaştır.",
+ "seller": "Bu ürünün süzme ağırlığını ve tane sınıfını gösteren güncel ambalaj görselini gönderebilir misiniz?",
+ "question": "Online alışverişte iriliği nasıl gözümde canlandırabilirim?",
+ "answer": "Satıcıdan aynı partiden birkaç zeytini cetvel yanında göstermesini iste. En iri örnek yerine farklı tanelerin bir arada olduğu görüntüyü incele.",
+ "check1": "Süzme ağırlıklarını karşılaştırdım.",
+ "check2": "Tane ölçüsünün birimini okudum.",
+ "check3": "Kahvaltı porsiyonunu tarttım."
+}

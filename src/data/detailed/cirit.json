@@ -1,0 +1,14 @@
+{
+ "focus": "Kulübün sağladığı malzemeler ve sezonluk ihtiyaçlar",
+ "trial": "Cirit branşına kayıt yaptırmadan önce atletizm kulübünün sporcuya verdiği malzeme listesini iste. Listede tesiste kalan ortak malzemeleri, sezon boyunca zimmetle alınanları ve kişinin kendisinin alması beklenenleri farklı renklerle işaretle. Satın alma kararı vermeden önce listenin kaydolacağın gruba ait olduğunu doğrula.",
+ "scenario": "İlk döneminde branşı tanımak isteyen bir öğrenci için malzeme ödünç veren bir kulübün toplam gideri daha düşük çıkabilir. Farklı şehirlerdeki karşılaşmalara katılan bir sporcu içinse organizasyonda hangi malzemeleri kulübün taşıdığı ve seyahat ücretlerinin nasıl paylaşıldığı daha önemli olabilir.",
+ "mistake": "Mağaza başlığındaki yarışma ifadesini kulüp onayı sayma. Antrenörden kendi grubuna ait güncel yazılı ihtiyaç listesini al ve kulüp tarafından zaten sağlanan kalemleri sepetinden çıkar.",
+ "cost": "Sezonluk ödünç alma ve ulaşım",
+ "value": "Kiralama bedelinin hangi tarihe kadar geçerli olduğunu öğren. İade edilecek depozitoyu kalıcı masraftan ayrı tut. Tesise gidiş gelişleri ve kulüp dışındaki etkinliklere katılım bedellerini dönem hesabına ekle.",
+ "seller": "Kulüp aracılığıyla verilen siparişlerde teslim yeri neresi ve sezon başlamadan grup değişirse sipariş güncellenebiliyor mu?",
+ "question": "Deneme döneminde kişisel alışveriş yapmak gerekiyor mu?",
+ "answer": "Kulübün tanışma programıyla düzenli sporcu grubunun kayıt belgelerini karşılaştır. İlk dersten önce istenen kişisel eşyalarla daha sonra kararlaştırılacak alımları koordinatörden ayrı ayrı öğren.",
+ "check1": "Grubumun güncel listesini aldım.",
+ "check2": "Kulübün karşılayacağı kalemleri ayırdım.",
+ "check3": "Sezon giderlerini takvimime işledim."
+}

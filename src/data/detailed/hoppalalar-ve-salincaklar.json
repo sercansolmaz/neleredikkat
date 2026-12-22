@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun amacı ve ürünü bırakma ölçütleri",
+ "trial": "Hoppalalar ve salıncaklar için ilk olarak ürünü hangi amaçla aradığını belirle. Bebek salıncağını uyku alanı olarak kullanma. ABD Tüketici Ürün Güvenliği Komisyonunun güvenli uyku uyarısını ve tam modele ait kılavuzu oku. Çocuğunun gelişim aşamasını çocuk hekimiyle görüşüp bu ürünün uygunluğunu sor.",
+ "scenario": "Ayaklı bir oyun ünitesi düşünüyorsan mağazada kurulu örneğin tabanını ve çıkıntılarla kapladığı alanı ölçtür. Bir salıncağı evde farklı odalar arasında taşımak istiyorsan boşken katlanmış boyuna ve taşıma ağırlığına bak. Üreticinin yerleşim ve gözetim açıklamalarını evdeki düzeninle karşılaştır.",
+ "mistake": "İlandaki ay aralığını tek başına yeterli kabul etme. Kılavuzda kullanıma başlama ve bırakma koşullarını ayrı bul. Model kodu ve üretim bilgisiyle üreticinin geri çağırma duyurularını kontrol et. Belirsiz kalan konularda bebeğin üzerinde deneme yapma.",
+ "cost": "Kılıf yenileme ve eksik parçalar",
+ "value": "Yıkanabilir kılıfın sökülmesini gösteren üretici açıklamasını bul. Paketteki bağlantı parçalarıyla kılavuzun içerik çizimini karşılaştır. Yedek kılıf bedelini ve modelin destek süresini öğren. İkinci el bir örnekte geçmişi doğrulanamayan parçaları ayrıca sorgula.",
+ "seller": "Tam model kodunu, ürün etiketini ve kullanımın bırakılacağı koşulları gösteren kılavuz sayfasını gönderebilir misiniz?",
+ "question": "Müzik ve zamanlayıcı bulunması uyku için uygunluk gösterir mi?",
+ "answer": "Bu işlevler uykuya uygunluğu göstermez. Uyku için tasarlanmış ayrı bir alan planla ve güvenli uyku konusunda çocuk hekiminin önerilerini izle.",
+ "check1": "Ürünün kullanım amacını okudum.",
+ "check2": "Bırakma koşullarını not ettim.",
+ "check3": "Modelin geri çağırma duyurularına baktım."
+}

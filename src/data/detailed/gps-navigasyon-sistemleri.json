@@ -1,0 +1,14 @@
+{
+ "focus": "Çevrimdışı harita kapsamı ve rota düzenleme",
+ "trial": "GPS navigasyon sistemleri için sık gittiğin bir adresi, arada uğradığın bir noktayı ve alternatif dönüş yolunu içeren örnek bir rota belirle. Mağazada cihazın kendi haritasında aynı sokak adını ara. Telefon bağlantısı olmadan ara durak eklemeyi ve durak sırasını değiştirmeyi park halindeki bir araçta veya teşhirde dene.",
+ "scenario": "Şehir içinde her gün farklı adreslere gidiyorsan son aramaların nasıl düzenlendiği ve aynı isimli semtlerin ayrımı önemli olabilir. Uzun yolculukta sınır geçen bir rota düşünüyorsan ülkelerin hangilerinin satış paketinde yer aldığını ve haritaların güncelleme tarihini kontrol et. Çevrimdışı ve bağlantılı hizmetleri ayır.",
+ "mistake": "Ömür boyu güncelleme ifadesinin kapsamını tahmin etme. Üreticinin bu model için tanımladığı süreyi, desteklenen bölgeleri ve güncellemenin hangi cihaz üzerinden yapıldığını oku. Harita dosyalarına ayrılan alanı ve gerekiyorsa ek kart ihtiyacını sor.",
+ "cost": "Harita paketi ve tutucu",
+ "value": "Temel pakette eksik kalan bölge, trafik hizmeti ve hafıza kartını fiyatlandır. Birden fazla araçta kullanılacaksa ikinci tutucunun ve güç aksesuarının bedelini öğren. Yerleşim uygunluğunu araç uzmanına doğrulat.",
+ "seller": "Gideceğim ülkelerin çevrimdışı haritaları kutuda var mı ve güncelleme hizmeti hangi koşullarda devam ediyor?",
+ "question": "Türkçe adres aramasını nasıl sınayabilirim?",
+ "answer": "Aynı mahallede benzer adları olan iki sokağı gir. İlçe ve kapı numarası ayrımının sonuçlarda kolay okunup okunmadığını incele. Kayıtlı konumu kendin adlandırmayı dene.",
+ "check1": "Çevrimdışı durak ekledim.",
+ "check2": "Ülke kapsamını listede buldum.",
+ "check3": "Harita güncelleme şartlarını okudum."
+}

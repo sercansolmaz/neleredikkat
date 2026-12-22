@@ -1,0 +1,14 @@
+{
+ "focus": "Parça listesindeki değer ve gövde ölçüsü",
+ "trial": "Dirençler için hazırlanmış bir malzeme listesiyle alışveriş yapıyorsan her satıra üretici parça kodunu, nominal değeri, toleransı ve gövde tipini yaz. Satıcının seçim kutularında işaretlediğin seçeneği sepette tekrar aç. Özellikle birim ön eklerini ve ondalık işaretlerini belgedeki karşılıklarıyla yan yana kontrol et.",
+ "scenario": "Bir eğitim setindeki eksikleri tamamlayacaksan eğitmenin verdiği listede her değerden kaç adet gerektiğini say. Bir kart üreticisine parça sağlayacaksan onaylanmış parça listesindeki paketleme şekline ve gövde çizimine bak. Şerit yönü veya makara boyu gibi teslim ayrıntılarını üretim ekibine doğrulat.",
+ "mistake": "Aynı nominal değeri taşıyan ürünleri kendiliğinden eşdeğer görme. Tolerans, güç sınıfı ve sıcaklık katsayısı gibi satırları teknik föyden karşılaştır. Üretici kodu değişiyorsa tasarım sorumlusunun yazılı uygunluk değerlendirmesini al. Sadece katalog fotoğrafındaki bant renklerine güvenme.",
+ "cost": "Çeşit kutusu ve asgari sipariş",
+ "value": "Karışık paketin değer dağılımını listeyle eşleştir. Fazla gelenlerden önce eksik kalanları say. Tekil siparişlerde minimum satış miktarını, paket bölme ücretini ve etiketli poşetlerin ayıklama kolaylığını değerlendir. Kullanacağın parça başına maliyeti çıkar.",
+ "seller": "Stokta bulunan varyantın tam üretici kodunu ve gövde boyutlarını gösteren teknik belgeyi paylaşabilir misiniz?",
+ "question": "İlanda birim fiyat hangi adede ait olabilir?",
+ "answer": "Fiyat satırının tek parça, belirli uzunlukta şerit veya tam poşet için verilip verilmediğine bak. Sepetteki birimle toplam gönderim adedini satıcıya teyit ettir.",
+ "check1": "Parça kodlarını listede eşleştirdim.",
+ "check2": "Tolerans bilgisini teknik föyden buldum.",
+ "check3": "Paket adedini sepette doğruladım."
+}

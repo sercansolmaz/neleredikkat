@@ -1,0 +1,14 @@
+{
+ "focus": "Sap düşümü ve çantanın ön kolda duruşu",
+ "trial": "El çantaları için günlük taşıdıklarını küçük bir kese içinde topla. Mağazada bu yükü aday çantaya yerleştirip sapı elinde tut. Sapın en yüksek iç noktasıyla çantanın üst kenarı arasındaki açıklığı ölç. Koluna geçireceksen kalın bir ceketle aynı hareketi tekrarla. Fermuarın sap bağlantılarına takılmadan açıldığını dene.",
+ "scenario": "İş görüşmelerine giderken dosya taşıyorsan sert kapaklı evrağın çantanın ağzından geçişine ve köşelerinin dış yüzeyi germemesine bak. Günlük gezide telefonla anahtarı sık çıkarıyorsan iç ceplerin doluyken erişimini dene. Çantayı masaya koyduğunda tabanının nasıl durduğunu incele.",
+ "mistake": "Satış görselinde çantanın içi şekil vermek için doldurulmuş olabilir. Boşken ve normal yük altındayken aynı açıdan çekilmiş fotoğrafları karşılaştır. Özellikle üst kenardaki büzülmeyi, tabanın sarkmasını ve sapların yana yatıp yatmadığını gör.",
+ "cost": "Sap onarımı ve iç düzenleyici",
+ "value": "Sapın gövdeyle birleştiği yerlerin yakın fotoğrafını iste. Değişen bir sap için mağazanın onarım hizmetini sor. İç bölmeler azsa düzenleyici eklediğinde kalan alanı ölçüp bu aksesuarın ücretini bütçeye kat.",
+ "seller": "Bu çantanın boş ağırlığını, sap açıklığını ve fermuar uçları arasındaki net giriş ölçüsünü gönderebilir misiniz?",
+ "question": "Çapraz askıyı da kullanacaksam hangi ayrıntıyı denemeliyim?",
+ "answer": "Dolu çantayı uzun askıya alıp kısa sapların vücuduna denk geldiği yere bak. Askı bağlantılarının ana bölmeyi açarken hareketini incele.",
+ "check1": "Kendi eşyalarımla çantayı doldurdum.",
+ "check2": "Sap açıklığını ceketle denedim.",
+ "check3": "Fermuar uçlarını kontrol ettim."
+}

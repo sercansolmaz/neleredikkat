@@ -1,0 +1,14 @@
+{
+ "focus": "Servis tenceresinin tabanı ve masada kaplanan alan",
+ "trial": "Sacayağı seçerken sofraya en sık getirdiğin tencerenin üst ağız çapı yerine masaya bakan düz tabanını ölç. Sacayağının dış sınırını ve taşıyan noktaları kâğıda çiz. Soğuk ve boş tencereyle mağaza örneğinde tabanın bu noktalara nasıl denk geldiğini incele.",
+ "scenario": "Geniş bir fırın kabı için alışveriş yapıyorsan yuvarlak bir modelin kapladığı alanı dikdörtgen bir altlıkla karşılaştır. Küçük bir masada birden fazla servis kabı kullanacaksan sıkıştırıldığında çekmeceye sığan açılır bir tasarım daha pratik olabilir.",
+ "mistake": "Dekoratif bir masa altlığının her sıcak kapla uyumlu olduğunu varsayma. Üreticinin kullanım amacını ve hem üst hem alt yüzeyle ilgili açıklamalarını oku. Özellikle cilalı bir masada temas edecek ayakların malzemesini öğren.",
+ "cost": "Tek geniş altlık veya takım",
+ "value": "Aynı anda masaya koyduğun servis kaplarını say. Takımın farklı boylarından hangilerinin gerçekten kullanılacağını belirle. Çıkarılabilir ayak pedleri varsa yedeklerinin bedelini sor. Katlanır modelin menteşelerinde biriken kırıntıların nasıl temizleneceğini incele.",
+ "seller": "Tam açıldığında kabı taşıyan noktaların arası ne kadar ve hangi yüzeylerde kullanım için uygun görülüyor?",
+ "question": "Altlığı masa örtüsüyle birlikte nasıl değerlendirebilirim?",
+ "answer": "Sofra düzeninin bir örneğini soğuk kaplarla kur. Kalın dokunun veya ortadan geçen örtü katının ayakların dengeli oturmasını etkileyip etkilemediğine bak. Üreticinin yüzey talimatını esas al.",
+ "check1": "Tencerenin düz tabanını ölçtüm.",
+ "check2": "Soğuk kapla oturuşunu denedim.",
+ "check3": "Masa yüzeyiyle uyumu sordum."
+}

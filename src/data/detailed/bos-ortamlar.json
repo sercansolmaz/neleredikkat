@@ -1,0 +1,14 @@
+{
+ "focus": "Yazıcı sürücü ve hedef oynatıcıyla disk uyumu",
+ "trial": "Boş ortamlar arasında kayıt diski seçerken bilgisayarındaki optik sürücünün tam modelini bul. Üreticinin destek tablosunda okuyabildiği ve yazabildiği disk türlerini ayrı işaretle. Kaydı teslim edeceğin kişinin kullanacağı cihazın modelini öğren. İki listedeki ortak biçimleri alışverişe başlamadan önce çıkar.",
+ "scenario": "Aile fotoğraflarını bilgisayarda açılacak klasörler hâlinde paylaşacaksan toplam dosya boyutunu ve uzun dosya adlarını kontrol et. Bir etkinlik kaydını salondaki oynatıcıda göstereceksen cihazın kabul ettiği disk yapısını ve görüntü biçimini öğren. Kendi çektiğin kısa bir örneği aynı cihazda oynatmayı dene.",
+ "mistake": "Diskin üzerinde yazan kapasiteyi bilgisayarda gördüğün boş alanla birebir karşılaştırmak yanıltıcı olabilir. Kayıt programında örnek projeyi açıp gerekli alan göstergesine bak. Tekrar yazılabilir bir seçenek istiyorsan sürücünün o türe verdiği desteği ayrıca doğrula.",
+ "cost": "Deneme diski ve saklama kutuları",
+ "value": "Büyük bir paket almadan önce aynı serinin küçük paketini dene. Başarılı kayıt sayısını, tekli koruyucu kutu ve etiket giderini hesaba kat. Üzerine baskı yapılacaksa yüzeyin kullandığın yazıcıyla uyumunu sor.",
+ "seller": "Bu paketteki disklerin tam biçimini, katman sayısını ve kayıt yüzeyine ait üretici bilgisini paylaşabilir misiniz?",
+ "question": "Diskin kaydı tamamlandığında nasıl bir kontrol yapabilirim?",
+ "answer": "Yazılımın doğrulama sonucunu incele. Hedef cihazda birkaç farklı klasörü ve dosyayı açıp özgünleriyle karşılaştır. İlk kopyayı ayrıca sakla.",
+ "check1": "Sürücünün yazma listesini okudum.",
+ "check2": "Örnek projenin alanını kontrol ettim.",
+ "check3": "Hedef oynatıcıda deneme yaptım."
+}

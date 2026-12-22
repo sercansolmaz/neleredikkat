@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanım amacı ve kişiye özel ölçü hizmeti",
+ "trial": "Dişlikler başlığı altında gördüğün ürünleri önce kullanım amacına göre ayır. Ambalajda yazan amaçla diş hekiminin önerisini karşılaştır. Aynı malzemeden yapılmış gibi görünen iki model farklı ihtiyaçlar için tasarlanmış olabilir. Ürünün tam adını ve üreticinin ölçü bilgisini görüşmene götür.",
+ "scenario": "Bir spor kulübüne kayıt için alışveriş yapıyorsan kulübün istediği özellikleri yazılı olarak alıp diş hekiminle değerlendir. Kişiye özel bir dişlik için teklif alıyorsan ölçü, teslim ve uyum kontrolünün kaç ayrı randevu gerektireceğini öğren. Bu randevuların tarihlerini etkinlik takviminle karşılaştır.",
+ "mistake": "İlandaki yetişkin veya çocuk ibaresiyle tek başına karar verme. Ölçünün nasıl belirlendiğini ve kişisel durumuna göre hangi seçeneğin uygun olduğunu diş hekimine sor. Benzer görsel kullanan ilanların ürün kodlarını karşılaştır.",
+ "cost": "Ölçü randevusu ve uyum kontrolü",
+ "value": "İlk teklifte yalnızca ürün bedelinin mi yer aldığını öğren. Teslim sonrası değerlendirme, gerekirse yeniden ölçü alınması ve saklama kabının ücretlerini ayrı iste. Farklı merkezlerin tekliflerini aynı hizmet kapsamıyla karşılaştır.",
+ "seller": "Bu modelin kullanım amacını gösteren üretici belgesini ve teslim sonrası destek kapsamını paylaşabilir misiniz?",
+ "question": "Saklama kutusunu ayrıca alırken neye bakmalıyım?",
+ "answer": "Dişliğin kendi biçimine uygun kutuyu üreticiden veya diş hekiminden öğren. İç ölçüleri, kapak biçimini ve ürünle birlikte verilen bakım açıklamalarını kontrol et.",
+ "check1": "Kullanım amacını hekimimle netleştirdim.",
+ "check2": "Ölçü hizmetinin kapsamını sordum.",
+ "check3": "Teslim sonrası kontrolü takvime ekledim."
+}

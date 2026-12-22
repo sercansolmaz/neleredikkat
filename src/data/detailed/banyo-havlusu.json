@@ -1,0 +1,14 @@
+{
+ "focus": "İlmek dokusu ve askıda kuruma alanı",
+ "trial": "Banyo havlusu alırken evdeki favori havlunu düz bir zemine yayıp boyunu ve enini ölç. Askıda kaç kat durduğuna ve iki kullanım arasında kuruması için ayırdığın zamana bak. Mağazada aday havluyu aynı biçimde katla. Kalın bordürün ve işleme şeridinin kapladığı alanı incele.",
+ "scenario": "Küçük bir banyoda yan yana birkaç havlu asıyorsan askı kulpunun uzun kenarda mı kısa kenarda mı bulunduğunu kontrol et. Spor çantasına koyacağın bir havluda ise rulo yaptığında kapladığı hacmi ve kuru ağırlığı karşılaştır. Duş sonrasında sarınmayı seviyorsan kullanacağın genişlikte bindirme payını ayrıca düşün.",
+ "mistake": "Etiketteki gramajı tek havlunun toplam ağırlığı sanma. Metrekare başına verilen değeri havlunun metre cinsinden eni ve boyuyla çarparak yaklaşık bir ağırlık bulabilirsin. Emicilik hakkında fikir edinmek için aynı serinin yıkanmış teşhir örneğini de sor.",
+ "cost": "Takım içeriği ve yıkama yükü",
+ "value": "Aile setindeki banyo, el ve misafir havlularını ölçülerine göre ayır. Gerçekten kullanacağın boyların tekli fiyatlarını topla. Çamaşır sepetinde ve dolap rafında bu takımın kaplayacağı yeri kendi havlularınla canlandır.",
+ "seller": "Yıkama sonrasında aynı seriden bir örnekte bordür ve havlı bölümün görünümünü paylaşabilir misiniz?",
+ "question": "İki tarafı farklı dokulu bir havluyu nasıl değerlendirebilirim?",
+ "answer": "Her iki yüzü de elinde aynı yönde gezdir. İlmeklerin uzunluğuna, tıraşlı alanların genişliğine ve hangi dokunun sana daha rahat geldiğine bak.",
+ "check1": "Askıdaki kat sayısını belirledim.",
+ "check2": "Bordür genişliğini inceledim.",
+ "check3": "Takımdaki banyo boylarını ayırdım."
+}

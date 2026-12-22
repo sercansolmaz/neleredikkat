@@ -1,0 +1,14 @@
+{
+ "focus": "Metal çerçeveden geçebilen telefon genişliği",
+ "trial": "Abiye çanta seçerken telefonunu kılıfı ve varsa arka tutucusuyla ölç. Aynı boyda bir karton örnek hazırlayıp çantanın açık ağız ölçüsüyle karşılaştır. Sert çerçevede menteşelerin içeriye doğru kapladığı payı sor. Mağazada telefonu, anahtarı ve rujunu birlikte yerleştirip kilidin zorlanmadan kapanmasına bak.",
+ "scenario": "Ayakta karşılanacağın bir davette kadeh ve telefon tutarken zinciri omzuna takıp çantanın nerede kaldığını gör. Masa başında uzun süre oturacaksan zinciri içine koyduğunda kalan hacmi incele. Elde taşımayı planlıyorsan taşlı yüzeyin avucuna denk gelen bölümünü kontrol et.",
+ "mistake": "Dış ölçüler yeterli görünse bile sert kabuklu bir modelin iç köşeleri yuvarlak olabilir. Özellikle telefon girerken gereken çapraz açıklığı öğren. Astarın altında kalan dolgu ve içerideki kartlık bölümünün kalınlığını hesaba kat.",
+ "cost": "Askı seçenekleri ve yedek taş",
+ "value": "Kutuda kısa sap ve uzun zincirden hangilerinin bulunduğunu sor. Zincirin iki ucundaki bağlantıların çıkarılıp çıkarılmadığını öğren. İşlemeli bir modelde yedek taş, saklama kesesi ve sonradan askı temininin maliyetine bak.",
+ "seller": "Kilit tamamen açıkken menteşeler arasındaki net açıklığı ve çantanın iç derinliğini ölçebilir misiniz?",
+ "question": "Elbisemin kumaşıyla çantanın uyumunu nasıl görebilirim?",
+ "answer": "Mümkünse küçük bir kumaş örneğini çantanın yanında gün ışığında ve iç mekânda incele. Zincir ekleriyle taş yuvalarındaki çıkıntılara yakından bak.",
+ "check1": "Telefonumu kılıfıyla ölçtüm.",
+ "check2": "Kilit açıklığını doğruladım.",
+ "check3": "Zinciri içeri koyup hacme baktım."
+}

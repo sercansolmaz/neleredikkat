@@ -1,0 +1,14 @@
+{
+ "focus": "Kalıbın ön genişliği ve topuk tutuşu",
+ "trial": "Çocuğun ayakkabıyı günlük kullandığı çoraplarla denemesini sağla. İki ayağın da ölçüsünü markanın kendi çizelgesiyle karşılaştır. Kutudaki numara ile çizelgede yazan uzunluğun neyi gösterdiğini sor. Bazı çizelgeler ayak boyunu, bazıları ayakkabının iç ölçüsünü gösterir. Bu ikisini aynı değer gibi kullanma.",
+ "scenario": "Okulda ayakkabısını kendi giyen bir çocuk için dili içeri kıvrılmadan açılan ve kolay kapanan bir model avantajlı olabilir. Hafta sonunda çamurlu parklara giden bir çocuk içinse üst yüzeyin bakımı ve tabanın girintilerinde biriken kir daha önemli hale gelir. İki kullanım için aynı çifti alacaksan günlük giyip çıkarma işini önce çocuğun denemesine bırak.",
+ "mistake": "Büyüme payı bırakmak amacıyla sadece daha büyük numaraya yönelmek, dar burunlu kalıbın sorununu çözmeyebilir. Aynı ayak uzunluğuna karşılık gelen farklı genişlikleri de dene.",
+ "cost": "Numara değişimi ve yedek bağcık",
+ "value": "Benzer iki çift arasında karar verirken en yakın değişim noktasını ve istediğin ara numaranın bulunabilirliğini sor. İnternet alışverişinde deneme koşullarını öğren. Özel bir bağlama mekanizması varsa parçası kaybolduğunda tüm mekanizmayı yenilemek gerekip gerekmediğini kontrol et.",
+ "seller": "Bu modelin ölçü tablosundaki uzunluk ayak ölçüsünü mü, çıkarılabilir tabanlığın uzunluğunu mu anlatıyor?",
+ "question": "Geçen yılki ayakkabının bir büyük numarasını almak yeterli mi?",
+ "answer": "Çocuğun güncel ölçülerini yeniden al. Aynı markanın farklı serilerinde burun biçimi ve üst yüzeyin açıklığı değişebilir. Önceki ayakkabının nereden dar geldiğini sorarak yeni denemede o bölgeye dikkat et.",
+ "check1": "Güncel ölçüleri iki ayak için ayrı kaydettim.",
+ "check2": "Çocuğun ayakkabıyı kendi başına giyip çıkardığını gördüm.",
+ "check3": "Aynı numaradaki farklı kalıp genişliklerini karşılaştırdım."
+}

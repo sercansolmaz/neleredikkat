@@ -1,0 +1,14 @@
+{
+ "focus": "Ders repertuvarıyla uyumlu gayda türü",
+ "trial": "Gayda aramaya başlamadan önce çalmak istediğin iki eseri ve örnek bir kaydı eğitmenine göster. Derste kullanılan çalgının yerel adını, karar sesini ve parmak düzenini öğren. Satıcıdan önerdiği çalgıyla kısa bir diziyi ve aynı melodiyi süslemesiz çaldığı bir kayıt iste. Sadece çantanın dış görünüşüne bakarak farklı geleneklerdeki gaydaları birbirinin yerine koyma.",
+ "scenario": "Bir toplulukla prova yapacaksan grubun kullandığı ses düzeni ve diğer çalgılarla birlikte duyulan denge ilk sıraya gelebilir. Evde yeni bir repertuvar öğreniyorsan eğitmeninin kullandığı parmak düzenine uygun çalışma çalgısı daha sık eline geçebilir. Tam takımı hemen satın almadan önce derslerde hangi parçaların ne zaman gerekeceğini öğren.",
+ "mistake": "Kayıttaki eşlik çalgıları gaydanın sürekli duyulan sesini örtebilir. Karşılaştırma için aynı odada tek başına çalınmış kısa bir bölüm iste. Telefonun ses düzeyini değiştirerek iki kaydın gerçek gürlüğü hakkında kesin sonuç çıkarma.",
+ "cost": "Yedek kamış ve usta desteği",
+ "value": "İlk satın alma bedeline uygun kamışın nasıl temin edildiğini ve çalgıyı kontrol edebilecek bir ustaya ulaşma maliyetini ekle. El yapımı bir örnekte yedek siparişinin hangi ölçü veya yapımcı kaydıyla verildiğini öğren. Bekleme süresini yaklaşan provalara göre değerlendir.",
+ "seller": "Bu gaydanın melodiyi taşıyan bölümüne uygun yedek kamışı kimden temin edebilirim ve topluluğumuzun kullandığı ses düzeniyle eşleşmesini nasıl doğrulayabiliriz?",
+ "question": "Uzaktan sipariş verirken hangi kaydı istemek yararlı olur?",
+ "answer": "Sesin başlangıcını, uzun tutulan birkaç notayı ve kısa bir ezgiyi içeren kesintisiz kayıt iste. Gönderilecek çalgıyla kayıttakinin aynı olduğunu doğrula. Kayıttan ayırt edemediğin akort ve tutuş ayrıntılarını eğitmeninle birlikte değerlendir.",
+ "check1": "Derslerde kullanılan gayda türünü öğrendim.",
+ "check2": "Eşliksiz kaydı eğitmenimle dinledim.",
+ "check3": "Kamış ve usta desteğinin kaynağını doğruladım."
+}

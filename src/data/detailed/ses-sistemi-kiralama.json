@@ -1,0 +1,14 @@
+{
+ "focus": "Konuşma provası ve aynı anda açık mikrofon sayısı",
+ "trial": "Ses sistemi kiralama teklifine temel olacak tek sayfalık bir program hazırla. Konuşmacılar, sunucu, video gösterimi ve canlı müzik bölümlerini saat sırasıyla yaz. Her bölümün yanına aynı anda kaç kişinin konuşacağını ve sesin hangi cihazdan geleceğini ekle. Firmadan her geçişin sorumlusunu belirtmesini iste.",
+ "scenario": "Soru cevaplı bir söyleşide dinleyiciler arasında dolaşacak ek bir mikrofon ve onu taşıyacak görevli gerekebilir. Küçük bir konser için her müzisyenin sahnede neyi duymak istediğini ve yanında getireceği ekipmanı topla. Teklifte sahneye ayrılan parçaları salona ses verenlerden ayır.",
+ "mistake": "Teslim saatini prova başlangıcı sanma. Aracın mekâna girişinden ekipmanın kurulmasına ve ilk ses kontrolüne kadar geçen süreyi ekibe sor. Son provada arka sıradan normal bir konuşma ve kendi videonun kısa bir bölümünü dinle.",
+ "cost": "Teknisyen mesaisi ve gece toplama",
+ "value": "Kurulumla birlikte etkinlik boyunca kalacak teknisyenin ücretini iste. Program uzarsa saatlik farkı ve ekipmanın ertesi sabah alınması halinde doğacak bedeli öğren. Mekânın hazır sistemi kullanılırsa hangi kiralık kalemlerin düşeceğini sor.",
+ "seller": "Sahne değişimlerinde mikrofonları ve bilgisayar sesini kim yönetecek, prova için tam olarak kaçta hazır olacaksınız?",
+ "question": "Ekipman listesindeki eksikleri nasıl bulabilirim?",
+ "answer": "Programdaki her ses kaynağının karşısına bir ekipman ve sorumlu adı yaz. Karşılığı boş kalan video, enstrüman veya konuşmacı varsa teklif onayından önce firmaya ilet.",
+ "check1": "Konuşmacıların eşzamanlı sayısını çıkardım.",
+ "check2": "Ses provası saatini belirledim.",
+ "check3": "Teknisyen mesaisini teklifte gördüm."
+}

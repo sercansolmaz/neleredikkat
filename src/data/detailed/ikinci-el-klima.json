@@ -1,0 +1,14 @@
+{
+ "focus": "İç ve dış üniteyi aynı geçmişte doğrulama",
+ "trial": "İkinci el klima ilanında iç ve dış ünitenin etiketlerini ayrı ayrı iste. Model uzantılarını üreticinin eşleşme tablosundan kontrol etmesi için servise gönder. Satıcının belirttiği satın alma tarihiyle ilk kurulum belgesini ve son servis kaydındaki cihaz bilgilerini yan yana incele.",
+ "scenario": "Hâlen takılı bir cihazı alıyorsan satın almadan önce servis incelemesi için randevu planla. Depoda tutulan bir sette ise kim tarafından söküldüğünü, taşıma tarihini ve hangi aksesuarların birlikte saklandığını öğren. Yeni adresteki odanın uygunluğu için kurulum firmasından ayrıca keşif iste.",
+ "mistake": "Yalnız iç ünitenin temiz fotoğrafına bakarak bütün sistemin durumuna karar verme. Servis geçmişinde kompresör, elektronik kart veya kumanda değişimi görünüyorsa yapılan işlemi ve kullanılan parça kodunu sor. Çalışma durumu doğrulanamayan bilgileri maliyet hesabında belirsiz olarak işaretle.",
+ "cost": "Söküm, taşıma ve yeniden kurulum",
+ "value": "Satış bedeline eski adresteki sökümü, iki ünitenin nakliyesini ve yeni yerdeki montajı ekle. Servisten boru hattı, bağlantı parçaları ve dış ünite yerleşimini içeren kalemli teklif iste. Aynı kapsamda yeni cihaz teklifini de karşılaştır.",
+ "seller": "İki ünitenin model bilgilerini, söküm formunu ve teslimde verilecek kumanda ile montaj parçalarının listesini paylaşabilir misiniz?",
+ "question": "Kiraya taşınırken klimayı tekrar götürmeyi düşünüyorsam neyi hesaba katayım?",
+ "answer": "Tahmini kullanım dönemine bir söküm ve taşıma daha ekle. Gideceğin yerde yeniden keşif ve farklı bir bağlantı hattı gerekebileceğini bütçende ayrı tut.",
+ "check1": "Ünite etiketlerini servise ilettim.",
+ "check2": "Söküm kaydındaki tarihi gördüm.",
+ "check3": "Yeni adres için keşif istedim."
+}

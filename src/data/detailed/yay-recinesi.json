@@ -1,0 +1,14 @@
+{
+ "focus": "Çalgı, tel takımı ve yayın verdiği tepki",
+ "trial": "Yay reçinesi seçerken çaldığın çalgıyı, kullandığın tel takımını ve öğretmeninin alıştığın sesle ilgili gözlemlerini yaz. Mağazada aynı çalgı ailesi için hazırlanmış seçenekleri ayır. Önceden hazırlanmış bir deneme yayı varsa kısa, uzun ve hafif seslerle bildiğin bir pasajı çal. Hangi vuruşlarda fark duyduğunu not et.",
+ "scenario": "Orkestrada alçak sesle başlayan bölümler çalıyorsan ilk sesin ortaya çıkışını ve yayı yön değiştirirken aldığın tepkiyi dinle. Daha belirgin ritmik vuruşlar kullandığın çalışmalarda kısa seslerin birbirinden nasıl ayrıldığına dikkat et. Deneme yayının kendi yayından farklı olmasının sonucu etkileyebileceğini göz önünde bulundur.",
+ "mistake": "Sadece açık veya koyu renge bakarak sertlik ve çalgı uyumu hakkında karar verme. Üreticinin kullanım açıklamasını ve ustanın mevcut yay kılıyla ilgili değerlendirmesini birlikte incele. Önceden uygulanan reçineyi hesaba katmadan örnekleri üst üste denemek karşılaştırmayı zorlaştırır.",
+ "cost": "Taşıma kutusu ve yedek parça",
+ "value": "Keman veya viyola kutundaki aksesuar gözünün derinliğini ölç. Koruyucu kap, tutma bezi ve tabanın sete dahil olup olmadığını öğren. Küçük seyahat boyuyla tam boy arasında seçim yaparken kullanım sıklığını ve saklama biçimini düşün.",
+ "seller": "Üreticinin bu reçine için belirttiği çalgı ve tel seçeneklerini, ayrıca kutunun dış ölçülerini paylaşabilir misiniz?",
+ "question": "Deneme sırasında duyduğum farkı öğretmenime nasıl aktarabilirim?",
+ "answer": "Aynı odada sabit uzaklıktan kısa kayıtlar al. Hangi yayla ve hangi pasajda çaldığını kaydedip özellikle başlangıç seslerini beraber dinle.",
+ "check1": "Tel takımımı kaydettim.",
+ "check2": "Kısa pasajı öğretmenimle değerlendirdim.",
+ "check3": "Aksesuar gözünün derinliğini ölçtüm."
+}

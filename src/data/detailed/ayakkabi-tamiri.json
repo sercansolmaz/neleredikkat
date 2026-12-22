@@ -1,0 +1,14 @@
+{
+ "focus": "Taban örneği ve çiftin teslimdeki dengesi",
+ "trial": "Ayakkabı tamiri için yalnızca hasarlı teki götürmek yerine çifti birlikte göster. İkisini düz zeminde yan yana fotoğraflayıp topukların arka görünüşünü kaydet. Ustadan aşınan alanı işaretlemesini ve önerdiği taban örneğini mevcut tabanın yanına koymasını iste. Kalınlık, kenar rengi ve bükülme hissini karşılaştır.",
+ "scenario": "Klasik bir ayakkabıda dışarıdan görünen dikişin, taban kenarının ve topuk katlarının nasıl görüneceğini bitmiş bir işte incele. Günlük spor ayakkabıda burun bölümünün biçimini ve mevcut iç tabanlığın tamirden sonra yerinde kalıp kalmayacağını konuş. Kendi kullandığın tabanlığı provaya götür.",
+ "mistake": "Açılmış bir kenar için verilen fiyatın alt katmandaki bütün işi kapsadığını varsayma. Önce hangi bölümün yenileneceğini ve diğer tekte benzer bir işlem gerekip gerekmediğini öğren. İş genişlerse uygulama öncesinde fotoğrafla haber verilmesini iste.",
+ "cost": "Çift işçiliği ve ek malzeme",
+ "value": "Fiyatı tek ayakkabı ve çift için ayrı yazdır. Fermuar, topuk lastiği, bağcık ve boya gibi malzemelerin hangilerinin teklife girdiğini netleştir. Teslim provasında ek düzeltme gerekirse nasıl ücretlendirileceğini sor.",
+ "seller": "Önerdiğiniz tabanın kenar kalınlığını ve benzer bir ayakkabıda tamamladığınız işin yandan görünüşünü görebilir miyim?",
+ "question": "Teslim alırken neleri karşılaştırabilirim?",
+ "answer": "Çifti mağazada giyip birkaç adım yürü. İki topuğun hissini, burun içindeki boşluğu ve tamir edilen kenarın görünümünü ilk kayıtlarla karşılaştır.",
+ "check1": "Çifti arkadan fotoğrafladım.",
+ "check2": "Taban malzemesini yerinde gördüm.",
+ "check3": "Tek ve çift fiyatını ayırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Telefon uyumu ve kayıp eşya ekranı",
+ "trial": "Takip etiketi seçmeden önce telefonunun tam modelini ve işletim sistemi sürümünü üreticinin uyum listesinde ara. Etiketi hesaba eklemek, sesini çaldırmak ve yakındayken yönünü görmek için belirtilen koşulları ayrı ayrı oku. Mağazada kendi telefonuna benzer bir örnekle tanıtım iste.",
+ "scenario": "Anahtarını evin içinde sık kaybediyorsan sesin kapalı bir çantadan duyulup duyulmadığını dene. Valizinde kullanacaksan uygulamada konum bilgisinin hangi saate ait olduğunun nasıl gösterildiğini incele. Seyahatten önce taşıyıcının ilgili cihaz ve pil koşullarını kontrol et.",
+ "mistake": "Haritada bir işaret görmeyi kesintisiz canlı konum aktarımı olarak yorumlama. Üreticinin yakında bir telefon bulunmadığında hangi bilgileri gösterebildiğini araştır. Görüntülenen son konumun zamanıyla şu anki saati karşılaştır.",
+ "cost": "Anahtarlık ve pil yenileme",
+ "value": "Gövdesinde askı deliği olmayan bir model için kılıf maliyetini ekle. Pil değişiminin kullanıcıya açık olup olmadığını ve gerekiyorsa servis fiyatını öğren. Birkaç eşya için paket alırken her etiketin ihtiyaç duyacağı aparatı ayrı say.",
+ "seller": "Bu telefon sürümünde yön bulma ve eşya paylaşımı özelliklerinin hangileri kullanılabiliyor, devam eden bir üyelik gerekiyor mu?",
+ "question": "Ortak kullanılan ev anahtarında hangi seçeneği aramalıyım?",
+ "answer": "Eşyayı birlikte kullanan kişilerin kendi hesaplarıyla erişebilmesi için üreticinin sunduğu paylaşım yöntemini incele. Daveti kabul etme ve paylaşımı sonlandırma adımlarının uygulamada nerede olduğunu gör.",
+ "check1": "Telefon sürümümü listede buldum.",
+ "check2": "Konumun zaman bilgisini okudum.",
+ "check3": "Anahtarlık giderini pakete ekledim."
+}

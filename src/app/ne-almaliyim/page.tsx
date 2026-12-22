@@ -1,3 +1,4 @@
+import Advisor from '@/components/Advisor';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ChevronRight, Compass } from 'lucide-react';
@@ -71,6 +72,7 @@ export default function PurchaseAssistantPage() {
         <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">Ne Almalıyım? 3 Soruda Doğru Rehberi Bul</h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Kategorini, ilgilendiğin ürünü ve durumunu seç. Karar verirken bakman gereken kriterlere ve satın alma öncesi kontrol listene ulaş.</p>
       </header>
+      <Advisor/>
       <PurchaseAssistant guides={guides} categories={categories} />
     </div>
   );

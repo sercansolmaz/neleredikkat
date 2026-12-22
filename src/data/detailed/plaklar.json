@@ -1,0 +1,14 @@
+{
+ "focus": "Baskı kodu ve yüzeyin dinleme durumu",
+ "trial": "Plak ilanında kapağın sırtını, orta etiketi ve izin bittiği boş alandaki baskı işaretlerini gösteren fotoğrafları iste. Kapak üzerinde yazan katalog numarasını orta etiketteki numarayla karşılaştır. Ardından almak istediğin baskının parça sırasına bak. Aynı albümün farklı sürümlerinde bonus parçalar ve yüzlere dağılım değişebilir.",
+ "scenario": "Koleksiyonundaki bir seriyi tamamlamak istiyorsan orijinal iç zarfın, şarkı sözleri ekinin ve varsa posterin durumu önemli olabilir. Önceliğin dinlemekse iki yüzün sessiz geçişlerinden kısa kayıtlar istemek daha anlamlıdır. Sorun belirtilen parçanın hemen öncesini ve sonrasını dinlemek, bir tıkırtının tek seferlik mi yoksa her turda tekrar eden bir iz mi olduğunu anlamana yardımcı olur.",
+ "mistake": "Kapağa verilen kondisyon notunu plak yüzeyine de verilmiş sayma. Satıcıdan kapak ve medyayı ayrı değerlendirmesini, yüzey notunun görsel incelemeye mi yoksa dinlemeye mi dayandığını belirtmesini iste.",
+ "cost": "Yeni iç zarf ve korumalı gönderim",
+ "value": "Uzak bir satıcıdan alırken sert destekli paketleme bedelini ve birden fazla plak için kargo farkını sor. Eksik bir eki sonradan bulmak uğraştıracaksa daha pahalı görünen tam baskıyı da aynı içerikle fiyatlandır. Yalnızca dinleyeceksen temiz bir yeniden baskı daha iyi bir seçenek olabilir.",
+ "seller": "Plağın ön ve arka yüzünde duyduğunuz tekrarlı sesleri parça adıyla ve gözlemlediğiniz yeriyle tarif edebilir misiniz?",
+ "question": "Kapaktaki yıl ilk baskı olduğunu gösterir mi?",
+ "answer": "O tarih eserin ilk yayımlandığı döneme ait olabilir. Elindeki nüshayı ayırt etmek için baskı işaretleri, etiket tasarımı ve katalog numarasını birlikte incele. Eksik kanıtla ilk baskı fiyatı ödemeden önce satıcının dayanağını sor.",
+ "check1": "Katalog numarasını orta etiketle karşılaştırdım.",
+ "check2": "İki yüzün dinleme durumunu ayrı öğrendim.",
+ "check3": "İç zarf ve basılı eklerin hangilerinin geldiğini doğruladım."
+}

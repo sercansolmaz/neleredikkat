@@ -1,0 +1,14 @@
+{
+ "focus": "Ambalajdaki yaş aralığı ve serinin tam adı",
+ "trial": "Emzik alırken seçtiğin rengin altındaki yaş bilgisini paket üzerindeki işaretle karşılaştır. Aynı tasarımın farklı boyları tek bir ilanda sunuluyorsa seçimi değiştirdiğinde ürün kodunun da değişip değişmediğine bak. Satıcıdan göndereceği kapalı kutunun ön ve arka fotoğraflarını iste.",
+ "scenario": "Daha önce kullandığın bir seriyi tekrar alacaksan ambalajdaki uç biçimini ve malzeme açıklamasını eski paketle eşleştir. İlk kez seçim yapıyorsan büyük bir stok oluşturmadan önce üreticinin kullanım bilgilerini incele ve bebeğine özgü soruları çocuk doktoruna yönelt.",
+ "mistake": "Kutunun görselinde şeffaf bir kap bulunmasını o kabın her türlü temizlik işlemine uygun olduğunun göstergesi sayma. Saklama kutusuyla özel işlevi olan bir kabı ayırt etmek için basılı talimatı oku.",
+ "cost": "Tekli paket ve taşıma kabı",
+ "value": "Çoklu kutularda her parçanın aynı boyda olup olmadığını araştır. Şu an kullanmayı planladığın boydaki emziklerin bedelini karşılaştırırken ayrı satılan taşıma kutusuna gerçekten ihtiyacın olup olmadığını düşün.",
+ "seller": "Bu paketteki emziklerin her birinin seri adını, malzemesini ve üreticinin belirttiği yaş aralığını paylaşabilir misiniz?",
+ "question": "Farklı markalarda aynı beden harfi aynı ölçüyü mü anlatır?",
+ "answer": "Her markanın kendi boy tablosunu aç. Harfin yanında belirtilen yaş grubunu ve model açıklamasını ayrı ayrı incele. Bilgi çelişiyorsa seçimden önce üreticiden açıklama iste.",
+ "check1": "Paket üzerindeki yaş grubunu okudum.",
+ "check2": "Seçili varyantın kodunu doğruladım.",
+ "check3": "Kutunun kullanım açıklamasını inceledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Baş çevresinden denemeye geçiş",
+ "trial": "Çocuk bisiklet kaskı seçiminde üreticinin ölçüm çizimini çocuğunla birlikte incele. Esnek mezurayı çizimde gösterilen hattan geçirip ölçümü tekrarla. Baş çevresinin karşısındaki beden aralığını seçtiğin modelin kendi tablosunda bul. Mağazada bir uzmandan kaskın oturuşunu üreticinin yönergelerine göre göstermesini iste.",
+ "scenario": "Çocuk günlük sürüşlerde gözlük takıyorsa denemeye aynı gözlüğü götür. Saplarla kaskın iç kısmının temas ettiği yerlerde rahatsızlık olup olmadığını sor. Saçını genellikle topluyorsa mağazada günlük saç düzeniyle de deneme yap. Arkadaki ayar parçasının konumunu görevliyle birlikte incele.",
+ "mistake": "Büyüyünce de kullansın düşüncesiyle mevcut ölçünün dışına çıkma. Yaş etiketinden çok ilgili modelin ölçü aralığına ve kullanım amacına bak. İki bedenin kesiştiği bir ölçüde her ikisini de denetip uyumu uzmanla değerlendir.",
+ "cost": "Değiştirilebilir iç pedler ve bakım",
+ "value": "İç pedlerin hangi seri ve beden için ayrı satıldığını öğren. Üreticinin bakım ve değiştirme açıklamalarını oku. Kutuyla birlikte verilen yedeklerin sayısını ve deneme sonrası beden değişimi için mağazanın sunduğu seçenekleri karşılaştır.",
+ "seller": "Seçtiğim renk ve bedene ait iç etiketi, bisiklet kullanımına ilişkin ürün belgesini ve ölçüm çizimini gösterebilir misiniz?",
+ "question": "Aynı çevre ölçüsüne sahip iki kask farklı hissedilebilir mi?",
+ "answer": "İç kabuğun biçimi ve pedlerin yerleşimi değişebilir. Çocuktan baskı hissettiği noktaları göstermesini iste ve görevliyle başka bir modelin oturuşunu karşılaştır.",
+ "check1": "Ölçümü çizime göre tekrarladım.",
+ "check2": "Gözlükle uyumu değerlendirdim.",
+ "check3": "İlgili bedenin etiketini okudum."
+}

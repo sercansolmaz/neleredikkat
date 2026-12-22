@@ -1,0 +1,14 @@
+{
+ "focus": "En uzak koltuktan sunum ve uzaktaki katılımcının sesi",
+ "trial": "Toplantı salonu için keşfe gerçek sunumundaki en küçük yazıyı temsil eden örnek bir slayt götür. Kendi dizüstü bilgisayarını görevliyle birlikte ekrana bağla. Perdeler olağan konumundayken arka sıraya otur. Tablo sütunlarının, grafik açıklamalarının ve ekranın alt kenarının görünüp görünmediğini kontrol et.",
+ "scenario": "Hibrit toplantıda salon dışından bir katılımcıyla prova yap. Karşı tarafa görüntüde hangi koltukların girdiğini ve masanın uzak ucundan gelen sesin anlaşılıp anlaşılmadığını sor. Yalnızca yüz yüze çalıştayda ise küçük gruplara ayrıldığında masalar arasında dolaşmaya ne kadar alan kaldığını incele.",
+ "mistake": "Kapasiteyi ilan başlığından alıp bütün katılımcılara davet göndermeden önce istediğin düzende gerçek koltuk sayısını doğrula. Bilgisayar masası, kamera ve ikram köşesinin kaplayacağı alanı yerleşim çizimine dahil ettir.",
+ "cost": "Teknik destek ve erken giriş",
+ "value": "Rezervasyonun prova için erken girişe izin verip vermediğini öğren. Kablosuz mikrofon, sunum kumandası ve video görüşme sistemi gibi parçaları teklif üzerinde ayrı gör. Plan uzarsa sonraki saat ve teknik ekip için ek ücret iste.",
+ "seller": "Toplantı başlamadan hangi saatte salonu hazırlayabiliriz ve kendi bilgisayarımız için hangi ekran bağlantıları mevcut?",
+ "question": "Katılımcıların ilk girişini nasıl değerlendirebilirim?",
+ "answer": "Bina kapısından salona kadar bir misafirin izleyeceği yolu yürü. Karşılama, erişilebilir giriş, ziyaretçi kaydı ve kat yönlendirmesi için gereken zamanı ajandaya ekle.",
+ "check1": "En küçük yazıyı arkadan okudum.",
+ "check2": "Uzaktan ses denemesi yaptım.",
+ "check3": "Prova saatini ayırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Tabla takılıyken en düşük çalışma yüksekliği",
+ "trial": "Önce sandalyeni alıştığın konuma getir. Klavyenin rahat geldiği seviyeyi yerden ölç. Yükseklik ayarlı masanın çiziminde alt sınırın ayak takımını mı yoksa tabla dahil son yüksekliği mi anlattığını bul. Kendi tablanı takacaksan kalınlığını hesaba kat. Alt traversin çekmecene ve dizlerine kalan boşluğu etkileyip etkilemediğini kontrol et.",
+ "scenario": "Gün içinde aynı masayı iki kişi kullanıyorsa her iki kişinin oturarak ve ayakta belirlediği seviyeleri yaz. Hafızalı kumandaya kaç konum kaydedilebildiğini sor. Masayı tek başına kullanıyor ve geniş bir çizim ekranıyla çalışıyorsan yüksek konumda yazarken ekranda hissedilen hareket senin için kayıtlı konum sayısından daha belirleyici olabilir.",
+ "mistake": "Masa üzerindeki yükü yalnızca monitörlerden ibaret sayma. Tabla, masa kolu, bilgisayar kasası ve kablo sepetinin ilan edilen taşıma değerine nasıl dahil edildiğini satıcıya sor.",
+ "cost": "Kablo taşıyıcı ve monitör kolu",
+ "value": "Masaya yakın prizle en yüksekteki cihaz arasındaki kablo mesafesini belirle. Yeni uzun kablolar, uzatma aparatı veya farklı bir monitör kelepçesi gerekecekse bunları teklifine ekle. Mevcut tablanın bağlantı düzeni uygun olduğunda yalnızca ayak takımı almak avantaj sağlayabilir.",
+ "seller": "Kurulu masanın en alçak konumunda zeminden tablanın üstüne ve altındaki metal çerçeveye kadar olan ölçüleri verebilir misiniz?",
+ "question": "Duvar dibine dayadığım masada ne kadar yer bırakmalıyım?",
+ "answer": "Monitör kolunun arka tarafa uzandığı en uzak noktayı ve kabloların yönünü belirle. Üreticinin hareket sırasında istediği boşlukları çizime ekle. Süpürgelik ve pencere pervazı gibi çıkıntıları da masanın yükseldiği güzergah boyunca hesaba kat.",
+ "check1": "Tabla dahil en düşük konumu kendi ölçümle karşılaştırdım.",
+ "check2": "Çerçevenin altındaki diz ve çekmece boşluğunu ölçtüm.",
+ "check3": "Monitör koluyla kabloların hareket payını planladım."
+}

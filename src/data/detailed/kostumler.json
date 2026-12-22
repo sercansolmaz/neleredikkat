@@ -1,0 +1,14 @@
+{
+ "focus": "Kostümle hareket payı ve aksesuarların yerleşimi",
+ "trial": "Kostümler için beden seçerken etkinlikte altına giyeceğin kıyafetle omuz, bel ve gövde uzunluğunu ölç. Tek parça modellerde omuzdan ağ birleşimine kadar olan mesafeyi satıcıdan iste. Deneme şansın varsa sandalyeye oturup ayağa kalk ve iki kolunu yukarı uzattığında kumaşın hangi noktadan gerildiğine bak.",
+ "scenario": "Sahne gösterisinde hızlı bir kıyafet değişimi yapacaksan arkadaki fermuara yardım almadan erişip erişemediğini dene. Kalabalık bir etkinlikte gün boyu giyeceksen omuzdan taşan aksesuarların genişliğini ve çıkarılabilen parçaların çantaya sığıp sığmadığını incele. Fotoğraf çekiminde istediğin silueti yandan da kontrol et.",
+ "mistake": "Tanıtım karesindeki kabarık eteğin kendi başına o biçimi koruduğunu varsayma. İç etek, kemer ve omuz desteği gibi parçaları satış listesinden tek tek bul. Dekor amaçlı gösterilen aksesuarları satıcıya işaretlet.",
+ "cost": "Terzi düzeltmesi ve kiralama süresi",
+ "value": "Tek gecelik kullanımlarda prova ve geri teslim günlerini içeren bir kiralama teklifi al. Satın alma seçeneğinde paça veya kol kısaltma, özel temizleme ve taşıma kılıfı için çıkacak giderleri ekle.",
+ "seller": "Görseldeki kostümü dolgu ve ek aksesuarlar olmadan askıda, önden ve arkadan gösterebilir misiniz?",
+ "question": "Perukla birlikte bir başlık kullanacaksam neyi ölçmeliyim?",
+ "answer": "Başlığın oturacağı hattı peruk takılıyken ölç. İç banttaki ayar aralığını ve başlığın saç üzerinde durmasını sağlayan parçaları fotoğraftan incele.",
+ "check1": "İç kıyafetle ölçü aldım.",
+ "check2": "Otururken gövde payına baktım.",
+ "check3": "Aksesuarları paket listesinde buldum."
+}

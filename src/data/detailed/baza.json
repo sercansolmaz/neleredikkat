@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak hareketi ve net saklama alanı",
+ "trial": "Baza için ayırdığın alanın köşelerini yerde işaretle. Açılan kapağın hangi ucu duvara yaklaşıyor, hangisi odaya doğru çıkıyor öğren. Başucunda pencere veya sabit raf varsa yerden yüksekliğini kaydet. Satıcının çiziminde kapağın açık halini yatak üzerindeyken gösteren ölçüyü ara.",
+ "scenario": "Her mevsim başında yorgan kaldırıyorsan geniş ve kesintisiz bir iç alan işine yarayabilir. Daha sık kullandığın çantaları saklayacaksan çift parçalı bir bazanın yatağın yalnız bir tarafından erişilen bölmeleri daha pratik olabilir. Yan taraftaki komodini her defasında çekmek gerekiyorsa o bölmeyi günlük depolama hesabından çıkar.",
+ "mistake": "Katalogdaki yatak ölçüsünü iç sandığın net ölçüsü sanma. Orta destekler ve kapak mekanizması yer kaplar. En büyük valizinin tekerlekli kısmıyla birlikte ölçüsünü çizimde uygun bölmeye yerleştir.",
+ "cost": "Başlık bağlantısı ve kata teslim",
+ "value": "Tek parça gövdenin bina girişinde, merdiven dönüşünde ve yatak odası kapısında geçeceği yolu ölç. İki parçalı seçenekte birleştirme aparatının ve eski başlığın bağlantısının teklife dahil olup olmadığını sor. Yatak odasında montajı içermeyen teslimatla birlikte verilen hizmetleri ayrı fiyatlandır.",
+ "seller": "Sandığın her bölmesi için mekanizmadan sonra kalan net eni, boyu ve yüksekliği yazabilir misiniz?",
+ "question": "Yatak değişirse aynı bazayı kullanabilir miyim?",
+ "answer": "Yeni yatağın dış ölçülerinin yanında ağırlığına ve üreticinin istediği taban desteğine bak. Mevcut mekanizmanın hangi yataklarla eşleştiğini bazanın üreticisinden doğrulat. Sadece uzunluk ve genişliğin aynı olması bütün koşulların sağlandığını göstermez.",
+ "check1": "Kapak açıkken raf ve pencere mesafesini doğruladım.",
+ "check2": "Valizimi iç bölmenin net boyutlarıyla karşılaştırdım.",
+ "check3": "Gövdenin odaya kadar taşınacağı yolu ölçtüm."
+}

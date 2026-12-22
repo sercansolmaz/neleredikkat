@@ -1,0 +1,14 @@
+{
+ "focus": "Ayak cebi ve palanın hareket hissi",
+ "trial": "Yüzme paletini seçerken markanın kendi ölçü tablosunda ayak uzunluğuna karşılık gelen aralığı bul. Ayağının en geniş noktasını ve topuk yapısını da düşün. Deneme imkanı varsa ayak cebinin üst kısmının nerede bittiğine, topuğun yerinde kalmasına ve parmaklara ayrılan boşluğa bak. Modelin çıplak ayakla mı, patikle mi ölçülendirilmiş olduğunu sor.",
+ "scenario": "Kulüp antrenmanı için alıyorsan eğitmeninin istediği pala biçimini ve sertlik tercihini öğren. Havuzdaki çalışma temposuna uygun gördüğü bir örneği ödünç deneyebilirsen boy ve esnekliğin sana nasıl hissettirdiğini not et. Seyahat içinse palanın bavula sığması ve taşınan toplam ağırlık ayrıca önem kazanabilir. Önce amaçladığın etkinliğe uygun modelleri ayır.",
+ "mistake": "Günlük ayakkabı numaranı farklı markaların paletlerine olduğu gibi aktarma. Aynı numara aralığında geniş ve dar ayak cepleri bulunabilir. Mağazada tek ayağına giydiğin örnekle yetinmeden çiftin ikisini de değerlendir.",
+ "cost": "Yedek topuk kayışı ve taşıma çantası",
+ "value": "Açık topuklu bir model seçtiğinde kayışın ayrı bulunup bulunmadığını ve pakette hangi toka tipinin geldiğini öğren. Çantayı ayrıca alacaksan paletin uçtan topuğa uzunluğunu kullan. Mevcut spor çantana sığan bir çift için yeni taşıma çantası gerekmeyebilir.",
+ "seller": "Bu bedenin ayak cebi hangi ayak uzunluğu için tasarlandı ve iç genişliği en geniş noktada ne kadar?",
+ "question": "Paletin uzunluğunu internetten nasıl karşılaştırabilirim?",
+ "answer": "Tablodaki boyun sadece palayı mı yoksa ayak cebiyle birlikte toplam uzunluğu mu gösterdiğini kontrol et. Antrenmanda denediğin örneği aynı şekilde ölç. Uzunluk benzer olsa bile sertliği ayrıca eğitmenine danış.",
+ "check1": "Ayak cebi ölçüsünü kendi ayağımla eşleştirdim.",
+ "check2": "Eğitmenimin önerdiği pala özelliklerini yazdım.",
+ "check3": "Toplam uzunluğu çantamın iç boyuyla karşılaştırdım."
+}

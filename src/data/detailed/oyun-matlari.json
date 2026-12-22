@@ -1,0 +1,14 @@
+{
+ "focus": "Açık oyun alanı ve toparlama biçimi",
+ "trial": "Oyun matları için odanın boş görünen kısmını ölçerken kapıyı tamamen aç ve oyuncak sepetlerini günlük yerlerine koy. Birkaç büyük oyuncakla oyun düzenini yere kur. Mat üzerinde kalmasını istediğin parçaların en dış noktalarından ölçü alıp kenar bordürlerinin kullanılabilir alanını kontrol et.",
+ "scenario": "Her akşam salonu topluyorsan katlanan örneğin kapalı kalınlığını koltuk yanındaki boşlukla karşılaştır. Sürekli açık kalan oyun köşesinde ise parçalı matların desen birleşimini incele. Yol deseninde bir parçanın yönü değiştiğinde güzergâhın devam edip etmediğini gör.",
+ "mistake": "Paketin üzerindeki toplam alanı odanın enine bölerek tam uyum bekleme. Geçmeli parçaların birleştiğinde kapladığı gerçek genişliği ve sıra sonunda kullanılacak düz kenarları öğren. Satıcıdan kurulu dikdörtgenin ölçüsünü iste.",
+ "cost": "Kenar parçaları ve ek paketler",
+ "value": "Zamanla oyun alanını genişletmeyi düşünüyorsan aynı desenin tek karo satışını araştır. Bağlantı dişlerinin şeklini, kalınlığı ve kenar parçalarının adedini kaydet. Farklı üretim serilerinin birbiriyle birleşip birleşmediğini sor.",
+ "seller": "Matı tamamen açılmış ve çantasına yerleştirilmiş hâlde ölçü göstererek fotoğraflayabilir misiniz?",
+ "question": "Oyuncak arabalar mat üzerinde rahat ilerler mi?",
+ "answer": "Mağaza örneğinde küçük tekerlekli bir arabanın doku ve kat izleri üzerinden geçişini izle. Yön değiştirirken tekerleklerin belirgin biçimde takıldığı noktalara bak.",
+ "check1": "Kapı hareketini plana ekledim.",
+ "check2": "Kurulu matın boyunu doğruladım.",
+ "check3": "Katlı hâli için yer ayırdım."
+}

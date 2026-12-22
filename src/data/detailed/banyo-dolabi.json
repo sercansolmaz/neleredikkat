@@ -1,0 +1,14 @@
+{
+ "focus": "Sifonun çekmeceden aldığı alan ve kapak hareketi",
+ "trial": "Banyo dolabı için lavabonun altındaki boruları, duvar çıkışlarını ve zemine uzaklıklarını gösteren bir kroki hazırla. Her noktanın yerini aynı duvar köşesinden ölçerek işaretle. Mobilyacıdan bu çizimi aday dolabın arka görünüşüyle üst üste getirmesini iste. Çekmecede sifon için ayrılan girintinin genişliğini öğren.",
+ "scenario": "Havluları alt çekmecede tutacaksan katlanmış bir havlu yığınının enini ve yüksekliğini ölç. Üst çekmecede günlük bakım ürünlerini dik saklamak istiyorsan en uzun şişeyi örnek al. Dolabın karşısında duşakabin varsa kapısı açıkken çekmecenin ne kadar uzayabildiğini ayrıca kontrol et.",
+ "mistake": "İlanda görünen genişlik lavabo taşının dış ölçüsü olabilir. Gövde enini, kulplarla birlikte toplam derinliği ve duvarla birleşen arka bölümün ölçüsünü ayrı iste. Süpürgelik veya çıkıntılı fayansın gövde yerleşimine etkisini montaj ekibiyle konuş.",
+ "cost": "Lavabo seti ve tesisat uyarlaması",
+ "value": "Tezgâh, lavabo, batarya ve aynanın hangilerinin fiyata dahil olduğunu işaretle. Sifonun taşınması veya gövdenin özel hazırlanması gerekiyorsa uygulayıcıdan ayrı fiyat al. Eski dolabı kimin kaldıracağını netleştir.",
+ "seller": "Sifon boşluğu çıkarıldığında üst çekmecenin iki yanında kalan net kullanım ölçülerini paylaşabilir misiniz?",
+ "question": "Ayna dolabıyla lavabo arasında nasıl bir ölçü almalıyım?",
+ "answer": "Bataryanın üst noktasını ve kolun hareket alanını belirle. Ayna kapağının alt kenarıyla bu alan arasındaki mesafeyi montaj çiziminden kontrol et.",
+ "check1": "Tesisat noktalarını krokiye aktardım.",
+ "check2": "Çekmece açıklığını zeminde işaretledim.",
+ "check3": "Lavabo setinin kapsamını öğrendim."
+}

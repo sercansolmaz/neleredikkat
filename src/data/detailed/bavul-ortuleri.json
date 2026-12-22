@@ -1,0 +1,14 @@
+{
+ "focus": "Tekerlek açıklıkları ve sapların doğru tarafta kalması",
+ "trial": "Bavul örtüleri için valizini dik konuma getirip sert gövde yüksekliğini ve tekerleklerle toplam yüksekliği ayrı yaz. Üreticinin beden şemasında hangi ölçünün kullanıldığını bul. Valizin ön yüzüne bakarken yan taşıma sapının sağda mı solda mı kaldığını not et. Kılıfın deliklerini aynı yönden karşılaştır.",
+ "scenario": "Genişletme fermuarını yolculuk dönüşünde açıyorsan bavulu o halde de ölç. Dış ceplere sık eriştiğin kumaş bir valizde ise pasaport cebiyle isimlik bölümünün kapanıp kapanmadığına bak. Her erişimde örtüyü çıkarmak zorunda kalırsan kısa aktarmalarda kullanım zorlaşabilir.",
+ "mistake": "Kabin boy etiketi bütün valizlerin aynı oranda üretildiğini göstermez. Dört çift tekerlekli bir modelde alt açıklığın çevresindeki kumaşın konumunu ve kapamanın nereye geldiğini incele. Boş valiz üzerinde rahat hareketi mağazada dene.",
+ "cost": "Kumaş kalınlığı ve yedek kapama",
+ "value": "Alt bölümde kullanılan toka, fermuar veya bandın bakım talimatını oku. Benzer görünen kılıflarda açıklık kenarlarının dikişlerini karşılaştır. Birden fazla boy içeren aile paketinde her ölçünün kendi valizlerinden birine uyduğunu kontrol et.",
+ "seller": "Bu bedende yan sap için hangi taraf açık ve ölçü tablosuna tekerlek yüksekliği dahil mi?",
+ "question": "Desenin bavul üzerinde nasıl duracağını nasıl görebilirim?",
+ "answer": "Kendi valizine benzer en ve derinlikte bir gövdeye geçirilmiş örnek iste. Özellikle köşelerde motiflerin ne kadar yayıldığına ve sapların üzerindeki kesimlere bak.",
+ "check1": "Gövdeyle toplam yüksekliği ayırdım.",
+ "check2": "Yan sap yönünü karşılaştırdım.",
+ "check3": "Genişletilmiş derinliği ölçtüm."
+}

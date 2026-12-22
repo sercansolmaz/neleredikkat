@@ -1,0 +1,14 @@
+{
+ "focus": "Kâğıt filtrenin oturuşu ve fincan desteği",
+ "trial": "Kahve demleme hunisi için mutfakta kullandığın kupanın ağız çapını ve varsa cam sürahinin boyun genişliğini ölç. Satıcıdan önerilen kâğıdın boş huniye yerleştiği üstten bir görüntü iste. Kâğıdın kenarı, tabandaki kıvrım ve çıkış deliği arasındaki ilişkiyi incele.",
+ "scenario": "Tek fincana demleme yapıyorsan huni tabanındaki açıklıktan kahve seviyesini izleyip izleyemediğine bak. Birkaç kişiye aynı anda servis edeceksen tarifindeki kahve miktarını ve suyu kaç seferde eklediğini not et. Üreticinin örnek tarifini kendi demleme hacminle karşılaştır.",
+ "mistake": "Paket üzerindeki fincan simgelerine göre kâğıt seçmek kolayca karışıklık yaratır. Düz tabanlı, kesik konili ve sivri uçlu filtrelerin katlanmış hâllerini ayır. Huninin seri adını kâğıt kutusundaki uyum listesinde bul.",
+ "cost": "Kâğıt tedariki ve sürahi ihtiyacı",
+ "value": "Haftalık demleme sayını kullanarak bir paket filtrenin sana ne kadar gideceğini hesapla. Yakınındaki mağazalarda doğru serinin bulunup bulunmadığına ve kargoyla gelen kâğıdın birim maliyetine bak. Özel altlık zorunluysa bedelini ekle.",
+ "seller": "Huninin altında kupaya oturan çemberin iç ve dış çaplarını ölçebilir misiniz?",
+ "question": "Demleme setim mutfak tartısının üzerine sığar mı?",
+ "answer": "Kupayla huninin toplam taban yerleşimini tartının platformuyla karşılaştır. Geniş tabanlı bir sürahi kullanıyorsan ekranı ve zamanlayıcı düğmelerini kapatıp kapatmadığını kontrol et.",
+ "check1": "Kupanın ağız çapını ölçtüm.",
+ "check2": "Filtre serisini kutudan doğruladım.",
+ "check3": "Tartı ekranının yerini kontrol ettim."
+}

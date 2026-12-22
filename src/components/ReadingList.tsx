@@ -123,3 +123,32 @@ export function ReadingList({ guides, mobile = false }: {guides: Guide[]; mobile
     </dialog>
   </>;
 }
+
+function progressSnapshot() {
+  try {
+    return JSON.stringify(Object.keys(localStorage).filter(key=>key.startsWith(checklistKey('')))
+      .map(key=>[key.slice(checklistKey('').length),read(key)]));
+  } catch { return '[]'; }
+}
+
+export function Resume({guides}:{guides:Guide[]}) {
+  const raw = useSyncExternalStore(subscribe,progressSnapshot,()=> '[]');
+  const progress: [string,string][] = JSON.parse(raw);
+  const partial = progress.flatMap(([slug,value])=>{
+    const guide=guides.find(g=>g.slug===slug && g.status==='published');
+    if(!guide)return [];
+    const checked=flags(value);
+    const done=guide.checklistItems.filter(x=>checked[x.id]).length;
+    return done && done<guide.checklistItems.length ? [{guide,done}]:[];
+  });
+  if(!partial.length)return null;
+  return <section className="mb-8">
+    <h2 className="text-xl font-bold mb-3">Kaldığın yerden devam et</h2>
+    <div className="flex gap-3 overflow-x-auto pb-2">{partial.map(({guide:g,done})=>
+      <Link key={g.slug} href={'/'+g.categorySlug+'/'+g.slug+'/#checklist'} className="shrink-0 w-64 bg-white dark:bg-slate-800 p-4 rounded-2xl border border-emerald-500">
+        <strong className="text-sm block truncate">{g.shortTitle}</strong>
+        <span className="text-xs">{done}/{g.checklistItems.length} kontrol tamam</span>
+        <progress className="w-full block mt-2 h-2 accent-emerald-600" max={g.checklistItems.length} value={done}/>
+      </Link>)}</div>
+  </section>
+}

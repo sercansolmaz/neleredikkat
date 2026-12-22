@@ -1,0 +1,14 @@
+{
+ "focus": "Kullanım bölgesinde servis ve nakliye imkânı",
+ "trial": "Kar arabaları arasında fiyat karşılaştırmasına aracı kullanacağın tesis veya bölgedeki hizmetleri araştırarak başla. Yetkili servise aday modelin tam kodunu verip bakım randevularını ve parça temin sürelerini öğren. Satıcıdan teslim edilecek donanımla toplam dış ölçüleri ve taşıma için esas alınacak ağırlık bilgisini iste.",
+ "scenario": "Sezon boyunca tek tesiste kalacaksan kapalı depolama ve sezon sonu hizmetlerinin neleri kapsadığını sor. Farklı merkezlere gideceksen nakliye firmalarına aynı teslim noktalarını ve araç ölçülerini ilet. Satın almadan önce merkezlerin kullanım koşullarını, kabul ettikleri araç türlerini ve sundukları eğitimi doğrudan teyit et.",
+ "mistake": "Model adındaki benzerlikle standart donanımın aynı olduğunu varsayma. Koltuk düzeni, taşıma bölümü ve ilandaki ek aksesuarları üreticinin o yıla ait listesiyle karşılaştır. İkinci el aracı bağımsız bir uzmanla incelet. Kullanım kaydıyla servis belgelerinin tarihlerini birlikte değerlendir.",
+ "cost": "Sezon dışı muhafaza ve teslim",
+ "value": "Yıllık hesapta nakliye, depolama, servis ve tesisteki ilgili giderleri ayrı yaz. Satıcı paketinin kapsadığı ekipmanı işaretle. Planladığın gün sayısı sınırlıysa tesisin aynı kapsamda sunduğu kiralama teklifini de al.",
+ "seller": "Aracın güncel donanım dökümünü, kayıtlı bakım geçmişini ve bölgemde hizmet veren yetkili servis bilgisini iletebilir misiniz?",
+ "question": "İlan fiyatına eklenen taşıma bedelini nasıl kıyaslarım?",
+ "answer": "Yükleme, boşaltma ve son noktaya teslim kalemlerini iki firmadan aynı güzergâh için iste. Sezon sonundaki dönüş yolunu da hesaba kat.",
+ "check1": "Bölge servisiyle görüştüm.",
+ "check2": "Sezonluk saklama ücretini öğrendim.",
+ "check3": "Nakliye kapsamını karşılaştırdım."
+}

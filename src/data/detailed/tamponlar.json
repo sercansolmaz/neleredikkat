@@ -1,0 +1,14 @@
+{
+ "focus": "Ambalajdaki emicilik sınıfı ve paket dağılımı",
+ "trial": "Tamponlar arasında seçim yaparken alışık olduğun ürünün ambalajındaki tam seri adını ve emicilik işaretini not al. Satın almayı düşündüğün pakette aynı bilgiyi bul. Benzer renkleri olan kutuların uygulama biçimi ve tekli ambalajı farklı olabilir. Kullanım talimatını ve uyarıları alışverişten önce incele.",
+ "scenario": "Gün içinde yanında küçük bir çanta taşıyorsan tekli paketin kapalı uzunluğunu ve nasıl açıldığını gösteren ürün çizimine bak. Ev için karma kutu düşünüyorsan her emicilik grubundan kaç adet verildiğini ayrı yaz. Daha önce hiç kullanmadığın bir seçeneği büyük miktarda almadan önce kişisel uygunluğu sağlık uzmanına danış.",
+ "mistake": "Paket üzerindeki büyük boy ifadesinin ürünün emiciliğini mi yoksa kutudaki adedi mi anlattığını kontrol et. Üreticinin açıkça verdiği sınıflandırmayı esas al. Kullanım süresini fiyat hesabından veya emicilik simgesinden çıkarmaya çalışma.",
+ "cost": "Karma kutuda kullanılan adet",
+ "value": "Düzenli aldığın tekli seriyle karma paketi karşılaştırırken gerçekten tercih ettiğin türlerin kaç tane olduğuna bak. Kullanmayacağın parçaları birim fiyat hesabından ayır. İnternet siparişinde kargo bedelini de kutu toplamına ekle.",
+ "seller": "Gönderilecek paketin arka yüzündeki sınıf dağılımını ve aplikatör bilgisini okunaklı bir fotoğrafta paylaşabilir misiniz?",
+ "question": "Aynı serinin ambalajı değiştiyse neye bakmalıyım?",
+ "answer": "Ürün kodunu, emicilik açıklamasını ve kutunun içindeki güncel talimatı karşılaştır. Etiket bilgileri çelişiyorsa üreticiye seri adını ileterek farkı sor.",
+ "check1": "Seri adını kutudan karşılaştırdım.",
+ "check2": "Emicilik dağılımını ayrı saydım.",
+ "check3": "Kullanım uyarılarını okudum."
+}

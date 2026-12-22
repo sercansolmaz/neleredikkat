@@ -1,0 +1,14 @@
+{
+ "focus": "Tel uzunluğu ve kılıfla taşıma ölçüsü",
+ "trial": "Kontrbaslar için denemeye giderken alıştığın çalgının üst eşiğiyle köprüsü arasındaki tel uzunluğunu ve gövdenin en geniş bölümünü ölçüp not al. Aday çalgıda aynı kısa yürüyen bas cümlesini çal. İlk pozisyonda parmakların arasındaki açıklığı ve üst pozisyonlara geçerken omzunun gövdeye göre yerini değerlendir.",
+ "scenario": "Caz grubunda çalıyorsan telleri parmakla çektiğinde her telde sesin başlangıcını ve sönüşünü dinle. Orkestra çalışmaları için kendi yayınla farklı gürlüklerde uzun sesler dene. Odada biraz uzakta duran bir arkadaşından özellikle en kalın telde duyduğu netliği tarif etmesini iste.",
+ "mistake": "Kesirle belirtilen çalgı boyunu bütün ölçüleri açıklayan bir standart gibi kullanma. Aynı boy etiketiyle sunulan iki gövdenin omuz eğimi, derinliği ve sap profili farklı olabilir. Kılıf seçiminde bu ölçüleri üreticinin iç ölçü çizelgesine taşı.",
+ "cost": "Atölye ayarı ve nakil",
+ "value": "Tel takımının ne zaman takıldığını ve satıştan önce hangi ayarların yapılacağını öğren. İkinci el bir kontrbasta bağımsız bir ustadan gövde ve sap incelemesi iste. Kılıfla birlikte eve teslim masrafını da teklifine ekle.",
+ "seller": "Kılıfa yerleştirildiğinde en uzun ölçüyü ve köprü hizasındaki toplam derinliği paylaşabilir misiniz?",
+ "question": "Düzenli provaya giderken taşıma kolaylığını nasıl karşılaştırırım?",
+ "answer": "Prova salonuna giderken geçtiğin en dar asansörü ve merdiven dönüşünü ölç. Kılıfın tutamak yerlerine ve yay bölmesinin yaptığı çıkıntıya bak.",
+ "check1": "Tel uzunluğunu karşılaştırdım.",
+ "check2": "Üst pozisyonlara geçişi denedim.",
+ "check3": "Kılıflı taşıma ölçülerini aldım."
+}

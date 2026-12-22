@@ -1,0 +1,14 @@
+{
+ "focus": "Kendi biberonlarınla dolu sepet yerleşimi",
+ "trial": "Biberon sterilizatörü almadan önce kullandığın biberonların marka ve seri adlarını, en geniş gövde çaplarını ve yüksekliklerini listele. Üreticinin uyum açıklamalarını hem cihaz hem biberon için kontrol et. Satıcıdan aynı şekle sahip şişelerin yerleştiği sepeti üstten gösteren bir fotoğraf iste.",
+ "scenario": "Geniş ağızlı birkaç biberon kullanıyorsan tek sırada kaç gövdenin yer bulacağını incele. Gün içinde farklı parçaları bir arada hazırlıyorsan emzikler, kapaklar ve uyumlu diğer parçalar için üst sepette ayrılan alanı da say. Her bir parçanın bakım talimatına ayrıca bak.",
+ "mistake": "Kapasite fotoğrafında görünen bütün şişelerin seninkilerle aynı ölçüde olduğunu varsayma. Farklı yükseklikteki şişeler için sepetin çıkarılması gerekiyorsa o durumda küçük parçaların nereye yerleşeceğini sor.",
+ "cost": "Kurutma seçeneği ve değişen filtre",
+ "value": "Kurutma işlevi olan sürümle temel modeli karşılaştırırken tam program süresini incele. Filtre değişimi öngörülüyorsa ürün kodunu, tek kutudaki adedi ve yerel temin süresini öğren. Tezgâh üstünde kapak açıkken gereken yüksekliği ölç.",
+ "seller": "Elimdeki biberon serisiyle üst sepet aynı anda kullanılabiliyor mu ve bu yerleşimin kılavuz çizimini iletebilir misiniz?",
+ "question": "Cihazı mutfakta konumlandırmadan önce hangi ölçüler gerekli?",
+ "answer": "Taban alanı ve kapak hareketine ek olarak üreticinin belirttiği çevre boşluklarını kontrol et. Çıkan sepeti tezgâha koyduğunda kaplayacağı alanı da plana dahil et.",
+ "check1": "Şişe çaplarını ayrı kaydettim.",
+ "check2": "Sepet düzenini kılavuzdan doğruladım.",
+ "check3": "Kapağın hareket alanını ölçtüm."
+}

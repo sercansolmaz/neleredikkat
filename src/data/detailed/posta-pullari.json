@@ -1,0 +1,14 @@
+{
+ "focus": "Seri tamlığı ve arka yüzün durumu",
+ "trial": "Posta pulları için ilanı incelerken koleksiyon kataloğunda aradığın serinin adını, basım yılını ve farklı değerlerini listele. Fotoğraftaki her pulu listedeki karşılığıyla eşleştir. Kenarların tamamının göründüğü yüksek çözünürlüklü bir ön yüz ile ayrı bir arka yüz görüntüsü iste. Albüm bandının örttüğü kısımları not et.",
+ "scenario": "Tematik bir koleksiyonda kuş veya mimari gibi konulara göre bir sayfa düzenliyorsan görsel bütünlük ve eksik motifler öncelikli olabilir. Belirli bir ülkenin serilerini tamamlıyorsan aynı tasarımın farklı basımlarını uzmanla karşılaştır. Damgalı ve damgasız örnekleri ayrı değerlendir.",
+ "mistake": "Mühür veya iptal damgası bulunmamasını arka yüzün ilk haliyle korunduğu anlamına getirme. Önceki albüm kullanımından kalan menteşe izleri veya kâğıt kalıntıları hakkında bilgi iste. Yüksek bedelli bir parçada bağımsız filateli uzmanının değerlendirmesini al.",
+ "cost": "Eksik değerler ve koruyucu sayfalar",
+ "value": "Karma lotta zaten sahip olduğun pulları işaretle. Kalan bedeli koleksiyonuna eklenecek farklı parçalarla karşılaştır. Eksik tek bir değeri ayrıca almak gerekiyorsa gönderim masrafını ve uygun albüm sayfasını da hesaba kat.",
+ "seller": "İlandaki gerçek parçaların arka yüzünü, kenarlarını ve varsa katalog numaralarını aynı sırada gönderebilir misiniz?",
+ "question": "Bir serinin eksiksiz olduğunu nasıl kontrol ederim?",
+ "answer": "Kullandığın katalog baskısında seriye dahil edilen parçaları tek tek oku. Blok veya özel baskıların ayrı listelenip listelenmediğini kontrol et. Satıcının tam seri tanımını bu listeyle karşılaştır.",
+ "check1": "Seriyi katalogdan işaretledim.",
+ "check2": "Arka yüz fotoğrafını inceledim.",
+ "check3": "Tekrar eden pulları ayırdım."
+}

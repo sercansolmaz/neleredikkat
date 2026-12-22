@@ -1,0 +1,14 @@
+{
+ "focus": "İç hacim, açılma biçimi ve dağıtım planı",
+ "trial": "Pinyatalar arasından seçim yaparken davetli sayısını ve kişi başına ayıracağın küçük paketlerin dış boyunu kaydet. Bir paketin kâğıttan örneğini hazırla. Satıcıdan dolum kapağının net genişliğini ve dekoratif çıkıntılar dışında kalan ana haznenin ölçülerini iste. Mekânın etkinlik kurallarını organizasyon sorumlusuyla görüş.",
+ "scenario": "Küçük bir salonda kurdeleyle açılan bir model düşünüyorsan oyuna katılacak kişi sayısıyla çekilebilir kurdeleleri karşılaştır. Yalnızca masa dekoru olarak kullanacaksan tabanın düzlüğüne ve isimliklerin arkasından görünen yüksekliğe bak. Hediye paketlerini ayrı dağıtmayı seçersen dolum bölmesi olmayan bir süs de işine yarayabilir.",
+ "mistake": "Ürünün dış yüksekliği içerideki kullanılabilir alanı göstermez. Rakam veya hayvan biçiminde dar kanallar bulunan bir tasarımda paketlerin çıkışa ulaşıp ulaşmadığını gösteren üretici videosu iste. Yaş uyarılarını ve içerik seçiminin uygunluğunu organizasyonu yöneten yetişkinlerle ayrıca değerlendir.",
+ "cost": "Dolgu, kişiselleştirme ve teslim günü",
+ "value": "Satış fiyatına dolgu malzemesinin girip girmediğini öğren. İsim baskısı için yazım onayını, üretim süresini ve taşıma kutusunu sor. Etkinlik tarihinden önce ürünü kontrol edebileceğin bir teslim günü belirle.",
+ "seller": "Kurdele sayısını, dolum açıklığını ve örnek bir paketle iç bölümün boyunu gösterebilir misiniz?",
+ "question": "Çok renkli bir pinyatada ismin okunacağını nasıl kontrol ederim?",
+ "answer": "Aynı zeminde yazının gerçek ölçüde bir provasını iste. Fotoğraf çekilecek uzaklıktan harflerin desenle karışıp karışmadığına bak.",
+ "check1": "Paket örneğini hazırladım.",
+ "check2": "Kurdeleleri davetli sayısıyla karşılaştırdım.",
+ "check3": "Yazım provasını kontrol ettim."
+}

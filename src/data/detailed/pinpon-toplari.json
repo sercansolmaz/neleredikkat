@@ -1,0 +1,14 @@
+{
+ "focus": "Masadaki görünürlük ve kutu içindeki tutarlılık",
+ "trial": "Pinpon topları için renk seçerken masanın arkasındaki duvarı, zemini ve salon aydınlatmasını düşün. Kulübün izin verdiği iki farklı renk örneğiyle aynı servis çalışmasını yap. Hem gelen hem uzaklaşan topu takip etmeyi dene. Özellikle aydınlık pencere önünden geçerken topun seçilip seçilmediğini gözlemle.",
+ "scenario": "Çok toplu antrenman yapıyorsan örnek paketten birkaç topu sırayla aynı masada dene. Benzer yükseklikten bırakıldıklarında sekme yönü ve ses farklarına bak. Turnuva hazırlığında ise organizatörün duyurduğu tam marka ve seriyle mağazadaki kutuyu karşılaştır. Adı benzer antrenman modellerini ayır.",
+ "mistake": "Yalnızca yıldız simgelerini sayarak farklı üreticilerin serilerini sıralama. Kutudaki malzeme, dikiş açıklaması ve ürün kodunu birlikte incele. Elindeki aynı seriden bir top varsa yüzey yazısını, hissini ve oynarken aldığın tepkiyi karşılaştır. Küçük bir örneğin tüm kutuyu temsil etmeyebileceğini unutma.",
+ "cost": "Top başına bedel ve taşıma",
+ "value": "Büyük paketlerde iç kutuların adetini doğrula. Haftada kullandığın top sayısına göre stok süresini çıkar. Kulüp çantanda ezilmeyi önleyecek bir saklama kutusu gerekip gerekmediğini ve hasarlı gönderi durumundaki seçenekleri sor.",
+ "seller": "Kapalı paketin seri adını, top üzerindeki baskıyı ve kutu içindeki gerçek adedi paylaşabilir misiniz?",
+ "question": "İki topu denerken raket değiştirmeli miyim?",
+ "answer": "Önce aynı raket, masa ve partnerle birkaç benzer vuruş yap. Değiştirdiğin tek unsur top olduğunda gözlemlediğin farkı yorumlaman kolaylaşır.",
+ "check1": "Rengi salon ışığında denedim.",
+ "check2": "Aynı raketle vuruşları karşılaştırdım.",
+ "check3": "Turnuva serisini kutuda doğruladım."
+}

@@ -1,3 +1,4 @@
+import AmazonNodes from './AmazonNodes';
 import AffiliateLink from '@/components/AffiliateLink';
 import Link from 'next/link';
 import { ShoppingCart, ExternalLink } from 'lucide-react';
@@ -39,6 +40,7 @@ export default function AmazonSearchBox({ guideSlug, shortTitle, searches }: Ama
         ))}
       </div>
 
+      <AmazonNodes key={guideSlug} slug={guideSlug} query={searches[0].query}/>
       <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
         {AMAZON_DISCLOSURE}{' '}
         <Link href="/baglanti-aciklamasi/" className="font-bold underline hover:text-emerald-600">Ayrıntılar</Link>

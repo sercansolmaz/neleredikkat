@@ -1,0 +1,14 @@
+{
+ "focus": "Örnek ay kapanışı ve taşınabilir kayıtlar",
+ "trial": "Muhasebe programı demosuna gerçek müşteri bilgileri yerine hayali bir satış, kısmi tahsilat ve iade kaydıyla gir. Üç kaydı aynı müşteri hesabında oluştur. Ay sonunda beklediğin bakiyeyi önceden kâğıda yaz ve programın hesap dökümünde bu sonuca hangi hareketlerden ulaştığını takip et.",
+ "scenario": "Hizmet veren küçük bir ekipte proje bazında gider ayırmak ve müşteriye kalan bakiyeyi hızla göstermek işini kolaylaştırabilir. Depolu satış yapıyorsan iade edilen bir kalemin stok hareketine nasıl yansıdığını, hangi kullanıcı tarafından değiştirildiğini ve şubeler arasında nasıl raporlandığını dene.",
+ "mistake": "Yalnızca ekranda güzel görünen özet raporla yetinme. Bir dönemin ayrıntısını dışarı aktar. Dosyayı açıp tarihlerin, belge numaralarının ve açıklamaların ayrı sütunlarda korunduğunu muhasebecinle incele.",
+ "cost": "Veri taşıma ve kullanıcı yetkileri",
+ "value": "Mevcut yazılımdan hangi yılların ve hangi eklerin taşınacağını teklif üzerinde işaretle. Deneme aktarımından sonra düzeltme çalışmasının kim tarafından yapılacağını sor. Geçici çalışanlara sınırlı erişim vermenin ek lisans gerektirip gerektirmediğini bütçene dahil et.",
+ "seller": "Üyeliği sona erdirmeden önce bütün hesap hareketlerini ve belge eklerini birbirleriyle ilişkilendirilmiş biçimde alabiliyor muyum?",
+ "question": "İki yazılımı kısa bir denemede nasıl karşılaştırabilirim?",
+ "answer": "İkisine de aynı başlangıç bakiyesini girip aynı örnek hareketleri işle. Sonradan yanlış bir açıklamayı düzeltmeyi dene. Değişiklik geçmişini ve sonuç raporunu bulmak için gereken adımları say.",
+ "check1": "Kısmi tahsilatı örnek hesapta işledim.",
+ "check2": "Dışarı aktarılan sütunları kontrol ettim.",
+ "check3": "Taşıma teklifinin kapsamını okudum."
+}

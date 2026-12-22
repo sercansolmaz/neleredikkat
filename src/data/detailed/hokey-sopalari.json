@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun dalı ve alt elin konumu",
+ "trial": "Hokey sopaları aramasında önce oynadığın dalı belirt. Buz, salon ve çim hokeyi seçeneklerini ayır. Kulüpte kullandığın sopanın üzerindeki model ve yön işaretlerini not al. Antrenörüne hangi elinin daha aşağıda kaldığını gösterip mağazadaki sağ ve sol ifadelerinin seçtiğin dalda neyi anlattığını doğrulat.",
+ "scenario": "Buz hokeyinde alıştığın modele yakın bir seçenek arıyorsan palanın kıvrımını, sap profilini ve esneklik işaretini kaydet. Çim hokeyinde ise antrenörünün önerdiği gövde eğrisini ve eğrinin en belirgin olduğu noktayı gösteren çizimleri incele. Her iki durumda da kendi ekipmanınla tutuş hissini değerlendir.",
+ "mistake": "Yazı yazdığın el üzerinden otomatik yön seçmek yanıltıcı olabilir. Ürün fotoğrafı da ters çevrilmiş olabilir. Sipariş ekranında işaretlediğin seçeneğin stok kodunu üreticinin çizimiyle eşleştir. Uzunluğun hangi iki uç arasında verildiğini öğren.",
+ "cost": "Sap kaplaması ve taşıma çantası",
+ "value": "Tutuş bandının fiyata dahil olup olmadığını sor. Çantanın iç uzunluğunu ve alt bölümünün genişliğini sopanın uç biçimiyle karşılaştır. Kulüp üzerinden deneme veya kiralama seçeneği varsa birkaç antrenmanlık maliyetini öğren.",
+ "seller": "Seçtiğim yönün gerçek stok etiketini ve sopanın bütün eğrisini aynı görüntüde paylaşabilir misiniz?",
+ "question": "İki farklı markanın saplarını nasıl karşılaştırabilirim?",
+ "answer": "Eldiven kullanıyorsan kendi eldivenini götür. Parmaklarının sap köşelerine yerleşimini ve alıştığın tutuşta iki elin arasındaki boşluğu antrenörünle değerlendir.",
+ "check1": "Oyun dalını filtreledim.",
+ "check2": "Alt el konumumu doğrulattım.",
+ "check3": "Uzunluğun ölçüm noktalarını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı hareketi, saçak boyu ve desendeki yön",
+ "trial": "Kilimler için ölçü alırken mobilyaların ayaklarını ve kapının zeminde taradığı yayı işaretle. Beğendiğin kilimin gövde ölçüsünü kâğıt bantla zemine aktar. Saçaklar ölçüye dahil değilse iki uca ayrıca pay bırak. Kapı altındaki en dar boşluğu kontrol edip kilimin kenar örgüsüyle birlikte toplam kalınlığını satıcıya sor.",
+ "scenario": "Yemek masasının altına sereceksen sandalyeyi oturup kalktığın mesafeye çekerek arka ayakların nerede kaldığına bak. Koridorda kullanacaksan iki uçtan da yaklaşıp desenin yönünü değerlendir. Robot süpürgenin geçeceği bölümler için saçak uzunluğunu ve bakım talimatlarını ayrıca incele.",
+ "mistake": "Bir kilimin açık renkli zeminde çekilmiş fotoğrafı evdeki görünümünü tek başına anlatmaz. İplikleri gün ışığında ve sıcak ışıkta gösteren örnekler iste. El dokumasında iki uçtaki en ölçüleri farklı olabileceğinden gönderilecek parçanın dört kenarını öğren.",
+ "cost": "Altlık ve kenar onarımı",
+ "value": "Elindeki zemine uygun altlık gerekiyorsa kilimin gövde ölçüsüne göre fiyat al. Saçak yenileme, kenar düzeltme ve profesyonel temizlik bedellerini dokuma türünü belirterek sor. Çift taraflı kullanım için iki yüzün fotoğrafına bak.",
+ "seller": "Satılacak kilimin saçaksız boyunu, iki uçtaki enini ve kenar dokusunun kalınlığını ölçebilir misiniz?",
+ "question": "Desenin ortası masanın altında kalırsa nasıl görüneceğini anlayabilir miyim?",
+ "answer": "Üstten çekilmiş fotoğrafta masa ölçüsüne uygun bir kâğıtla merkezi kapat. Kenarda görünen motifleri ve sandalye hizasındaki renkleri ayrı değerlendir.",
+ "check1": "Kapı altı payını ölçtüm.",
+ "check2": "Saçakları yerleşime ekledim.",
+ "check3": "Sandalyeyi kullanacağım konuma çektim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Sandalyeler çekildiğinde kalan geçiş yolu",
+ "trial": "Bahçe masaları için beğendiğin tabla ölçüsünü zeminde ip yardımıyla işaretle. Kendi sandalyelerini çevresine yerleştirip birine otur. Bir kişi arka taraftan servis tabağıyla geçebiliyor mu gözle. Bahçe kapısı ve terasa çıkan kapının açılma alanını da planda tut.",
+ "scenario": "Dar bir balkonda katlanır kenarlı masa seçiyorsan açık ve kapalı halde ayakların nereye geldiğini incele. Kalabalık misafir ağırladığın bahçede açılır tabla düşünüyorsan orta parça eklendiğinde yeni oturma yerlerinin masa ayaklarına denk gelip gelmediğini kontrol et.",
+ "mistake": "Şemsiye deliğinin olması elindeki şemsiyenin bütünüyle uyacağını göstermez. Deliğin iç çapını, alt bağlantıların konumunu ve kendi şemsiye tabanına gereken alanı satıcıyla karşılaştır. Üreticinin desteklediği eşleşmeyi doğrula.",
+ "cost": "Koruyucu örtü ve mevsimlik depolama",
+ "value": "Üreticinin dış mekân bakım açıklamasını okuyup gereken bakım malzemelerini fiyatlandır. Tablanın kapalı ölçüsüne uygun örtü bulabiliyor musun bak. Ek tabla evde saklanacaksa parçasının ayrı ölçülerini iste.",
+ "seller": "Uzun kenardaki ayaklar arasına kaç sandalye sığacağını hesaplamak için içten içe mesafeyi ve tabla altı yüksekliğini paylaşabilir misiniz?",
+ "question": "Yuvarlak masada servis alanını nasıl denerim?",
+ "answer": "Zeminde aynı çapta bir daire çiz. Yemek tabaklarıyla ortada kullanacağın servis kaplarını diz. Sandalyelerin genişliğine göre her kişinin önünde kalan alanı gözden geçir.",
+ "check1": "Sandalyelerle geçiş yolunu denedim.",
+ "check2": "Şemsiye tabanının yerini kontrol ettim.",
+ "check3": "Ek tablanın ölçülerini aldım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Cep genişliği, kat izi ve kenar dikişi",
+ "trial": "Mendiller arasında ceketine uygun bir model seçerken göğüs cebinin ağız genişliğini ve iç derinliğini ölç. Adayın kenar uzunluğunda ince bir kumaş parçasını istediğin biçimde katla. Cebe yerleştirdiğinde görünen kısmı ve ön taraftaki kabarıklığı aynada incele. Gerçek kumaşın kalınlığını mağazada ayrıca kontrol et.",
+ "scenario": "Düz bir şerit görünümü istiyorsan kenar dikişinin doğrultusuna ve kumaşın katı ne kadar süre koruduğuna bak. Daha dolgun bir katlama için mendili ortasından tutup doğal kıvrımlarını gör. Günlük kullanım amacıyla alıyorsan küçük bir numunenin yıkama sonrası dokusunu sormak daha yararlı olabilir.",
+ "mistake": "Deseni yalnızca tamamen açılmış fotoğrafa göre seçme. Kenarı farklı renkli bir mendilin cepte gösterdiği tonla orta motifin rengi aynı olmayabilir. Ceket ve gömleğinle birlikte üç farklı katlama deneyip birkaç adım uzaktan görünüme bak.",
+ "cost": "Kenar işçiliği ve bakım gideri",
+ "value": "Elde kıvrılmış kenarla makine dikişli seçeneği köşe birleşimlerinden karşılaştır. Kumaş etiketindeki bakım biçimine göre yıkama veya temizleme maliyetini hesaba kat. Karışık bir kutuda gerçekten kullanacağın desenleri ayır.",
+ "seller": "Mendilin dört köşesini ve katlandığında iki taraftan görünen kenar dikişini yakından gösterebilir misiniz?",
+ "question": "Astarı sığ bir cepte kalınlık nasıl yönetilir?",
+ "answer": "Mevcut mendilinle daha az kat gerektiren bir biçim dene. Genişliği yeterli olup cep dibinde kumaş biriktirmeyen bir boy aralığı belirle.",
+ "check1": "Cebin iç derinliğini ölçtüm.",
+ "check2": "Deseni katlı hâlde gördüm.",
+ "check3": "Köşe dikişlerini karşılaştırdım."
+}

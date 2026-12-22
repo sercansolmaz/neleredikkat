@@ -1,0 +1,14 @@
+{
+ "focus": "Köşeleri yuvarlatılmış kutuda bölücü yerleşimi",
+ "trial": "Korumalı kap düzenleyicileri ve bölme ekleri için kutunun içini tabandan ve üst ağızdan ayrı ölç. Menteşe tarafındaki çıkıntıları ve köşe kavislerini bir kâğıda çiz. Eşyalarının taban izlerini kesip yan yana yerleştir. Her iki eşya arasına bölücü kalınlığı kadar şerit koyarak gerçekte kaç göz oluşturabildiğini gör.",
+ "scenario": "Fotoğraf ekipmanı taşıyorsan farklı günlerde objektiflerin yerini değiştirebileceğin sökülebilir duvarları incele. Aynı ölçüm cihazlarını sürekli taşıyorsan boş kalan bir bölümü ilk bakışta fark edebileceğin sabit yerleşimi düşün. Kapak içindeki kablo gözünün alttaki eşyalara ne kadar yaklaştığını kontrol et.",
+ "mistake": "Kutu dış kodunun benzemesi bütün iç takımların oturacağını göstermez. Üreticinin sürüm bilgisini ve taban derinliğini doğrula. Standart çizimde verilen yüksekliğin alt dolgu takılmadan önce mi ölçüldüğünü sor.",
+ "cost": "Ek duvar ve bağlantı şeritleri",
+ "value": "İhtiyacın olan uzun duvarlarla kısa ayraçların sayısını ayrı çıkar. Paketin bağlantı köşelerini ve yedek şeritlerini listede bul. İlave bir göz için bütün set yerine tekli duvar satın almanın mümkün olup olmadığını öğren.",
+ "seller": "Bu kutu sürümünde taban dolgusu ve kapak düzenleyicisi birlikteyken kalan net yükseklik nedir?",
+ "question": "Bölücülerden önce hangi eşyaları yerleştirmeliyim?",
+ "answer": "En büyük parçanın kâğıt örneğini kutu çizimine koy. Sık aldığın eşyaların çıkarılma yönünde elin için pay bırak. Dar köşe boşluklarına sığan aksesuarları sonradan ekle.",
+ "check1": "Köşe kavislerini plana aktardım.",
+ "check2": "Ayraç kalınlığını hesaba kattım.",
+ "check3": "Uzun duvar adetlerini doğruladım."
+}

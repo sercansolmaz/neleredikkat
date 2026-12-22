@@ -1,0 +1,14 @@
+{
+ "focus": "Çok sayfalı düzen ve matbaaya gidecek dosya",
+ "trial": "Ev yayıncılığı yazılımları arasında karşılaştırma yapmak için kısa bir bülten tasarla. Karşılıklı sayfalara başlık, fotoğraf altyazısı, sütunlu metin ve sayfa numarası yerleştir. İlk sayfaya bir paragraf daha ekle. Sonraki sayfalarda metnin nasıl aktığını, görselin yerinde kalıp kalmadığını ve taşan satırların nasıl bildirildiğini incele.",
+ "scenario": "Bir dernek bültenini her ay hazırlıyorsan üst bilgi ve tarih alanlarını ortak sayfa düzeninden değiştirmeyi dene. Tek seferlik bir fotoğraf kitabında ise cilt payı ve sayfa kenarına uzanan görüntüler önemli olabilir. Matbaadan aldığın teslim ölçülerine göre örnek çıktı oluşturup kontrol için gönder.",
+ "mistake": "Ekranda düzgün görünen bir tasarımın bütün kaynaklarıyla birlikte kaydedildiğini sanma. Proje klasörünü başka bir bilgisayara taşı. Kullanılan yazı tipleri, dışarıdan bağlanan görseller ve Türkçe heceleme ayarları için gelen uyarılara bak. Yazı tipi lisanslarının paylaşım koşullarını ayrıca incele.",
+ "cost": "Şablon, font ve prova baskısı",
+ "value": "Ücretli şablonun içinde görünen görsellerin ayrıca alınıp alınmayacağını öğren. Sayfa sayısı yüksek bir proje için çıktı sınırını, yazı tipi giderini ve matbaanın prova ücretini ekle. Eski projeleri açma koşullarını sor.",
+ "seller": "Bu sürümde karşılıklı sayfalarla çalışıp matbaanın istediği taşma payını içeren tek sayfalık çıktılar alabilir miyim?",
+ "question": "Dergideki başlıkları topluca nasıl sınayabilirim?",
+ "answer": "Birkaç başlığa aynı paragraf biçimini uygula. Biçimin boyunu değiştirip içindekiler bölümünü yenile ve sayfa numaralarının eşleşmesine bak.",
+ "check1": "Metin akışını sayfalarda izledim.",
+ "check2": "Kaynak klasörünü ikinci bilgisayarda açtım.",
+ "check3": "Matbaadan prova ölçülerini aldım."
+}

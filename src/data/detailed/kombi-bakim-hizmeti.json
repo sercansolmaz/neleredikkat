@@ -1,0 +1,14 @@
+{
+ "focus": "Model bazında bakım formu ve ek işlem onayı",
+ "trial": "Kombi bakım hizmeti için randevu almadan önce cihazın tam modelini ve önceki servis tarihini not et. Üreticinin kendi servis listesinde bölgeni bul. Teklif veren işletmeden bu model için kullandığı boş bakım formunu ve ücretin kapsadığı hizmetleri iste.",
+ "scenario": "Yeni taşındığın evde bakım geçmişi bilinmiyorsa yönetici veya ev sahibinden önceki kayıtları talep et. Düzenli hizmet aldığın bir cihazda ise geçen yıl formda belirtilen takip konularını servis yetkilisine randevudan önce ilet. İki durumda da incelemeyi yetkili uzmana bırak.",
+ "mistake": "Genel bir bakım ilanında petek temizliği veya arıza onarımının otomatik olarak fiyata girdiğini varsayma. Bakım, arıza tespiti ve ek hizmet başlıklarını ayrı ayrı işaretle. Parça değişimi gündeme gelirse işlemden önce nasıl bilgilendirileceğini sor.",
+ "cost": "Yol bedeli ve tekrar ziyaret",
+ "value": "Adresini hizmet bölgesiyle eşleştir. Teknisyenin ikinci kez gelmesi gerektiğinde yol ve işçilik ücretinin nasıl hesaplandığını öğren. Yıllık paketle tek seferlik randevuyu kıyaslarken paketin geçerli olduğu tarihleri ve kapsadığı ziyaret sayısını kontrol et.",
+ "seller": "Bakım bitiminde model bilgisi, gerçekleştirilen işlemler ve varsa ek önerileri gösteren imzalı bir servis formu veriyor musunuz?",
+ "question": "Randevu saatini seçmeden önce hangi bilgiyi hazırlamalıyım?",
+ "answer": "Cihazın erişilebilir etiketinde yazan model bilgisini veya eski faturayı hazırla. Site giriş kurallarını ve servis ekibinin kabul edilebildiği saatleri işletmeye önceden bildir.",
+ "check1": "Servis kaydını üreticiden kontrol ettim.",
+ "check2": "Örnek bakım formunu istedim.",
+ "check3": "Ek iş onayını netleştirdim."
+}

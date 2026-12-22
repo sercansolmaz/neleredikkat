@@ -1,0 +1,14 @@
+{
+ "focus": "Dış kumaş etiketi ve kazakla hareket payı",
+ "trial": "Yün palto alışverişinde dış kumaşın içeriğini astar ve dolgu bilgilerinden ayrı oku. Beğendiğin iki paltoyu aynı kazakla giyip düğmelerini kapat. Bir sandalyeye oturup çantanı yanına al. Yaka enseye oturuyor mu, sırt kumaşı omuzların arasında çekiliyor mu kontrol et.",
+ "scenario": "İşe giderken ceket giyiyorsan paltonun kol eviyle ceketin omuz yapısını birlikte değerlendir. Uzun süre yürüyorsan adımlarını açtığında alt düğmenin ve yırtmacın nasıl durduğunu dene. Merdiven kullanırken etek boyunun seni nasıl etkilediğini de düşün.",
+ "mistake": "Sadece yün oranına bakıp iki modelin aynı hissi vereceğini bekleme. Kumaşın dokusu, ağırlığı ve astar biçimi değişebilir. Paltoyu birkaç dakika üzerinde tut. Atkını çıkarıp yakanın tenine gelen bölümünü de değerlendir.",
+ "cost": "Astar onarımı ve sezonluk temizlik",
+ "value": "Etikette belirtilen bakım biçimi için yerel bir temizleme işletmesinden fiyat al. Kol boyu değişecekse manşetteki düğme, astar ve varsa şeritlerin işlem bedelini terziye sor. Kutudan veya iç cepten yedek düğme çıkıp çıkmadığına bak.",
+ "seller": "Dış kumaşın tam bileşimini, bu bedenin arka orta uzunluğunu ve astarın hangi bölümleri kapladığını paylaşabilir misiniz?",
+ "question": "İkinci el bir paltonun en çok nerelerine bakmalıyım?",
+ "answer": "Kol içleri, ceplerin kenarı ve çanta askısının değdiği omuz bölümünün yakın çekimini iste. Arkadaki yırtmaçla astarın birleşimini ve varsa önceki tadilatları sor.",
+ "check1": "Kazakla düğmeleri kapattım.",
+ "check2": "Etikette dış kumaşı ayırdım.",
+ "check3": "Kol tadilatı için fiyat aldım."
+}

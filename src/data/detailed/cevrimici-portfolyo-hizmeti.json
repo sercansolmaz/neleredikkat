@@ -1,0 +1,14 @@
+{
+ "focus": "Proje sayfasından arşive kadar içerik taşınabilirliği",
+ "trial": "Çevrimiçi portfolyo hizmeti denemesinde biri dikey fotoğraflı, biri uzun açıklamalı, biri videolu üç örnek proje oluştur. Telefonundan açıp kapak görsellerinin nereden kesildiğini kontrol et. Bir projeyi başa taşı ve bağlantısını daha önce kaydettiğin yerden tekrar aç. Sıralama değişince adresin korunup korunmadığını gör.",
+ "scenario": "Müşteriye henüz yayımlanmamış taslak göstereceksen paylaşımı yalnızca seçtiğin kişilere açma seçeneklerini temsili bir çalışmayla dene. İş başvurusu için sade bir sayfa hazırlıyorsan ziyaretçinin hesap açmadan çalışma örneğine ve iletişim bilgilerine ulaşabildiğini kontrol et.",
+ "mistake": "Alan adı bağlayabilmekle alan adının kaydını satın almak farklı giderler doğurabilir. Adın hangi hesapta yönetileceğini ve hizmetten ayrıldığında nasıl taşınacağını öğren. Kendi yüklediğin özgün dosyaları ayrıca sakla.",
+ "cost": "Video kotası ve özel adres",
+ "value": "Dosya boyutu, aylık görüntüleme ve barındırılan video süresi sınırlarını ayrı yaz. Kendi adresini kullanmak ve hizmet logosunu kaldırmak için gereken paketi fiyatlandır. Gelecek yıl yenilenecek alan adı bedelini de ekle.",
+ "seller": "Projelerimi toplu indirirken açıklamalar, görsel sırası ve alternatif metinler hangi dosyada korunuyor?",
+ "question": "Tema değişikliği önce nasıl denenebilir?",
+ "answer": "Örnek sitenin bir kopyasını oluşturup başka bir tema uygula. Dikey kapakları, görsel altı açıklamalarını ve gezinme menüsünü karşılaştır. Önceki düzene hangi adımlarla dönebildiğini kontrol et.",
+ "check1": "Kapakları telefonumdan inceledim.",
+ "check2": "Örnek proje adresini yeniden açtım.",
+ "check3": "Dışa aktarılan metinleri kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Konsol açıklığı ve kaset mekanizmasının durumu",
+ "trial": "Motorlu araç kaset çalarları arasında özgün görünümlü bir model arıyorsan önce aracının model yılını ve orta konsol fotoğrafını hazırla. Ön panel çevresindeki çerçeveyi, düğmelerin yerini ve ekranın genişliğini kaydet. Montaj firmasına gövde derinliğiyle birlikte hangi çerçevenin sığacağını sor. Satıştaki cihazın etiketini bu bilgilerle eşleştir.",
+ "scenario": "Klasik bir otomobili dönemine uygun topluyorsan düğme biçimlerini ve gece aydınlatmasının rengini dönem kataloğuyla karşılaştır. Günlük olarak kaset dinleyeceksen satıcının çalışan cihazda değerli olmayan bir deneme kasetiyle yaptığı gösterimi izle. İki kanaldaki sesi, ileri sarma sonrası çalmayı ve kasetin geri verilişini kontrol et.",
+ "mistake": "Radyonun ses vermesini kaset bölümünün de çalıştığının kanıtı sayma. Kesintisiz kayıtta bilinen bir melodinin hızındaki dalgalanmalara kulak ver. Varsa otomatik yön değişiminden sonra sesin iki tarafta da sürüp sürmediğini dinle.",
+ "cost": "Konsol adaptörü ve mekanizma bakımı",
+ "value": "Cihazın kızağı, soket adaptörü, düğmeleri ve dış çerçevesi için kutu içeriğini listele. Eski bir modelde bakım fişini iste. Montaj ustasından ek parçalarla işçilik için ayrı teklif al.",
+ "seller": "Gönderilecek cihazda kasetin takılmasından çıkarılmasına kadar geçen bir kaydı ve panelin yakın çekimini paylaşabilir misiniz?",
+ "question": "Sökülebilir ön panelin durumunu nasıl anlayabilirim?",
+ "answer": "Satıcıdan cihaz park hâlindeki araçta veya teşhir düzeneğindeyken panelin takılışını göstermesini iste. Ekrandaki eksik bölümlere ve düğme tepkilerine bak.",
+ "check1": "Orta konsol ölçülerini doğrulattım.",
+ "check2": "Kasetin iki yönünü dinledim.",
+ "check3": "Kızakla çerçeveyi teklifte buldum."
+}

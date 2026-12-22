@@ -1,0 +1,14 @@
+{
+ "focus": "Toka başlangıcından kullanılan deliğe kadar ölçü",
+ "trial": "Kemer seçerken rahat ettiğin bir pantolonla mevcut kemerini tak. Kullandığın deliği işaretleyip kemeri düz bir yüzeye bırak. Tokanın piminin döndüğü noktadan işaretlediğin deliğin merkezine kadar ölç. Satıcı tablosundaki çizimin nereden başladığını kontrol et. Aynı noktalar kullanılmışsa ölçünü yeni modelin karşılık gelen deliğiyle eşleştir.",
+ "scenario": "Yüksek belli pantolonla düşük belli kot arasında geçiş yapıyorsan ikisini de giyip ölçümü tekrarla. Ortaya çıkan iki değerin aday kemerin delik aralığında kalmasına bak. Elbise üzerinde aksesuar olarak kullanacaksan serbest ucun ilk köprüye yetişip yetişmediğini ayrıca değerlendir.",
+ "mistake": "Kemerin toplam boyunu beden ölçüsü olarak kabul etmek özellikle büyük tokalarda yanıltıcı olabilir. Tokanın uzunluğunu, ilk ve son deliklerin yerini ve uçta kalan payı ayrı ayrı öğren. En dar pantolon köprüsünün iç genişliğiyle kayış enini kontrol et.",
+ "cost": "Kısaltma ve toka değişimi",
+ "value": "Kısaltma hizmetinde hangi ucun işleme alınacağını ve desenin nerede kalacağını sor. Sabit tokalı bir üründe değişim işçiliğini, çıkarılabilen tokada ise uyumlu kayışların fiyatını öğren. Kişisel baskı yaptırmadan önce beden denemesini tamamla.",
+ "seller": "Toka piminin merkezinden orta deliğe olan uzunluğu ve iki komşu delik arasındaki aralığı ölçebilir misiniz?",
+ "question": "Deliksiz örgü kemerde hangi değeri kullanmalıyım?",
+ "answer": "Rahat ettiğin çevreyi referans al. Örgünün kullanılabilir bölümünün nerede başlayıp bittiğini ve düz uç kaplamasının boyunu satıcının çizimiyle karşılaştır.",
+ "check1": "Kullandığım deliği işaretledim.",
+ "check2": "Kayış enini köprüyle karşılaştırdım.",
+ "check3": "Serbest uç payını ölçtüm."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Fabrika ses sistemiyle uyum ve montaj teklifi",
+ "trial": "Motorlu araç amfileri için fiyat almadan önce aracın donanım paketini ve mevcut ses sisteminin adını not et. Hoparlörlerin hangilerini korumak istediğini belirt. Araç ses sistemleri uzmanından önerilen cihazın hangi kanallarının hangi hoparlör gruplarına ayrılacağını teklif üzerinde açıklamasını iste.",
+ "scenario": "Ön koltuklarda konuşma ve vokallerin daha belirgin olmasını istiyorsan aynı müzik kaydını farklı kurulumlarda benzer dinleme seviyesinde karşılaştır. Bagajı sık kullanan biriysen amfinin ve varsa ek kutuların yerini gösteren bir yerleşim çizimi iste. Stepne ve saklama gözlerine erişimi değerlendirmeye kat.",
+ "mistake": "İlan başlığındaki en büyük güç rakamını karşılaştırma tablosuna tek başına yazma. Uzmandan mevcut hoparlörlerle uyumlu koşullarda kanal başına sürekli güç değerlerini ve bu değerlerin hangi üretici belgesinden alındığını öğren.",
+ "cost": "Arayüz ve ses ayarı",
+ "value": "Fabrika ünitesini korumak için gereken ek arayüzlerin ve araca özel parçaların teklifini al. Profesyonel kurulumun ardından dinleme ayarı, teslim kontrolü ve daha sonraki ayar randevusunun fiyata dahil olup olmadığını netleştir.",
+ "seller": "Aracın mevcut sesli bildirimleri ve direksiyon kumandaları teslimde birlikte kontrol edilecek mi, bunun için hangi ek parçalar gerekiyor?",
+ "question": "Aynı marka ve model araçtaki örnek kurulum bana uyar mı?",
+ "answer": "Model yılı ve donanım paketine göre fabrika ses sistemi değişebilir. Montaj firmasına kendi aracının bilgilerini ileterek parçaların uyumluluğunu ayrı doğrulat.",
+ "check1": "Hoparlör gruplarını teklifte gördüm.",
+ "check2": "Bagajda kalacak alanı inceledim.",
+ "check3": "Ayar randevusunun bedelini öğrendim."
+}

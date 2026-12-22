@@ -1,0 +1,14 @@
+{
+ "focus": "Ekran, kalem ve uygulama uyumu",
+ "trial": "Tabletinin ayarlar ekranından tam modelini yaz. Üreticinin uyumluluk listesinde kalemin neslini bu kodla eşleştir. Mağazada çizim yapabiliyorsan sık kullandığın fırçayı seç. Kalemi hafifçe dokundurup bastırarak tek çizgi çek, ardından cetvel kullanmadan yavaş bir çapraz çizgi çiz. İnce başlangıcın kaybolduğu veya çizginin dalgalandığı yerleri büyüt.",
+ "scenario": "Ders notunda küçük harflerle yazarken avucun ekrana değdiğinde oluşan izler ve silgiye geçiş süresi öne çıkar. Portre çizerken ise gölgeyi kalemi eğerek yaymak isteyebilirsin. Bu iki işi ayrı katmanlarda dene. Not alırken seni hiç yavaşlatmayan bir kalemin sevdiğin fırçada basıncı kaydetmemesi, çizim için başka bir seçenek aramanı gerektirebilir.",
+ "mistake": "Ekranda iz bırakan her kalemin basıncı da ilettiğini varsayma. Fırçanın basınç ayarı kapalıysa kalem çalışsa bile çizgi aynı kalınlıkta görünebilir. Denemeyi ayarı kontrol ederek tekrarla.",
+ "cost": "Yedek uç paketi ve şarj aparatı",
+ "value": "Kalemin kutusunda kaç yedek uç bulunduğunu öğren. Paket fiyatını uç sayısına böl. Mat ekran kaplamasıyla çiziyorsan aynı kaplamada kullanılmış bir uç görmeyi iste. Ucu tek başına bulunmayan ucuz bir kalem uzun vadede daha pahalıya gelebilir.",
+ "seller": "Tabletimin bu modelinde kullandığım çizim uygulaması basınç ve eğim bilgisini ayrı ayrı alabiliyor mu?",
+ "question": "Kalemin tablete mıknatısla tutunması şarj olduğu anlamına gelir mi?",
+ "answer": "Mıknatıs bazı modellerde sadece taşıma kolaylığı sağlar. Şarj biçimini ürünün bağlantı çiziminde bul ve kalemi kılıflı tablete yerleştir. Pil göstergesinin gerçekten şarja geçtiğini görmeden kabloya ihtiyacın olmayacağına karar verme.",
+ "check1": "Tabletimin tam model koduyla kalem neslini eşleştirdim.",
+ "check2": "Kendi fırçamla ince ve kalın çizgileri aynı sayfada denedim.",
+ "check3": "Kılıf takılıyken kalemin nasıl şarj olduğunu ve yedek uç fiyatını öğrendim."
+}

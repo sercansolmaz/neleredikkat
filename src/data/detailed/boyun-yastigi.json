@@ -1,0 +1,14 @@
+{
+ "focus": "Yatak üzerinde yükseklik ve kavis seçimi",
+ "trial": "Boyun yastığı alırken kullandığın yastığın düz zemindeki yüksekliğini ve başını koyduğunda ne kadar çöktüğünü ayrı değerlendir. Mağazada kendi yatağına yakın sertlikte bir yatakta deneme imkânı sor. İki kenarı farklı yükseklikte olan modellerde her kenarın gerçek ölçüsünü ve orta bölümün derinliğini öğren.",
+ "scenario": "Genellikle yan yatıyorsan omzunun yatağa ne kadar gömüldüğünü kendi yatağınla karşılaştır. Gece sık yön değiştiriyorsan yastığın ortasından kenarına geçerken kavsin nasıl hissettirdiğine bak. Sadece birkaç saniye elinle bastırmak yerine olağan dinlenme konumunda dene. Sağlıkla ilgili beklentilerini ilgili uzmanla görüş.",
+ "mistake": "Tanıtımdaki anatomik çizimin senin için uygun yüksekliği belirlediğini düşünme. Aynı boyda görünen ürünlerin dolgusu ve üzerindeki kılıf farklı hissettirebilir. Kendi yastık kılıfının ölçüsüne bak. Sıkı bir kılıfın şekli değiştirip değiştirmediğini kontrol et.",
+ "cost": "Katman ve yedek kılıf",
+ "value": "Yüksekliği ayarlanabilen modelde tüm iç katmanların kutudan çıktığını doğrula. Kavisli yastık için özel kılıf gerekiyorsa ikinci kılıf fiyatını ve yıkama koşullarını öğren. Evde deneme seçeneğinin hijyen ve ambalaj koşullarını oku.",
+ "seller": "İki kenarın ve orta bölümün yüksüz ölçülerini, çıkarılabilir katmanların kalınlıklarını belirtebilir misiniz?",
+ "question": "Dolgu sertliğini başka bir markayla nasıl kıyaslarım?",
+ "answer": "Üreticilerin kullandığı yumuşaklık ifadeleri aynı hissi anlatmayabilir. Aynı yatakta iki seçeneği sırayla dene. İlk temasla birkaç dakika sonraki hissi ayrı kaydet.",
+ "check1": "Kenar yüksekliklerini karşılaştırdım.",
+ "check2": "Benzer bir yatakta denedim.",
+ "check3": "Kılıfın uyumunu kontrol ettim."
+}

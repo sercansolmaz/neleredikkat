@@ -1,0 +1,14 @@
+{
+ "focus": "Tek kaynaktan iki ekrana görüntü dağıtımı",
+ "trial": "Görüntü için splitterlar ararken kaynak cihazı ve bağlayacağın ekranları bir kâğıda çiz. Her cihazın kullanmayı düşündüğün bağlantı türünü yaz. Bir kaynaktaki aynı görüntüyü birkaç ekranda göstermek mi yoksa birkaç kaynaktan birini seçmek mi istediğini satıcıya bu çizimle anlat. Ürünün üzerindeki giriş ve çıkış sayısını kontrol et.",
+ "scenario": "Toplantı salonunda projeksiyonla monitöre aynı sunumu göndereceksen ikisi birlikte bağlıyken yazıların nasıl göründüğünü dene. Bilgisayarda iki ayrı çalışma alanı açmak istiyorsan cihazın bağımsız görüntü desteğini üreticiye açıkça sor. Aynı görüntünün iki kopyası bu ihtiyacı karşılamaz.",
+ "mistake": "Kutunun üzerindeki en yüksek çözünürlükten bütün ekranların aynı anda o değerle çalışacağını çıkarma. İki farklı ekranın birlikte kullanıldığı örnek bağlantı tablosunu iste. Sesin hangi çıkışlara iletilebildiğini ve desteklenen yenileme seçeneklerini ayrıca öğren.",
+ "cost": "Ek kablolar ve güç adaptörü",
+ "value": "Kaynakla dağıtıcı arasındaki kabloyu ve ekrana giden her kabloyu ayrı ölç. Pakete dahil olmayan uzunlukları listele. Güç adaptörünün verilip verilmediğini, konum için yeterli kablo boyunu ve kurulum desteğini fiyatlandır.",
+ "seller": "İki ekranın tam modellerini paylaştığımda birlikte desteklenen görüntü ve ses seçeneklerini doğrulayabilir misiniz?",
+ "question": "Mağazada kısa bir tanıtımda neyi görmek faydalı olur?",
+ "answer": "Küçük yazılar içeren bir sunum ve hareketli bir video açılmasını iste. Ekranlardan biri kapatılıp açıldığında diğerindeki görüntünün durumunu ve sesin hangi ekrandan geldiğini izle.",
+ "check1": "Kaynak ve ekranları çizdim.",
+ "check2": "Görüntü ihtiyacımı netleştirdim.",
+ "check3": "Bütün kabloları ayrı ölçtüm."
+}

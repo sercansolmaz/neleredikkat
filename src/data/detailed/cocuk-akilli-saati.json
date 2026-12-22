@@ -1,0 +1,14 @@
+{
+ "focus": "Hat uyumu ve aile hesabı yönetimi",
+ "trial": "Çocuk akıllı saatinin tam ürün kodunu ve satıldığı bölgeyi kaydet. Gereken hat biçimini, desteklenen operatör bilgilerini ve ebeveyn uygulamasının adını üretici açıklamasından kontrol et. Anne ve babanın telefonlarında uygulamanın bulunup bulunmadığına ayrı bak. Varsa örnek ekranlarda aile yöneticisinin hangi izinleri değiştirebildiğini incele.",
+ "scenario": "Saatin temel amacı okul çıkışında kısa bir konuşma yapmaksa kayıtlı kişileri aramanın kaç adım sürdüğüne bak. Birden fazla yetişkinin kullandığı aile hesabında ise bildirimlerin hangi kişilere gittiği ve bir yetişkinin erişiminin nasıl kaldırıldığı daha önemli olabilir. Çocuğun okuyacağı yazıların büyüklüğünü ve menü dilini teşhirde değerlendirmeyi unutma.",
+ "mistake": "İlandaki harita görüntüsünü her ortamda aynı konum doğruluğunu sağlayan bir vaat olarak görme. Konumun hangi saatte güncellendiğini görebilmek, eski bir kaydı anlık veri sanmamak açısından önemlidir.",
+ "cost": "Mobil hat ve uygulama üyeliği",
+ "value": "Saatin peşin bedeliyle birlikte hattın düzenli ödemelerini ve varsa uygulamanın ücretli özelliklerini yaz. Bir teklifin içinde ilk dönem üyeliği bulunuyorsa sonrasında hangi işlevlerin ücret gerektirdiğini öğren. Eski bir hattı kullanacaksan tarifenin saatle uyumunu operatörden doğrula.",
+ "seller": "Farklı telefon kullanan aile üyelerine ayrı yetki verebiliyor muyuz ve hesabı kapattığımızda geçmiş kayıtları nereden yönetiyoruz?",
+ "question": "İkinci el bir saati alırken hesap tarafında neyi sormalıyım?",
+ "answer": "Satıcıdan önceki kullanıcı bağlantısının üreticinin resmi süreciyle kaldırıldığını göstermesini iste. Yeni aile hesabına kayıt desteği verilmeyen bir cihazın sadece açılıyor olması yeterli olmayabilir. Devir işleminin kapsamını üretici desteğine sor.",
+ "check1": "Saatin tam modelini ve hat türünü operatörle doğruladım.",
+ "check2": "Aile üyelerine verilebilen yetkileri karşılaştırdım.",
+ "check3": "Hat ve uygulama için düzenli ödemeleri listeledim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Uygulama, çevre birimi ve lisans envanteri",
+ "trial": "İşletim sistemleri arasından seçim yaparken işini durdurabilecek üç uygulamayı ve her gün bağladığın cihazları listele. Bilgisayarının modelini, işlemci ailesini ve mevcut bellek miktarını kaydet. Hedef sürümün üretici sayfasından sistem gereksinimlerini incele. Yazıcı, ses kartı ve çizim tabletinin tam model kodlarıyla sürücü desteğini ayrıca kontrol et.",
+ "scenario": "Evde ortak bilgisayar kullanılıyorsa ayrı kullanıcı hesaplarıyla çalışmayı ve eski fotoğraf arşivinin açılmasını bir gösterim cihazında dene. Ofiste ise kullandığın belge şablonunu, yazı tiplerini ve kurumsal uygulamaları örnek dosyalarla kontrol et. Geçiş öncesinde bilgi işlem ekibinden desteklenen sürüm listesini al.",
+ "mistake": "Uygulamanın adını uyum listesinde görmek kullandığın eklentilerin de çalışacağını göstermez. Her eklenti için lisans hesabını ve uyumlu sürümünü kaydet. Geçiş planına yedeklerin nasıl doğrulanacağını ve eski iş ortamına dönüş için gereken desteği ekle.",
+ "cost": "Sürüm farkı ve uygulama yükseltmeleri",
+ "value": "Gereken işlevleri sunan sürümü işaretle. Yeni lisans bedelinin yanına ücretli uygulama yükseltmelerini, desteklenmeyen donanımların değişimini ve kurulum hizmetini yaz. Mevcut bilgisayarla gelen kullanım hakkının kapsamını satıcıdan belgeyle iste.",
+ "seller": "Bu paketin tam sürüm adını, desteklenen cihaz sayısını ve bilgisayar değişikliğinde geçerli aktarım koşullarını paylaşabilir misiniz?",
+ "question": "Deneme için örnek bir iş akışı nasıl seçilir?",
+ "answer": "Sık gelen bir belgeyi açıp düzenle, çıktı önizlemesini al ve paylaşacağın biçimde kaydet. Son dosyayı başka bir cihazda yeniden incele.",
+ "check1": "Kritik uygulamalarımı listeledim.",
+ "check2": "Çevre birimi modellerini eşleştirdim.",
+ "check3": "Örnek dosyanın çıktısını karşılaştırdım."
+}

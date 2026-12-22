@@ -1,0 +1,14 @@
+{
+ "focus": "Kokunun kalıcılığı ve şişeden çıkan miktar",
+ "trial": "Masaj yağı seçerken koku ve kıvam için mağazanın sunduğu küçük örnekleri incele. Pompalı şişe düşünüyorsan tek basışta ne kadar ürün çıktığını görevliye sor. Kapağın kapanma biçimine ve şişenin dışına akıntı olduğunda kavranabilecek yüzeyine bak. Etikette belirtilen kullanım alanını oku.",
+ "scenario": "Kokulara karşı seçiciysen tek bir büyük şişe almadan önce farklı zamanlarda denemek üzere küçük ambalajları değerlendir. Seyahate götüreceksen pompası kilitlenen veya kapaklı bir ürünü düşün. Çantada dik durması gereken modelin kapalı yüksekliğini ölç.",
+ "mistake": "Ambalajdaki bitki resminden ürünün yalnızca o yağdan oluştuğunu çıkarma. İçerik listesini incele ve kokuyla ilgili açıklamaları oku. Belirli bir bileşene karşı bilinen bir hassasiyetin varsa ürün uygunluğu hakkında sağlık uzmanına danış.",
+ "cost": "Pompa ve dolum paketi",
+ "value": "Evdeki kullanım sıklığına göre bir şişenin ne kadar dayanacağını tahmin et. Büyük ambalajda pompa ayrıca satılıyorsa bedelini ekle. Üreticinin açıldıktan sonra belirttiği süre içinde kullanabileceğin miktara göre farklı boyları karşılaştır.",
+ "seller": "Seçtiğim kokunun güncel içerik listesini ve bu ambalajın pompasıyla mı yoksa vidalı kapakla mı gönderildiğini paylaşabilir misiniz?",
+ "question": "Şişe başına fiyatları karşılaştırmak yeterli mi?",
+ "answer": "İki şişenin net miktarını önce aynı birime getir. Her kullanımda alışık olduğun miktarı ve pompanın verdiği miktarı karşılaştırarak şişeden kaç kez yararlanabileceğini hesapla.",
+ "check1": "Etiketteki kullanım alanını okudum.",
+ "check2": "Pompanın kapanışını inceledim.",
+ "check3": "Şişe boylarını tüketimimle karşılaştırdım."
+}

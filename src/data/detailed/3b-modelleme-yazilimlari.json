@@ -1,0 +1,14 @@
+{
+ "focus": "Modeli başka programa aktarırken ölçü ve malzeme",
+ "trial": "Üç boyutlu modelleme yazılımları arasında seçim yapmak için ölçülerini bildiğin bir masa modeli oluştur. Tablasına bir ahşap dokusu ata, ayakları ayrı nesneler olarak adlandır ve bir parçayı çoğalt. Kullanacağın dosya biçiminde dışa aktar. Hedef programda modelin gerçek genişliğini, parça isimlerini ve dokunun yönünü kontrol et.",
+ "scenario": "Mobilya tasarımında ölçü değişikliği sık yapıyorsan tabla boyunu sonradan değiştirip ayakların nasıl davrandığına bak. Animasyon için çalışıyorsan aynı dosyaya menteşeli bir kapak ekle. Dönüş merkezini diğer yazılıma taşıyıp kapağın hâlâ doğru kenardan açılmasını dene. İki senaryoda da işlemleri geri alma kolaylığını incele.",
+ "mistake": "Görüntü dosyası teslimiyle düzenlenebilir model teslimini birbirinden ayır. Görsel önizlemede doğru duran bir nesnenin örgüsü içe aktarım sırasında tek parçaya dönüşebilir. Dosyayı boş bir klasöre kopyalayarak dışarıda kalan doku ve bağlantıları tespit et.",
+ "cost": "Görüntü işleme ve ek araçlar",
+ "value": "Temel aboneliğin hangi dışa aktarım biçimlerini açtığını öğren. Ücretli eklentileri, malzeme kütüphanesini ve uzaktan görüntü işleme ücretini örnek bir sahne üzerinden hesapla. Ekip lisansı gerekiyorsa görüntüleyen ve düzenleyen kişileri ayır.",
+ "seller": "Bu planda katman ve malzeme adlarını koruyan bir model dosyasını hangi biçimlerde indirebilirim?",
+ "question": "Bilgisayarımın performansını deneme sürümünde nasıl ölçerim?",
+ "answer": "Kendi projene benzer nesne sayısı ve doku boyutlarıyla bir sahne aç. Görünümü döndürme, kaydetme ve çıktı alma sürelerini aynı ayarlarda karşılaştır.",
+ "check1": "Modeli ikinci programda ölçtüm.",
+ "check2": "Doku yönünü yeniden inceledim.",
+ "check3": "Dönüş merkezini aktarımda denedim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Katmanla hareket ederken kol ve etek boyu",
+ "trial": "Softshell mont denemeye giderken altında giyeceğin en kalın ara katmanı götür. Fermuarı kapatıp iki elini karşı omuzlarına uzat. Ardından kollarını öne ve yukarı kaldır. Manşetin bileğinde nerede kaldığını, etek ucunun belden ne kadar yükseldiğini ve sırt kumaşının hangi yönde gerildiğini aynada incele.",
+ "scenario": "Sırt çantasıyla yürüyüş yapıyorsan bel kemerini bağlayıp ceplere erişmeyi dene. Askılar yakaya doğru baskı yapıyorsa başını sağa sola çevirdiğinde yakayı kontrol et. İşe gidip gelirken giyeceksen oturduğunda ön fermuarın karın hizasında nasıl kıvrıldığına ve kapüşonun sırtlıkta ne kadar yer kapladığına bak.",
+ "mistake": "Softshell adıyla satılan tüm montların yağışta aynı sonucu vereceğini düşünme. Üreticinin hangi kumaş ve dikişler için hangi kullanım koşullarını belirttiğini oku. Kapüşonun siperlik boyunu ve fermuar arkasındaki şeridi fotoğraflardan incele.",
+ "cost": "Mevsimlik katman ve bakım",
+ "value": "İç yüzeydeki astarın gövdeyle kollarda aynı kalınlıkta olup olmadığını sor. Elindeki ara katmanlarla kullanımını değerlendir. Bakım etiketinde belirtilen özel yıkama veya yüzey yenileme ürünlerini alışveriş hesabına kat.",
+ "seller": "İki komşu bedenin enseden arka etek ucuna ve koltuk altından manşete kadar ölçülerini paylaşabilir misiniz?",
+ "question": "Ellerim eldivenliyken hangi ayrıntıları denemeliyim?",
+ "answer": "Fermuar ucunu tutup cep açmayı, kapüşon ayarını bulmayı ve manşeti eldivenin üzerine getirmeyi kendi eldivenlerinle mağazada dene.",
+ "check1": "Ara katmanımla montu denedim.",
+ "check2": "Kollarımı kaldırıp eteğe baktım.",
+ "check3": "Çanta takılıyken ceplere eriştim."
+}

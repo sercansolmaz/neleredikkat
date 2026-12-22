@@ -1,0 +1,14 @@
+{
+ "focus": "Belgelerin başka ekipte düzenlenebilir kalması",
+ "trial": "Ofis uygulama yazılımları için denemeye kendi işinden kişisel veri içermeyen üç örnekle başla. İçindekiler tablosu olan bir rapor, formüllü bir hesap dosyası ve kurumsal yazı tipi kullanan bir sunu seç. Dosyaları yeni uygulamada değiştirip özgün biçimlerinde kaydet. Eski programda yeniden açıp değişen alanları işaretle.",
+ "scenario": "Müşterilerle sözleşme taslağı paylaşan bir ekipte yorumların yazarını, değişiklik takibini ve dipnotların sayfada kaldığı yeri kontrol et. Satış raporu hazırlıyorsan tarih biçimlerini, ondalık ayırıcıları ve özet tablonun yenilenmesini dene. Beklenen toplamları önceden kaydedip sonuçları karşılaştır.",
+ "mistake": "Önizlemede belgenin düzgün görünmesi düzenlemede bütün özelliklerin korunacağını göstermez. Tabloda yeni bir satır oluşturup grafiğin güncellenmesine bak. Tarayıcı ve masaüstü sürümlerinde kullandığın araçları ayrı dene. Gerekli eklentileri deneme hesabında arat.",
+ "cost": "Kullanıcı, cihaz ve ortak depolama",
+ "value": "Hangi çalışanın masaüstü uygulamasına, hangisinin yalnızca tarayıcı erişimine ihtiyaç duyduğunu yaz. Cihaz sayısı, ortak dosya alanı ve eski sürümlere erişim süresi üzerinden planları karşılaştır. Arşiv aktarımıyla eğitim giderini ekle.",
+ "seller": "Dışarıdan davet ettiğimiz bir kişi değişiklik takibiyle belge düzenlediğinde hangi lisans koşulları uygulanıyor?",
+ "question": "İnternetsiz çalışmayı nasıl sınayabilirim?",
+ "answer": "Örnek dosyanı çevrimdışı kullanılabilir hale getirip bağlantı olmadan düzenle. Yeniden bağlandığında diğer cihazdan son değişikliği ve sürüm kaydını kontrol et.",
+ "check1": "Raporu ilk uygulamada yeniden açtım.",
+ "check2": "Formül toplamlarını karşılaştırdım.",
+ "check3": "Çevrimdışı değişikliği ikinci cihazda gördüm."
+}

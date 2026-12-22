@@ -1,0 +1,14 @@
+{
+ "focus": "Oyun değişimi sırasında gereken boşluk",
+ "trial": "Çoklu oyun masaları için katalogdaki kapalı ölçünün yanına oyun sırasında kullanılan en uzun parçayı yaz. Futbol kollarının dışarı taşacağı mesafeyi ve bilardo ıstakasının çevrileceği alanı zeminde işaretle. Masa dönerek oyun değiştiriyorsa satıcıdan hareketin tamamını ve kapladığı en geniş alanı göstermesini iste.",
+ "scenario": "Kardeşler sırayla farklı oyunlara geçecekse hangi değişimlerin yetişkin yardımı gerektirdiğini üreticinin açıklamasından öğren. Bir arkadaş grubuyla tek oyun etrafında uzun süre vakit geçireceksen en sık kullanacağınız tablanın gerçek oyun ölçüsü ve aksesuar boyları öncelikli olabilir.",
+ "mistake": "İlanda yazan oyun adedini birbirinden bağımsız tam boy masalar gibi değerlendirme. Bazı oyunlar için aynı yüzeyin üzerine küçük bir pano konabilir. Her oyunun kurulmuş halini ve birlikte kaç kişinin katılabildiğini ayrı incele.",
+ "cost": "Ek tablalar ve aksesuar saklama",
+ "value": "Top, raket, file ve diğer parçaları oyun başına listele. Kullanılmayan tablaların masanın altında saklanıp saklanamadığını sor. Ayrı dolap, kurulum ve kat teslimi gerekiyorsa toplam bütçeye ekle.",
+ "seller": "Oyun değişirken çıkarılan en büyük parçanın ölçüsü nedir ve geçiş için kaç kişi gerekiyor?",
+ "question": "En çok oynayacağım bölümü mağazada nasıl değerlendirebilirim?",
+ "answer": "Görevlinin kurduğu masada kısa bir tur oyna. Topun kenarlardan dönüşünü, skor göstergesini ve diğer oyuncuların kollarıyla arandaki boşluğu kendi grubunla dene.",
+ "check1": "En uzun aksesuarı hesaba kattım.",
+ "check2": "Oyun geçişini baştan sona izledim.",
+ "check3": "Yedek tablaların yerini planladım."
+}

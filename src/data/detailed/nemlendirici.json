@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük rutinde doku ve bitiş karşılaştırması",
+ "trial": "Nemlendirici seçerken önce ürünü günün hangi bölümünde kullanmayı planladığını belirle. Mağazadan tek kullanımlık örnek iste. Daha önce rahatça kullandığın bir ürünle kıvam, yayılma hissi ve bekledikten sonra bıraktığı parlaklık açısından karşılaştır. Ambalajdaki kullanım bölgesini ve talimatları incele.",
+ "scenario": "Sabah makyaj yapıyorsan mevcut ürünlerinle birlikte kullanıldığında yüzeyde topaklanma olup olmadığına dikkat edebilirsin. Seyahat çantasında taşıyacağın bir nemlendiricide pompanın kilitlenmesi, kapağın kolay kapanması ve ambalajın çantada kapladığı yer daha önemli olabilir.",
+ "mistake": "Kutunun önündeki tek bir içerik adını ürünün tamamı hakkında karar vermek için kullanma. Güncel içerik listesini incele. Daha önce bir bileşene tepki verdiysen uygun ürün seçimini dermatoloğunla görüş. Benzer adlı yüz ve vücut serilerinin etiketlerini ayır.",
+ "cost": "Kullanım süresi ve ambalaj boyu",
+ "value": "Son bitirdiğin benzer boydaki paketin ne kadar dayandığını düşün. Büyük kavanozun açıldıktan sonra belirtilen kullanım süresiyle bu tahmini karşılaştır. Yeniden dolumlu serilerde ilk kapla yedek paketin net miktarlarını ayrı hesapla.",
+ "seller": "Gönderilecek ürünün güncel arka etiketini ve pompanın kilitli konumunu gösteren bir fotoğraf paylaşabilir misiniz?",
+ "question": "Parlak ve mat bitişi nasıl karşılaştırabilirim?",
+ "answer": "İki örneği aynı ışıkta ve uygulama üzerinden benzer süre geçtikten sonra değerlendir. Mağaza spotlarıyla gün ışığının görünümü farklılaştırabileceğini hesaba kat.",
+ "check1": "Uygulama bölgesini etiketten okudum.",
+ "check2": "Bitmiş ambalajın kullanım süresini hatırladım.",
+ "check3": "Örnekleri aynı ışıkta karşılaştırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Durulama talimatı ve kullandığın miktar",
+ "trial": "Saç kremi seçerken ambalajın arkasındaki uygulama sırasını oku. Durulanan krem, durulanmayan bakım ürünü ve maskeyi ayrı ayrı değerlendir. Günlük alışkanlığına uygun bir seçenek için uygulama süresini ve üreticinin hangi bölgeye yönelik açıklama yaptığını kontrol et. Sık kullandığın ürünün tam adını referans al.",
+ "scenario": "Duşta hızlı bir rutin istiyorsan kapağın kolay açılmasına ve kıvamlı ürünü şişeden çıkarabilmene bak. Spor çantasında taşımak için küçük boy arıyorsan aynı serinin pompasız tüp seçeneğini araştır. Koku tercihinde büyük şişeye geçmeden önce küçük bir örneği değerlendir.",
+ "mistake": "Ön etikette şampuanla aynı seri adının olması kullanacağın miktarların eşit olacağı anlamına gelmez. Son bitirdiğin ürünlerden hangisinin daha erken tükendiğini hatırla. Aynı miktarda şampuan ve krem sunan kampanyaları gerçek alışveriş sıklığına göre incele.",
+ "cost": "Dolum poşeti ve ikili set",
+ "value": "Yedek dolumu hangi şişenin desteklediğini öğren. Net miktarı tekli paketle karşılaştır. Set içinde kullanmayacağın başka bir bakım ürünü bulunuyorsa onun yerine ihtiyacın olan iki ürünü tek tek fiyatlandır. Kapağa yakın kalan ürünün erişilebilirliğini düşün.",
+ "seller": "Seçtiğim serinin durulama açıklamasını ve gönderilecek şişenin ağız biçimini gösteren güncel fotoğrafı paylaşabilir misiniz?",
+ "question": "İlk aldığım paketi tekrar bulmak için neyi kaydetmeliyim?",
+ "answer": "Renk değişikliğinde aynı ürünü arayabilmek için tam seri adını, ürün kodunu ve içerik etiketini not et. Üreticiden olası formül değişikliklerini sor.",
+ "check1": "Durulama açıklamasını karşılaştırdım.",
+ "check2": "Önce biten ürünü belirledim.",
+ "check3": "Set bedelini tekli fiyatlarla kıyasladım."
+}

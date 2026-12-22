@@ -1,0 +1,14 @@
+{
+ "focus": "Boyanacak yüzey ve kuruyunca kalan renk",
+ "trial": "El işi boyaları seçerken bitmiş çalışmanda kullanacağın malzemeden küçük bir örneği hobi mağazasına götür. Boyanın desteklediği yüzeyleri ve gereken hazırlığı üretici açıklamasında bul. Aynı rengin açık ve koyu zemin üzerinde kurumuş iki örneğini iste. Özellikle fırça izi ve alttaki rengin görünürlüğünü kontrol et.",
+ "scenario": "Ahşap bir çerçeve üzerinde ince desenler yapacaksan dar bir çizginin kenarlarının nasıl göründüğüne bak. Geniş bir kutunun tamamını boyayacaksan aynı malzeme üzerinde kaç katla istenen görünümün elde edildiğini öğren. Günlük temas görecek eşyalarda üreticinin kullanım amacını ve sınırlarını ayrıca incele.",
+ "mistake": "Kavanoz etiketindeki baskı rengini tek başına ölçüt alma. Örnek kartın hangi astarla ve son katla hazırlandığını sor. Sadece boya satılan bir ilanda tanıtım görüntüsündeki parlaklığın ayrı bir kaplamadan kaynaklanıp kaynaklanmadığını öğren.",
+ "cost": "Ana renkler ve tamamlayıcı malzemeler",
+ "value": "Çalışmanın büyük bölümünü kaplayacak tonu büyük şişede, küçük desen renklerini deneme boyunda fiyatlandır. Aynı renkten birkaç şişe gerekiyorsa seri ve parti kodlarını karşılaştır. Üreticinin önerdiği yardımcı malzemeleri hesaba ekle.",
+ "seller": "Kullandığım yüzeyde bu renk için hazırlanmış kuru numune ve üzerindeki katların listesini paylaşabilir misiniz?",
+ "question": "Hediye setinde hangi ayrıntılara bakabilirim?",
+ "answer": "Setteki her rengin net miktarını ve fırça uçlarını kontrol et. Kutudaki örnek projenin tamamlanması için başka malzemeler gerekiyorsa bunları ayrıca not et.",
+ "check1": "Yüzey uyumunu doğruladım.",
+ "check2": "Kurumuş tonları yan yana gördüm.",
+ "check3": "Yardımcı malzemeleri fiyatlandırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Üst tabla ve oturma konumundaki ses yüksekliği",
+ "trial": "Hoparlör standı için koltuğuna normal biçimde oturup kulak hizanın yerden yüksekliğini ölç. Hoparlör üreticisinin önerdiği dinleme konumunu kılavuzda bul. Kabin tabanından belirtilen noktaya kadar olan mesafeyi ölçerek gereken stand boyunu hesapla. Hoparlörün taban biçimini ve ağırlığını stand üreticisinin uyum bilgisiyle karşılaştır.",
+ "scenario": "Çalışma masasında küçük monitörler kullanıyorsan tabanların fare ve klavyeye bıraktığı alanı işaretle. Salonda ayaklı bir çift düşünüyorsan iki standın da geçiş yolu ve perdeyle ilişkisini kontrol et. Kablo kanalı varsa en kalın fişin dış ölçüsünü öğren.",
+ "mistake": "Üst tablanın fotoğrafta kabinle aynı genişlikte görünmesi tek başına uyum göstermez. Üreticinin onayladığı yerleşimi ve bağlantı aksesuarlarını satıcıya sor. Alt tabanın zemindeki gerçek boyutunu mobilya aralığıyla karşılaştır.",
+ "cost": "Çift fiyatı ve zemin aksesuarları",
+ "value": "Satış başlığındaki tutarın bir standı mı yoksa çifti mi kapsadığını doğrula. Kullandığın döşemeye uygun üretici parçalarının bedelini ekle. Ağır tabanlarda teslimatın kata kadar yapılıp yapılmadığını sor.",
+ "seller": "Bu hoparlör modeli için desteklenen tabla ölçüsünü ve takılı ayaklarla bitmiş yüksekliği paylaşabilir misiniz?",
+ "question": "Yükseklik ayarlı stand gerekli mi?",
+ "answer": "Birden fazla koltuk veya çalışma masası kullanıyorsan her birinde hedef yüksekliği çıkar. Aynı ayarı sürekli kullanacaksan ihtiyaç duyduğun sabit boyla ayarlanabilir modeli karşılaştır.",
+ "check1": "Kulak hizamı otururken ölçtüm.",
+ "check2": "Kabin tabanını çizimle eşleştirdim.",
+ "check3": "Çift fiyatını doğruladım."
+}

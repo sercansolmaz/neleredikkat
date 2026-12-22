@@ -1,0 +1,14 @@
+{
+ "focus": "Oturma ayarı ve ebeveyn kolunun işlevi",
+ "trial": "Çocuklar için üçtekerleri karşılaştırırken ebeveynin yönettiği sürümle çocuğun pedal çevirdiği sürümün fotoğraflarını yan yana aç. Üreticinin her kullanım biçimi için belirttiği sınırları incele. Koltuk konumlarını ve pedalın en uzak noktasıyla oturak arasındaki ölçüyü mağazadan iste.",
+ "scenario": "Apartmanda her gün asansöre bineceksen itme kolu takılı haldeki uzunluğu ve arka tekerleklerin dıştan dışa genişliğini ölç. Hafta sonları otomobille taşıyacaksan bagaja yerleşirken hangi parçaların çıkarıldığını ve çıkarılan parçaların gövdeyle birlikte saklanıp saklanamadığını incele.",
+ "mistake": "Arkada bir tutma kolu görüp ön tekerleğin buradan yönlendirilebildiğini sanma. Görevliden boş teşhir modelinde kolun hangi işlevleri yerine getirdiğini ve sürüm değişimlerini üretici kılavuzunda göstermesini iste.",
+ "cost": "Dönüşüm seti ve yedek parçalar",
+ "value": "Fotoğraftaki gölgelik, ayak dayanağı ve taşıma sepetinin hangilerinin seçilen pakette olduğunu belirle. Daha sonraki kullanım biçimi için gereken parçalar ayrı satılıyorsa bugün bulunup bulunmadığını ve fiyatını öğren.",
+ "seller": "Koltuk ayarlarının ölçülerini ve her kullanım biçiminde kutudan gereken parçaların listesini paylaşabilir misiniz?",
+ "question": "Katlanabilir model küçük bir antreye sığar mı?",
+ "answer": "Katlı gövdenin en geniş noktası arka tekerlekler veya gidon olabilir. Katlandığında sabit durduğu saklama konumunu gör ve kapının açılma payını boş bırakacak ölçüyü hesapla.",
+ "check1": "Kullanım sınırlarını kılavuzdan okudum.",
+ "check2": "İtme kolunun işlevini gördüm.",
+ "check3": "Arka tekerlek genişliğini asansörle karşılaştırdım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Bağlantı noktalarının gerçek görevleri",
+ "trial": "Hublar ve anahtarlar başlığıyla satılan ürünleri incelerken önce bağlayacağın cihazları çiz. Dizüstüne birkaç çevre birimi takmak için kullanılan USB çoklayıcıyla ağ kablolarının bağlandığı bir anahtar farklı ihtiyaçlara yöneliktir. Çiziminde her kablonun iki ucunu adlandır. Satıcıdan portların görevlerini gösteren ürün şemasını iste.",
+ "scenario": "Masa başında fare, klavye ve taşınabilir diskleri bir arada kullanacaksan geniş uçlu fişlerin komşu girişleri kapatıp kapatmadığına bak. Bir ofiste kablolu ağa yeni cihazlar eklenecekse ana bağlantıya ayrılacak portu da say. Hazırda boş kalacak girişleri ileride planladığın cihazlarla eşleştir.",
+ "mistake": "Üstte görünen bütün yuvaları aynı özellikte kabul etme. Güç girişi, veri bağlantısı ve diğer cihazlarla paylaşılan noktalar farklı görevler üstlenebilir. Hız bilgisinin tek bağlantı için mi birlikte kullanım için mi verildiğini ürünün teknik açıklamasında bul.",
+ "cost": "Adaptör, bağlantı kablosu ve masa aparatı",
+ "value": "Güç kaynağı gerektiren bir çözümde adaptörün paket içeriğini ve priz yanında kapladığı alanı öğren. Sabit kablonun dizüstüne yetişmesini ölç. Ağ anahtarında her cihaza uzanacak kabloların boyunu ve varsa raf aparatını listele.",
+ "seller": "Bu bağlantıların hangileri aynı anda kullanılabiliyor ve hangi yuva yalnızca güç için ayrılmış?",
+ "question": "Masa altında yer ayırırken hangi ölçüleri eklemeliyim?",
+ "answer": "Gövdeye takılı en uzun fişin ve kablonun doğal kıvrımının kapladığı boşluğu ölç. Bağlantı göstergelerinin görülebildiği yönü de hesaba kat.",
+ "check1": "Kablo uçlarını çizimde adlandırdım.",
+ "check2": "Boş portları yeniden saydım.",
+ "check3": "Adaptörün kutuda olduğunu doğruladım."
+}

@@ -1,0 +1,582 @@
+{
+ "laptop-mu-tablet-mi": [
+  "Teslim saatini taklit et",
+  "Bir ders çıkışında internetin kesildiğini düşün. Notlarını çevrimdışı aç, sunuma bir görsel ekle, dosyayı PDF olarak kaydet ve arkadaşının cihazında kontrol et. Yazı tipleri kaymışsa hangi aşamada düzeltme yapabildiğini yaz. İki cihaz da işi bitiriyorsa kalan farkı çantanın ağırlığı ve priz ihtiyacı belirleyebilir.",
+  "Hafta boyunca hangi işte ikinci bir bilgisayar aradın?"
+ ],
+ "robot-supurge-mi-dikey-supurge-mi": [
+  "Kırıntının peşinden git",
+  "Akşam yemekten sonra masanın altında kalan kırıntılarla ertesi sabah koridorda biriken tozu ayrı düşün. Robotun geçebilmesi için sandalyeleri kaldırmak gerekiyorsa bu süreyi de hesaba kat. Dikey modelde ise istasyonu mutfaktan uzakta tuttuğunda onu almaya kaç kez üşendiğini dene. Kararı günlük hazırlık süresi değiştirebilir.",
+  "Evde yokken temizlenebilen alanın toplamı ne kadar?"
+ ],
+ "indirimli-urun-gercekten-ucuz-mu": [
+  "Kuponu tek başına hesaplama",
+  "Bir mağazada 900 TL olan ürüne 100 TL kupon tanımlanmış olsun. Kupon için sepeti 1.200 TL’ye çıkardığında kasada 1.100 TL ödersin. Eklenen ürünü zaten alacaksan iki ürünün ayrı fiyatlarını topla. Sırf kupon için eklediysen ilk plana göre 200 TL daha fazla harcarsın.",
+  "Sepetten son eklediğin parçayı çıkarınca toplam kaç lira oluyor?"
+ ],
+ "ikinci-el-laptop-ilani": [
+  "Fotoğrafın kanıtlamadığı ayrıntı",
+  "Kapağı kapalı bir dizüstünde menteşe boşluğu görünmeyebilir. Satıcıya kapağın yarı açık olduğu yandan bir görüntü ve şarj soketinin yakın planını sor. Yalnızca masada çalışma fotoğrafı geldiyse pilde kullanım süresi hâlâ bilinmiyor. Belgelerde kişisel bilgilerin ve seri numarasının kapatılmasını iste.",
+  "Fotoğrafta göremediğin hangi işlevi teslimde sınayacaksın?"
+ ],
+ "kabin-valizi-mi-sirt-cantasi-mi": [
+  "İstasyonun son merdiveni",
+  "Rotanda yalnızca bir aktarma olabilir, fakat otel ile durak arasında parke taşlı bir yokuş varsa taşıma biçimi değişir. Çantanı normal yüküyle doldurup evde bir kat çık. Valiz seçeneğinde sapı indirip basamakları geçmeyi de dene. Bir elinde bilet veya telefon kalıp kalmadığına dikkat et.",
+  "Yolculuğun en zor on dakikasında hangisini taşımak istersin?"
+ ],
+ "telefon-hafizasi-ne-kadar-olmali": [
+  "Silmediğin dosyaların büyüme hızı",
+  "Bugün 82 GB dolu bir telefonda ayda net 3 GB veri birikirse bir yıl sonra 118 GB’a ulaşırsın. Bu örnekte işletim sistemi güncellemeleri ve tatildeki yoğun çekim için çok az alan kalabilir. Buluta yüklenen fotoğrafların cihazdan gerçekten kaldırılıp kaldırılmadığını depolama ekranından kontrol et.",
+  "Geçen ayın sonunda boş alanın ne kadardı?"
+ ],
+ "camasir-kurutma-makinesi-kapasitesi": [
+  "Çamaşırı kumaşa göre ayır",
+  "Bir sepetin yarısı havlu, kalanı hassas giysiyse hepsini aynı programda kurutmayabilirsin. Etiketleri ayırıp kurutucuya gerçekten girecek yükü tart. Havlular tek turda bitiyor fakat nevresim gününde iki tur gerekiyorsa bu farkın ayda kaç kez yaşandığını hesapla. İkinci tur için evde olman gerekip gerekmediğini de düşün.",
+  "Haftada kaç yükü doğrudan asarak kurutuyorsun?"
+ ],
+ "urun-yorumlari-nasil-okunur": [
+  "Yorumları küçük bir örnekleme çevir",
+  "En son yazılmış on yorumu aç. Aynı varyanta ait olanları ayırıp teslimat, ilk kullanım ve uzun kullanım diye üç sütuna yaz. Beş şikâyetin dördü ambalajla ilgiliyse ürünün dayanıklılığı konusunda elinde bir gözlem kalır. Birkaç ay sonra eklenmiş güncellemeler özellikle hareketli parçalar için yararlı olabilir.",
+  "Aynı kusuru aynı sürümde kaç bağımsız kişi anlatmış?"
+ ],
+ "ikinci-el-telefon-pil-masrafi": [
+  "Serviste geçen günü de planla",
+  "İki telefon arasında 2.000 TL fark ve ucuz olan için 1.600 TL pil değişimi teklifi olduğunu düşün. Kalan fark 400 TL. Servise ulaşımı ve beklerken yedek telefona ihtiyacını da hesaba kat. Teklifte pil, işçilik ve işlem sonrası kontrolün birlikte yazmasını iste.",
+  "Pil değişse bile ikinci cihazda seni durduran başka bir sorun kalıyor mu?"
+ ],
+ "calisma-masasi-derinligi": [
+  "Masanın arkasındaki görünmez pay",
+  "60 cm derinlikte bir tablaya 22 cm derinliğinde bir monitör ayağı koyduğunda önünde en fazla 38 cm kalır. Arkadaki kablonun kıvrımı ayağı öne itiyorsa bu pay azalır. Klavye önüne bir defter koyup not almayı dene. Monitör kolu düşünüyorsan tabla altındaki metal çerçeveyi de ölç.",
+  "Sandalyeyi yaklaştırdığında dirseğin masaya nerede temas ediyor?"
+ ],
+ "televizyon-mu-projeksiyon-mu": [
+  "Aynı sahneyi üç saatte izle",
+  "Öğlen bir spor yayını, gün batımında altyazılı bir bölüm ve gece karanlık bir sahne düşün. Perdeyi her defasında kapatman gerekiyorsa bunun günlük kullanımına etkisini hesaba kat. Projektör yerinde fan sesini, televizyonda pencerenin yansımasını kontrol et. İzleme noktasını değiştirmeden yalnızca görüntü boyutunu değiştir.",
+  "En sık izlediğin saatte hangi seçenek daha az hazırlık istiyor?"
+ ],
+ "buzdolabi-kapidan-gecer-mi": [
+  "Dönüşü yukarıdan çiz",
+  "Koridor kapıdan geniş olsa bile iki dar geçişin arasındaki doksan derecelik dönüş kritik olabilir. Ambalajlı taban ölçülerinde bir karton kesip zeminde döndür. Yükseklik ve merdiven eğimini de teslimat ekibine bildir. Kapak sökümünü kendin planlamadan önce yetkili ekibin sunduğu hizmeti sor.",
+  "Teslimat ekibi hangi noktaya kadar taşıma taahhüdü veriyor?"
+ ],
+ "yazici-sayfa-maliyeti": [
+  "Yarım kalan kartuşun etkisi",
+  "Dönem başında 600 sayfa, yılın kalanında yalnızca 100 sayfa basıyorsan aylık ortalama yoğun haftayı gizler. İlk 600 sayfada kutudaki kartuş biterse yeni kartuşun tamamı için ödeme gerekir. Renkli grafik basıyorsan örnek belgeyi de sakla. Üreticinin standart sayfa verimi bu belgeyle değişebilir.",
+  "İlk yedek sarfı hangi tarihte satın alman gerekecek?"
+ ],
+ "ikinci-el-kamera-mi-lens-mi": [
+  "Aynı kadrajla sorunu ayır",
+  "Karanlık iç mekânda kaçırdığın kareleri ayır. Sabit nesneler net, yürüyen kişi bulanıksa önce çekim ayarlarını ve ışığı yeniden dene. Aydınlık ortamda da odak farklı yere düşüyorsa başka bir lensi aynı gövdede denemek daha açıklayıcıdır. Kiralama bedelini yanlış parçayı yenileme riskiyle kıyasla.",
+  "Kaçırdığın son beş karede tekrar eden sorun ne?"
+ ],
+ "bebek-arabasi-bagaja-sigar-mi": [
+  "Bagajda ikinci bir yük bırak",
+  "Arabanın yanında yalnızca katlanmış bebek arabasını denemek iyimser bir sonuç verir. Haftalık alışveriş çantalarını ve bakım çantasını da yerleştir. Tekerlekleri çıkarmak gerekiyorsa kirli tekerlekleri koyacağın yeri ve her seferinde harcadığın süreyi düşün. Bagaj kapağının kapanmasını araç dururken kontrol et.",
+  "İlk çıkarman gereken eşyaya diğerlerini indirmeden erişebiliyor musun?"
+ ],
+ "mesh-mi-router-mi": [
+  "Önce zayıf halkayı bul",
+  "Aynı bilgisayarla modemin yanında ve arka odada görüntülü görüşme dene. Yanında da kesiliyorsa yeni bir erişim noktası tek başına işe yaramayabilir. Yakın mesafe iyi, arka oda zayıfsa ara noktada bağlantıyı tekrar ölç. Mesh biriminin mevcut ağla sağlıklı iletişim kuracağı bir konum bul.",
+  "Sorun kapıların kapandığı saatte mi başlıyor?"
+ ],
+ "airfryer-mi-firin-mi": [
+  "İki tur arasındaki bekleme",
+  "Sebzeler on beş, ana yemek yirmi dakika sürüyorsa tek sepette sırayla pişirmek en az otuz beş dakika alır. İki tepsiyi birlikte kullanabildiğin fırında süreler kısmen çakışabilir. Isınmayı ve temizliği de dahil et. İlk çıkan yemeğin servis anına kadar hangi durumda kalacağını düşün.",
+  "En sık yaptığın menü kaç ayrı yüzey istiyor?"
+ ],
+ "model-kodu-nasil-karsilastirilir": [
+  "Kodun son ekini takip et",
+  "Aynı isimdeki iki ekranın birinde ayarlanabilir ayak, diğerinde sabit ayak bulunabilir. İlanın genel fotoğrafı bunu göstermeyebilir. Satıcıdan teslim edilecek kutudaki tam kodu ve kutu içeriğini yazmasını iste. Üretici sayfasında sadece ürün ailesi listeleniyorsa teknik belgeyi kodla eşleştirene kadar farkı kesin kabul etme.",
+  "Sipariş özetinde hangi kodun yazması gerekiyor?"
+ ],
+ "ikinci-el-konsol-paketi": [
+  "Konsol paketini parçalarına ayır",
+  "İki kumandalı bir ilanda ikinci kumanda yalnızca kabloyla çalışıyorsa onu sağlam bir yedekle aynı değerde sayma. Hesaba bağlı oyunların sana devredileceğini varsayma. Oyunları, kullanacağın fiziksel parçaları ve gerekli kabloları ayrı listele. Paketin fiyat avantajını yalnızca kullanabildiğin parçalara göre yeniden hesapla.",
+  "Kutudan ikinci kumandayı çıkarsan teklifin ne olurdu?"
+ ],
+ "kulaklik-gozlukle-nasil-denenir": [
+  "Yastığın altında kalan sap",
+  "Kulaklığı gözlüğünle takıp normal okuma pozisyonuna geç. Beş dakika sonra başını aşağı eğ, ardından gözlüğü çıkarıp aynı kaydı dinle. Bas seslerde belirgin fark oluşuyorsa yastık sap çevresinde boşluk bırakıyor olabilir. İnce ve kalın iki çerçeven varsa ikisiyle de dene.",
+  "En uzun toplantının sonunda hangi noktada baskı oluşuyor?"
+ ],
+ "e-kitap-okuyucu-kac-kitapta-kendini-amorti-eder": [
+  "Okuma listesini fiyatlandır",
+  "Yıl boyunca yirmi kitap okumak, yirmi kitabı da elektronik biçimde alabileceğin anlamına gelmez. Son on kitabının kaçında aynı çeviriyi ve baskıyı bulabildiğine bak. Kütüphaneden ödünç aldıklarını çıkar. Geriye kalan kitapların fiyat farkıyla cihazın bedelini karşılaştır.",
+  "Almayı planladığın kitapların kaçında dijital baskı var?"
+ ],
+ "tek-genis-monitor-mu-yan-yana-iki-ekran-mi": [
+  "Ekran paylaşımı provası",
+  "İki pencereyi yan yana açıp yalnızca birini toplantıda paylaş. Karşı taraftan küçük yazıların okunup okunmadığını sor. Geniş ekranı bütünüyle paylaştığında görüntü küçülebilir. İkinci ekranda tuttuğun notların gizli kalması önemliyse paylaşım adımlarını her iki düzende de say.",
+  "Sıklıkla aynı anda kaç pencereyi başkasına gösteriyorsun?"
+ ],
+ "tek-kablolu-calisma-masasi-icin-hangi-baglantilar-gerekli": [
+  "Bir kabloyu çıkardığında",
+  "Bilgisayar uykuya girdikten sonra bağlantıyı kesip yeniden tak. Ekran, kamera ve ağın hangi sırayla döndüğünü izle. İki monitör kullanıyorsan genişletilmiş masaüstünün geri geldiğini doğrula. Çalışmaya başlamak için kapağı açıp kapatmak veya bir ayarı yenilemek gerekiyorsa bunu günlük iş listene yaz.",
+  "Sabah masaya oturduğunda hangi ayarı tekrarlıyorsun?"
+ ],
+ "fotograf-arsivi-icin-ne-buyuklukte-harici-disk-gerekir": [
+  "Ayıklama sonrası dosya boyutu",
+  "Bir çekim klasörünü kopyala, kullanmayacağın tekrarları çıkarıp son düzenlenmiş dosyaları ekle. Ham fotoğrafı ve dışa aktarılan sürümü ayrı tutuyorsan ikisini birlikte say. Bir çekim ortalama 25 GB tutuyorsa ayda dört çekim yılda yaklaşık 1.200 GB eder. İkinci kopya için bağımsız alan planla.",
+  "Arşivden tek bir çekimi geri çağırmak ne kadar sürüyor?"
+ ],
+ "pdf-okurken-tablet-mi-e-kitap-okuyucu-mu-daha-rahat": [
+  "Bir dipnotu takip et",
+  "İki sütunlu akademik bir PDF aç. Satır sonundan sonraki sütuna geç, bir dipnota dokun ve ana metne geri dön. Yakınlaştırma her sayfa değişiminde sıfırlanıyorsa birkaç yüz sayfada bunun karşılığını hissedersin. Taranmış belgeleri de ayrıca dene çünkü metin seçimi aynı şekilde çalışmayabilir.",
+  "Bir sayfayı okumak için kaç kez ekrana dokundun?"
+ ],
+ "akilli-saatte-hangi-bildirimlere-gercekten-ihtiyacin-var": [
+  "Bileğindeki kesintileri say",
+  "Bir iş günü boyunca titreşim aldığında telefonunu gerçekten çıkarıp çıkarmadığını not et. Kargo bildirimi gibi yalnızca görmek istediğin uyarıları, hemen yanıt vermen gerekenlerden ayır. Aynı konuşmanın telefonda ve saatte art arda uyarı vermesi dikkati dağıtıyorsa uygulama bazında sessize alma menüsünü dene.",
+  "Hangi üç bildirim bileğinde olunca zaman kazandın?"
+ ],
+ "salonda-iki-kisi-oyun-oynarken-hangi-ekran-duzeni-ise-yarar": [
+  "İkinci oyuncunun koltuğu",
+  "Bölünmüş ekran kullanan oyunda menü metnini iki koltuktan da oku. Ekranın yarısına düşen haritayı ve skor satırını kontrol et. İki kumanda bağlıyken sesin hoparlör ve kulaklık arasında nasıl paylaşıldığını dene. Her oyunun aynı cihazda iki kişiyi desteklemediğini de hesaba kat.",
+  "İkinci oyuncu ekranı görmek için yer değiştiriyor mu?"
+ ],
+ "gunluk-cantada-buyuk-powerbank-tasimaya-deger-mi": [
+  "Akşam kalan enerji",
+  "Normal bir günde evden çıkarken ve dönerken telefon yüzdesini üç gün not et. Navigasyon kullandığın günü ayrı tut. Her gün küçük bir takviye yetiyorsa büyük kapasitenin ağırlığı gereksiz olabilir. Tam gün dışarıda çekim yapıyorsan güç kaynağını kablo ve adaptörle birlikte tart.",
+  "Çantaya koyduğun yedek gücün ne kadarını gerçekten kullandın?"
+ ],
+ "daha-hizli-internet-paketi-goruntulu-gorusmeyi-duzeltir-mi": [
+  "Toplantı saatinde ölç",
+  "Sabah yapılan hız testi akşamki toplantıyı açıklamayabilir. Görüşme sırasında başka bir cihazın yedekleme yapıp yapmadığını kontrol et. Aynı odada ikinci bir uygulamayla kısa deneme yap. Yalnızca bir uygulama etkileniyorsa daha pahalı pakete geçmeden önce o uygulamanın görüntü ayarlarını karşılaştır.",
+  "Ses kesildiğinde evde başka hangi aktarım sürüyor?"
+ ],
+ "yeni-bilgisayara-gecerken-eski-dosyalari-nasil-sayarsin": [
+  "Dosya sayısı kadar açılabilirlik",
+  "Yeni cihaza beş tür örnek taşı. Bir tablo, bir fotoğraf, bir video, bir proje ve bir arşiv dosyası aç. Bağlı görselleri eksik gelen bir proje, klasör büyüklüğü aynı görünse bile eksik taşınmış olabilir. Eski cihazı temizlemeden önce kopyadaki dosyaları düzenleyip yeniden kaydet.",
+  "Dosyaların hangisi eski bir uygulamaya bağlı?"
+ ],
+ "yuvarlak-mi-dikdortgen-masa-mi-sandalyelerle-olc": [
+  "Dört sandalyenin gerçek izi",
+  "Aynı genişlikteki iki masada ayak yerleri oturan kişi sayısını değiştirebilir. Sandalyeleri zemine çizdiğin sınırın etrafına yerleştir. Bir kişi otururken diğerinin buzdolabına giden yolu kullanmasını dene. Yuvarlak masanın merkez ayağı ile dört köşe ayağın dizlerine bıraktığı alanı karşılaştır.",
+  "Misafir sandalyesi eklendiğinde hangi geçiş kapanıyor?"
+ ],
+ "surgulu-gardirop-mu-menteseli-kapak-mi": [
+  "İç çekmece nerede duruyor?",
+  "Dolabın önündeki yatak boşluğu sürgülü kapağa uygun olabilir. Fakat bir kapak diğerinin önüne geldiğinde iç çekmece yarıda kalabilir. Çekmecenin bulunduğu bölümün tam açıklığını gösteren çizim iste. İki kişi aynı saatte hazırlanıyorsa farklı raflara aynı anda erişmeyi prova et.",
+  "Sabah aynı anda hangi iki bölüme ulaşmak gerekiyor?"
+ ],
+ "perde-ve-hali-rengini-magaza-isiginda-secmeden-once": [
+  "Numunenin yönünü değiştir",
+  "Perde örneğini pencere önüne as. Halı parçasını zemine koyup tüy yönünü ters çevir. Aynı kumaş düşeyde ışık geçirirken yatayda daha koyu görünebilir. Akşam en çok kullandığın lambayı açarak yeniden bak. Fotoğraftaki otomatik beyaz ayarı küçük ton farklarını gizleyebilir.",
+  "Sabah ve akşam hangi renk daha fazla değişti?"
+ ],
+ "bulasik-makinesinde-buyuk-tabak-sorunu-nasil-onlenir": [
+  "Alt sepetin üst sınırı",
+  "En geniş tabağını yanına al. Sepete koyduğunda yalnızca kapağın kapanmasına bakma. Satıcıdan üst sepetin hangi konuma taşınması gerektiğini göstermesini iste. Yükseği kurtarmak için üst sepeti kaldırınca uzun bardaklar sığmıyorsa bir sorunu başka rafa taşımış olursun.",
+  "Tabak ve en uzun bardak aynı yükte yer buluyor mu?"
+ ],
+ "kahve-kosesi-icin-tezgahta-ne-kadar-alan-ayirmali": [
+  "Bir fincanın yolculuğu",
+  "Makineyi koyacağın alanın yanına su kabı, öğütücü ve atık kabı için de karton yerleştir. Hazneyi doldurmak için makineyi her sabah öne çekmek gerekiyorsa arka boşluk yetersiz olabilir. Islak parçaların kuruyacağı yeri ve çekirdeği nerede saklayacağını da hesaba kat.",
+  "Kahve hazırlarken kaç kez başka tezgâha geçiyorsun?"
+ ],
+ "moduler-koltuk-tasinirken-hangi-parca-sorun-cikarir": [
+  "En büyük parçayı bul",
+  "Satış görselindeki üç modülün gerçekten ayrıldığını varsayma. Sevkiyat listesinden en uzun parçanın ambalaj ölçüsünü iste. Ayaklar sökülebiliyorsa bunun yüksekliğe etkisini sor. Merdivende dönüş dar olduğunda taşıyıcıya sahanlığın ölçüsünü ve korkuluğun yerini iletip yazılı taşıma teklifi al.",
+  "Taşıma bedelinde hangi koşul ek ücret yaratıyor?"
+ ],
+ "avizeyi-odanin-mi-masanin-mi-ortasina-yerlestirmeli": [
+  "Masa uzadığında ışık nerede?",
+  "Açılır masayı iki konumunda da işaretle. Masanın bir ucuna eklenen tabla merkezi kaydırabilir. Tavandaki çıkış noktasının altına bir işaret koyup normal oturma düzeninde kimin gölgede kaldığına bak. Montaj önerisini bu iki yerleşimi göstererek uzmandan al.",
+  "Her günkü ve misafirli düzende ortak aydınlık alan neresi?"
+ ],
+ "ankastre-mutfakta-ayni-seri-urunler-neden-sigmayabilir": [
+  "Görünmeyen santimetreler",
+  "Bir fırının ön yüzü komşu dolapla hizalı olsa bile arka bölümdeki çıkıntı farklı olabilir. Teşhir ölçüsü yerine montaj çizimlerini aynı ölçeğe getir. Her cihaz için mobilya kesiti ve gerekli boşlukları ayrı doğrulat. Çekmece ve kapak hareketlerinin birbirini engellemediğini kontrol et.",
+  "Dolap çiziminde cihazların tam kodu yazıyor mu?"
+ ],
+ "yedek-filtre-fiyati-uc-yilda-ne-kadar-fark-yaratir": [
+  "İlk filtre kutuda geliyorsa",
+  "Bir filtre altı ay dayanıyor ve ilk filtre cihazla birlikte geliyorsa üç yıllık kullanım için beş ek filtre gerekebilir. Son gün yapılacak değişimi yeni döneme yaz. Paketler ikili satılıyorsa kasada ödeyeceğin tutarla o dönemde tükettiğin filtre bedeli farklı olacaktır.",
+  "Dönemin sonunda kaç kullanılmamış filtre kalıyor?"
+ ],
+ "balkonda-katlanir-masa-mi-sabit-masa-mi": [
+  "Sandalyeler nereye gidecek?",
+  "Masayı katladığında kazanılan alanı ölçmeden önce sandalyeleri de kaldır. Duvara dayanan tabla saksıya veya kapı koluna çarpıyorsa tam kapanmayabilir. Her sabah kısa kahvaltı yapıyorsan kurma ve toplama süresini bir kez ölç. Sürekli açık kalan küçük masa daha iyi bir seçenek olabilir.",
+  "Masa kapalıyken balkonda hangi işi yapabileceksin?"
+ ],
+ "erken-ucus-icin-havaalani-oteli-mantikli-mi": [
+  "İlk servis saatini doğrula",
+  "Otelin terminale çok yakın görünmesi yürüyerek giriş yapılabileceğini göstermeyebilir. Gece varacağın kapıdan otelin servis noktasına giden yolu sor. Sabahki ilk servis uçuşa yetişmiyorsa taksiyi de konaklamaya ekle. Evden doğrudan ulaşımın süresini aynı saat aralığı için karşılaştır.",
+  "Bavulla kapıdan çıktığında hangi ulaşım seçeneği gerçekten açık?"
+ ],
+ "kalabalik-tatilde-villa-mi-ayri-odalar-mi": [
+  "Yatak dağılımını çiz",
+  "Sekiz kişilik ilanda iki kişilik çekyat salonun tek oturma alanı olabilir. Oda kapılarını ve yatakları plana yerleştir. Bir kişi erken yatarken diğerleri mutfağa nasıl ulaşacak? Temizlik ve ulaşım dahil toplamı oda paylaşımına göre böl. Tek başına oda isteyen kişinin payını ayrıca konuş.",
+  "Gece ortak alan kimler için kullanılabilir kalıyor?"
+ ],
+ "tur-programinda-gercekten-kac-saat-serbestsin": [
+  "Programın saatlerini geri say",
+  "Öğleden sonra serbest zaman denilen durakta araçtan iniş 14.00, dönüş buluşması 16.30 olsun. Merkeze gidiş ve dönüş toplam elli dakika sürerse geriye yüz dakika kalır. Sırada bekleme ve öğle yemeği de bu süreye dahildir. En çok istediğin müzenin açık saatleriyle kesişimi kontrol et.",
+  "Hangi durakta iki etkinlikten birini seçmek gerekiyor?"
+ ],
+ "yurt-disi-interneti-icin-kac-gb-gerekir": [
+  "Bir günlük bağlantı günlüğü",
+  "Yola çıkmadan önce bir gün kablosuz ağa bağlanmadan harita, mesaj ve toplu taşıma uygulamalarını kullan. Fotoğraf yedeklemeyi ayrı ölç. Günde 400 MB tükettiysen yedi günde yaklaşık 2,8 GB gerekir. Görüntülü toplantı olan günler için ek pay ayır. Paketin süresinin ne zaman başladığını sor.",
+  "İnterneti dizüstü bilgisayarla paylaşman gerekecek mi?"
+ ],
+ "kiralik-aracta-dort-valiz-nasil-planlanir": [
+  "Bagaj sınıfı yerine valiz ölçüsü",
+  "Dört yolcunun iki büyük ve iki küçük valizi varsa saplar dahil üç boyutu paylaş. Kiralama şirketine aynı sınıftaki olası araçların bagaj ağzını sor. Arka koltuğun katlanmasıyla ulaşılan kapasite dört kişi varken kullanılamayabilir. Aracı teslim almadan önce eşyaların yerleşimini kontrol et.",
+  "Araç değişirse hangi bagaj ölçüsü senin için alt sınır?"
+ ],
+ "bagaj-dahil-bilet-mi-sonradan-ekleme-mi": [
+  "Dönüş için ayrı sepet kur",
+  "Gidişte tek küçük çantayla uçup dönüşte bagaj eklemek isteyebilirsin. Aynı rezervasyonda her iki uçuşa da ekleme yapılıp yapılmadığını kontrol et. İki kişi için yalnızca bir bagaj gerekiyorsa yolcu seçimini gözden geçir. Ödeme öncesi son ekranda hizmetin hangi uçuşa yazıldığını kaydet.",
+  "Hangi uçuşta gerçekten bagaj teslim edeceksin?"
+ ],
+ "kamp-yerinde-cadirin-kapladigi-alan-nasil-hesaplanir": [
+  "İpleri hesaba kat",
+  "Çadırın uyku kabini üç metre uzunluğunda olsa bile giriş tentesi ve gergi alanı parseli aşabilir. Üreticinin tam kurulum çizimini kullan. Kamp işletmesinden parseldeki ağaç ve sabit oturma yerinin konumunu öğren. Yağışta giriş tarafına ulaşmak için bir yol bırak.",
+  "Açık kapıdan dışarı çıktığında başka bir çadıra mı bakıyorsun?"
+ ],
+ "bungalov-fotografinda-hangi-alanlar-sana-ait": [
+  "Kare dışında kalan bölüm",
+  "Aynı terasın iki farklı ev ilanında görünmesi ortak kullanım ihtimalini düşündürür. Ev numarasını ve o birime ait güncel dış görüntüyü iste. Kahvaltının nerede verildiğini ve verandaya giden yolun başka bir evin önünden geçip geçmediğini sor. Fotoğrafın hangi mevsimde çekildiği de manzarayı değiştirir.",
+  "Hangi alanın özel kullanımda olduğu rezervasyon metninde yazıyor?"
+ ],
+ "gezi-cantasinda-kameraya-mi-gunluk-esyalara-mi-yer-acmali": [
+  "Çantayı gezi sırasında aç",
+  "En sık değiştirdiğin lensi ve günlük eşyaları yerleştir. Çantayı tamamen yere bırakmadan ulaşabildiğin bölmeleri say. Yağmurluğu çıkarmak için kamera bölmesini açmak gerekiyorsa farklı bir dağılım dene. Yanına aldığın ikinci lensin son gezide kaç kare ürettiğine bakarak ağırlık kararını ver.",
+  "En değerli kareyi çekerken hangi ekipman çantada kalmıştı?"
+ ],
+ "otelde-kahvalti-paketi-hangi-gunlerde-ise-yarar": [
+  "Kişi başı kullanılan sabahlar",
+  "İki kişi dört gece kalıyor ve kahvaltı için toplam 1.200 TL fark ödüyorsa sekiz öğünde kişi başı 150 TL çıkar. Bir sabah erken tur, bir sabah erken dönüş varsa dört öğün kalır. Aynı paket bu kez kullanılan kahvaltı başına 300 TL olur. Dışarıdaki seçeneği bu tutarla karşılaştır.",
+  "Paket yerine yalnızca o sabah ödeme kabul ediliyor mu?"
+ ],
+ "masa-mikrofonu-mu-yaka-mikrofonu-mu-ayni-metni-uc-kez-oku": [
+  "Konuşmacı yerinden kalkınca",
+  "İlk kaydı sandalyede sabit durarak, ikincisini yanındaki ürüne dönerek, sonuncusunu ayağa kalkarken al. Masa mikrofonunda mesafe değişirken yaka modelinde kumaş sürtünmesi duyulabilir. Kayıtları benzer ses yüksekliğine getirip kulaklıkla dinle. Sık tekrarlanan tek bir hareket, statik denemedeki üstünlüğü silebilir.",
+  "Konuşma boyunca en sık hangi yöne dönüyorsun?"
+ ],
+ "iki-kisilik-podcast-icin-kac-giris-ve-cikis-gerekir": [
+  "Konuk kendi sesini ne kadar duyuyor?",
+  "Sunucu ve konuğun iki mikrofonu var. İkisi aynı altyapıyı dinleyebilir fakat konuk kendi sesini daha yüksek isteyebilir. İki kulaklık soketi ayrı dinleme karışımı sağlayacağını garanti etmez. Kılavuzdaki yönlendirme ekranını incele. Bir kişiyi sessize aldığında diğerinin kanalının ayrı kaydedildiğini örnek dosyada kontrol et.",
+  "İki konuşmayı kurguda birbirinden bağımsız düzeltebilir misin?"
+ ],
+ "tripod-secerken-govdeye-hangi-parcalari-eklemelisin": [
+  "Ağırlık merkezinin yerini gözle",
+  "Kısa bir lensle dengeli görünen başlık uzun lensle öne eğilebilir. Kayıtta kullandığın mikrofonu ve ekranı da ekle. Başlığı hafifçe eğip hareketi durdurduğunda kadrajın nerede kaldığını izle. Kamera plakasını pili çıkarmadan söküp takabilmek uzun çekimde zaman kazandırır.",
+  "Pil veya kart değişimi için kadrajı bozuyor musun?"
+ ],
+ "urun-videosunda-ikinci-isik-mi-yansitici-mi": [
+  "Parlak şişenin kenarını izle",
+  "Bir şişenin karşısına beyaz karton koyup kartonu yavaşça yaklaştır. Etiket okunur hale gelirken şişenin kenarında uzun bir yansıma oluşabilir. İkinci ışığı açmadan önce kartonun açısını değiştir. Cam kavanoz, mat ambalaj ve metal kap üzerinde aynı yöntemi deneyerek hangisinin ayrı ışık istediğini bul.",
+  "Sorun yetersiz aydınlık mı, yazıyı örten yansıma mı?"
+ ],
+ "teleprompter-icin-mevcut-tabletin-yeterli-mi": [
+  "Metnin kenarındaki göz hareketi",
+  "Camın arkasına kamerayı, önüne tableti yerleştirdiğini düşün. Metni tam genişlikte ve dar sütunda iki kez oku. Geniş satırda gözlerin iki yana gidiyorsa yazı alanını daralt. Uzaklığı koruyarak satır hızını ayarla. Kumandayla durdurunca uygulamanın kaldığın sözcükten devam ettiğini kontrol et.",
+  "En uzun cümlede nefes almak için metni durdurabiliyor musun?"
+ ],
+ "gece-kurgu-yapanlar-icin-kulaklik-mi-studyo-monitoru-mu": [
+  "Sabah kontrolü için bir bölüm ayır",
+  "Gece bir dakikalık röportajı kulaklıkla düzenle. Ertesi gün aynı bölümü düşük sesle hoparlörden ve telefondan dinle. Hangi hecelerin kaybolduğunu ve arka plan müziğinin hangi anda konuşmayı örttüğünü kaydet. Her seferinde aynı düzeltme gerekiyorsa referans dinleme düzenini değiştir.",
+  "Son izleyicinin en çok kullanacağı hoparlörde konuşma anlaşılır mı?"
+ ],
+ "midi-klavye-mi-dijital-piyano-mu-ilk-parcani-dusun": [
+  "Bilgisayarı açmadan prova",
+  "Akşam eve geldiğinde on dakikan olduğunu düşün. Piyanoda açma düğmesinden ilk notaya kadar geçen süreyi, MIDI düzeneğinde bilgisayar ve yazılım hazırlığıyla kıyasla. Ardından aynı melodiyi kaydedip başka bir sesle çalmayı dene. İlki egzersiz, ikincisi düzenleme ağırlıklı günlerin maliyetini gösterir.",
+  "Bir ayda kaç gün yalnızca tuşlara dokunmak istiyorsun?"
+ ],
+ "kisa-urun-videolarinda-telefonu-ne-zaman-degistirmeli": [
+  "Telefonu sabitleyip ışığı taşı",
+  "Ürünü telefon sabitken önce tavan ışığında, sonra pencere yanında çek. Etikete odaklanıp aynı yakınlıkta kal. Platforma özel bir deneme yüklemesi yaptıktan sonra görüntüyü izle. Dosya telefonda net, yükleme sonrasında yumuşak görünüyorsa dışa aktarma ve sıkıştırmayı da araştır.",
+  "Kayıp ayrıntı ilk kez hangi adımda ortaya çıkıyor?"
+ ],
+ "cevrim-ici-derste-yanki-mi-klavye-sesi-mi-daha-baskin": [
+  "Yankı ile tuş sesini ayır",
+  "Aynı cümleyi önce hiç yazmadan, ardından klavyede not alırken söyle. Mikrofonun yerini ağzına yaklaştırıp giriş seviyesini yeniden ayarla. Sessiz bölümde konuşmanın kuyruğu uzuyorsa oda etkisini incele. Yalnızca yazarken kısa darbeler duyuyorsan masa titreşimini ve klavyenin konumunu değiştir.",
+  "Kaydı dinlerken sözcük sonları mı yoksa tuş vuruşları mı baskın?"
+ ],
+ "yemek-fotografinda-yeni-lens-almadan-kadraji-nasil-denersin": [
+  "Masayı küçük bir stüdyoya çevir",
+  "Bir tabağın yanında çatal, bardak ve peçete varken üstten ve çapraz iki kare çek. İstediğin çerçeve için tabureye ihtiyaç duyuyorsan çalışma yüksekliği sınırlayıcı olabilir. Daha küçük bir düzen kurup aynı denemeyi tekrarla. Lens kararını odada elde edebildiğin mesafeye göre ver.",
+  "Merkezdeki tabağı mı, bütün masayı mı göstermek istiyorsun?"
+ ],
+ "ikinci-el-gitar-ilanindaki-ses-kaydi-ne-anlatir": [
+  "Aynı akoru iki kayıtta dinle",
+  "Satıcı gitarı efektli bir kayıtla tanıtmış olsun. Aynı akoru bu kez telefon sabitken, her teli ayrı ayrı duyabileceğin kadar yavaş çalmasını iste. Bir perdeye özgü cızırtıyı duyarsan o bölümü yüz yüze denemek üzere işaretle. Kaydın sıkıştırması sesin ne kadar sürdüğünü değiştirebilir.",
+  "Ses farkı hep aynı perdede mi ortaya çıkıyor?"
+ ],
+ "ikinci-el-piyanoda-stand-ve-pedal-fiyata-dahil-mi": [
+  "Ders köşesini birlikte fiyatlandır",
+  "Bir ilanda gövdeli piyano, diğerinde taşınabilir klavye var. Öğretmeninle kullanacağın pedalları belirle. İkinci teklifin yanına uyumlu pedal, stand ve oturak fiyatlarını yaz. Sabit gövdeyi taşımak için gereken ek ücreti de ilk teklife ekle. Aradaki farkın yönü değişebilir.",
+  "Fotoğraftaki aksesuarlardan hangileri teslim sırasında yanında olacak?"
+ ],
+ "ikinci-el-monitor-icin-yanina-hangi-dosyalari-almalisin": [
+  "Kendi ekranını yanında götür",
+  "Tasarım dosyandaki ince çizgileri ve küçük yazıları tek bir sayfaya koy. Ekranı doğal çözünürlüğüne ayarlayıp dosyayı kendi bilgisayarından aç. Yakından baktığında fark ettiğin gölgenin çalışma mesafenden de görünüp görünmediğini kontrol et. Sonra belgeyi kaydırıp metni izle.",
+  "Her gün çalıştığın yakınlaştırma oranında hangi kusur dikkatini çekiyor?"
+ ],
+ "ikinci-el-projeksiyonda-saticinin-odasi-seni-yaniltmasin": [
+  "Akşam gösterimini gündüze taşı",
+  "Satıcı filmi karanlıkta ve dar bir yüzeyde açıyor. Sen öğlen sunum yapacaksan perdeyi aralayıp bir slayt göstermesini iste. Görüntüyü planladığın genişliğe getir. En arkadaki sandalyeye oturup açık gri grafiğin açıklamalarını okumayı dene.",
+  "Aynı görüntüyü evde elde etmek için odayı karartman gerekiyor mu?"
+ ],
+ "ikinci-el-lenste-ornek-kareleri-nasil-karsilastirirsin": [
+  "Karşı köşeleri eşleştir",
+  "Duvara paralel durup ayrıntılı bir afiş çek. Odağı ve mesafeyi değiştirmeden birkaç kare daha al. Hep aynı köşe bulanıksa makinenin açısını yeniden kontrol et. Tek bir eğik kareden lensin durumu hakkında kesin sonuç çıkarmak kolay bir hata.",
+  "Köşeler arasındaki fark ikinci çekimde de aynı yerde mi?"
+ ],
+ "ikinci-el-bilgisayarda-uygulama-uyumunu-nasil-dogrularsin": [
+  "Bir teslim işini baştan sona prova et",
+  "Bilgisayar kurgu uygulamasını açıyor ama projendeki eklentiler yüklü olmayabilir. Kişisel veri içermeyen kısa bir proje hazırla. Aynı dosya biçimini içeri aktar, en sık kullandığın efekti uygula ve çıktıyı yeniden oynat. Takılan aşamayı sürüm bilgisiyle birlikte kaydet.",
+  "İşi teslim edebilmek için ayrıca hangi yazılımı edinmen gerekiyor?"
+ ],
+ "ikinci-el-telefon-kamerasini-ilan-fotografindan-nasil-ayirirsin": [
+  "İki mesafe arasında geçiş yap",
+  "Bir kitap kapağını çekip ardından uzaktaki tabelaya dön. Kamera uygulamasında bu geçişi birkaç kez tekrarla. Kaydedilmiş görüntüleri aynı ekranda büyüt. Satıcının gönderdiği mesajlaşma uygulaması görüntüyü küçülttüyse ayrıntı kaybının kaynağını anlamak için orijinal dosyaya bak.",
+  "Normal çekimde ve yakın çekimde yazılar aynı tutarlılıkla netleşiyor mu?"
+ ],
+ "iki-arac-ilanindaki-donanim-farki-nasil-dogrulanir": [
+  "Paket adını özelliklere ayır",
+  "İki ilanda da aynı paket adı yazıyor. Birinde park kamerası görünüyor, diğerinde yalnızca ekran var. İstediğin özellikleri ayrı satırlara yazıp araçla eşleşen donanım dökümüyle karşılaştır. Sonradan eklenen parçalar için belge iste. Doğrulayamadığın satırı fiyat farkının dışında bırak.",
+  "Fazladan ödediğin tutarın hangi bölümü belgelenmiş donanıma gidiyor?"
+ ],
+ "ikinci-el-kumandayi-kendi-oyun-tarzinla-nasil-denersin": [
+  "En zor hareketi tekrarla",
+  "Yarış oyununda viraj çıkışını küçük gaz hareketleriyle ayarlıyorsan tetiğin ara konumlarını dene. Menüde sorunsuz dolaşmak bu hareketi sınamaz. İzinle kendi cihazına bağlanıp aynı parkuru birkaç tur dön. Tuşları bıraktığında araçtaki tepkiyi de izle.",
+  "Oyunun varsayılan ayarlarında aynı hareketi art arda yapabiliyor musun?"
+ ],
+ "ikinci-el-fotograf-makinesinde-cekim-sayisi-yeterli-mi": [
+  "Bir çekim gününü küçült",
+  "Düşük çekim sayılı bir makineyi ağırlıkla video için kullanacağını düşün. Kendi kartınla kısa bir klip kaydet, mikrofon girişini dene ve dosyayı bilgisayarında aç. Ekranı çekimde kullanacağın açıya getir. Bu sırada takılı kablonun ekranı engelleyip engellemediğine bak.",
+  "Çekim sayısı dışında günlük işini aksatabilecek hangi parçayı denedin?"
+ ],
+ "kagit-ajanda-mi-dijital-takvim-mi-bir-haftalik-deney": [
+  "Plan değişince ne oluyor?",
+  "Pazartesi yazdığın üç randevudan ikisi çarşamba değişsin. Bir yöntemde tarihi silip yeniden yaz, diğerinde etkinliği taşı. Cuma akşamı iki kayda bakıp eski saati yanlışlıkla takip ettiğin bir an olup olmadığını hatırla. Paylaşılan planlarda diğer kişinin gördüğü saati de kontrol et.",
+  "Hafta boyunca kaç değişikliği iki yere birden işledin?"
+ ],
+ "aile-bulusmasi-icin-kutu-oyunu-mu-ortak-yapboz-mu": [
+  "Geç gelen misafire yer aç",
+  "Aileden biri yemekten sonra katılıyor, iki kişi de sık sık masadan kalkıyor. Bir turu kaç dakika süren oyunun bölünebildiğini kurallarından kontrol et. Yapboz için masanın gece boyunca boş kalıp kalamayacağını sor. Sabah kahvaltısı için taşımak gerekiyorsa altlık planla.",
+  "Biri ayrıldığında kalanlar etkinliği devam ettirebilir mi?"
+ ],
+ "hediye-kitapta-ozel-baskiya-ne-zaman-deger": [
+  "Rafa ve çantaya ayrı bak",
+  "Arkadaşın yolculukta kitap okuyor ve kenarlara not alıyor. Özel baskının örnek sayfasındaki iç kenar boşluğunu ve kitabın açık halde duruşunu incele. Çizimler metni tamamlıyorsa birkaç sayfayı standart baskıyla karşılaştır. Büyük kutunun çantada kaplayacağı yeri de hesaba kat.",
+  "Hediyeyi alan kişi hangi ek özelliği okurken kullanacak?"
+ ],
+ "evcil-hayvan-yataginin-temizligi-haftana-nasil-sigar": [
+  "Yıkama gününü takvime yerleştir",
+  "Pazar sabahı kılıfı çıkardığında iç minderin de temizlenmesi gerektiğini düşün. Her parçanın bakım etiketini ayrı incele. Tek kılıf akşama kadar kurumuyorsa uyumlu yedek kılıfın stok ve fiyatına bak. Bütün yatak tek parçaysa makineye sığacağını boyutlarıyla kontrol et.",
+  "Kılıf kururken hayvanın alıştığı yerde ne kalacak?"
+ ],
+ "kedi-tirmalama-tahtasina-salonun-neresinde-yer-var": [
+  "Zeminde iz bırakmadan prova yap",
+  "Kedinin sık uğradığı koltuk köşesinin yanına düşündüğün taban kadar karton ser. Kapıyı açıp koltuğa geç ve sehpayı hareket ettir. Kedinin uzanarak kullandığı yüzeyin yüksekliğini de kaydet. Yatay yüzeyleri tercih ediyorsa aynı yere yatay bir örnek sığdırmayı dene.",
+  "Seçtiğin konum kedinin zaten kullandığı güzergâhta mı?"
+ ],
+ "otelin-sac-kurutma-makinesi-yeterli-olur-mu": [
+  "Otele tek bir fotoğraf sor",
+  "Sabah hazırlanırken difüzör kullanıyorsan otelin olanak listesinde kurutma makinesi yazması yeterli bilgi vermeyebilir. Odandaki cihazın ve yanında verilen başlıkların fotoğrafını iste. Cihaz ortak kullanım için resepsiyondaysa erken çıkış saatinde nasıl teslim alacağını öğren.",
+  "Kendi cihazını taşıyarak hangi belirsizliği çözüyorsun?"
+ ],
+ "seyahat-icin-tek-tiras-seti-nasil-olusturulur": [
+  "Üç günlük çantayı evde dene",
+  "Seyahatten önce tüm bakım malzemelerini bir kenara kaldır. Üç gün boyunca yalnızca hazırladığın seti kullan. Dolaptan geri aldığın her parçayı listeye ekle. Dönüşte hiç kullanmadığın başlıkların yerine şarj aksesuarının sığacağı küçük bir alan bırak.",
+  "Kutunun dışından kaç parçaya gerçekten ihtiyaç duydun?"
+ ],
+ "bakim-cantasinda-tek-buyuk-goz-mu-cok-bolme-mi": [
+  "Dar lavaboda sırayla çıkar",
+  "Banyoda tek bir el havlusu genişliğinde alan ayır. Çantanı buraya koyup sabah kullandığın parçaları sırayla çıkar. Dik duran şişeyi almak için bütün içeriği boşaltıyorsan bölmeli bir düzen dene. Uzun fırça fermuarı zorluyorsa bölme sayısı avantajını yitirebilir.",
+  "Çantayı açıkken nereye koyacaksın?"
+ ],
+ "ise-giderken-omuz-cantasi-mi-sirt-cantasi-mi": [
+  "Aktarmayı hesaba kat",
+  "Bilgisayarını, öğle yemeğini ve şemsiyeni her iki çantaya da sırayla yerleştir. Bir elinde kahve olduğunu düşünerek ulaşım kartını çıkar. Oturunca çantayı dizlerine koyup fermuarı açmayı dene. Askıların montla nasıl durduğunu da kontrol et.",
+  "Günün hangi bölümünde çantaya tek elle erişmen gerekiyor?"
+ ],
+ "internetten-pantolon-alirken-kendi-olcu-tablonu-olustur": [
+  "İyi oturan iki pantolonu karşılaştır",
+  "Bir kotu ve bir kumaş pantolonu düz zemine ser. Düğmeleri kapalıyken bel genişliğini, ön ağ yüksekliğini ve iç bacak boyunu kaydet. Satıcının tablosu vücut çevresini veriyorsa düz ürün ölçülerinle doğrudan eşleştirme. Aynı yöntemle alınan ürün ölçülerini iste.",
+  "Belin oturduğu yükseklik değişince tercih ettiğin genişlik de değişiyor mu?"
+ ],
+ "kullanim-basina-maliyetle-heves-alisverisini-nasil-sinarsin": [
+  "Takvimde boş gün ara",
+  "Örnek olarak 3.600 TL’lik bir cihazı yılda 48 defa kullanacağını düşün. Her kullanım 75 TL’ye gelir. Geçen ay takviminde bu işe uygun yalnızca bir gün varsa yıllık 12 kullanımlık ikinci bir hesap yap. Bu kez sonuç 300 TL olur. İki hesabın arasına hangi alışkanlığın girdiğini belirle.",
+  "Son dört haftada cihaz elinde olsa kaç kez kullanırdın?"
+ ],
+ "kutudan-ciktigi-gun-kullanmak-icin-ne-kadar-odersin": [
+  "İlk günü alışveriş listesine çevir",
+  "Çekime çıkmak için gövde ve lensi seçtin. Kart, şarj cihazı ve uyumlu pilin hangilerinin kutuda geldiğini ürün koduyla kontrol et. Elinde olan parçaları listeden çıkar. Eksik bir kartın aynı gün temini pahalıysa paket teklifini bu tutarla yeniden değerlendir.",
+  "Teslim akşamı ilk dosyayı kaydetmene engel olacak bir eksik var mı?"
+ ],
+ "yedek-parca-bulunabilirligi-nasil-arastirilir": [
+  "Sepete kadar ilerle",
+  "Filtrenin internette göründüğünü düşün. Sayfayı açınca üç farklı ölçü ve stokta yalnızca bir seçenek çıkıyor. Gövdedeki tam kodu uyumluluk listesinde bul. Doğru seçeneği sepete ekleyip teslim tarihini kontrol et. Siparişi tamamlamadan kargo dahil tutarı ve araştırma tarihini kaydet.",
+  "Gördüğün ilan hangi varyantı gerçekten gönderebiliyor?"
+ ],
+ "ayni-isimli-iki-baski-arasinda-ne-fark-olabilir": [
+  "Örnek sayfayı eşleştir",
+  "Aynı kitabın iki baskısında sayfa sayısı farklı. İçindekilerden ortak bir bölümü bulup ilk iki paragrafı ve varsa dipnotları yan yana aç. Yazı boyutu sayfa sayısını değiştirebilir. Bir ders için alıyorsan öğretmenin verdiği bölüm adlarını ve alıştırma numaralarını da doğrula.",
+  "Arkadaşlarınla aynı sayfaya bakmanız gerekiyor mu?"
+ ],
+ "magaza-denemesinde-yanina-alman-gereken-uc-esya": [
+  "Kendi eşyalarınla üç hareket",
+  "Çantayı denerken dizüstü bilgisayarının kılıfını, dolu mataranı ve anahtarlığını götür. Üçünü birlikte yerleştir. Fermuarı zorlamadan kapatıp matarayı dış cepten çıkar. Anahtarı ararken bilgisayar bölümünü açman gerekiyorsa günlük düzenini bozan küçük bir ayrıntı bulmuş olabilirsin.",
+  "Her gün tekrar edeceğin hangi hareket iki elini birden istiyor?"
+ ],
+ "kumas-ve-dolgu-ornegi-tam-urunu-ne-kadar-anlatir": [
+  "Küçük numuneye yön ver",
+  "Koltuğun kumaş örneğini pencereye doğru tutup sonra ters çevir. İki yönde farklı tonlar görüyorsan büyük yüzeyde kumaşın hangi yönde serileceğini sor. Mağazada aynı dolguyla üretilmiş tam boy bir minder bulup kenarıyla ortasında oturmayı ayrı ayrı dene.",
+  "Sipariş formunda denediğin kumaş ve dolgunun kodları birlikte yazıyor mu?"
+ ],
+ "ekran-boyutunda-fiyat-farkini-santimetreyle-karsilastir": [
+  "Duvara iki çerçeve çiz",
+  "Küçük ekranın dış genişliği 112, büyük ekranınki 124 santimetre olsun. İkisini aynı merkeze yerleştirirsen büyük olan her iki yanda altışar santimetre fazla yer kaplar. Bu farkı kâğıt bantla işaretleyip hoparlörlere kalan mesafeyi ve altyazıların görüneceği yüksekliği oturduğun yerden kontrol et.",
+  "Ek genişlik odadaki hangi eşyayı taşımayı gerektiriyor?"
+ ],
+ "kablosuz-aksesuarin-uyumunu-siparisten-once-nasil-sinarsin": [
+  "Eşleşmenin sonrasına bak",
+  "Kablosuz klavye bilgisayara bağlandı. Şimdi işletim sistemi dilini günlük düzenine getir, Türkçe karakterlerle kısa bir cümle yaz ve sık kullandığın kısayolları sırayla dene. Ardından bilgisayarı uyandırıp tekrar yaz. İkinci cihaz kullanıyorsan aynı denemeyi onunla da yap.",
+  "İki cihaz arasında geçince hangi ayarı elle yeniliyorsun?"
+ ],
+ "katlanir-urunde-saticidan-nasil-olcu-istemeli": [
+  "Kapalı hâlin en geniş noktasını bul",
+  "Katlanır sandalye için yazan genişlik oturma alanına ait olabilir. Satıcıdan ürünü kapalıyken yere yatırıp en dışta kalan iki parça arasına mezura koymasını iste. Menteşeyi ve çıkıntılı ayakları fotoğrafta ara. Dolap ağzı iç hacimden darsa önce giriş ölçüsünü kullan.",
+  "Ürünü rafa koyarken hangi yönde çevirmek zorundasın?"
+ ],
+ "sezonluk-ekipmani-satin-almak-mi-kiralamak-mi": [
+  "İptal edilen hafta sonunu da say",
+  "Sezon başında dört gezi planladığını düşün. Satın alma, saklama ve bakım için toplam 6.000 TL, gezi başına kiralama için 1.800 TL ayırdın. Dört gezide kiralama 7.200 TL tutar. Bir gezi iptal edilirse 5.400 TL’ye düşer. Teslim ve iade yolunu da hesaba kat.",
+  "Kaç geziyi şimdiden kesinleştirebiliyorsun?"
+ ],
+ "tasinma-teklifi-alirken-esya-listesini-nasil-hazirlarsin": [
+  "Bir odayı teklif diline çevir",
+  "Salonda bir kitaplık olduğunu söylemek yerine modül sayısını, en uzun parçayı ve kaç koli kitap çıkacağını yaz. Asansöre sığmayan bölümü fotoğrafta işaretle. İki firmaya da aynı listeyi yollayıp sökme, taşıma ve tekrar kurma bedellerini ayrı iste.",
+  "Tekliflerden hangisi yeni evde yeniden kurmayı içeriyor?"
+ ],
+ "boya-tekliflerinde-oda-sayisi-neden-yetmez": [
+  "Bir duvar üzerinden teklif oku",
+  "Dört metre genişliğinde ve iki buçuk metre yüksekliğinde bir duvarın brüt alanı on metrekaredir. Duvarın yarısını kaplayan dolap yerinde kalacaksa teklifin o bölümü nasıl saydığını sor. Delik kapatma, eski yüzeyin hazırlanması ve tavanı ayrı kalemlerde karşılaştır.",
+  "İki firma aynı yüzeyi ve aynı hazırlık işini mi fiyatlandırdı?"
+ ],
+ "tasinma-temizligini-hangi-gune-koymali": [
+  "Son tozlu işi takvime yaz",
+  "Anahtar teslimi cuma, dolap montajı cumartesi, nakliye pazartesi olsun. Cuma günü ayrıntılı temizlik yaptırırsan montaj sonrası dolap içleri için ikinci bir ziyaret gerekebilir. Pazar randevusunu netleştirmeden önce montajın sarkması hâlinde saat değişikliğinin mümkün olup olmadığını sor.",
+  "Son ekip çıktıktan sonra eve ilk koli ne zaman girecek?"
+ ],
+ "kiraya-cikarken-eski-perdeler-yeni-eve-uyar-mi": [
+  "Eski perdenin kullanılabilir payını bul",
+  "Yeni evde ray zeminden üç santimetre daha yüksekte olsun. Eski perdende beş santimetrelik kat payı görsen bile yeni dikiş için ne kadar kumaş gerektiğini terziye sor. En ölçüsünü kontrol ederken pileli hâlde kapattığı açıklığı kaydet. İki kanadı ortada buluşturmayı unutma.",
+  "Perde kısaltma veya uzatma işlemi sonrasında iki kanat eşit duracak mı?"
+ ],
+ "mutfak-planinda-bulasik-makinesini-nereye-koymali": [
+  "Tabakla kısa bir tur at",
+  "Yemek masasından bir tabak alıp evyeye ve oradan makinenin planlandığı yere yürü. Kapağın açık konumunu yere kâğıtla işaretle. Kirli tabağı yerleştirdiğinde temiz tabak dolabını açmayı da dene. İki kişinin aynı anda mutfakta olacağı bir akşamı düşün.",
+  "Açık kapak hangi çekmecenin veya geçişin önünü kesiyor?"
+ ],
+ "banyo-dolabi-secerken-cekmece-nereye-kadar-acilir": [
+  "Çekmeceyi kartonla canlandır",
+  "Dolabın ön yüzünden itibaren çekmecenin açıklığı kadar karton uzat. Karşıdaki kapının kolunu, havluluğu ve çamaşır sepetini yerinde bırak. Bir havlu alırken nerede duracağını dene. Alt çekmeceyle üst çekmecenin içeride farklı derinlikleri varsa ölçüleri ayrı iste.",
+  "Çekmece tamamen açıkken önünde eğilebileceğin yer kalıyor mu?"
+ ],
+ "kolcaklar-masanin-altina-girer-mi-iki-olcuyle-bak": [
+  "Oturma ayarını sabitle",
+  "Sandalyeyi çalışırken kullandığın yüksekliğe getir. Kolçak üstü yerden 69 santimetrede, tablanın altı 72 santimetrede olsun. Masanın önündeki dört santimetrelik destek çıtası geçişi 68 santimetreye indirir. Sandalyenin içeri gireceği hat boyunca en düşük noktayı bul.",
+  "Ölçtüğün boşluk masanın arka tarafında da korunuyor mu?"
+ ],
+ "evden-calisirken-yeni-dairede-interneti-nasil-degerlendirirsin": [
+  "Görüşme yapacağın köşeyi dene",
+  "Ev sahibinin izniyle çalışma odasında örnek bir görüntülü görüşme yap. Aynı cihazla modeme yakın konumda tekrarla. İki konum arasında fark çıkarsa ev içi bağlantıyı ayrıca planla. Yeni abonelik için sağlayıcıya daire numarasıyla uygunluğu ve tahmini kurulum zamanını sor.",
+  "Taşındığın ilk iş gününde bağlantı hazır olmazsa nereden çalışabilirsin?"
+ ],
+ "klima-teklifinde-standart-montaj-neleri-kapsiyor": [
+  "İki teklifin metrajını eşitle",
+  "Keşifte gereken hat altı metre olarak yazılsın. Tekliflerden biri üç, diğeri beş metreyi kapsıyorsa ek ücret sırasıyla üç ve bir metre üzerinden hesaplanır. Firmaların metre başına bedelini ayrı uygula. Erişim ve yüzey onarımı için ayrıca ücret çıkıp çıkmayacağını yazılı sor.",
+  "Keşifte konuşulan hangi iş son teklif belgesinde görünmüyor?"
+ ],
+ "yeni-evde-mobilya-alisverisine-hangi-parcadan-baslamali": [
+  "İlk sabahı geriye doğru planla",
+  "Eve taşındıktan sonraki ilk sabahı düşün. Yatağından kalkıp dolabı açacak, kahvaltı hazırlayıp bilgisayar başına geçeceksin. Bu hareketleri boş planda işaretle. Ölçüsü diğer eşyaların yerini belirleyen parçayı önce seç. Sehpa gibi taşınabilir parçaları geçişleri gördükten sonra ekle.",
+  "İlk siparişin sonraki hangi seçimler için kullanılabilir alanı belirliyor?"
+ ],
+ "acik-mutfak-buzdolabi-kac-db": [
+  "İki benzer ilanın farkı",
+  "35 dB yazan dolabın kapısı yan duvara çarpıyor, 39 dB yazan model ise rahat açılıyor. Sessizlik öncelikliyse ilk modelin ters kapı seçeneğini ve kurulum bedelini sor. Uymuyorsa aynı ölçüde üçüncü bir aday bul.",
+  "Akşam en sessiz saatte dolaba kaç metre uzaktasın?"
+ ],
+ "kurutma-makinesi-mi-askida-kurutma-mi": [
+  "Kış ve yaz ayrı bütçeler",
+  "Yazın haftada üç yük balkonda kuruyor. Kışın bunların ikisini makineye alıyorsun. Yılda 20 hafta böyle geçiyorsa karşılaştırmaya 40 çevrim yaz. İki cihaz arasında çevrim başına 0,5 kWh fark varsa yıllık fark 20 kWh olur.",
+  "Yılın kaç haftasında makineye ihtiyaç duyuyorsun?"
+ ],
+ "kurutucuda-havlu-ve-gomlek": [
+  "Daha büyük tambur çözüm mü?",
+  "Dört kilo havlu ile iki kilo gömleği ayrı kurutman gerekiyorsa toplam altı kiloyu tek seferde sığdırmak zaman kazandırmaz. İki uygun programın sürelerini topla ve akşam bitirebileceğin saate bak.",
+  "Hangi giysiyi önce kullanman gerekiyor?"
+ ],
+ "kurutmali-makine-mi-ayri-cihaz-mi": [
+  "Dar banyoda karar",
+  "İki cihaz üst üste sığıyor gibi görünse de rafın altında su haznesini çekmek mümkün olmayabilir. Ölçüye ara aparatın yüksekliğini ve bakım erişimini kat. Üst üste kurulum için iki modelin de üretici onayını iste.",
+  "Bir günde arka arkaya kaç yük çıkıyor?"
+ ],
+ "kurutucu-su-haznesi-mi-gider-mi": [
+  "Ortak giderin maliyeti",
+  "Çamaşır makinesinin zaten bir gidere bağlı olması ikinci hortuma da yer olduğu anlamına gelmez. Servis ek parça önerirse fiyatı ve işçiliği satın alma teklifine yazdır. Kiralık evde taşınırken söküm işini de düşün.",
+  "Hazneyi boşaltmak için hangi yolu yürüyeceksin?"
+ ],
+ "buzdolabi-net-hacim-raf-duzeni": [
+  "İki aday arasında",
+  "Birinci modelin soğutucusu 20 litre daha büyük ama sabit rafı yüzünden büyük kabını ikiye bölmen gerekiyor. İkinci modelde katlanan rafla aynı kap sığıyor. Haftada kaç kez ek kap yıkayacağına göre karar ver.",
+  "Buzdolabına yerleştirmekte en çok zorlandığın üç şey ne?"
+ ],
+ "derin-dondurucu-cekmeceli-mi-sandik-mi": [
+  "Bir aylık hazırlık",
+  "Yirmi küçük porsiyonla dört büyük kap aynı rafta farklı düzen ister. Sık kullanılan paketleri öne, büyükleri ayrı bölmeye yerleştiren bir plan çiz. İki modeli ancak aynı paketlerin tamamını yerleştirdikten sonra yıllık kWh üzerinden kıyasla.",
+  "En dipte unuttuğun ürünler hangi grupta?"
+ ],
+ "buzdolabi-yillik-elektrik-farki": [
+  "Alım fiyatı ne zaman dengelenir?",
+  "A modeli 1.200 TL daha pahalıysa örnekte fark beş yılda kapanır. Elektrik birim fiyatı veya kullanım koşulları değişirse süre de değişir. Garanti ve teslimat farklarını ayrı satıra yaz.",
+  "Kullanmayı düşündüğün sürede toplam fark kaç lira?"
+ ],
+ "bulasik-makinesi-eco-programi": [
+  "Akşam iki sepet çıkarsa",
+  "İkinci parti bulaşık ilk sepetten sonra bekliyorsa ilk yükte hangi parçaların yeniden kullanılacağını seç. Birkaç bardağın erken gerekmesi her gün bütün makineyi hızlı programda çalıştırmayı gerektirmeyebilir.",
+  "En geç saat kaçta temiz tabak gerekiyor?"
+ ],
+ "bulasik-makinesi-cekmeceli-mi-sepetli-mi": [
+  "Hafta içi ve misafir sofrası",
+  "Her akşam bir tencere ve iki tabak çıkıyorsa sepetin yerini değiştirmek yeterli olabilir. Kalabalık sofrada iki geniş tencere yan yana geliyorsa alt rafta kazanacağın dikdörtgen alan kararı değiştirebilir.",
+  "Hangi parça yüzünden ikinci yıkama yapıyorsun?"
+ ],
+ "camasir-makinesi-derinlik-olcusu": [
+  "Üç santimetrelik sürpriz",
+  "Nişin örneğin 63 cm ve makinenin toplam derinliği 60 cm ise üç santimetre kalır. Modelin kurulumu daha fazla pay istiyorsa kapağın dolapla sıfır hizalanacağı varsayımı bozulur. Tezgâhtan taşmayı kabul edip etmediğini önceden belirle.",
+  "Kapak açıldığında sepeti nereye koyabilirsin?"
+ ],
+ "camasir-makinesi-devir-secimi": [
+  "Gece çalışan ev",
+  "Yüksek devirli programı çoğu zaman geç saatte kullanacaksan sıkma sırasındaki dB değerine bak. Yalnızca hafta sonu havlularında yararlanacağın üst devir için ödediğin ek bedeli kullanım sıklığıyla değerlendir.",
+  "Haftada kaç yükte üst devri gerçekten seçebilirsin?"
+ ],
+ "ankastre-firin-tepsi-olcusu": [
+  "Aynı anda iki yemek",
+  "Bir rafta yüksek kapaklı tencere, diğerinde ince tepsi kullanıyorsan gerekli iki raf seviyesini çizimde işaretle. Teleskopik rayın hangi seviyeye takıldığını öğren. İkisi tek tek sığarken birlikte yerleşmeyebilir.",
+  "En büyük kabını ne sıklıkla kullanıyorsun?"
+ ],
+ "mikrodalga-tabak-capini-secme": [
+  "Öğle yemeği kabı",
+  "Her gün yemeği başka tabağa aktarıyorsan daha geniş iç alan bulaşığı azaltabilir. Haftada bir büyük kap kullanıyorsan daha küçük bir cihazla uyumlu kap almak tezgâhta daha fazla alan bırakabilir.",
+  "Her gün kullandığın kabın kapak dahil yüksekliği kaç santimetre?"
+ ],
+ "bulasik-makinesi-su-tuketimi": [
+  "İki litre farkın arkasında",
+  "Küçük örnek ayda 280 litre, büyük örnek 240 litre tüketir. Aynı sayıda tabak yıkanabiliyorsa büyük makine ayda 40 litre avantaj sağlar. Tek kişi kullanıp sepet dolduramıyorsan varsayımları kendi sayınla yeniden kur.",
+  "Yoğun günlerde ikinci çevrim kaç kez gerekiyor?"
+ ],
+ "ankastre-mi-solo-bulasik-makinesi-mi": [
+  "Eşit fiyatlı iki teklif",
+  "Bir mağaza cihazı montaj dahil veriyor, diğeri paneli de üretiyor. İlk fiyat daha ucuz görünse bile mobilyacının ikinci ziyareti ve kulp bedeliyle sıralama değişebilir. İki teklifte teslim kapsamını eşitle.",
+  "Montaj günü eksik kalabilecek parça hangisi?"
+ ]
+}

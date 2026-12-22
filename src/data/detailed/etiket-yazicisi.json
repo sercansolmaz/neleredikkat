@@ -1,0 +1,14 @@
+{
+ "focus": "Kendi etiketinle baskı ve kesim denemesi",
+ "trial": "Etiket yazıcısı için kullanacağın yüzeyin boş alanını ölç. En uzun ürün adını, Türkçe karakter içeren bir satırı ve gerekiyorsa örnek bir barkodu tasarıma ekle. Mağazadan gerçek boyda baskı iste. Kenarlardaki boşluklardan sonra kalan yazı alanını ve kesimin nereye denk geldiğini incele.",
+ "scenario": "Raf düzeninde farklı renklerde kısa etiketler basıyorsan rulo değiştirmenin kolaylığına ve her baskıda önden çıkan boş şeride bak. Kargo hazırlıyorsan kullandığın gönderi hizmetinin oluşturduğu örnek dosyayı içeri aktar. Etiketin kenarlarının kesilmediğini ve barkodun kendi okuyucunda algılandığını kontrol et.",
+ "mistake": "Yazıcının desteklediği en geniş ruloyla üzerine baskı yapılabilen genişliği karıştırma. Kullanacağın etiket sürekli şerit mi yoksa önceden kesilmiş mi belirle. Programın farklı etiket boylarını tanıyabildiğini kendi cihazında dene.",
+ "cost": "Rulo verimi ve sarf malzemesi",
+ "value": "Tipik bir siparişte kaç etiket bastığını say. Etiketler arasında kalan boş şeridi ve ilk ayar sırasında harcanan bölümü düşün. Uyumlu rulonun fiyatını kullanılabilir etiket sayısına böl. Ek baskı malzemesi gerekiyorsa onu da hesaba kat.",
+ "seller": "Örnek dosyamı gerçek boyda basabilir misiniz ve bu ölçüde desteklenen rulo kodlarını paylaşabilir misiniz?",
+ "question": "Bir tablo listesinden toplu baskıyı nasıl sınayabilirim?",
+ "answer": "Örnek kayıtlar arasında uzun bir isim, boş bir alan ve başında sıfır bulunan bir kod kullan. Basılı sırayı ve karakterleri kaynak tabloyla karşılaştır.",
+ "check1": "Uzun etiketi gerçek boyda bastırdım.",
+ "check2": "Kesimi çerçeveyle karşılaştırdım.",
+ "check3": "Rulo başına verimi hesapladım."
+}

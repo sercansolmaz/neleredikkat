@@ -1,0 +1,14 @@
+{
+ "focus": "Düzenlenebilir dosyayı başka bir bilgisayarda açma",
+ "trial": "Tasarım yazılımı için küçük bir örnek projede Türkçe başlık, vektör çizgisi, maskeli fotoğraf ve birkaç katman oluştur. Projeyi hem kendi biçiminde hem çalıştığın kişinin istediği değişim biçiminde kaydet. Başka bir cihazda açıp başlığın hâlâ metin olarak düzenlenebildiğini ve kırpma sınırlarının korunduğunu kontrol et.",
+ "scenario": "Baskı hazırlıyorsan matbaandan örnek teslim koşullarını al. Taşma payı, sayfa ölçüsü ve renk bilgilerinin çıktı dosyasında nasıl göründüğünü birlikte incele. Dijital kampanya hazırlıyorsan aynı içeriği birkaç farklı ekran oranına uyarlamayı ve tek seferde dışarı aktarmayı dene.",
+ "mistake": "Galeriye yüklenen son görüntünün düzgün görünmesi bütün proje dosyasının taşındığını göstermez. Dışarıdan bağlantılı fotoğrafları ve yazı tiplerini listele. İkinci bilgisayarda eksik öğe uyarısının ne kadar açıklayıcı olduğuna bak. Kullanacağın içeriklerin lisans kapsamını sağlayıcıdan öğren.",
+ "cost": "Eklenti, varlık ve ekip lisansı",
+ "value": "Denemede kullandığın hazır ikonların ve yazı tiplerinin hangi pakete ait olduğunu kaydet. Ekipte yalnızca yorum yapacaklarla dosyayı değiştirecek kişileri ayırarak fiyat al. Plan sona erdiğinde dosya erişimi ve dışa aktarma seçeneklerini kontrol et.",
+ "seller": "Başka bir yazılıma geçişte katmanları ve yazıları düzenlenebilir tutan hangi dosya biçimlerini sunuyorsunuz?",
+ "question": "Kendi bilgisayarımda hız farkını nasıl ölçebilirim?",
+ "answer": "Aynı örnek çalışmada görsel değiştir, bir katmanı çoğalt ve çıktıyı yeniden al. Önizlemenin yenilenme süresiyle bitmiş dosyanın kaydedilme süresini ayrı karşılaştır.",
+ "check1": "Katmanlı örnek hazırladım.",
+ "check2": "Dosyayı ikinci cihazda açtım.",
+ "check3": "Eklentileri lisanslara ayırdım."
+}

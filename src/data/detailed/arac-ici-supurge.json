@@ -1,0 +1,14 @@
+{
+ "focus": "Koltuk raylarına erişen dar uç ve gövde boyu",
+ "trial": "Araç içi süpürge alırken temizlemekte zorlandığın bir aralığı seç. Koltukla orta konsol arasındaki boşluğun enini ve birikintilerin bulunduğu derinliği ölç. Kartondan aynı genişlikte bir uç modeli yap. Ucun kalınlaştığı noktada süpürge gövdesi ön koltuğa çarpıyor mu bak.",
+ "scenario": "Çocuk koltuğu çevresinde iri kırıntılar birikiyorsa dar ucun giriş açıklığını ve haznenin boşaltılma biçimini incele. Bagaj döşemesinde hayvan tüyü topluyorsan seçtiğin paketteki fırçanın benzer kumaş üzerindeki performansını görmek iste. Farklı başlıklarla çekilmiş tanıtım videolarını ayır.",
+ "mistake": "Kablo uzunluğunu aracın dış boyuyla karşılaştırma. Kullanılacak bağlantı noktasından bagajın en uzak köşesine koltukların çevresini izleyerek ölçü al. Kablosuz modelde en sık kullanacağın güç ayarının çalışma süresini öğren.",
+ "cost": "Yedek filtre ve başlık seti",
+ "value": "Kutu içeriğinde uzatma hortumunun olup olmadığını sor. Filtrenin bakım yöntemini ve yedek fiyatını kontrol et. Şarjlı bir modelde pil için sunulan servis seçeneğini ve bunun bedelini araştır.",
+ "seller": "Dar ucun kalınlaşmadan önce kullanılabilen boyu nedir ve seçtiğim sette döşeme fırçası bulunuyor mu?",
+ "question": "Küçük hazne günlük kullanımda yeter mi?",
+ "answer": "Bir temizlikte topladığın kırıntı miktarını düşün. Hazne üzerinde izin verilen doluluk çizgisini gör ve boşaltırken filtrenin de çıkarılmasının gerekip gerekmediğini incele.",
+ "check1": "Koltuk arasını kartonla denedim.",
+ "check2": "Bagaj köşesine erişimi ölçtüm.",
+ "check3": "Döşeme başlığını pakette doğruladım."
+}

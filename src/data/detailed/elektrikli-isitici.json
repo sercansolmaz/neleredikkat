@@ -1,0 +1,14 @@
+{
+ "focus": "Sessiz ortamda çalışma ve kumanda",
+ "trial": "Elektrikli ısıtıcıyı nerede kullanacağını ve o sırada ne yapacağını yaz. Çalışma odası için düşünüyorsan satıcıdan konuşma veya arka plan müziği olmayan bir çalışma kaydı iste. Fanın ilk hareketini, sabit çalışmasını ve kademe değişimini ayrı ayrı dinle. Mağazadaki ortam sesinin bazı ayrıntıları örtebileceğini hesaba kat.",
+ "scenario": "Sürekli aynı masada çalışıyorsan kontrollerin oturduğun yerden okunması ve cihazın ayaklarıyla birlikte kapladığı alan önem kazanabilir. Birden fazla odada kullanmayı planlıyorsan gövdenin ağırlığına, taşıma sapına ve kaldırdığında ayıracağın dolap alanına da bak. Her iki oda için üreticinin belirttiği yerleşim koşullarını ayrı doğrula.",
+ "mistake": "Sadece fanın çalışma sesini sorup düğme uyarılarını ve termostat geçişlerini atlamak sessiz bir odada hayal kırıklığı yaratabilir. Hangi bildirimlerin ayarlanabildiğini kumanda sayfasından kontrol et.",
+ "cost": "Kullanım süresine bağlı elektrik gideri",
+ "value": "Aynı süre boyunca farklı güç kademelerinde kullanım için üreticinin tüketim verilerini iste. Kendi faturandaki birim bedelle karşılaştır. Gün boyu en yüksek kademeye göre yaptığın hesabı gerçek tüketim ölçümü gibi sunan bir satış vaadine dayanma. Odanın koşulları ve ayarlar sonucu değiştirebilir.",
+ "seller": "En düşük çalışma kademesinde fan sürekli dönüyor mu ve kumanda sesleri ayrı ayarlanabiliyor mu?",
+ "question": "Oda büyüklüğü aynıysa iki evde de aynı sonucu alır mıyım?",
+ "answer": "Tavan yüksekliği, pencereler ve yalıtım aynı alanın koşullarını değiştirebilir. Satıcının önerdiği büyüklüğün hangi varsayımlarla verildiğini sor. Mevcut ısıtmayı desteklemekle bir odayı baştan ısıtmak arasındaki farkı teklif isterken belirt.",
+ "check1": "Çalışma ve uyarı seslerini ayrı değerlendirdim.",
+ "check2": "Ayaklar dahil dış ölçüleri ve üreticinin yerleşim koşullarını inceledim.",
+ "check3": "Tahmini gider için kendi faturamdaki birim bedeli kullandım."
+}

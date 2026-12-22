@@ -1,0 +1,14 @@
+{
+ "focus": "Saç ayrımında görünüm ve renkli kalıntı",
+ "trial": "Kuru şampuan seçerken saçının boyalı uçlarıyla dip rengini ayrı düşün. Saç ayrımının gün ışığında nasıl göründüğüne bakıp satıcıdan benzer dip renginde çekilmiş bir örnek iste. Görüntüde uygulama sonrası taranmış hâli ve saç başka yöne ayrıldığında görünen bölgeyi incele. Filtreli fotoğraflardaki renkleri tek başına ölçüt yapma.",
+ "scenario": "Sabah işe giderken koyu renk giysiler kullanıyorsan kişisel numuneyi etiket talimatına göre değerlendirdiğinde yakada iz kalıp kalmadığına bak. Seyahat çantasında taşımak istiyorsan şişenin kapaklı boyunu ve püskürtme bölümünün nasıl kapandığını öğren. Pudra ve sprey seçeneklerinin paketlerini ayrı incele.",
+ "mistake": "Koyu saç ibaresini tek bir renk sanma. Aynı koleksiyondaki kahverengi ve siyaha yakın seçeneklerin tam adını kontrol et. Kokusu önemliyse ürün açıklamasındaki parfüm bilgisini ve üreticinin güncel içerik listesini incele. Kullanım uyarılarını ambalajdan oku.",
+ "cost": "Deneme boyu ve net miktar",
+ "value": "Sık kullanmadığın bir üründe küçük ambalajın yeterliliğini önceki alışkanlığınla karşılaştır. Aynı tür şişelerde ortak hacim veya ağırlık başına bedeli hesapla. Setlerde her şişenin aynı renkte olup olmadığını kontrol et.",
+ "seller": "Seçtiğim renk kodunun arka etiketini ve koyu diplerde tarama sonrası çekilmiş örneğini gösterebilir misiniz?",
+ "question": "Ürünün mat mı parlak mı göründüğünü nasıl karşılaştırırım?",
+ "answer": "Aynı saç tutamının yandan ışık alan iki görüntüsünü iste. Önceki ve sonraki fotoğraflarda ışığın yönüne ve saçın taranma biçimine bak.",
+ "check1": "Dip rengimi gün ışığında değerlendirdim.",
+ "check2": "Ton adını ambalajda buldum.",
+ "check3": "Kapaklı şişe boyunu öğrendim."
+}

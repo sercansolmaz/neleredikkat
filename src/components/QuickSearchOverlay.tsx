@@ -1,10 +1,11 @@
 'use client';
+import { ResultPhoto } from './Highlights';
 
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { getCategoryBySlug } from '@/data/categories';
 import { useRouter } from 'next/navigation';
 import { Search, ArrowRight, ShieldAlert, ChevronRight, X } from 'lucide-react';
-import { searchDecisionContent, DecisionSearchResult } from '@/lib/search';
+import { recordChoice, searchDecisionContent, DecisionSearchResult } from '@/lib/search';
 
 interface QuickSearchOverlayProps {
   open: boolean;
@@ -48,7 +49,7 @@ export default function QuickSearchOverlay({ open, onClose }: QuickSearchOverlay
 
   const go = useCallback((path: string) => {
     close();
-    router.push(path);
+    recordChoice(path);router.push(path);
   }, [close, router]);
 
   const goToAllResults = useCallback(() => {
@@ -153,13 +154,14 @@ export default function QuickSearchOverlay({ open, onClose }: QuickSearchOverlay
                         : 'hover:bg-slate-50 dark:hover:bg-slate-700/50'
                     }`}
                   >
-                    <div className="min-w-0 space-y-0.5">
+                    <ResultPhoto href={result.href}/>
+                    <div className="flex-1 min-w-0 space-y-0.5">
                       <span className="text-sm font-semibold text-slate-900 dark:text-white block truncate">
                         {result.title}
                       </span>
                       <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
                         <span className="font-medium text-emerald-600 dark:text-emerald-400">
-                          {result.type === 'hub' ? 'Karar Merkezi' : result.type === 'tool' ? 'Araç' : result.type === 'journey' ? 'Yolculuk' : 'Rehber'}
+                          {result.type === 'post' ? 'Blog' : result.type === 'hub' ? 'Konu' : result.type === 'tool' ? 'Araç' : result.type === 'journey' ? 'Yolculuk' : 'Rehber'}
                         </span>
                         {result.category && <><span>•</span><span>{getCategoryBySlug(result.category)?.name ?? result.category}</span></>}
                       </div>

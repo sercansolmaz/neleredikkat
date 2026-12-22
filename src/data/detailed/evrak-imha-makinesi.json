@@ -1,0 +1,14 @@
+{
+ "focus": "Kâğıt yükü ve kesintisiz çalışma süresi",
+ "trial": "Evrak imha makinesi seçmeden önce bir hafta boyunca ayırdığın kâğıtları gün gün say. En yoğun günün yığınını ve tek seferde bitirmek istediğin miktarı ayrı kaydet. Üreticinin yaprak kapasitesini hangi gramaj için verdiğini bul. Ofiste kullandığın kâğıdın ambalajındaki değerle karşılaştır.",
+ "scenario": "Danışma masasında ara sıra birkaç belge çıkıyorsa görevlinin masadan kalkmadan erişebileceği boyuta ve örnek çalışmadaki ses düzeyine bak. Arşiv boşaltacaksan kesintisiz çalışma süresi kadar bekleme aralığını da plana kat. Otomatik besleyicinin desteklediği kâğıt türlerini dosyalarınla karşılaştır.",
+ "mistake": "Manuel girişle otomatik haznenin kapasite rakamlarını karıştırma. Satıcıdan iki giriş için ayrı teknik bilgileri iste. Kesim biçimini seçerken örnek çıktının parça ölçülerini ve kurumunun belge imha gereksinimlerini sorumlu kişiyle birlikte incele.",
+ "cost": "Atık torbası ve bakım sarfı",
+ "value": "Çekmeceyi tamamen çıkarmak için dolap önünde kalan alanı ölç. Uyumlu torbaların ve kılavuzda belirtilen bakım malzemelerinin paket fiyatlarını öğren. Yoğun dönemlerde servis beklerken işlerin nasıl devam edeceğini de düşün.",
+ "seller": "Kullandığımız gramajdaki düz kâğıtlar için besleme kapasitesini ve çalışma sonrası bekleme süresini paylaşabilir misiniz?",
+ "question": "Sepet hacmi boşaltma sıklığını gösterir mi?",
+ "answer": "Kesilen parçaların biçimi sepette kapladıkları yeri etkileyebilir. Satıcıdan kendi kâğıdına yakın bir örnekte yaklaşık dolum miktarını öğrenip haftalık yığınınla kıyasla.",
+ "check1": "En yoğun günü saydım.",
+ "check2": "Kâğıt gramajını karşılaştırdım.",
+ "check3": "Çekmece açılımını ölçtüm."
+}

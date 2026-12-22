@@ -1,0 +1,14 @@
+{
+ "focus": "Aydınlatma düzeni ve büyüdüğünde kaplayacağı yer",
+ "trial": "Akvaryum bitkisi seçerken tankın ön camından tabana kadar bir fotoğraf çek. Lambanın modelini, aydınlatma süreni, taban malzemesini ve mevcut su ölçümlerini not et. Satıcıdan bitkinin bilimsel adını, yetişkin boy aralığını ve önerdiği koşulları iste. Bilgileri tankını tanıyan bir akvaryum uzmanıyla değerlendir.",
+ "scenario": "Ön camın yakınında açık bir görüş alanı istiyorsan küçük satılan bitkinin büyümüş bir örneğini aynı yükseklikte bir tankta gör. Arkadaki ekipmanı perdelemek istiyorsan boy kadar yaprakların yana yayılmasını da dikkate al. Bakım ve budama için erişeceğin alanı üstten bir çizimde ayır.",
+ "mistake": "İlandaki yoğun bitki grubunun tek satış birimi olduğunu varsayma. Saksı, demet, tek kök ve üretim kabı seçeneklerinin her birinde gönderilen miktarı öğren. Farklı satıcıların fotoğraflarını değerlendirirken çekim anındaki boy ve yaprak sayısını sor.",
+ "cost": "Başlangıç miktarı ve teslimat",
+ "value": "Kurmayı düşündüğün bölgenin ölçülerini satıcıya ilet. Uzmanın önerdiği yerleşime göre kaç birim alacağını hesapla. Canlı bitkinin gönderim gününü, paketleme giderini ve teslimdeki durumun nasıl kaydedileceğini öğren. Gereken ek ekipmanı ayrıca değerlendir.",
+ "seller": "Stoktan gönderilecek tek satış birimini bir cetvel yanında ve yetişkin örneğini tank içinde gösterebilir misiniz?",
+ "question": "Benzer adla satılan iki çeşidi nasıl ayırabilirim?",
+ "answer": "Etiketteki bilimsel adla çeşit adını birlikte karşılaştır. Yaprak biçimini ve yetişkin boyunu üreticinin bitki kartında bulup satıcıya teyit ettir.",
+ "check1": "Aydınlatma modelini kaydettim.",
+ "check2": "Bitkinin yetişkin boyunu araştırdım.",
+ "check3": "Tek satış birimini gördüm."
+}

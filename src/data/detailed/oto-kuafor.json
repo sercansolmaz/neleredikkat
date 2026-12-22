@@ -1,0 +1,14 @@
+{
+ "focus": "Koltukların hangi yüzeyleri temizlenecek",
+ "trial": "Oto kuaför randevusu almadan önce aracın ön ve arka koltuklarını, kapı içlerini ve bagajı gün ışığında fotoğrafla. Kumaş, deri ve plastik bölümleri işaretle. Lekelerin yerini ve bildiğin kadarıyla kaynağını yaz. Teklifi veren işletmeden her alan için planladığı işlemi bu liste üzerinden belirtmesini iste.",
+ "scenario": "Çocuklu bir aile aracında koltuk birleşimleri, arka cepler ve paspas altı sık gözden kaçabilir. Evcil hayvanla seyahat ediyorsan bagaj kaplamasına tutunmuş tüylerin yakın çekimini gönder. İkinci durumda tüy toplamanın standart iç temizliğe dahil olup olmadığını iş başlamadan netleştir.",
+ "mistake": "İç dış detaylı paket adıyla yetinmek yerine tavan döşemesi, emniyet kemeri çevresi ve koltuk arkalıklarının kapsamını ayrı sor. Teslim saatinin ne kadarının temizlik, ne kadarının kuruma için ayrıldığını öğren. Araca aynı akşam ihtiyaç duyacağını belirt.",
+ "cost": "Ek leke çalışması ve araç sınıfı",
+ "value": "Teklifin kaç koltuk sırasını kapsadığını doğrula. Büyük araç farkını, yoğun tüy temizliğini, bagaj içini ve varsa koruma uygulamasını ayrı fiyatlandır. İstemediğin ek işlemleri iş emrinden çıkarttır.",
+ "seller": "Arka sıradaki kumaş koltukların yan yüzleri ve bagaj tabanının alt kısmı bu teklife dahil mi?",
+ "question": "Teslimde hangi bölgeleri ilk fotoğraflarla karşılaştırabilirim?",
+ "answer": "Kapı eşiklerini, koltuk dikişlerini ve bagaj köşelerini benzer ışıkta incele. Kalan izlerle henüz kurumamış bölgeleri görevliye birlikte gösterip açıklama iste.",
+ "check1": "Döşeme türlerini fotoğrafladım.",
+ "check2": "Ek tüy temizliğini fiyatlandırdım.",
+ "check3": "Kuruma süresini teslim saatine ekledim."
+}

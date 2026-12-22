@@ -1,0 +1,14 @@
+{
+ "focus": "Sıvı ürünle hazneli cihazı ayırma",
+ "trial": "Ağız banyoları başlığı altında alışveriş yaparken önce satılan şeyin hazır bir ağız bakım sıvısı mı yoksa hazneli bir cihaz mı olduğuna bak. Diş hekiminin sana önerdiği ürün türünü ve tam adını yaz. Cihaz alıyorsan gövdeyle yalnızca yedek tank sunulan ilanları parça kodundan ayır.",
+ "scenario": "Lavabo kenarında sürekli bir cihaz duracaksa hazneyi yerinden çıkarırken gereken yüksekliği ve dolum ağzı genişliğini ölç. Hekimin bir sıvı ürün önerdiyse ambalajdaki tam ürün adını, içeriğini ve uyarıları kontrol et. Bir sıvının cihazla kullanılabileceğini isminden çıkarma.",
+ "mistake": "Fotoğrafta bir şişeyle cihaz birlikte göründüğünde ikisinin de aynı pakete dahil olduğunu düşünme. Her ürünün üretici talimatını ayrı oku. Hangi ürünün kişisel ihtiyacına uygun olduğuna ve birlikte kullanım konusuna diş hekiminle açıklık getir.",
+ "cost": "Yedek tank ve ürün miktarı",
+ "value": "Cihaz için tank, kapak veya başlık bedelini tek tek sor. Şişeli üründe aynı çeşitleri net hacim üzerinden karşılaştır. Deneme şişesi ve normal boyun ayrı gösterildiği setlerde kullanacağın miktarı hesapla.",
+ "seller": "Bu stok kodu cihazın tamamına mı, yalnızca hazneye mi ait ve paketteki parçaların adları neler?",
+ "question": "Aynı başlıkla çıkan sonuçları nasıl daraltabilirim?",
+ "answer": "Aramana cihazın marka ve seri bilgisini ya da sıvı ürünün tam ticari adını ekle. Listeyi karşılaştırırken ürün türü, birim ve paket içeriğine ayrı sütun aç.",
+ "check1": "Ürün türünü belirledim.",
+ "check2": "Hekim önerisini etiketle karşılaştırdım.",
+ "check3": "Paketin tam içeriğini sordum."
+}

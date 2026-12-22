@@ -1,0 +1,14 @@
+{
+ "focus": "Aynı anda kullanılabilen çıkışlar",
+ "trial": "Bir günlük gezi için çantana girecek cihazları listele. Fotoğraf makinesi pilini doldururken bilgisayarın ve telefonun da bağlı olacağı saatleri işaretle. Her cihazın kendi şarj aletinde yazan bilgileri ve kullanmak istediğin bağlantıyı kaydet. Üreticinin eşzamanlı çıkış tablosunda tam bu kombinasyonu ara.",
+ "scenario": "Aracıyla kamp alanına giden biri daha büyük gövdeyi taşıyabilir ama istasyonu bagajdan çıkarmadan kullanmayı düşünüyorsa bağlantıların hangi tarafta bulunduğunu bilmek ister. Çekim ekipmanıyla yaya dolaşan biri içinse cihazın ağırlığına adaptör ve kablo çantasını eklemek önemlidir. Aynı günlük iş için daha hafif bir düzeneğin yeterli olup olmadığını da değerlendir.",
+ "mistake": "Depolanan enerjiyi anlatan kapasite değeriyle tek bir çıkışın sağlayabileceği gücü karıştırma. Bir cihazın ne kadar süre çalışacağı ile o cihazın desteklenip desteklenmediği farklı sorulardır.",
+ "cost": "Ayrı şarj adaptörü ve taşıma çantası",
+ "value": "İstasyonu bir sonraki çekime kadar nerede doldurabileceğini belirle. Kutudan çıkan kablo o noktada kullanmak istediğin şarj yöntemini desteklemiyorsa üreticinin önerdiği aksesuarı da bütçene kat. Sadece ara sıra ihtiyaç duyacağın ek paneli ana paketten ayrı fiyatlandır.",
+ "seller": "Bilgisayar ile kamera şarj cihazı birlikte bağlıyken portların desteklediği güç dağılımını gösteren bir tablo var mı?",
+ "question": "Kapasiteyi telefonumun pil değeriyle doğrudan karşılaştırabilir miyim?",
+ "answer": "İki etikette de aynı enerji biriminin kullanıldığından emin ol. Dönüştürme sırasında kayıplar olabileceğinden basit bir bölüm kesin şarj sayısı vermez. Üreticinin benzer cihazlarla ölçtüğü sonuçlarda bağlantı yöntemine bak.",
+ "check1": "Aynı anda dolacak cihazlarımı listeledim.",
+ "check2": "Portların birlikte kullanım tablosunu inceledim.",
+ "check3": "İstasyon ve aksesuarları birlikte taşıyacağım ağırlığı hesapladım."
+}

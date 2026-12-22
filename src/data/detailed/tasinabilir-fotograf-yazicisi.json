@@ -1,0 +1,14 @@
+{
+ "focus": "Fotoğraf kenarları ve kullanılabilir baskı alanı",
+ "trial": "Taşınabilir fotoğraf yazıcısı denerken telefonundan biri yatay diğeri dikey iki fotoğraf seç. İlkinde kadrajın kenarlarında bir yüz veya küçük yazı olsun. Uygulamanın baskı önizlemesinde hangi bölümlerin kesildiğine bak. Gerçek baskıda görüntünün kapladığı alanı kâğıdın toplam ölçüsünden ayrı değerlendir.",
+ "scenario": "Gezi günlüğüne yapıştırmak için küçük kareler istiyorsan arka yüzün yapışkanlı olup olmadığını ve baskının sayfanda kapladığı alanı kontrol et. Bir davette çok sayıda misafire fotoğraf vereceksen ilk baskıdan sonraki bekleme süresini ve bir dolumda hazırlayabileceğin baskı adedini öğren.",
+ "mistake": "Tanıtım görselindeki telefon ekranını basılmış örnekle birebir eşleştirme. Aynı kareyi kullanan bir çıktı iste. Gün ışığında koyu bölgelerdeki ayrıntılara ve ten tonlarına bak. Uygulamadaki otomatik düzenlemenin devre dışı bırakılıp bırakılamadığını incele.",
+ "cost": "Kâğıt ve kartuş başına fotoğraf bedeli",
+ "value": "Uyumlu sarf paketinin fiyatını gerçekten çıkabilecek fotoğraf sayısına böl. Kâğıt ve kartuş ayrı alınıyorsa ikisinin de maliyetini ekle. Etkinlikte gereken adedi tam paketlere yuvarlayıp artan kâğıdı not et.",
+ "seller": "Kutuya dahil başlangıç paketiyle kaç tam baskı çıkıyor ve sonraki sarf paketinin tam kodu nedir?",
+ "question": "İnternetsiz bir yerde fotoğraf basabilir miyim?",
+ "answer": "Uygulamanın ilk girişini ve cihaz eşleştirmesini önceden dene. İnternet olmadan yerel bir fotoğrafı seçip önizleme ve baskı adımlarının tamamlanabildiğini doğrula.",
+ "check1": "Kenarları önizlemede kontrol ettim.",
+ "check2": "Çıktıyı gün ışığında inceledim.",
+ "check3": "Baskı başına bedeli hesapladım."
+}

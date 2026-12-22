@@ -1,0 +1,14 @@
+{
+ "focus": "Bıçak bağlantısı ve iş parçasına uygunluk",
+ "trial": "Dekupaj testereyle yaptırmayı düşündüğün işin malzemesini, kalınlığını ve çizimdeki en dar dönüşü kaydet. İki adayın üretici tablolarında aynı malzemeye ait satırları karşılaştır. Satıcıdan benzer bir levha üzerinde hazırlanmış örnek parçanın üstünü ve alt yüzünü gösteren fotoğraf iste. Kenardaki izlerin senin nihai işinde görünür kalıp kalmayacağını düşün.",
+ "scenario": "Mobilya panelinde görünür bir kenar isteyen kişi kesim sonrasındaki düzeltme yükünü önemseyebilir. Hobi atölyesinde farklı levhalarla sık sık çalışan biri içinse uygun sarf malzemesinin yakın çevrede bulunması daha önemli olabilir. Her iki durumda da işin hassasiyet beklentisini bir atölye uzmanına tarif ederek cihaz sınıfının uygunluğunu doğrula.",
+ "mistake": "İlanda tek bir maksimum kesim derinliği görüp bu değeri bütün malzemelere genelleme. Teknik belgede malzeme türüne göre ayrı bilgiler varsa kendi işine karşılık gelen satırı esas al.",
+ "cost": "Uyumlu bıçak paketi ve toz toplama aparatı",
+ "value": "Başlangıç paketindeki bıçakların hangi malzemeler için sunulduğunu etiketten öğren. Elindeki atölye ekipmanıyla birlikte kullanmayı planlıyorsan üretici tarafından desteklenen adaptörleri ayrı fiyatlandır. Akülü seçeneklerde şarj cihazının pakete dahil olduğunu da teyit et.",
+ "seller": "Bu modelin bağlantı standardını ve kutudan çıkan bıçakların ürün kodlarını üretici listesinden paylaşabilir misiniz?",
+ "question": "Çantalı paketle sade gövde arasında nasıl seçim yapabilirim?",
+ "answer": "Farklı atölyelere gidiyorsan çantanın akü, kablo ve yedek paketleri düzenli tutup tutmadığına bak. Sabit bir dolapta saklayacaksan üst modele geçmeden önce kendi rafının ölçülerini kutunun kapalı ölçüsüyle karşılaştır.",
+ "check1": "Üretici tablosunda kendi malzememi buldum.",
+ "check2": "Örnek işin iki yüzünü de inceledim.",
+ "check3": "Uyumlu sarf malzemelerinin satış kodlarını kaydettim."
+}

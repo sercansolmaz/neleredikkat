@@ -1,0 +1,14 @@
+{
+ "focus": "Alt ve üst parçanın ayrı beden ihtiyacı",
+ "trial": "Günlük takımlar için üst ve alt parçayı tek beden tablosundan okumadan önce evde rahat ettiğin iki giysiyi seç. Üstte koltuk altı genişliğiyle etek boyunu, altta bel ve kalça genişliğiyle iç bacak uzunluğunu ölç. Satıcının hangi değerleri düz giysi üzerinden verdiğini kontrol et.",
+ "scenario": "Evde çalışırken giyeceğin bir takımda oturup kalktığında bel bandının ve üst parçanın nerede kaldığını incele. Dışarıda uzun yürüyüşlerde kullanacaksan paçayı tercih ettiğin ayakkabıyla dene. Telefonunu cebine koyunca kumaşın ağırlıkla nasıl durduğuna bak.",
+ "mistake": "Fotoğrafta takım halinde görünen parçaların ikisinin de sepete eklendiğini kontrol et. Bazı ilanlarda renk seçiminin yanında yalnızca üst veya yalnızca alt seçenekleri bulunabilir. Farklı bedenleri birleştirmek istediğinde iki ürünün renk kodlarını eşleştir.",
+ "cost": "Parça değişimi ve paça işlemi",
+ "value": "Tek parçanın bedeni uymadığında bütün takımı geri göndermen gerekip gerekmediğini sor. Ribanalı veya fermuarlı bir paçada kısaltma fiyatı al. Boy seçenekleri bulunan başka bir takımla toplam bedeli karşılaştır.",
+ "seller": "Bu takımda üst ve alt bedeni ayrı seçebilir miyim ve her iki parçanın kumaş içeriğini görebilir miyim?",
+ "question": "Parçalar yıkandıktan sonra farklı görünebilir mi?",
+ "answer": "İki parçanın bakım etiketlerini, kumaş bileşimlerini ve varsa özel yıkama açıklamalarını karşılaştır. Birini diğerinden daha sık giyeceksen rengin zaman içindeki görünümünü de düşün.",
+ "check1": "İki giysiyi ayrı ölçtüm.",
+ "check2": "Sepetteki parça adlarını okudum.",
+ "check3": "Tek parça değişimini sordum."
+}

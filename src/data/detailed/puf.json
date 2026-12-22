@@ -1,0 +1,14 @@
+{
+ "focus": "Koltukla birlikte kullanılan pufun yüksekliği",
+ "trial": "Puf için ölçü alırken en sık oturduğun koltuğun ön kenar yüksekliğini ve ayağını uzattığın noktayı işaretle. Oturunca koltuk minderinin ne kadar çöktüğünü gözle. Benzer yükseklikte bir mağaza koltuğuyla pufu yan yana getirip mesafeyi dene. Yumuşak dolgunun üzerindeki gerçek duruşa bak.",
+ "scenario": "Misafir geldiğinde ek oturma yeri arıyorsan ürünün oturma için tasarlandığını ve kullanım sınırlarını üreticiden doğrula. Küçük salonda orta sehpanın altında saklamak istiyorsan sehpanın alt açıklığını, pufun en geniş bölümünü ve ayakların dışa taşmasını ölç. Çıkarmak için gereken yeri unutma.",
+ "mistake": "Katalogdaki çapı yalnızca üst minderden alıp zemindeki yerleşimi planlama. Aşağı doğru genişleyen gövde ve dış dikişler duvar önünde daha çok yer kaplayabilir. Dört ayaklı bir örnekle tabanı tamamen kapalı bir ürünün halı üzerinde hareketini incele.",
+ "cost": "Kılıf ve döşeme yenileme",
+ "value": "Sık taşınacak modelin altını ve kavranabilecek kenarlarını gör. Fermuar bulunmasının kılıfın kullanıcı tarafından çıkarılabileceği anlamına gelip gelmediğini sor. Evde mevcut koltukla aynı kumaşı kullanmak için özel döşeme fiyatı al.",
+ "seller": "Üst yüzey ve taban ölçülerini ayrı verebilir misiniz, kılıfın bakım etiketi hangi temizliği öneriyor?",
+ "question": "İki puf yan yana sığar mı?",
+ "answer": "En geniş ölçülerinde iki kâğıt şekil kes. Sehpa ayakları arasına dizip birini çıkarırken diğerini de hareket ettirmen gerekip gerekmediğini dene.",
+ "check1": "Minder yüksekliğini oturarak ölçtüm.",
+ "check2": "Sehpa altını kontrol ettim.",
+ "check3": "Kılıfın nasıl ayrıldığını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Ürün amacı ve etiketteki aroma bilgisi",
+ "trial": "Ağız spreyleri arasında karşılaştırma yaparken önce ambalajda ürünün hangi amaçla sunulduğunu oku. Yalnızca nefes tazelemek istiyorsan bu amaçla etiketlenmiş ürünleri ayrı listele. Aroma adını, içerik listesini ve şişe hacmini aynı ürün koduna ait arka etiket fotoğrafından kaydet.",
+ "scenario": "Çantada taşıyacağın bir sprey için kapağın pompaya nasıl oturduğunu ve şişenin kapalı boyunu öğren. Masada saklayacağın bir üründe ise ambalaj açıldıktan sonraki kullanım süresini ve saklama açıklamasını incele. Seyrek kullanıyorsan büyük şişeyi bitirip bitiremeyeceğini önceki alışverişine göre değerlendir.",
+ "mistake": "Yoğun bir nane aromasını tedavi etkisinin göstergesi olarak yorumlama. Ürün yorumlarındaki kişisel tat ve ferahlık deneyimlerini sağlık iddialarından ayır. Süren bir ağız sağlığı şikâyetin varsa ürün yorumlarıyla çözüm aramak yerine diş hekimine danış.",
+ "cost": "Şişe hacmi ve paket sayısı",
+ "value": "Çoklu pakette küçük deneme boylarıyla tam boy şişeleri ayrı say. Toplam hacmi hesaplarken farklı aromalardan hangilerini kullanacağını düşün. Pompa başlığının her şişede olup olmadığını ve kapakların tek tek verildiğini doğrula.",
+ "seller": "Seçtiğim aromanın güncel içerik listesini ve kutudaki her şişenin net miktarını gösteren fotoğrafı iletebilir misiniz?",
+ "question": "Bir şişenin kaç püskürtme sunduğunu nasıl öğrenebilirim?",
+ "answer": "Üreticinin o pompa ve şişe için açıkladığı sayıyı ara. Böyle bir bilgi yoksa yalnızca hacim üzerinden kesin bir kullanım adedi çıkarmak zor.",
+ "check1": "Ürünün amacını etiketten okudum.",
+ "check2": "Seçtiğim aromanın içeriğini buldum.",
+ "check3": "Paketin toplam hacmini hesapladım."
+}

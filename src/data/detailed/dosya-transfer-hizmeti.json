@@ -1,0 +1,14 @@
+{
+ "focus": "Alıcının indirme deneyimi ve bağlantı süresi",
+ "trial": "Dosya transfer hizmeti için örnek bir klasöre farklı boylarda birkaç dosya koy. Türkçe karakterler içeren adlar ve alt klasörler kullan. Deneme bağlantısını kendi başka bir cihazında oturum açmadan ziyaret et. Dosyaları tek tek ve toplu indirdiğinde klasör düzeninin ve adların korunduğunu incele.",
+ "scenario": "Bir tasarım müşterisine onlarca görsel göndereceksen önizlemenin kalitesini ve yalnız seçilen dosyaların indirilebilmesini dene. Büyük bir video teslim edeceksen tek dosya üst sınırını ve yarıda kalan aktarımın devam koşullarını öğren. Denemede kişisel veya gizli proje dosyaları kullanma.",
+ "mistake": "Hesabın toplam depolama alanını tek gönderimde aktarabileceğin miktar sanma. Bir dosya, bir bağlantı ve aylık trafik için verilen sınırları ayrı oku. Aynı paketi birkaç alıcının indirmesi halinde hangi kotanın değiştiğini sor.",
+ "cost": "Ek süre ve tekrar gönderim",
+ "value": "Alıcının inceleme süresini hesapla. Hafta sonuna denk gelen bir teslimde bağlantının ne zaman kapanacağını kontrol et. Süre uzatma veya yeni bir bağlantıyla tekrar gönderme bedelini ve ek indirmelerin fiyatını öğren.",
+ "seller": "Örnek klasörde bir dosyayı yenilediğimde paylaşım adresi ve son erişim tarihi aynı kalıyor mu?",
+ "question": "Teslim edilen dosyanın indirildiğini nasıl takip edebilirim?",
+ "answer": "Deneme paketinden bir dosya seçip indir. Gönderim raporunda bağlantının açılmasıyla indirme işleminin hangi ifadelerle gösterildiğini karşılaştır. Raporun dosya bazında bilgi verip vermediğini kontrol et.",
+ "check1": "Alt klasörleri tekrar açtım.",
+ "check2": "Alıcı görünümünü hesap açmadan denedim.",
+ "check3": "Gönderim kotalarını ayırdım."
+}

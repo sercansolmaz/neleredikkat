@@ -1,0 +1,14 @@
+{
+ "focus": "Fermuar açıklığı ve köşe koruması",
+ "trial": "Dizüstü bilgisayar kılıfı seçimine bilgisayarı kapalı durumdayken ölçerek başla. En, derinlik ve kalınlığı menteşeyle ayakların en dış noktalarından al. Cihazda sürekli duran sert bir kabuk varsa onu çıkarmadan ölç. Kılıfın dolgu ve iç dikişler arasında kalan ölçülerini iste. Açık fermuarın iki uçta bıraktığı daralmayı kontrol et.",
+ "scenario": "Her gün sırt çantası içinde taşıyacaksan kılıfın dolu hâlini çantanın bilgisayar bölmesine yerleştirmeyi dene. Tek başına elde taşıyorsan tutma sapına ve aksesuar cebine bak. Adaptörle kalemler yerindeyken iç yüzeyde bilgisayara doğru belirgin bir çıkıntı oluşup oluşmadığını incele.",
+ "mistake": "Ekran köşegeni aynı olan iki dizüstünün kasası farklı olabilir. Özellikle yuvarlak köşeli kılıflarda net açıklığın cihaz köşelerine nasıl oturduğunu gör. Model listesinde farklı üretim yıllarının ayrıldığı yerleri kontrol et. Kapanırken fermuarı germek gerekiyorsa komşu boyu dene.",
+ "cost": "Adaptör gözü ve ikinci çanta",
+ "value": "Şarj cihazının ayrı bir kese gerektirip gerektirmediğini belirle. İnce bir kılıfla aksesuar kesesinin bedelini bölmeli tek modelle karşılaştır. İç astarın bakım etiketini ve sap için sunulan onarım hizmetini öğren.",
+ "seller": "Bu modelin iç dikişten dikişe ölçüsünü ve fermuar tamamen açıldığında girişte kalan net eni paylaşabilir misiniz?",
+ "question": "Bol bir kılıfta cihazın hareketini nasıl tahmin edebilirim?",
+ "answer": "Aynı ölçülerde bir karton maketi kılıfa yerleştir. Her iki yanında ve üstünde kalan boşluğu ölçüp iç sabitleme bandının konumunu incele.",
+ "check1": "Kasayı kabukla birlikte ölçtüm.",
+ "check2": "Fermuar açıklığını karşılaştırdım.",
+ "check3": "Adaptör cebinin içini inceledim."
+}

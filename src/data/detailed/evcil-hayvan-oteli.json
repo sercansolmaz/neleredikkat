@@ -1,0 +1,14 @@
+{
+ "focus": "Günlük bakım planı ve konaklama boyunca iletişim",
+ "trial": "Evcil hayvan oteli seçmeden önce hayvanının olağan bir gününü saatleriyle yaz. Beslenme, dinlenme ve hareket düzenini tesis sorumlusuyla paylaş. Bir ziyaret randevusunda gerçekten kalacağı alanı gör. Bakım veren kişinin hangi saatlerde bulunduğunu ve gece kimin sorumlu olduğunu öğren. Özel ihtiyaçları veterinerinle görüş.",
+ "scenario": "Başka hayvanlarla yakınlıktan hoşlanmayan bir hayvan için ayrı alan ve bireysel zaman seçeneklerini sor. Birden fazla evcil hayvanla seyahat hazırlığı yapıyorsan aynı yerde kalabilme ve gerektiğinde ayrı konaklama koşullarını karşılaştır. Her birinin kişisel eşyalarının ve öğünlerinin nasıl ayırt edildiğini incele.",
+ "mistake": "Sosyal medyada görünen oyun saatlerini bütün günün özeti sayma. Dinlenme alanlarını ve tesisin örnek günlük kayıt formunu iste. Kabul belgelerini, veteriner desteği planını ve sana ulaşılamadığında kimin aranacağını teslimden önce netleştir.",
+ "cost": "Teslim saatleri ve ek bakım",
+ "value": "Girişle çıkış saatinin kaç günlük ücrete karşılık geldiğini örnek tarihlerle sor. Kendi mamasını götürme, özel bakım, transfer ve geç teslim ücretlerini ayır. Tatil dönüşünün gecikmesi halinde ek gece bulunabilirliğini öğren.",
+ "seller": "Konaklama boyunca hangi sıklıkta bilgi vereceksiniz ve olağan düzeninde bir değişiklik fark edilirse kiminle iletişim kurulacak?",
+ "question": "İlk konaklamadan önce kısa ziyaret ne sağlar?",
+ "answer": "Teslim sırasında karşılaşacağın kişileri tanır, eşyaların nasıl kayıt altına alındığını görürsün. Tesise alışma için önerilen programı veterinerin ve bakım sorumlusuyla değerlendir.",
+ "check1": "Kalacağı alanı ziyaret ettim.",
+ "check2": "Günlük programını paylaştım.",
+ "check3": "Gece sorumlusunu öğrendim."
+}

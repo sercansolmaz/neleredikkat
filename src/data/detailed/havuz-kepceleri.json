@@ -1,0 +1,14 @@
+{
+ "focus": "File biçimi ve teleskopik sap bağlantısı",
+ "trial": "Havuz kepçeleri için karşılaştırmaya havuzun en uzak köşesine olan mesafeyi ve mevcut sapın ucunu ölçerek başla. Bağlantının iç çapını, kilit deliklerinin yerini ve uç parçasının şeklini fotoğraflayıp satıcıya ilet. File çerçevesinin en geniş noktasını basamakların arasındaki boşlukla karşılaştır.",
+ "scenario": "Su yüzeyinde biriken küçük çiçekleri toplamak istiyorsan sığ bir filenin göz aralığını cetvel yanında gör. Ağaçlardan dökülen iri yapraklar dipte birikiyorsa derin torbalı örneğin dolduğunda boşaltılma biçimini izle. Kavisli köşelerde ön dudağın biçimini havuzunun köşe çizgisiyle karşılaştır.",
+ "mistake": "Uzun saplı görünen fotoğrafın bütün takımı gösterdiğini düşünme. Başlık tek başına satılabilir. Saplı paketlerde de kapalı boyla açılmış boyu ayır. Sap uzadığında başlığın bağlantı noktasında ne kadar oynadığını gösteren kısa bir video iste.",
+ "cost": "File değişimi ve adaptör bedeli",
+ "value": "Çerçeveden bağımsız file değişimi sunuluyorsa uyumlu parçanın kodunu ve fiyatını öğren. Elindeki sapı korumak için gereken adaptörün maliyetini komple bir setle karşılaştır. Kargoda uzun sap için ek ücret olup olmadığını sor.",
+ "seller": "Başlığın bağlantı ucunu ve kilit düğmeleri arasındaki mesafeyi yakından gösterebilir misiniz?",
+ "question": "Kepçeyi dar bir dolapta nasıl saklayacağımı önceden anlayabilir miyim?",
+ "answer": "Başlık çıkarıldığında sapın en kısa boyunu ölçtür. Çerçevenin askı deliğini ve torbanın aşağıya doğru kapladığı alanı dolabındaki kullanılabilir yükseklikle karşılaştır.",
+ "check1": "Sapın bağlantısını fotoğrafladım.",
+ "check2": "File gözlerini ölçekle inceledim.",
+ "check3": "Paketin başlık içeriğini doğruladım."
+}

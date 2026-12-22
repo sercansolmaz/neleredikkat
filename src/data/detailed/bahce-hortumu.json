@@ -1,0 +1,14 @@
+{
+ "focus": "Musluktan en uzak saksıya gerçek güzergâh",
+ "trial": "Bahçe hortumu için mesafeyi kuş uçuşu ölçmek yerine musluktan başlayıp bahçede kullanacağın yolu bir iple takip et. Çiçek tarhlarının dışından geç, köşeleri dön ve en uzaktaki saksının arkasına ulaş. Son noktada elini rahatça hareket ettirecek payı da ölçüye ekle.",
+ "scenario": "Dar bir balkonda kullanacaksan hortumu kaldıracağın kancanın yanında kalan alanı ve ıslakken taşıma kolaylığını düşün. Büyük bir bahçede makarayı hareket ettireceksen tekerlekler arasındaki genişliği kapı eşiğiyle karşılaştır. Sabit makarada ise muslukla makara arasındaki kısa bağlantıyı hesaba kat.",
+ "mistake": "Makarada yazan azami uzunluğun her çaptaki hortum için geçerli olduğunu varsayma. Üreticinin kapasite satırında belirtilen çapı bul. Elindeki hortumun dış çapıyla bu bilgiyi eşleştirip satıcıdan uyum teyidi al.",
+ "cost": "Uçlar ve makara bağlantısı",
+ "value": "Seçilen pakette musluk adaptörü, hortum uçları ve püskürtme başlığının hangileri bulunduğunu kontrol et. Mevcut bağlantıların uyduğu bir hortumla tam takım almak arasındaki farkı hesapla. Kısa ara hortumu ayrıca fiyatlandır.",
+ "seller": "Bu hortum çapında makaranın alabileceği uzunluk nedir ve musluğa giden bağlantı parçası kutudan çıkıyor mu?",
+ "question": "Uzatılabilir hortumlarda hangi boyu esas almalıyım?",
+ "answer": "Üreticinin kapalı uzunlukla çalışma uzunluğunu hangi koşullarda ölçtüğünü incele. Kendi bahçendeki mesafeye erişim konusunda tereddüt varsa aynı ürünün deneme örneğini görmek iste.",
+ "check1": "Sulama yolunu iple ölçtüm.",
+ "check2": "Makara kapasitesini çapla eşleştirdim.",
+ "check3": "Musluk adaptörünün uyumunu sordum."
+}

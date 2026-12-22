@@ -1,0 +1,14 @@
+{
+ "focus": "Çalacağın eserlerin ses aralığı ve değiştirme kolları",
+ "trial": "Arpları karşılaştırmaya çalışmak istediğin birkaç parçanın notalarını öğretmeninle inceleyerek başla. En kalın ve en ince sesi işaretleyip aday arpın tel çizelgesinde bul. Ardından eser içinde değiştirmen gereken seslerin hangi tellerde olduğunu ve o tellerde kol bulunup bulunmadığını kontrol et.",
+ "scenario": "Derslere her hafta kendi çalgınla gidiyorsan kılıflı ağırlığı kadar merdivende taşıyabileceğin gövde boyu da önemli. Evde sabit bir çalışma köşen varsa kendi taburenle oturup en uzak tellere erişimini ve çalgının sana göre hangi yükseklikte durduğunu öğretmeninle değerlendir.",
+ "mistake": "İki arpın tel sayısı eşit diye aynı notadan başlayacaklarını düşünme. İlk ve son telin notasını oktav bilgisiyle iste. Kayıt dinlerken aynı ezginin hem pes hem tiz bölümünden bir örnek talep et.",
+ "cost": "Yedek tel ve taşıma kılıfı",
+ "value": "Üreticinin tel tablosundan farklı bölgeleri temsil eden birkaç tel seçerek yerel tedarik sürelerini araştır. Sert taşıma kutusuyla omuz askılı yumuşak kılıfın fiyatını ayrı al ve ulaşım biçimine göre hesapla.",
+ "seller": "Bu çalgıda hangi tellerde değiştirme kolu bulunuyor ve kutuya modele özel akort anahtarı dahil mi?",
+ "question": "İlk arpımı kiralayarak seçebilir miyim?",
+ "answer": "Kiralama sunan atölyeden ders dönemine uygun bir teklif iste. Satın almaya geçersen önceki ödemelerin ne kadarının düşüleceğini ve tel yenileme giderinin kime ait olduğunu öğren.",
+ "check1": "Notaları tel çizelgesinde buldum.",
+ "check2": "Çalışma taburemi denemeye götürdüm.",
+ "check3": "Yedek tel tedarikini sordum."
+}

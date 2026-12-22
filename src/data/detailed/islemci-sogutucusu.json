@@ -1,0 +1,14 @@
+{
+ "focus": "Belleklerin üzerinde kalan fan yüksekliği",
+ "trial": "İşlemci soğutucusu için kasanın desteklediği en yüksek kule ölçüsünü bul. Soğutucunun teknik çizimindeki toplam yüksekliğin fanı içerip içermediğini kontrol et. Bellek modüllerinin kendi soğutucu kapaklarıyla birlikte yüksekliğini anakarttaki ilgili yuva konumuyla eşleştir. Üreticinin uyumluluk listesinde tam anakart kodunu ara.",
+ "scenario": "Ses kaydı yapılan bir odada bilgisayar kullanıyorsan olağan iş yükünde duyulan fan sesini karşılaştırmak isteyebilirsin. Uzun video çıktıları alıyorsan birkaç dakikalık örnek yerine aynı işlemciyle uzun süre çalıştırılmış bir incelemeye bak. Testlerde kullanılan kasa ve ortam koşullarını yan yana yaz.",
+ "mistake": "Belleğe yer açmak için ön fanın yukarı alınabildiğini görüp yan kapağın kapanacağını varsayma. Üreticinin desteklediği bu konumda toplam yüksekliğin nasıl değiştiğini öğren ve kasanın sınırıyla tekrar karşılaştır.",
+ "cost": "Soket kiti ve ilave fan",
+ "value": "Eski stok bir soğutucuda anakartına uygun bağlantı kiti ayrıca gönderilebilir. Kutu sürümünü teyit et. Ek kitin fiyatıyla teslim süresini, tüm parçaların hazır geldiği sürümle karşılaştır.",
+ "seller": "Göndereceğiniz kutunun üzerinde benim işlemci soketim yazıyor mu ve bu bellek yüksekliği için toplam ölçü nedir?",
+ "question": "Aynı işlemciyle yapılan iki ses testi doğrudan karşılaştırılabilir mi?",
+ "answer": "Mikrofon mesafesi, fan ayarı ve ortam sesi farklıysa sonuçlar yanıltabilir. İki adayı aynı düzende karşılaştıran ve ölçüm koşullarını açıklayan bir inceleme ara.",
+ "check1": "Soket kitini kutuda doğruladım.",
+ "check2": "Bellek yüksekliğini çizimle eşleştirdim.",
+ "check3": "Kasa kapağına kalan payı hesapladım."
+}

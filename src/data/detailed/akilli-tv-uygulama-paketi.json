@@ -1,0 +1,14 @@
+{
+ "focus": "Televizyonun uygulama mağazasında gerçek uyumluluk",
+ "trial": "Akıllı TV uygulama paketi için ödeme yapmadan önce televizyonun ayarlar bölümünde model kodunu ve yazılım sürümünü bul. Kendi televizyonunun uygulama mağazasında paketteki hizmetleri tek tek ara. Her uygulamanın açılıp oturum ekranına kadar ilerlediğini kontrol et. Telefon mağazasında görünmesini yeterli sayma.",
+ "scenario": "Çocukların da kullandığı salondaki televizyonda profiller arasında geçişi ve ebeveyn ayarlarını incele. Farklı odalarda aynı anda film ve spor yayını açmayı planlıyorsan kayıtlı cihaz sınırıyla eşzamanlı izleme hakkını ayrı ayrı öğren. Hakların içerik türüne göre farklılaşıp farklılaşmadığını sor.",
+ "mistake": "Ana ekranda tek arama yapabilmeyi tüm sonuçların aboneliğe dahil olduğu şeklinde yorumlama. İzlemek istediğin birkaç yapımın ayrıntı sayfasına girip kiralama, satın alma veya başka bir hizmete geçiş gerekip gerekmediğine bak.",
+ "cost": "Yenileme fiyatı ve ek yayınlar",
+ "value": "İlk ay indirimini normal yenileme bedelinden ayır. Zaten başka bir üyelik üzerinden izlediğin kanalları işaretle. Paket için ödeyeceğin farkı gerçekten yeni erişeceğin yayınlarla karşılaştır. Gerekiyorsa harici oynatıcıyı toplam maliyete ekle.",
+ "seller": "Bu televizyon modelinde hangi görüntü seçenekleri ve altyazı ayarları doğrudan kumandayla kullanılabiliyor?",
+ "question": "Aboneliği nereden yöneteceğimi nasıl öğrenebilirim?",
+ "answer": "Ödeme öncesinde tahsilatı uygulama mağazasının mı yoksa yayın sağlayıcısının mı yapacağını kontrol et. Hesap ekranında yenileme tarihini ve üyelik yönetimi bölümünü bul.",
+ "check1": "Model kodumla uygulamaları aradım.",
+ "check2": "İstediğim yayınların kapsamını doğruladım.",
+ "check3": "Aynı anda izleme sınırını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Katlı uzunluk ve toplu taşımada taşınan ağırlık",
+ "trial": "Baston bebek arabası için bagajın yalnızca hacmine bakma. Arka kapağın girişini, tekerlek yuvaları arasındaki açıklığı ve bagajın çapraz uzunluğunu ölç. Teşhir modelini görevliye boş halde katlatıp ön tekerleğin ucundan tutma sapına kadar olan mesafeyi ölç. Katlı kilit ve taşıma kolunun konumunu incele.",
+ "scenario": "Otobüs aktarmasında sık taşıyacaksan boş arabayı kaldırdığında hangi tarafta dengelediğini ve tekerleklerin giysine temasını dene. Uzun yürüyüşlerde kullanacaksan boş modelle sap yüksekliğini, adım atarken arka kısma kalan mesafeyi ve sepet erişimini değerlendir. Üreticinin yaş ve ağırlık sınırlarını kılavuzdan doğrula.",
+ "mistake": "Katalogdaki hafiflik değerinin tam donanımlı ürünü anlattığını varsayma. Tente ve diğer takılı aksesuarlarla ağırlığı sor. Sırtlık farklı konumlardayken sepetin ne kadarının kullanılabildiğini mağazadaki boş örnekte gör.",
+ "cost": "Taşıma kılıfı ve yedek tekerlek",
+ "value": "Seyahatte kullanacağın kılıfın tekerlekler dahil bütün arabayı aldığını kontrol et. Ulaşım firmasının güncel kabul koşullarını incele. Yetkili servisten yedek tekerlek ve kumaş bölümlerin fiyatıyla teslim süresini öğren.",
+ "seller": "Günlük kullanımda takılı kalan parçalarla katlı ölçü ve toplam taşıma ağırlığı nedir?",
+ "question": "İki kişi dönüşümlü kullanacaksa neye bakmalıyız?",
+ "answer": "Her ikiniz de boş arabayı aynı güzergâhta itin. Kollarınızı rahat bıraktığınızda saplara erişimi ve dönüşlerde ayaklarınızın tekerleklere mesafesini karşılaştırın.",
+ "check1": "Bagaj girişini çapraz ölçtüm.",
+ "check2": "Boş arabayı katlı taşıdım.",
+ "check3": "Kullanım sınırlarını kılavuzdan okudum."
+}

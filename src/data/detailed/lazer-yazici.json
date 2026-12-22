@@ -1,0 +1,14 @@
+{
+ "focus": "Toner ve görüntüleme tamburunun toplam gideri",
+ "trial": "Son ay bastığın işlerden küçük bir dosya hazırla. Arasına ince çizgili bir tablo, koyu zeminli bir sayfa ve küçük puntolu bir metin koy. İki adayda aynı kağıtla ve aynı çift taraf ayarıyla örnek baskı iste. Sayfanın arkasındaki yazı yönünü ve tablodaki en ince çizgiyi kontrol et.",
+ "scenario": "Sık sık tek sayfalık kargo etiketi basıyorsan bekleme durumundan ilk çıktıya kadar geçen süre dikkatini çekebilir. Arka arkaya uzun ders notları çıkarıyorsan kağıt çekmecesini kaç kez dolduracağın ve otomatik çift taraflı baskı daha önemli olabilir. Tarama da gerekiyorsa çok işlevli modelin belge besleyicisini kendi belgelerinle ayrıca değerlendir.",
+ "mistake": "Çift taraflı baskı yazan her cihaz kağıdı kendisi çevirmez. Kılavuzda işlemin elle yapılacağı belirtilmişse uzun belgelerin ortasında desteyi yeniden yerleştirmen gerekir.",
+ "cost": "Toner ve ayrı satılan tambur",
+ "value": "Başlangıç tonerinin verimini yedek tonerinkinden ayrı kaydet. Yedek toner fiyatını üreticinin bildirdiği sayfa verimine böl. Tambur bağımsız bir parçaysa onun fiyatını da kendi verimine bölüp iki sonucu topla. Tambur kartuşa dahilse aynı kalemi yeniden ekleme. Elde ettiğin tahmini maliyeti örnek baskılarının yoğunluğunu düşünerek yorumla.",
+ "seller": "Kutudan çıkan toner ile tam kapasiteli yedeğin kodlarını ve tamburun ayrı satılıp satılmadığını yazabilir misiniz?",
+ "question": "Evde az baskı yapıyorsam yüksek kapasiteli toner almam gerekir mi?",
+ "answer": "Önce elindeki başlangıç tonerinin baskı düzeninde ne kadar süre yeteceğini tahmin et. Büyük kartuşun sayfa maliyeti düşük olsa bile yazıcıyı kullanacağın süre içinde o kadar çıktı almayacaksan peşin ödediğin farkı geri kazanamayabilirsin.",
+ "check1": "Kendi tablomla çift taraflı örnek baskı aldım.",
+ "check2": "Başlangıç toneri ile yedek kartuşun verimini ayrı yazdım.",
+ "check3": "Tambur maliyetini yalnız ayrı değişiyorsa hesaba kattım."
+}

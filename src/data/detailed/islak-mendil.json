@@ -1,0 +1,14 @@
+{
+ "focus": "Tek çekişte çıkan yaprak sayısı",
+ "trial": "Daha önce kullandığın paketten tek elle bir yaprak alırken arkasından kaç tane daha geldiğine dikkat et. Yeni paketi açmadan karşılaştırmak için satıcıdan kapağın açık halini ve yaprakların katlanma biçimini gösteren bir görüntü iste. Yaprak boyutunun ambalaj ölçüsünden ayrı verildiğini kontrol et.",
+ "scenario": "Çantanda taşıyacağın küçük bir pakette kapağın kendiliğinden açılmaması ve paketin cebine rahat sığması öne çıkar. Evde sürekli aynı yerde duran büyük bir pakette ise son yapraklara yaklaşınca paketi diğer elinle tutman gerekip gerekmediği daha belirleyici olabilir. Sert kapak ile yapışkan şeridi bu kullanım farkına göre değerlendir.",
+ "mistake": "Aynı serinin farklı çeşitlerinde yalnızca paket rengi değişiyor sanmak kolaydır. Parfüm ve içerik tercihin varsa seçtiğin çeşidin kendi arka etiketini görmeden çoklu paket alma.",
+ "cost": "Kullanılmadan kuruyan yaprakların payı",
+ "value": "Yaprak başına fiyatı hesaplarken paketin sonunda kuruduğu için ayırdığın mendilleri toplamdan çıkar. Büyük paketi uzun süre açık tutuyorsan küçük paketlerin ayrı ayrı kapatılabilmesi daha değerli olabilir. Yeni bir doku deniyorsan ilk alışverişte tek paketle başlamak israfı azaltır.",
+ "seller": "Bu çeşidin tek yaprak ölçüsünü ve çoklu paketteki her paketin kendi kapağı olup olmadığını gösterebilir misiniz?",
+ "question": "Kalınlık bilgisi yoksa ürünleri nasıl kıyaslayabilirim?",
+ "answer": "Aynı kullanım amacı için satılan iki üründen küçük birer paket seç. Alıştığın bir işte kaç yaprak kullandığını ve mendilin katlandığında kolayca ayrılıp ayrılmadığını karşılaştır. Paket ağırlığı tek başına kumaş kalınlığını anlatmaz, içindeki sıvı da tartıya dahildir.",
+ "check1": "Tek mendilin açık ölçüsünü paket ölçüsünden ayırdım.",
+ "check2": "Seçtiğim çeşidin içerik listesini okudum.",
+ "check3": "Bir kullanımda harcadığım yaprak sayısını karşılaştırdım."
+}

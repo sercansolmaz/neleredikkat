@@ -1,0 +1,14 @@
+{
+ "focus": "Vana üzerindeki kodla bobin etiketinin eşleşmesi",
+ "trial": "Tesisat için yedek bobinler ararken servis formunda geçen vana gövdesi koduyla bobinin kendi parça numarasını ayrı sütunlara yaz. Yetkili servisten mevcut parçanın etiket bilgilerini iste. Satıcının teklifinde bu iki koddan hangisine atıf yapıldığını yazılı olarak netleştir.",
+ "scenario": "İşletmede aynı görünümde çok sayıda vana bulunuyorsa her birinin bakım kaydını ayrı tutmak yanlış yedek siparişini önlemeye yardımcı olur. Tek seferlik bir onarımda ise önce servisin arızayı hangi parçada tespit ettiğini ve teklifinin malzemeyi içerip içermediğini öğren.",
+ "mistake": "İlandaki fotoğrafta soket görünmesini bağlantı parçasının da gönderileceği şeklinde yorumlama. Kutu içeriğinde yalnızca bobin mi, soketli takım mı yoksa vana grubunun tamamı mı yer alıyor sor. Teknik uyumu tesisatı bilen uzmana doğrulat.",
+ "cost": "Servis ziyareti ve özel sipariş",
+ "value": "Muadil önerildiyse üreticinin uyumluluk belgesini servise ilet. Parça hemen bulunamıyorsa ikinci ziyaretin ücretini öğren. Stokta olduğu söylenen seçeneğin sevk tarihini tam ürün koduyla teyit et.",
+ "seller": "Teklif ettiğiniz stok kodunun üretici kataloğunda hangi vana serileri için listelendiğini ve pakete dahil aksesuarları gösterebilir misiniz?",
+ "question": "Eski kodun yerini başka bir kod almışsa ne istemeliyim?",
+ "answer": "Üreticinin eski ve yeni kodu birlikte gösteren değişim kaydını talep et. Ek bir bağlantı parçası gerekiyorsa servisin bunu teklifine dahil etmesini iste.",
+ "check1": "Gövde ve bobin kodlarını ayırdım.",
+ "check2": "Uzmandan teknik uygunluk teyidi aldım.",
+ "check3": "Soketin teklif kapsamını öğrendim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Tarifte kullanılan miktar ve kavanoz boyu",
+ "trial": "Salça alırken sık yaptığın bir yemeğin tarifini düşün. Domates, biber veya karışık salçadan hangisini ne kadar kullandığını not et. Kavanozun içindekiler listesinde ürün türünü, tuz bilgisini ve varsa acılık açıklamasını bul. Aynı ailedeki ürünleri karşılaştırmak için etiketlerde aynı miktara karşılık gelen değerleri oku.",
+ "scenario": "Kahvaltılık karışımlarda belirgin bir biber tadı arıyorsan küçük bir kavanozla başlayıp kendi tarifindeki sonucu not edebilirsin. Kalabalık sofralara düzenli yemek hazırlıyorsan en son açtığın kavanozun ne kadar sürede bittiğini hesapla. Yeni ürünün açıldıktan sonraki saklama açıklamalarını incele.",
+ "mistake": "Koyu renkten yola çıkarak kıvamı veya tarifte kullanacağın miktarı tahmin etme. Üreticinin verdiği kuru madde bilgisini karşılaştıracaksan iki etiketin de aynı ölçüm tanımını kullandığını doğrula. Bir kaşığın gram karşılığını kendi mutfağında ölç.",
+ "cost": "Tarif başına ürün bedeli",
+ "value": "Kavanoz fiyatını net miktara bölüp bir yemekte kullandığın gramla çarp. İki farklı salçayı aynı tarifte farklı miktarlarda kullanıyorsan hesabı her biri için tekrarla. Kargoyla alımda paketleme bedelini ekle.",
+ "seller": "Bu partinin içerik listesini, net ağırlığını ve açıldıktan sonraki saklama bilgilerinin yer aldığı etiketi paylaşabilir misiniz?",
+ "question": "Karışık salçada hangi ayrıntıyı sormalıyım?",
+ "answer": "Karışımda hangi biber türünün kullanıldığını ve üreticinin domatesle biber oranını açıklayıp açıklamadığını öğren. Tarifindeki diğer baharatlarla düşündüğünde istediğin lezzeti küçük bir örnekte değerlendir.",
+ "check1": "Salça türlerini ayrı karşılaştırdım.",
+ "check2": "Tarifimdeki kaşığı tarttım.",
+ "check3": "Yemek başına bedeli hesapladım."
+}

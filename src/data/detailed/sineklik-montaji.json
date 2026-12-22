@@ -1,0 +1,14 @@
+{
+ "focus": "Kanat hareketi ve pencere başına iş listesi",
+ "trial": "Sineklik montajı için teklif isterken her pencereye kısa bir ad ver. İçeriden bakıldığında kolun hangi tarafta olduğunu, kanadın açıldığı yönü ve dışarıda panjur bulunup bulunmadığını not et. Keşif sırasında ustadan önerilen profilin konumunu pencere üzerinde göstermesini ve son ölçüleri kendisinin almasını iste.",
+ "scenario": "Sık balkona çıkılan bir kapıda alt profilin geçişte nasıl durduğunu ve kulpun iki taraftan erişilebilirliğini incele. Temizlik için seyrek açılan dar bir pencere önünde ise tüm çerçeveyi çıkarmak gerektiğinde bunu kimin yapacağını ve servis ihtiyacını öğren.",
+ "mistake": "Sadece toplam metrekareyi sorarak iki teklifi eşit kabul etme. Küçük pencerelerde asgari işçilik tutarı, büyük açıklıklarda farklı profil seçimi devreye girebilir. Her açıklığın sistem türüyle fiyatını ayrı yazdır.",
+ "cost": "Eski çerçevenin alınması ve tül değişimi",
+ "value": "Mevcut sinekliklerin sökülmesi ve taşınmasının bedele dahil olup olmadığını sor. İleride yalnızca tülün yenilenebildiği bir sistem seçiyorsan değişim için atölyeye götürme veya yerinde servis ücretini öğren.",
+ "seller": "Panjur ve pencere kolu hareketini montajdan sonra birlikte kontrol edip her pencerenin sistem tipini teslim formuna yazabilir misiniz?",
+ "question": "Tül rengini küçük numuneyle nasıl değerlendiririm?",
+ "answer": "Numuneyi aynı pencerede hem açık hem koyu bir arka plan önünde incele. İçeriden dışarı bakarken görüşteki farkı ve odanın kendi ışığını gözlemle.",
+ "check1": "Pencerelerin açılış yönünü kaydettim.",
+ "check2": "Panjur boşluğunu ustaya gösterdim.",
+ "check3": "Tül yenileme bedelini öğrendim."
+}

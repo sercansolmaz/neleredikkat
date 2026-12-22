@@ -1,0 +1,14 @@
+{
+ "focus": "Kulplarla dış ölçü ve tarifin kapladığı alan",
+ "trial": "Cam fırın kabı seçerken soğuk fırındaki rafın kullanılabilir enini ve derinliğini ölç. Arka duvardaki çıkıntıları ve kapağın iç yüzünü hesaba kat. Üreticinin istediği boşlukları kullanım kılavuzundan öğren. Kabın kulp uçlarını da gösteren bir kâğıt şablonu rafta deneyerek yerleşimi gör.",
+ "scenario": "Kat kat lazanya hazırlıyorsan kullandığın makarna yapraklarının tabanda nasıl yan yana geleceğini düşün. İç köşeleri yuvarlatılmış modellerde net taban ölçüsünü iste. Fırın tatlısını aynı kapta masaya getireceksen kabın altına koyduğun servis altlığının boyuna ve kaşığın köşelere erişimine bak.",
+ "mistake": "Saklama kapağının da cam gövdeyle aynı koşullarda kullanılabildiğini varsayma. Gövde ve kapak üzerindeki işaretleri kendi ambalajlarından ayrı ayrı oku. Üreticinin fırın türü ve sıcaklık değişimiyle ilgili kısıtlamalarını tarifindeki adımlarla karşılaştır.",
+ "cost": "Kapak ve setin kullanılabilir boyları",
+ "value": "Çoklu takımda her boy için hazırlayacağın bir yemek belirle. Kullanmayacağın boyları çıkarıp tek kapla kapak bedelini hesapla. Ayrı satılan kapaklarda seri kodunu ve kenarın biçimini seçtiğin gövdeyle eşleştir.",
+ "seller": "Kabın iç tabanını, üst ağız genişliğini ve kulptan kulpa toplam boyunu ayrı ölçülerle gönderebilir misiniz?",
+ "question": "Aynı hacimdeki iki kapta kek harcı aynı yükseklikte olur mu?",
+ "answer": "Taban genişliğiyle duvar eğimi harcın yayılacağı alanı değiştirir. Tarifin önerdiği kalıbın iç ölçülerini aday kapların iç ölçüleriyle karşılaştır.",
+ "check1": "Fırın rafını ölçtüm.",
+ "check2": "Kulpları şablona ekledim.",
+ "check3": "Kapak işaretlerini ayrıca okudum."
+}

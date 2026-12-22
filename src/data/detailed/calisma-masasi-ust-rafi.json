@@ -1,0 +1,14 @@
+{
+ "focus": "Kelepçe payı ve ekran arkasında kalan derinlik",
+ "trial": "Çalışma masası üst rafı için tablanın kalınlığını ölçtükten sonra altına da bak. Arka kenardan ilk metal desteğe kadar boş şeridi ölç. Kelepçenin üst ve alt parçalarının çizimini iste. Masanın kıvrımlı kenarı veya kablo kanalıyla çakışma olup olmadığını üreticinin uyum bilgisiyle kontrol et.",
+ "scenario": "Ekranı rafın üzerine koymayı düşünüyorsan monitör ayağının bastığı alanı kâğıda çıkar. Raf derinliğine sığdığını ve üreticinin bu kullanımı desteklediğini doğrula. Rafı ekranın üstünde kitap saklamak için istiyorsan ekranı en yüksek konuma aldığında kalan erişimi ölç.",
+ "mistake": "Fotoğraftaki rafın dış genişliğini altına sığacak klavye genişliği sanma. Taşıyıcıların arasındaki net boşluğu öğren. Klavyeyi içeri iterken kablonun veya ses düğmesinin üst kenara değip değmeyeceğini düşün.",
+ "cost": "Uyumlu bağlantı ve ek modül",
+ "value": "Seçtiğin rafın tabla bağlantılarıyla birlikte fiyatını al. Modüler bir seride kulaklık askısı veya küçük çekmece sonradan takılacaksa bağlantı noktalarının aynı anda kullanılıp kullanılamadığını öğren. Gerekmeyen parçaları paketten çıkararak fiyat iste.",
+ "seller": "Rafın altındaki net yükseklik, iki ayak arasındaki mesafe ve kelepçe için gereken düz yüzey ne kadar?",
+ "question": "Arka kenarı duvara dayalı masada neyi hesaba katmalıyım?",
+ "answer": "Bağlantı parçasının tabladan arkaya taşan bölümünü ve kabloların geçtiği boşluğu ölç. Masayı öne çekmek gerekirse oturma alanına kalan mesafeyi yeniden değerlendir.",
+ "check1": "Tabla altındaki desteği ölçtüm.",
+ "check2": "Klavye açıklığını doğruladım.",
+ "check3": "Duvar payını plana ekledim."
+}

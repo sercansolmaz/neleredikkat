@@ -1,0 +1,14 @@
+{
+ "focus": "Kenar dolgusu çıktıktan sonra kalan iç alan",
+ "trial": "Küçük hayvan yatakları için ilanlarda çoğu zaman dıştan dışa ölçü öne çıkar. Satıcıdan yükseltilmiş kenarların arasında kalan düz bölümün enini ve boyunu iste. Evcil hayvanının kendi seçtiği dinlenme yerini kullandığı sırada gözleyerek alıştığı duruşa ne kadar yer gerektiğini belirle.",
+ "scenario": "Dinlenirken boylu boyunca uzanan bir hayvan için iç uzunluk seçimde ağır basabilir. Kapalı bir alana çekilmeyi tercih eden bir hayvanda ise giriş açıklığını ve iç tavan yüksekliğini ayrıca değerlendir. Türüne ve davranışlarına uygun malzeme konusunda veterinerinden görüş al.",
+ "mistake": "Fotoğrafta yatağı büyük gösteren küçük aksesuarları ölçek olarak kullanma. Tabanın gerçek boyutunu bir kâğıda çizip yaşam alanına yerleştir. Su kabı, yemlik ve geçiş bölümlerine kalan mesafeyi gözden geçir.",
+ "cost": "Kılıf yenileme ve kurutma",
+ "value": "Yalnızca dış kılıfın mı dolgunun da mı yıkanabildiğini öğren. Yıkama sonrasında kuruması uzun sürecek bir iç minder varsa yedek fiyatını sor. İki ayrı kılıflı setle komple ikinci yatağın giderini karşılaştır.",
+ "seller": "Dolgu dahil ürünün bakım etiketini, giriş yüksekliğini ve iç taban ölçülerini gösterebilir misiniz?",
+ "question": "Katlanır bir yatağın ölçüsü nasıl alınmalı?",
+ "answer": "Paket boyu yerine tamamen açılmış durumdaki ölçüleri iste. Kenarlar katlanınca değişen iç alanı ve tabanın altında kalan dikişleri yan görünüşten incele.",
+ "check1": "Dinlenme alanının boyunu gözledim.",
+ "check2": "İç ölçüyü dış ölçüden ayırdım.",
+ "check3": "Dolgunun bakım etiketini inceledim."
+}

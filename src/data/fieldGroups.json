@@ -1,0 +1,130 @@
+{
+ "Beyaz eşya": {
+  "scenario": "Dar bir mutfakta kapak hareketi, toplu alışveriş yapan bir evde ise aynı anda yerleştirebildiğin yük belirleyici olur. Büyük gövdeden yararlanamıyorsan bir alt boyu da ölç.",
+  "seller": "Teslimat ekibi ürünü hangi noktaya bırakıyor ve yerleştirme fiyata dahil mi?"
+ },
+ "Kahve": {
+  "scenario": "Sabah tek fincan hazırlarken ilk fincana kadar geçen süreyi tut. Kalabalık günlerde ikinci tur öncesinde hangi parçayı boşaltıp yıkamak gerektiğini ayrıca yaz. İkinci senaryo seyrekse daha büyük haznenin günlük temizlik yüküne değmeyebilir.",
+  "seller": "En sık yıkanan parça tek başına sipariş edilebiliyor mu?"
+ },
+ "Veri": {
+  "scenario": "Bağlantının her iki ucunu da yaz. Evdeki ve işteki cihazların bağlantıları farklıysa aradaki parçayı da denemeye kat. Yalnızca seyrek yaptığın bir aktarım hızlanıyorsa daha yüksek hız için ödeyeceğin farkı dakika başına hesapla.",
+  "seller": "Kendi cihazımla hangi hız ve özellikleri kullanabileceğimi gösteren uyumluluk tablosu var mı?"
+ },
+ "Pişirme": {
+  "scenario": "En büyük porsiyon yerine geçen haftaki tipik öğünü temel al. Ön ısıtma, ikinci parti ve soğuduktan sonraki temizlik sürelerini ayrı değerlendir. Ek program yalnızca gerçekten kullandığın bir aşamayı kısaltıyorsa anlamlıdır.",
+  "seller": "Gıdaya temas eden çıkarılabilir parçanın yedeği hangi kodla satılıyor?"
+ },
+ "Telefon": {
+  "scenario": "Telefonu günlük kullandığın kılıf ve diğer aksesuarlarla beraber dene. Masada çalışan bir düzen, çantadan çıkarıp tek elle kullanırken zor gelebilir. Bir işlevi kullanmak için her seferinde kılıf çıkarmak gerekiyorsa bu adımı kararına ekle.",
+  "seller": "Telefonumun tam modelinde ve kılıf takılıyken hangi işlevler kullanılabiliyor?"
+ },
+ "Temizlik": {
+  "scenario": "Önce tek odayı bitirmek için gereken hazırlık ve toplama işlerini sırala. Küçük alanlarda sık hazne boşaltma sorun olmayabilir. Birden çok odaya geçiyorsan doldurma, kablo taşıma ve başlık değiştirme sürelerini de karşılaştır.",
+  "seller": "Kullanımdan sonra hangi parçalar ayrı kurutuluyor ve bunların yedeği var mı?"
+ },
+ "Hazırlık": {
+  "scenario": "Tek kişilik küçük karışımlarda bıçağın veya çırpıcının malzemeye erişimini öncele. Toplu hazırlık yapıyorsan art arda kaç hazne yıkadığını say. Dolapta ayrı kutu gerektiren aparatları ancak haftalık menünde yeri varsa hesaba kat.",
+  "seller": "En küçük porsiyonu hangi kapta hazırlayabilirim ve o kap paket içinde mi?"
+ },
+ "Ses": {
+  "scenario": "Bir konuşma kaydı ve çok iyi bildiğin bir parçayla iki deneme yap. İki seçeneği benzer ses düzeyine getir. Diyalogları takip etmek için sesi sürekli açman veya bir enstrümanı duymak için ayar değiştirmen gerekiyorsa bunu kaydet.",
+  "seller": "Kendi ses kaynağımla bağlantı kurmak için kutudakilere ek hangi parça gerekiyor?"
+ },
+ "Bilgisayar": {
+  "scenario": "Seçimini en sık beklediğin işlem belirlesin. Büyük bir projeyi açmayı, düzenlemeyi ve dışa aktarmayı ayrı ölç. Zaten hızlı biten aşamadaki kazanç için diğer iki aşamada darboğaz yaratacak bir bileşen seçme.",
+  "seller": "Teklifte her bileşenin tam kodu ve yükseltme için boş kalan yuvalar yazıyor mu?"
+ },
+ "Kullanılmış": {
+  "scenario": "İlan fotoğrafı yalnızca görünen durumu gösterir. Satıcının izniyle kişisel veri içermeyen örnek bir dosya ya da uygulama kullan. İşlevi gösterilemeyen bir parçanın değerini tekliften ayrı tut. Yeni eşdeğerle karşılaştırırken eksik parçaları da sepete ekle.",
+  "seller": "Yapılan işlemlerin dökümünü ve teslim edilen aksesuarları yazılı paylaşabilir misiniz?"
+ },
+ "Ev havası": {
+  "scenario": "Cihazı koyacağın noktadan oturduğun yere kadar mesafeyi ölç. Gürültüyü en yüksek kademede ve gerçekten açık bırakacağın ayarda ayrı dinle. Mevsim sonunda kapladığı depolama alanını ve tekrar kullanıma hazırlama işini de kararına ekle.",
+  "seller": "Düşük kademedeki çalışma sesi ve bakım sıklığı hangi koşullarda ölçülmüş?"
+ },
+ "Sofra": {
+  "scenario": "Dolap ve bulaşık makinesinde en dar rafı ölç. Farklı boylardan oluşan bir sette son bir ayda kullandığın parçaları işaretle. Ayrı satın alabileceğin iki parça bütün ihtiyacını karşılıyorsa set fiyatını bunların toplamıyla karşılaştır.",
+  "seller": "Kırılan veya yıpranan tek bir parça aynı ölçüde tekrar alınabiliyor mu?"
+ },
+ "Oda": {
+  "scenario": "Mobilyanın ayak izini yere kâğıt bantla çiz. Kapıyı aç, çekmeceyi sonuna kadar uzat ve ikinci bir kişiye geçecek yer bırak. Depolama kazancı geçiş yolunu daraltıyorsa daha sığ gövdeli seçeneği dene.",
+  "seller": "Paketlerin en büyük parçası hangi ölçüde geliyor ve montajı kim yapıyor?"
+ },
+ "Mobil": {
+  "scenario": "Kendi telefonun veya tabletinle bir günlük işini baştan sona dene. Uygulama bağlantısını kapatınca kullanabildiğin işlevleri ayrıca yaz. Ara sıra kullandığın bir özelliğe sürekli abonelik gerekiyorsa yıllık bedeli ayrı karşılaştır.",
+  "seller": "Kullandığım işletim sistemi sürümünde hangi işlevler ayrıca ödeme istiyor?"
+ },
+ "Masa": {
+  "scenario": "Kendi masandaki boşluğu ve elinin doğal hareketini temel al. Sık yaptığın bir işlemi önce mevcut düzeninde sonra yeni ekipmanda tekrarla. İşlemi hızlandırsa bile diğer elini sürekli meşgul eden bir ayar uzun çalışmada ters etki yaratabilir.",
+  "seller": "Özel ayarlar başka bilgisayara geçince cihaz üzerinde kalıyor mu?"
+ },
+ "Ev düzeni": {
+  "scenario": "Ürünü dolapta sakladığın konum ve elinde kullandığın konum için iki ayrı ölçü al. Islak veya dolu olduğunda izleyeceğin yolu düşün. Kolayca boşaltılamayan büyük bir hacim günlük kullanımda daha fazla iş çıkarabilir.",
+  "seller": "Kapak veya hareketli mekanizma gövdeden bağımsız değiştirilebiliyor mu?"
+ },
+ "Tekstil": {
+  "scenario": "Etiket boyunu kendi yatağın veya penceren üzerinde tekrar ölç. Yıkama talimatını evdeki programlarla eşleştir. İkinci takım almayı düşünüyorsan önce tek parçayı yıkayıp ölçü, doku ve kuruma süresini yeniden değerlendir.",
+  "seller": "Belirtilen ebat bitmiş ürüne mi ait ve bakım sonrası ölçü için ne öngörülüyor?"
+ },
+ "Işık": {
+  "scenario": "Odayı gündüz ve akşam ayrı değerlendir. Çalışma noktasına düşen ışıkla ekrandaki yansımayı aynı anda kontrol et. Mağazadaki tavan aydınlatması seçtiğin kaynağın etkisini örtebilir. Mümkünse tek başına açıkken gör.",
+  "seller": "Işık kaynağı değiştirilebiliyor mu ve önerilen parçanın kodu nedir?"
+ },
+ "Ayakkabı": {
+  "scenario": "Denemeye normalde giydiğin çorapla git. İki ayağı da ayrı değerlendir ve birkaç dakika sonra bağları yeniden ayarla. Numara büyütünce topuk hareketi artıyor ama yan baskı sürüyorsa başka bir kalıp denemek daha açıklayıcıdır.",
+  "seller": "Bu kalıbın aynı uzunlukta farklı genişlik seçeneği var mı?"
+ },
+ "Çanta": {
+  "scenario": "Hacim etiketinden önce en büyük eşyanın giriş açıklığından geçmesini dene. Ardından cepleri birlikte doldur. Bir bölüm dolunca diğeri daralıyorsa iki bölmenin kapasitesini ayrı ayrı toplama. Dolu çantayı omzunda taşıyıp sık aldığın parçaya eriş.",
+  "seller": "Verilen ölçülere kulp, teker ve dış cepler dahil mi?"
+ },
+ "Egzersiz": {
+  "scenario": "Alanı yalnızca ürünün dış çizgilerine göre ölçme. Normal hareketin sırasında ellerin ve ayakların ulaştığı sınırı işaretle. Her seferinde ağır eşya taşıman gerekiyorsa kısa seansları ne kadar sık yapacağını tekrar düşün.",
+  "seller": "Kendi boyuma göre ayarları mağazada denemem ve ayar aralığını görmem mümkün mü?"
+ },
+ "Kamp": {
+  "scenario": "Araçla gittiğin bir hafta sonuyla yürüyerek taşıdığın bir geziyi ayrı düşün. Çadır, su ve kişisel eşyalardan sonra kalan hacmi hesapla. Eşya yalnız bir etkinlikte gerekiyorsa aynı süre için kiralama seçeneğini fiyatlandır.",
+  "seller": "Taşıma ölçüsü ve ağırlığı bütün aksesuarlarla birlikte mi verilmiş?"
+ },
+ "Spor": {
+  "scenario": "Kulüpten ödünç bir örnekle alıştığın hareketi yapıp sonra aday ürüne geç. İki üründe aynı koşulu koru. İlk birkaç dakikadaki hisle seansın sonundaki kontrolü ayrı değerlendir. Set alırken tek başına yenilenen parçaların fiyatını da öğren.",
+  "seller": "Antrenmanda kullandığım örnekle bu ürünün boy ve ağırlık farkı nedir?"
+ },
+ "Görüntü": {
+  "scenario": "Kendi çekim düzenini kur. Gövdeye takılı her parçayı ve çekimden sonra dosyayı aktaracağın cihazı listele. Aynı sahneyi sabit kadrajda ve hareket halinde dene. Sonucu hem orijinal dosyada hem yayınladığın boyutta izle. Yalnızca orijinali büyütünce görülen kazanım yayın kanalında karşılığını bulmayabilir.",
+  "seller": "Tam gövde ve lens kombinasyonumla çalışan parçaların kodlarını paylaşabilir misiniz?"
+ },
+ "Enstrüman": {
+  "scenario": "Çalıştığın kısa bir ezgiyi yavaş ve normal tempoda tekrarla. İkinci denemede yalnız bir değişkeni değiştir. Mağazanın ses sistemi veya yeni teller ilk izlenimi etkileyebilir. Eve döndüğünde kullanacağın oturuş ve dinleme biçiminde tekrar denemeden farkı fiyatlandırma.",
+  "seller": "Teslimattan önce yapılan ayarları ve sonrasında ayrıca ücretlendirilen bakımı açıklayabilir misiniz?"
+ },
+ "Yayın": {
+  "scenario": "Bir dakikalık deneme kaydında önce konuş, sonra birkaç saniye sus ve olağan hareketlerini yap. Dosyayı başka bir cihazda aç. İzleyicinin duyduğu veya gördüğü sorun hangi aşamada başlıyor belirle. Sorunu mevcut bir ayarla çözebiliyorsan yeni parça satın almadan aynı denemeyi tekrarla.",
+  "seller": "Kullandığım kayıt veya yayın yazılımında hangi işlevler ek sürücü ya da lisans gerektiriyor?"
+ },
+ "Oyun": {
+  "scenario": "Aynı kullanıcı hesabı ve ekranla oyunda sık tekrarladığın sahneyi dene. Menüde sorunsuz geçiş yapmak yeterli bilgi vermez. Kayıtlı ilerlemene, çok oyunculu oturuma ve ikinci kişinin bağlanmasına kadar geçen adımları say.",
+  "seller": "Mevcut cihaz sürümümde birlikte kullanabileceğim özelliklerin listesini paylaşabilir misiniz?"
+ },
+ "Evcil hayvan": {
+  "scenario": "Hayvanının zaten tercih ettiği konumu ve günlük alışkanlığını birkaç gün gözle. Yeni eşyayı koyacağın yerde kapıların, mama alanının ve temizliğin nasıl etkileneceğini çiz. Mekanizmayı denemeden önce kutu içeriğini ve temizlenmesi gereken köşeleri incele.",
+  "seller": "Günlük temizlik için çıkarılan parçalar ayrı satılıyor mu ve tekrar sipariş kodu nedir?"
+ },
+ "Atölye": {
+  "scenario": "İlk projen için gereken yüzeyi ve kullanılacak malzemeyi yaz. Aynı malzemeden küçük bir numune üzerinde satıcıdan örnek sonuç iste. Gövde fiyatıyla başlangıç setini ayır. Evdeki ekipmandan gerçekten uyumlu parçaları düşüp kalanları karşılaştır.",
+  "seller": "Gövdeyle birlikte teslim edilecek aksesuarların tam kodlarını teklife ekleyebilir misiniz?"
+ },
+ "Seyahat": {
+  "scenario": "Planın iki sürümünü hazırla. Birinde her şey vaktinde ilerlesin, diğerinde gidiş bir gün geciksin. Konaklama, yerel ulaşım ve değişiklik tutarlarını iki sütuna yaz. Ucuz paketin kazancı tek değişiklikte bitiyorsa seyahat tarihinin ne kadar kesin olduğunu tekrar düşün.",
+  "seller": "Tarih değişirse hangi kalemler yeniden hesaplanır ve hangilerini aynı bedelle kullanabilirim?"
+ },
+ "Dijital": {
+  "scenario": "Bir deneme hesabında temsili bir dosya veya örnek kayıt kullan. Günlük işini tamamladıktan sonra veriyi indirip başka bir uygulamada aç. Düzenlemelerin hangileri kaldı işaretle. Ekibin büyüdüğü ikinci bir ay için kullanıcı ve kapasite ücretlerini tekrar hesapla.",
+  "seller": "Paketten ayrılırsam hangi verileri hangi biçimde dışa aktarabilir ve ne kadar süre erişebilirim?"
+ },
+ "Hizmet": {
+  "scenario": "İki sağlayıcıya aynı yazılı iş listesini ilet. Başlangıç durumunu, teslim edilecek sonucu ve tamamlanma zamanını belirt. Bir teklifte boş bırakılan kalemi sıfır sayma. Düzeltme veya ikinci ziyaret gerektiğinde oluşan bedeli ayrıca sor.",
+  "seller": "Teslim edilen işte eksik çıkarsa tekrar ziyaret ve malzeme giderini kim karşılıyor?"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "İlk projeye uygun kil ve atölye kabulü",
+ "trial": "Seramik başlangıç seti almadan önce yapmak istediğin ilk parçanın küçük bir çizimini hazırla. Bir atölyeye götürüp hangi kil grubuyla çalıştıklarını ve dışarıdan getirilen çamuru kabul edip etmediklerini sor. Paket üzerindeki ürün kodunu eğitmene göstererek ders programıyla uyumunu satın almadan doğrula.",
+ "scenario": "Evde dekoratif bir maket hazırlamak istiyorsan kendiliğinden kuruyan ürünün bitmiş örneğini incele. Bir atölyede çark dersi alacaksan öğretmenin hangi malzemeleri sağladığını öğren. Aletlerin çoğu ortak kullanıma açıksa bütçeni kendi çalışmanda sık gerekecek parçalara ayırabilirsin.",
+ "mistake": "Setteki aletleri yalnızca sayısına göre değerlendirme. Aynı ucun farklı renklerini, iki uçlu araçları ve gerçekten farklı biçim veren parçaları ayır. Eğitmenden ilk ödevde hangi aletlerin kullanıldığını bir örnek üzerinden göstermesini iste.",
+ "cost": "Atölye hizmeti ve malzeme yenileme",
+ "value": "Kil ağırlığının yanında ayrı ücretlendirilen ders dışı çalışma süresini, yüzey işlemlerini ve gerekiyorsa atölyenin pişirim bedelini öğren. Ücretlendirme parça boyutuna göre değişiyorsa çizimini kullanarak örnek hesap iste.",
+ "seller": "Setin içindeki kilin tam ticari adını, net ağırlığını ve şekillendirme aletlerinin uçlarını gösteren görseli paylaşabilir misiniz?",
+ "question": "Tek bir projeye yetecek miktarı nasıl tahmin ederim?",
+ "answer": "Aynı teknikle benzer boyda bir çalışma yapan eğitmenden başlangıçta ayırdığı miktarı sor. Deneme parçaları için ne kadar ayırmak istediğini bu hesaba ekle.",
+ "check1": "Atölyeye kil kodunu gösterdim.",
+ "check2": "Ortak aletleri listemden çıkardım.",
+ "check3": "İlk projenin hizmet bedelini öğrendim."
+}

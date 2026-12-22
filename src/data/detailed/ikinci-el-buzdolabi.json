@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı contası ve çekmecelerin çıkma mesafesi",
+ "trial": "İkinci el buzdolabını yerinde görürken kapı çevresindeki esnek şeridi köşeler boyunca incele. Yırtık, sertleşme veya yerinden ayrılma gördüğün bölümleri satıcıya göster. İç etiketteki tam model koduyla servisten uygun contanın hâlâ bulunup bulunmadığını ve değişim teklifini öğren.",
+ "scenario": "Mutfağında buzdolabının yanında duvar varsa kapının hangi açıya kadar açılabileceğini belirle. O açıklıkta sebzelik tamamen dışarı çıkıyor mu satıcıdan göstermesini iste. Geniş bir mutfakta ise büyük tencerelerin gireceği raf açıklıklarını ve rafların farklı seviyelere taşınabilmesini karşılaştır.",
+ "mistake": "İçi temiz ve lambası yanıyor diye soğutma performansına karar verme. Cihazın çalışır durumdaki geçmişini ve varsa servis raporlarını iste. Durumu belirsiz bir dolapta satın almadan önce teknik değerlendirme için servisle görüş.",
+ "cost": "Eksik raf ve kat teslimi",
+ "value": "Çatlak kapı rafı, kayıp dondurucu çekmecesi ve eksik şişeliğin fiyatını model koduyla araştır. Nakliyecinin teklifine eski adresten alma ve senin katına çıkarma işlerinin dahil olup olmadığını yazılı netleştir.",
+ "seller": "Son onarımda hangi parçalar değişti ve bunları gösteren servis belgesini kişisel bilgileri kapatarak paylaşabilir misiniz?",
+ "question": "Aynı hacimdeki iki dolabın içi neden farklı hissettirir?",
+ "answer": "Toplam hacmin ne kadarının dondurucuya ayrıldığına bak. İç duvardaki çıkıntılar, raf derinliği ve sabit bölmeler sık kullandığın kapların dizilişini değiştirebilir.",
+ "check1": "Contanın köşelerini yerinde inceledim.",
+ "check2": "Sebzeliğin çıkacağı açıklığı ölçtüm.",
+ "check3": "Eksik parçaların bedelini öğrendim."
+}

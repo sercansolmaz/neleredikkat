@@ -1,0 +1,14 @@
+{
+ "focus": "Tavan barlarıyla bağlantı aralığı ve bagaj kapağı",
+ "trial": "Port bagajları karşılaştırmaya aracının tavanındaki iki enine barın merkezleri arasındaki mesafeyi ölçerek başla. Bar profilinin enini ve yüksekliğini de not al. Üreticinin uyum tablosunda kutunun bağlantı aralığını ve izin verilen profil ölçülerini bul. Araç, taşıyıcı ve kutu birleşimini yetkili montaj firmasına doğrulat.",
+ "scenario": "Kış tatiline uzun kayak takımları götürüyorsan kapağın öne doğru alçaldığı kısmı hesaba katan kullanılabilir iç uzunluğu sor. Aile yolculuklarında birkaç yumuşak çanta taşıyacaksan yükleme ağzının hangi taraftan açıldığı ve aracın park yerinde o tarafta ne kadar alan kaldığı seçiminde daha belirleyici olabilir.",
+ "mistake": "İlanın litre bilgisinden arka kapağın sorunsuz açılacağını çıkaramazsın. Araç üreticisinin ve kutu firmasının çizimlerini montaj ekibiyle incele. Arka spoyler ve antenin konumunu özellikle bildir.",
+ "cost": "Ara barlar ve saklama alanı",
+ "value": "Paketin hangi bağlantı parçalarını kapsadığını yazılı öğren. Eksik taşıyıcıların bedelini, profesyonel montajı ve tatil sonrasında kutuyu saklayacağın yerin maliyetini ekle. Seyrek kullanımda kiralama teklifine aynı kalemleri dahil ettir.",
+ "seller": "Bu araç gövdesi ve bar modeliyle bagaj kapağının tam açıldığını gösteren ölçü çizimini paylaşabilir misiniz?",
+ "question": "Dış uzunlukla iç uzunluk neden farklı?",
+ "answer": "Kutunun eğimli uçları, kapanma payı ve iç bağlantılar düz eşyaya ayrılan alanı azaltabilir. En uzun eşyanın kalınlığını da belirterek satıcıdan kullanılabilir boyu iste.",
+ "check1": "Bar merkezlerinin mesafesini ölçtüm.",
+ "check2": "Arka kapağın açıklığını doğrulattım.",
+ "check3": "Kutuya uygun depolama yeri buldum."
+}

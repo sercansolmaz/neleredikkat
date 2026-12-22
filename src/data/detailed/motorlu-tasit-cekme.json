@@ -1,0 +1,14 @@
+{
+ "focus": "Araç bilgileriyle çekici hizmetinin kapsamı",
+ "trial": "Motorlu taşıt çekme hizmeti için teklif alırken aracın marka, model ve üretim yılını, bulunduğu ortamın açık alan mı kapalı otopark mı olduğunu belirt. Ulaşım için giriş yüksekliği gibi sınırlamaları işletmeye aktar. Araca uygun taşıma yöntemini üreticinin açıklamalarıyla birlikte yetkili profesyonel ekibin belirlemesini iste.",
+ "scenario": "Şehir içinde servise teslim edilecek bir araç için servisin kabul saatini ve teslimde kimin bulunacağını önceden öğren. Şehirler arası bir taşıma planlıyorsan aracın hangi gün alınacağını, varış aralığını ve gecikme halinde kimin bilgilendireceğini yazılı hale getir.",
+ "mistake": "Telefonda verilen kilometre fiyatını kapıdan kapıya toplam ücret kabul etme. Ekip merkezinden gelişin, otoyol geçişlerinin ve teslimde bekleme süresinin nasıl hesaplandığını sor. Yol yardım paketinden yararlanacaksan hizmet sağlayıcısına kapsamı siparişten önce doğrulat.",
+ "cost": "Mesafe ve bekleme bedeli",
+ "value": "Başlangıç ücretiyle mesafe ücretini ayır. Kapalı alana uygun ekip gereksiniminin fiyatı değiştirip değiştirmediğini öğren. Servis kapalı olduğunda aracın bekletilmesi gerekirse saklama ve ikinci teslim ücretlerini ayrı iste.",
+ "seller": "Verdiğiniz toplam bedele hangi güzergâh ve bekleme süresi dahil, teslim sırasında hangi kayıtları düzenliyorsunuz?",
+ "question": "Teslimde araç sahibinin bulunamadığı durumda ne sormalıyım?",
+ "answer": "Çekici işletmesinden ve aracı alacak servisten yetkilendirme için hangi belgeleri kabul ettiklerini öğren. Teslim alan kişinin ve teslim saatinin nasıl kayda geçirileceğini netleştir.",
+ "check1": "Giriş sınırlamalarını ekibe bildirdim.",
+ "check2": "Servisin kabul saatini doğruladım.",
+ "check3": "Bekleme ücretini yazılı aldım."
+}

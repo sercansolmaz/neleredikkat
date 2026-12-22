@@ -1,0 +1,14 @@
+{
+ "focus": "Ortak şablonu ekipçe düzenleme ve teslim alma",
+ "trial": "Çevrimiçi tasarım aracı için deneme hesabında bir etkinlik duyurusu hazırla. Logoyu yerleştir, kurumsal rengine ait değeri kaydet ve başlığa Türkçe karakterler ekle. Tasarımı şablon olarak paylaş. İkinci bir deneme kullanıcısının tarih ve fotoğrafı değiştirirken asıl dosyayı koruyabildiğini kontrol et.",
+ "scenario": "Tek başına sosyal medya içeriği hazırlıyorsan kare bir duyuruyu dikey ölçüye dönüştür. Kırpılan fotoğrafı ve taşan başlığı düzeltme süreni ölç. Ajans olarak çalışıyorsan iki örnek marka klasörü oluşturup müşteri davetinde hangi dosyaların göründüğünü ve yorumların hangi sürüme bağlandığını incele.",
+ "mistake": "Paylaşım bağlantısını müşterinin elinde kalacak düzenlenebilir teslim dosyası gibi değerlendirme. Örnek tasarımı hedeflediğin biçimde indirip başka bir düzenleyicide aç. Metinlerin seçilebilirliğini, katman sırasını ve saydam alanları incele. Ücretli öğelerin kullanım koşullarını dosya teslimi öncesinde oku.",
+ "cost": "Ücretli kullanıcılar ve marka setleri",
+ "value": "Tasarımı değiştirecek kişilerle yalnızca yorum bırakacak kişileri ayır. Davet ekranında plan bedelini değiştiren adımı bul. Ek marka alanları, arka plan kaldırma ve toplu çıktı haklarının hangi pakette olduğunu hesapla.",
+ "seller": "Bir ekip üyesi ayrıldığında onun oluşturduğu şablonları ve yüklediği yazı tiplerini yöneticiye nasıl devredebiliriz?",
+ "question": "Baskı için çıktıyı nasıl değerlendirebilirim?",
+ "answer": "Matbaadan istenen sayfa ölçüsünü, taşma payını ve dosya biçimini öğren. Deneme çıktısını gönderip metin ve görsel yerleşimini kontrol ettir.",
+ "check1": "Şablonu ikinci kullanıcıyla çoğalttım.",
+ "check2": "İndirilen dosyanın katmanlarını açtım.",
+ "check3": "Yorumcu erişiminin bedelini öğrendim."
+}

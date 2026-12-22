@@ -1,0 +1,14 @@
+{
+ "focus": "Prova hareketleri ve düğün takvimine uygun tadilat",
+ "trial": "Damatlık provasına törende giyeceğin gömlek ve ayakkabıyı götür. Ceketi düğmeleyip aynada omuz dikişine, yaka arkasına ve düğme çevresindeki kumaşın duruşuna bak. Ardından otur, el sıkışır gibi uzan ve birkaç adım yürü. Kumaşın nerede gerildiğini terziye göster.",
+ "scenario": "Gündüz açık havada yapılacak bir törende kumaşın güneşte nasıl göründüğüne ve astarın kapladığı alana dikkat et. Akşam kapalı salonda fotoğraf çektireceksen saten yaka, papyon ve gömlek tonunu aynı ışık altında birlikte incele. Mağaza izniyle kısa bir prova fotoğrafı çek.",
+ "mistake": "Yalnızca pantolon boyunun düzeltileceğini düşünerek teslimi son güne bırakma. Omuz, kol ve yelek için önerilen değişiklikleri prova fişine işlet. Son provayla teslim arasında düzeltme yapılabilecek süreyi konuş.",
+ "cost": "Tam takım ve iade takvimi",
+ "value": "Kiralama paketindeki gömlek, kol düğmesi, kuşak ve ayakkabıyı tek tek işaretle. Tören sonrası şehir dışına çıkacaksan geri teslim gününü ve temizlik ücretini sor. Satın alma seçeneğinde günlük kullanabileceğin parçaları ayır.",
+ "seller": "İkinci prova ve son paça ayarı toplam bedele dahil mi, teslim gününü prova fişinde gösterebilir misiniz?",
+ "question": "Yeleğin uzunluğunu hangi pantolonla denemeliyim?",
+ "answer": "Törende giyeceğin pantolonu kendi bel hizanda kullan. Yeleğin alt kenarıyla pantolonun bel bandı arasında ayaktayken ve otururken gömleğin nasıl göründüğünü kontrol et.",
+ "check1": "Tören ayakkabısıyla paçayı denedim.",
+ "check2": "Ceketle oturup hareket ettim.",
+ "check3": "Son prova gününü belirledim."
+}

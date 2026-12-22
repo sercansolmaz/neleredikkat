@@ -1,0 +1,14 @@
+{
+ "focus": "Su dağılımı ve mevcut askıda duruş açısı",
+ "trial": "Duş başlığı alırken elindeki başlığın hortum bağlantısını ve askıya oturan bölümünü fotoğraflandır. Satıcıya iki görüntüyü de göster. Yeni başlığın dış çapını ve sap kalınlığını ölçü çiziminde bul. Askının ayarlanabildiği konumda başlığın duvara veya rafa çarpıp çarpmayacağını değerlendir.",
+ "scenario": "Duşta elde kullanmayı seviyorsan ıslak kullanım için tasarlanan sapın şeklini ve mod değiştirme düğmesinin parmağına uzaklığını mağazada incele. Başlığı çoğunlukla askıda tutuyorsan benzer bir düzende suyun düştüğü alanı gösteren tanıtım iste. Dar bir kabinde dış kenarlara ulaşan akışı da düşün.",
+ "mistake": "Ürün görselindeki çok sayıda deliği güçlü akışın göstergesi sayma. Üreticinin akış değerini hangi su basıncında ölçtüğünü sor. Kendi tesisatına uygunluğu ve varsa su ısıtıcısıyla uyumu teknik servise doğrulat.",
+ "cost": "Hortum seti ve değişen kartuş",
+ "value": "Başlıkla birlikte hortum ve askı aparatının da verilip verilmediğini öğren. Filtreli modelde uyumlu kartuşun kodunu ve yenileme koşullarını oku. Tekli yedek fiyatını karşılaştırmadan yalnızca başlangıç setine karar verme.",
+ "seller": "Mevcut askıyla uyumu değerlendirmek için sapın alt bölümünün ölçülerini ve başlığın net ağırlığını paylaşabilir misiniz?",
+ "question": "Birden fazla akış biçimini nasıl değerlendirebilirim?",
+ "answer": "Her modun ayrı ayrı gösterildiği bir video iste. Düğmenin sıralı mı doğrudan seçimli mi olduğunu ve tercih ettiğin moda dönmek için kaç kez basıldığını incele.",
+ "check1": "Askı ve bağlantıyı fotoğrafladım.",
+ "check2": "Akışın ölçüldüğü koşulları öğrendim.",
+ "check3": "Kartuşun yedek fiyatını aldım."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Boyun çevresi ve koninin öne uzanan kısmı",
+ "trial": "Evcil hayvan boyunlukları içinde koruyucu bir model arıyorsan önce veteriner hekimin hangi tasarımı önerdiğini öğren. Beden çizimindeki boyun ölçüm hattıyla koninin başlangıç ve bitiş noktalarını incele. Hekimin aldığı ölçüleri markanın tablosuna yerleştirirken çevreyle çapın ayrı büyüklükler olduğunu göz önünde bulundur.",
+ "scenario": "Evdeki taşıma çantasının girişini ölçüp seçilen boyunluğun en geniş kenarıyla karşılaştır. Veteriner ziyaretinde taşıma düzenini buna göre konuşabilirsin. Günlük yaşam alanında ise su kabının çevresini ve dar geçitleri gösteren bir fotoğraf hazırla. Evde hangi düzenlemelerin uygun olacağını hekime sor.",
+ "mistake": "Şişirilebilir halka, kumaş koni ve saydam sert boyunluğu birbirinin yerine doğrudan seçme. Korunması gereken bölge ve hayvanın hareketleri tasarım seçimini etkiler. İlanlardaki ırk örneklerinin yanında gerçek ürün ölçülerini de gör.",
+ "cost": "Kılıf ve bağlantı parçaları",
+ "value": "Yıkanabilen bir dış kılıf varsa tek başına satın alınabildiğini doğrula. Bağlantı halkaları için ayrıca bir tasma gerekip gerekmediğini öğren. Kullanılmamış ürünlerde yanlış beden çıkması hâlinde izlenecek değişim sürecini siparişten önce sor.",
+ "seller": "Bu bedenin boyun tarafındaki ayar aralığını ve koninin yan kenar boyunca uzunluğunu ölçebilir misiniz?",
+ "question": "Boyun ölçüsü iki bedene de uyuyorsa nasıl karar verilir?",
+ "answer": "Her iki bedenin derinliğini ve kapatma biçimini veteriner hekime göster. Kullanım amacına uygunluğu hayvanın üzerinde değerlendirmesini iste.",
+ "check1": "Hekimin önerdiği tipi kaydettim.",
+ "check2": "Koninin iki ölçüsünü ayırdım.",
+ "check3": "Taşıma çantasının girişine baktım."
+}

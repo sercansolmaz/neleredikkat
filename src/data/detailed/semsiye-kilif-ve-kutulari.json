@@ -1,0 +1,14 @@
+{
+ "focus": "Katlı kubbe ve sapın kılıfta kapladığı boy",
+ "trial": "Şemsiye kılıf ve kutuları seçerken şemsiyeni normal şekilde kapatıp kendi bandıyla sar. Uçtan sapa uzunluğu ve katlanmış kumaşın en kalın yerindeki çevreyi ölç. Sapın dışarıda mı kalacağını yoksa tamamen kapatılacağını belirle. Kılıfın ağzındaki fermuar açıklığını ölçülerle karşılaştır.",
+ "scenario": "Toplu taşımada ıslak şemsiyeyi çantaya koyuyorsan iç yüzeyin nasıl temizlendiğini ve kurutmak için tamamen açılıp açılmadığını incele. Antrede birkaç şemsiyeyi birlikte tutacaksan kutunun tabanındaki su toplama parçasına, çıkarılabilirliğine ve kapı hareketine kalan alana bak.",
+ "mistake": "Şemsiyenin açık çapına göre kılıf sipariş etme. Benzer genişlikte iki şemsiye farklı sayıda katlanabilir. Özellikle eğri saplı veya kalın bilek askılı bir modelde dışarı taşan bölümün nasıl yerleştiğini satıcıya gösterterek doğrula.",
+ "cost": "İç bez ve taşıma askısı",
+ "value": "Emici iç katmanın ayrı satılıp satılmadığını sor. Gün içinde birkaç kez kullanacaksan kuruma süresi nedeniyle yedek ihtiyacını değerlendir. Sabit kutularda yedek damlalık bedelini ve parçanın ürünle birlikte gelip gelmediğini incele.",
+ "seller": "Fermuarın bittiği yere kadar kullanılabilen iç boyu ve en dar noktadaki çevreyi paylaşabilir misiniz?",
+ "question": "Kılıfın su tutma özelliği nasıl karşılaştırılır?",
+ "answer": "Satıcının iç astar, dış kumaş ve dikişler için ayrı ayrı hangi açıklamayı yaptığını oku. Kendi çantanda taşımadan önce üreticinin ıslak kullanım ve boşaltma talimatını incele.",
+ "check1": "Kapalı şemsiyenin çevresini ölçtüm.",
+ "check2": "Sapın yerini belirledim.",
+ "check3": "İç katmanın bakımını öğrendim."
+}

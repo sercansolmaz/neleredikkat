@@ -1,0 +1,14 @@
+{
+ "focus": "Sandalye ayarından sonra masanın altında kalan yükseklik",
+ "trial": "Masa altında kullanacağın ayak desteği için önce sandalyeyi yazı yazarken kullandığın konuma getir. Ayaklarını rahat bıraktığında tabanın altına gereken boşluğu ölç. Masanın altında dizlerine, çekmeceye ve sandalye ayaklarına kalan alanı kaydet. Mağazadaki örneğin en alçak ve en yüksek ayarlarını bu ölçülerle karşılaştır.",
+ "scenario": "Çalışma sırasında ayaklarının konumunu sık değiştiriyorsan serbest hareket ile sabit eğim seçeneklerini ayrı dene. Ortak bir masada iki kişi kullanacaksanız yükseklik ayarına eğilmeden erişilebilmesi ve önceki konumu kolay bulmak önemli olabilir. Tabanın parke veya halı üstünde nasıl durduğuna bak.",
+ "mistake": "Ürün enini iki ayağın sığacağı düz bölüm sanma. Yan çerçevelerin ve orta çıkıntının kapladığı alanı çıkar. İşyerinde kullandığın ayakkabıyla oturup ayak uçlarının veya topukların kenarda asılı kalıp kalmadığını incele.",
+ "cost": "Yüzey kaplaması ve taban pedleri",
+ "value": "Kumaşlı modelde çıkarılabilir kılıfı, sert yüzeyli modelde alt pedlerin değişimini sor. Sabit üründe istediğin yükseklik bulunuyorsa çok kademeli sürüm için ödeyeceğin farkı değerlendir. Temizlik için gereken bakım malzemelerini öğren.",
+ "seller": "Yan çerçeve hariç basma alanını ve her kademede arka kenarın yerden yüksekliğini ölçebilir misiniz?",
+ "question": "Masanın altında eğimli destek için yeterli yer var mı?",
+ "answer": "Ön ve arka yüksekliği kâğıt üzerinde yandan çiz. Ayakkabı uzunluğunu da ekle. Desteği öne aldığında sandalye tekerleklerine ve geriye ittiğinde kablo kanalına kalan mesafeyi kontrol et.",
+ "check1": "Sandalyeyi çalışma konumuna getirdim.",
+ "check2": "Net basma alanını ölçtüm.",
+ "check3": "Eğim ayarlarını ayakkabımla denedim."
+}

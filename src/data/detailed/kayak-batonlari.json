@@ -1,0 +1,14 @@
+{
+ "focus": "Eldivenle kavrama ve taşıma uzunluğu",
+ "trial": "Kayak batonları için mağazaya kendi eldivenlerini götür. Batonun sapını kavradığında parmaklarının girintilere nasıl oturduğunu ve başparmağının üst bölüme yetişip yetişmediğini incele. Bilek kayışının ayar bölümüne eldivenle erişmeyi dene. Kullanacağın kayak biçimine uygun uzunluk tablosunu eğitmeninle değerlendir.",
+ "scenario": "Her hafta aynı merkezde kayak yapıyorsan kiralık ekipmanda kendini rahat hissettiğin batonun boy işaretini kaydet. Seyahat çantasına sığacak bir model arıyorsan ayarlanabilir batonun en kısa taşıma boyunu ve kar sepeti takılıyken kapladığı eni iç ölçülerle karşılaştır. Çantadaki diğer donanıma da yer ayır.",
+ "mistake": "Ürün ağırlığını karşılaştırırken katalogda tek baton mu çift mi tartıldığını kontrol et. İki örneği elinde sırayla tutarak ağırlık dağılımını hisset. Sapın kalınlığı ve kayışın eldivendeki dikişlere denk gelmesi de kavrama hissini değiştirebilir.",
+ "cost": "Değiştirilebilir sepetler ve kayışlar",
+ "value": "Kayak yaptığın kar koşulları için eğitmeninin önerdiği sepet seçeneğinin pakette bulunup bulunmadığını öğren. Kayışın özel bir eldiven bağlantısı gerektirip gerektirmediğini ve uyumlu yedek parçaların fiyatını sor.",
+ "seller": "İlanda belirtilen ağırlık hangi boydaki batona ait ve ölçüm sırasında sepetle kayış takılı mı?",
+ "question": "Aynı uzunluktaki iki sap neden farklı hissettiriyor?",
+ "answer": "Kavradığın bölümün üst kenara uzaklığını karşılaştır. Parmak çıkıntılarının aralığı ve eldivenin avuç dolgusu elinin sapta oturduğu noktayı değiştirebilir.",
+ "check1": "Kayak eldivenimle sapı kavradım.",
+ "check2": "Çantanın iç boyunu kaydettim.",
+ "check3": "Ağırlığın tekil değerini öğrendim."
+}

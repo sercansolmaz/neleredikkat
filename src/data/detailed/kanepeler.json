@@ -1,0 +1,14 @@
+{
+ "focus": "Dış en, oturulan bölüm ve teslim güzergâhı",
+ "trial": "Kanepeler için duvar önündeki boşluğu ölçtükten sonra kolçaklar arasındaki net oturma enini sor. Aynı dış genişlikte iki modelin kalın kolçaklar nedeniyle farklı yer sunduğunu görebilirsin. Zeminde kanepenin köşelerini işaretleyip sehpanın etrafından geçmeyi dene. Pencereyi ve balkon kapısını açmak için gereken payı bırak.",
+ "scenario": "Kanepeyi karşılıklı sohbet için kullanacaksan sırt minderine yaslanıp ayaklarının yere nasıl geldiğini incele. Akşam uzanarak vakit geçiriyorsan bir kolçaktan diğerine kalan uzunluğu ve minderlerin birleştiği çizgileri değerlendir. Birkaç kişi birlikte oturduğunda ortadaki bölümün nasıl hissettirdiğine bak.",
+ "mistake": "Teslimde yalnızca bina kapısının enine güvenme. En büyük parçanın ambalajlı ölçüsünü, merdiven sahanlığını ve daire kapısı sonrasındaki dönüşü nakliye ekibine göster. Hangi ayakların veya kolçakların üretici tarafından sökülebilir olduğunu doğrulat.",
+ "cost": "Kumaş sınıfı ve kurulum",
+ "value": "Mağazadaki numune kumaşının teklif edilen fiyat grubuna girip girmediğini kontrol et. Yastıkları, kata taşımayı ve montajı ayrı satırlarda gör. Yıpranan bir minder için sonradan tek parça siparişi verilip verilemediğini sor.",
+ "seller": "Sırt minderleri yerindeyken net derinliği ve teslimde taşınacak en büyük paketin ölçülerini yazabilir misiniz?",
+ "question": "Mağaza ışığında kumaşı nasıl karşılaştırabilirim?",
+ "answer": "Küçük bir numuneyi ödünç alıp salonda günün farklı saatlerinde incele. Hav yönü olan kumaşta parçayı çevirerek rengin nasıl göründüğünü kontrol et.",
+ "check1": "Kolçaklar arasını ölçtüm.",
+ "check2": "Oturma biçimimi mağazada denedim.",
+ "check3": "Teslim dönüşlerini ekiple görüştüm."
+}

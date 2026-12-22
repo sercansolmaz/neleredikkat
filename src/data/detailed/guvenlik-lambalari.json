@@ -1,0 +1,14 @@
+{
+ "focus": "Giriş aydınlatmasında ışığın ulaştığı yüzeyler",
+ "trial": "Güvenlik lambaları için alışverişe kapı çevresinde rahatça görmek istediğin alanların çizimiyle başla. Anahtar kullanacağın nokta, kapı numarası ve merdiven başlangıcını işaretle. Mevcut armatürün bilgilerini yetkili elektrik uzmanına ilet. Üreticinin ışık dağılım çiziminden bu yüzeylerin nasıl aydınlanacağını birlikte incele.",
+ "scenario": "Apartman girişinde ışığın karşı dairelere ve komşu pencerelere etkisini yönetimle görüş. Müstakil bir evin üstü kapalı girişinde ise duvar renginin ve sundurmanın yansıma üzerindeki etkisini düşün. Benzer bir mekânda çekilmiş görüntüyle gölge kalan basamakları değerlendirmesini aydınlatma uzmanından iste.",
+ "mistake": "İlan fotoğrafında parlak görünen bir noktayı yeterli aydınlatma göstergesi sayma. Ürünün bütün gövdesi için dış mekân uygunluğunu ve çevre koşullarına ilişkin üretici açıklamasını kontrol et. Teknik yerleşim ve montaj kararını uzman ekibe bırak.",
+ "cost": "Armatür ve bakım ziyareti",
+ "value": "Işık kaynağı değiştirilebilen modelle bütün olarak servise giden modelin bakım ücretlerini karşılaştır. Mevcut bağlantının değerlendirilmesi, montaj işçiliği ve gerektiğinde boya düzeltmesinin teklifte bulunup bulunmadığını sor.",
+ "seller": "Kapımızın bulunduğu koşullara uygunluk belgesiyle ışık dağılımını gösteren üretici çizimini paylaşabilir misiniz?",
+ "question": "Renk seçerken hangi örnekler faydalı olur?",
+ "answer": "Kendi dış cephe rengine benzer bir duvarda farklı ışık tonlarını aynı kamera ayarlarıyla gösteren örnekler iste. Kapı numarasını ve zemin dokusunu karşılaştır.",
+ "check1": "Giriş yüzeylerini işaretledim.",
+ "check2": "Uygunluğu uzmana doğrulattım.",
+ "check3": "Bakım ücretlerini karşılaştırdım."
+}

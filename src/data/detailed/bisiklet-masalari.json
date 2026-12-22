@@ -1,0 +1,14 @@
+{
+ "focus": "Kadro, ön tekerlek ve fren bağlantılarının birlikte kontrolü",
+ "trial": "Bisiklet maşaları için fiyat araştırmadan önce bisikletin marka, model, üretim yılı ve kadro bedenini kaydet. Mevcut maşanın modelini, ön göbek bilgisini ve fren sistemini bisiklet servisine belirlet. Ustadan uyumlu seçeneklerin tam kodlarını listelemesini iste. İlandaki varyantların hangisinin bu kodu taşıdığını doğrula.",
+ "scenario": "Aynı parçayı yeniliyorsan eski donanımdan hangi bileşenlerin korunabileceğini ve yeni kutudaki mil gibi parçaları öğren. Farklı bir modele geçmeyi düşünüyorsan kadro üreticisinin izin verdiği ölçüleri servisle incele. Yeni seçimin bisikletin geometrisi üzerindeki etkisini uygulamadan önce değerlendirmelerini iste.",
+ "mistake": "Tekerlek çapı eşleştiğinde diğer ölçülerin de uygun olacağı sonucuna varma. Şaft biçimi, göbek bağlantısı, fren yuvası ve lastiğe kalan alanı içeren bir uyum kontrolü talep et. İkinci el bir örnekte geçmişte kesilmiş şaftın kalan uzunluğunu da servise doğrulat.",
+ "cost": "Montaj parçaları ve sonraki bakım",
+ "value": "Fiyat teklifinde gerekli yatak takımı parçalarını, bağlantı aksesuarlarını ve işçiliği ayrı gör. Süspansiyonlu modellerde ilgili serinin bakım hizmetini veren atölyeyi, yedek parça temin süresini ve periyodik servis bedelini öğren.",
+ "seller": "Ürün etiketini ve bu varyantta kutuya dahil edilen mil ile diğer bağlantı parçalarının listesini paylaşabilir misiniz?",
+ "question": "İkinci el maşanın geçmişi için hangi belgeleri isterim?",
+ "answer": "Bakım fişlerini, ürün seri bilgisini ve işlem yapılan atölyenin kayıtlarını iste. Satın alma öncesi parçayı bağımsız bir bisiklet servisine incelet.",
+ "check1": "Kadro yılını ve bedenini kaydettim.",
+ "check2": "Ön göbek bilgisini doğrulattım.",
+ "check3": "Servisten montaj teklifi aldım."
+}

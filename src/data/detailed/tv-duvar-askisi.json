@@ -1,0 +1,14 @@
+{
+ "focus": "Televizyon arkasındaki vida düzeni ve kablo payı",
+ "trial": "TV duvar askısı seçerken televizyonun tam model kodunu kullanarak üreticinin arka görünüş çizimini bul. Montaj delikleri arasındaki yatay ve dikey mesafeleri aynı sırada kaydet. Askının destek listesiyle karşılaştır. Ardından güç kablosunun, antenin ve en sık kullandığın görüntü girişlerinin yerini çizimde işaretle.",
+ "scenario": "Tam karşıdaki koltuktan izliyorsan sabit askının duvarla ekran arasında bırakacağı boşluk ve bağlantılara sonradan erişim önem kazanır. Yemek masasından da izleyeceksen hareketli kolun dönüşünde ekranın yan dolaba ne kadar yaklaşacağını değerlendirmek isteyebilirsin. Satıcıdan televizyondaki gerçek kasa genişliğini hesaba katan bir yerleşim örneği iste.",
+ "mistake": "İlanda belirtilen ekran köşegeni aralığına uyduğu için askının her açıdan uygun olduğunu varsayma. Televizyonun ağırlığını, üreticinin montaj şartlarını ve duvarın uygunluğunu kurulumu yapacak uzmanla ayrıca doğrula.",
+ "cost": "Montaj hizmeti ve kablo düzenlemesi",
+ "value": "Teklifte yüzey incelemesi, montaj, kabloların düzenlenmesi ve son teslim kontrolünün hangilerinin dahil olduğunu öğren. Bağlantıların arkaya baktığı bir televizyonda mevcut kablolar için gereken alanı hesaba kat. Yeni kablo veya kanal gerektiren ince bir askının toplam bedeli farklılaşabilir.",
+ "seller": "Bu televizyonun arka bağlantı çiziminde askı plakasının kaplayacağı bölgeyi ve kapalı haldeki duvar mesafesini gösterebilir misiniz?",
+ "question": "Askının merkezini ekranın merkezi kabul edebilir miyim?",
+ "answer": "Montaj delikleri her televizyonda ekranın tam ortasında bulunmayabilir. Yerleşim planını yaparken ekranın üst ve alt kenarlarından deliklere kadar olan mesafeleri kullan. İstediğin izleme yüksekliğini teknik çizim üzerinden kurulum ekibine anlat.",
+ "check1": "Yatay ve dikey delik aralıklarını ayrı doğruladım.",
+ "check2": "Bağlantı uçlarının yerini televizyon çiziminde işaretledim.",
+ "check3": "Yüzey incelemesinin montaj teklifinde olduğunu kontrol ettim."
+}

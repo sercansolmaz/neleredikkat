@@ -1,0 +1,14 @@
+{
+ "focus": "Kutuda hangi bedenden kaç parça var",
+ "trial": "Bebek hediyesi takımları seçerken ürün fotoğrafını açıp içindekiler listesindeki parçaları tek tek eşleştir. Gövdeye giyilen ürünlerin bedenlerini, çorap ve şapka gibi tamamlayıcıların boylarını ayrı kaydet. Ailenin söylediği güncel giysi ölçüsünü markanın kendi tablosunda bul. Hediye verilecek tarihi de düşün.",
+ "scenario": "Yeni doğan ziyaretine gideceksen ailenin zaten çok sayıda aldığı ürünleri öğrenip eksik kalan parçaları seçebilirsin. Hediye birkaç ay sonra kullanılacaksa o dönemdeki mevsime ve kol uzunluğuna bak. Farklı bedenli ürünlerden oluşan bir kutu için her giysinin bakım etiketini incele.",
+ "mistake": "Büyük bir hediye kutusunun daha fazla kullanılabilir giysi sunduğunu varsayma. Kart, askı ve ambalajın parça sayısına girip girmediğini sor. Farklı seçeneklere geçtiğinde değişen ürün listesini sipariş özetinden doğrula.",
+ "cost": "İsim işleme ve değişim kartı",
+ "value": "Nakış yapılacaksa hangi parçaya uygulandığını ve teslim süresini öğren. Aileye beden değişimi imkânı bırakmak istiyorsan kişiselleştirmeyi kutu veya kart üzerinde yaptırmanın ücretini sor. Hediye belgesinin nasıl gönderileceğini kontrol et.",
+ "seller": "Her giysinin bedenini ve kumaş içeriğini ayrı görebilir miyim, takımın tek parçası için değişim yapılıyor mu?",
+ "question": "Uzakta yaşayan aileye doğrudan gönderimde ne isteyebilirim?",
+ "answer": "Kutudaki hediye notunu, teslim aralığını ve fiyat içermeyen değişim belgesini sor. Kargonun hediye kutusundan ayrı bir dış paketle gönderilip gönderilmediğini öğren.",
+ "check1": "Giysi bedenlerini tek tek okudum.",
+ "check2": "Mevsimle kol boyunu eşleştirdim.",
+ "check3": "Değişim kartını sordum."
+}

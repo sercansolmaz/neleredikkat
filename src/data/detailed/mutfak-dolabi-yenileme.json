@@ -1,0 +1,14 @@
+{
+ "focus": "Kapak değişimiyle gövde işlerini ayrı fiyatlandırma",
+ "trial": "Mutfak dolabı yenileme için kapalı ve açık dolapların fotoğraflarını çekip her modülü sırayla numaralandır. Sarkan kapakları, takılan çekmeceleri ve yüzeyi kabaran bölümleri işaretle. Keşfe gelen ustadan mevcut gövdelerin durumunu değerlendirmesini ve hangi numaralarda yalnızca kapak değişimi önerdiğini yazmasını iste.",
+ "scenario": "Yerleşimi seviyorsan yeni kapak ve kulpların mevcut menteşe düzenine etkisini görüş. Depolama alanı yetersizse sık kullandığın tencereleri ve küçük cihazları ustaya göster. Çekmece veya raf dönüşümünü sipariş etmeden önce net iç ölçüleri ve açılma yönlerini çizimde doğrula.",
+ "mistake": "Beyaz bir kapak numunesini tek başına showroom ışığında seçme. Evde tezgâh, duvar seramiği ve zemin yanında hem gün ışığında hem akşam karşılaştır. Görünür yan panellerle süpürgeliklerin aynı renkte yenilenip yenilenmeyeceğini yazdır.",
+ "cost": "Menteşe, kulp ve söküm",
+ "value": "Yeni kulpların fiyatını adetle, çekmece raylarını takım olarak kontrol et. Eski parçaların taşınmasını ve montaj sonrası ayar ziyaretini teklifin ayrı kalemlerinde gör. Mutfaksız kalacağın süreyi iş programından öğren.",
+ "seller": "Numaralandırdığımız dolapların hangilerinde mevcut gövde korunacak ve teklif hangi kapak arka yüzünü içeriyor?",
+ "question": "Kulp değişiminde hangi ölçü önemli?",
+ "answer": "Mevcut deliklerin merkezleri arasındaki mesafeyi ustaya ölçtür. Yeni kulbun tabanının eski izleri örtebildiğini ve yan dolap açıldığında diğer kulpla çakışmadığını numune üzerinden incele.",
+ "check1": "Dolapları tek tek numaralandırdım.",
+ "check2": "Renk örneğini evde gördüm.",
+ "check3": "Kulp ve ray adetlerini doğruladım."
+}

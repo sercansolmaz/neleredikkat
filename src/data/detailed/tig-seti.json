@@ -1,0 +1,14 @@
+{
+ "focus": "İplik etiketine göre numara aralığı ve sap biçimi",
+ "trial": "Tığ seti seçerken yapmayı planladığın birkaç örgünün tarifini aç. Her tarifteki tığ ölçüsünü milimetre olarak bir listeye geçir. Evdeki iplik etiketlerinde önerilen aralığı yanına yaz. Satış kutusundaki tığların tek tek ölçülerini bu listeyle karşılaştır. Sık kullandığın ara boyları işaretle.",
+ "scenario": "İnce motiflerde uçtaki kancanın ipliği nasıl yakaladığını görmek için mağazada izinle kısa bir zincir ör. Kalın iplikle uzun süre çalışan biriysen sapın parmaklarına oturduğu yeri ve başparmak düzlüğünün konumunu incele. Aynı numaralı iki farklı gövdeyi aynı iple dene.",
+ "mistake": "Paketin üzerindeki toplam parçayı tığ adedi sanma. İlmek işaretleri, yün iğnesi ve makas sayıya eklenmiş olabilir. Sapta yalnızca harf yazıyorsa üreticinin milimetre tablosunu iste. Markaların renk sıralamasından ölçü çıkarma.",
+ "cost": "Yedek ara boy ve taşıma çantası",
+ "value": "Kullanmayacağın çok kalın boyları çıkararak ihtiyacın olan tığları tekli fiyatlandır. Sık kullandığın bir numarayı kaybettiğinde aynı sapla tekrar alıp alamayacağını öğren. Çantanın uzun tığlar ve mevcut aksesuarların için yeterli olup olmadığına bak.",
+ "seller": "Kutudaki tüm milimetre ölçülerini ve sapın başladığı yere kadar kullanılabilen metal bölümün boyunu paylaşabilir misiniz?",
+ "question": "Bir tarifte istenen ölçü sete dahil değilse ne olur?",
+ "answer": "Aynı iplikle küçük bir deneme parçası hazırlayıp tarifin ilmek sıklığıyla karşılaştır. Gerekirse eksik boyu ayrıca almanın bedelini set fiyatına ekle.",
+ "check1": "Tariflerdeki ölçüleri listeledim.",
+ "check2": "Aynı iple iki sapı denedim.",
+ "check3": "Eksik ara boyları saydım."
+}

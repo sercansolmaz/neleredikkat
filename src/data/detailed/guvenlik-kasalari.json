@@ -1,0 +1,14 @@
+{
+ "focus": "Saklanacak dosyalar ve raf sonrası net iç ölçü",
+ "trial": "Güvenlik kasaları için saklamak istediğin evrakların kendisini taşımadan boş klasör ve zarflarla örnek bir hacim hazırla. Klasör sırtını, köşelerdeki çıkıntıları ve sekmeleri ölç. Ürünün iç ölçülerinin yanında açık kapıdan kalan net giriş genişliğini iste. Belgelerin bükülmeden yerleşmesini kontrol et.",
+ "scenario": "Evde az sayıda belgeyi düzenlemek için çıkarılabilir raflı bir model işine yarayabilir. Bir işyerinde farklı bölümlere ait dosyaları saklayacaksan ayrı raflara ve büyüyen arşive gereken alanı hesapla. Kurumunun veya sigorta şirketinin istediği ürün belgelerini seçim öncesi öğren.",
+ "mistake": "Katalogdaki dış hacmi içeride kullanılabilecek alan gibi değerlendirme. Raf destekleri ve kapak içindeki çıkıntılar dosyaların önünde yer kaplayabilir. Ürüne ait doğrulanabilir belge talep ederken tam model kodunun ve sürümün teklifle eşleşmesine dikkat et.",
+ "cost": "Kat teslimi ve yetkili hizmet",
+ "value": "Ağır ürünün binaya getirilmesi, kata çıkarılması ve uzman yerleştirme hizmetini ayrı fiyatlandır. Teslimat ekibine girişlerin ölçülerini bildir. Satış sonrasında yetkili hizmetin hangi bölgeler için ek ziyaret ücreti aldığını sor.",
+ "seller": "Raflar takılıyken her bölümün net iç ölçüsünü ve taşıma hizmetinin hangi noktada sona erdiğini yazabilir misiniz?",
+ "question": "Dosya sayısını litre üzerinden hesaplamak yeterli mi?",
+ "answer": "Klasörlerin en uzun kenarını ve sırt kalınlığını esas al. Aynı iç hacimde farklı oranlara sahip iki üründe yerleşebilen klasör sayısı değişebilir. Boş örneklerle yerleşimi dene.",
+ "check1": "Klasör yerine boş örnek götürdüm.",
+ "check2": "Raflı iç yüksekliği öğrendim.",
+ "check3": "Kat teslimini teklife dahil ettirdim."
+}

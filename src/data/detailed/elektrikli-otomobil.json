@@ -1,0 +1,14 @@
+{
+ "focus": "Haftalık park düzenine uyan şarj planı",
+ "trial": "Elektrikli otomobil için son haftanın yolculuklarını ve her durakta aracın ne kadar park ettiğini bir çizelgeye yaz. Düzenli olarak kullanabileceğin şarj noktalarını belirle. Bu noktalara gitmek için yapacağın sapmaları, otopark ücretini ve aracı başka yere çekmen gereken saatleri hesaba kat.",
+ "scenario": "Evde sabit bir park yerin varsa satın alma öncesi bina yönetimiyle görüşüp yetkili kurulum firmasından keşif ve teklif al. Kamusal şarja dayanacaksan iş çıkışında düşündüğün istasyonu birkaç kez ziyaret et. Doluluk, çalışma saatleri ve yakınındaki alternatifleri incele.",
+ "mistake": "Katalogdaki tek bir menzil rakamını her mevsimdeki yolculuk planına uygulama. En sık yaptığın uzun rota için otoyol ağırlıklı örnekleri ve benzer hava koşullarındaki sürüş verilerini araştır. Test sürüşünde tüketim ekranının hangi mesafeyi özetlediğini not et.",
+ "cost": "Şarj hizmeti ve park maliyeti",
+ "value": "Evde ve dışarıda yapacağın şarj payları için iki farklı aylık hesap oluştur. Enerji bedeli dışında otopark, üyelik ve varsa bekleme ücretini ayrı göster. Kurulum teklifini düzenli giderlerden ayrı tut.",
+ "seller": "Seçtiğim donanımda yerleşik şarj ünitesinin özelliklerini, teslim edilen kabloları ve batarya garanti belgesini paylaşabilir misiniz?",
+ "question": "Uzun yolda iki otomobilin mola süresini nasıl karşılaştırabilirim?",
+ "answer": "Aynı başlangıç ve bitiş doluluğu için verilen süreleri karşılaştır. İstasyon koşullarını ve üreticinin test açıklamalarını incele. Rotadan ayrılıp tekrar yola dönme süresini de ekle.",
+ "check1": "Haftalık park çizelgemi çıkardım.",
+ "check2": "Alternatif istasyonu yerinde gördüm.",
+ "check3": "Park ve enerji giderini ayırdım."
+}

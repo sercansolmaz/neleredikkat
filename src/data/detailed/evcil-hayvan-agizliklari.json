@@ -1,0 +1,14 @@
+{
+ "focus": "Veterinerin önerdiği biçim ve iç ölçüler",
+ "trial": "Evcil hayvan ağızlıkları için alışveriş yapmadan önce ürünü hangi durumda düşündüğünü hayvanını takip eden veterinere anlat. Uygun ürün türünü ve özel ölçü gerekip gerekmediğini onunla netleştir. Aday üreticilerin ölçüm çizimlerini görüşmeye götür. Boy, iç genişlik ve yükseklik bilgilerinin hangi noktalardan alındığını ayrı kaydet.",
+ "scenario": "Bir yolculuk için hazırlık yapıyorsan taşıma hizmetinin istediği ürün bilgilerini veterinere göster. Klinik ziyaretine yönelik bir ihtiyacın varsa önce klinikle konuşarak ekipman sağlanıp sağlanmadığını öğren. Bir kullanım için önerilen seçeneği başka bir ortama taşımadan uzmana yeniden danış.",
+ "mistake": "İlandaki ırk listesini tek başına beden seçimi için kullanma. Aynı ırkta farklı yüz biçimleri bulunabilir. Uzmanın belirttiği işlevleri ve kullanım sınırlarını ürün belgesiyle karşılaştır. Deneme sırasında oturuşun ve hayvanın rahatlığının profesyonelce değerlendirilmesini iste.",
+ "cost": "Uzman uyum randevusu ve değişim",
+ "value": "Satış noktasının ölçü değerlendirmesi, uzman eşliğinde deneme ve farklı bedenle değişim koşullarını öğren. Hijyen nedeniyle uygulanan ambalaj şartlarını önceden sor. Özel üretim gerekiyorsa son ölçüyü kimin aldığını ve yeniden değerlendirme ücretini yazılı al.",
+ "seller": "Önerilen modelin iç ölçülerini, ölçüm çizimini ve veteriner eşliğinde beden değerlendirmesi için deneme koşullarını paylaşabilir misiniz?",
+ "question": "İki beden arasında kalındığında hangi bilgileri iletebilirim?",
+ "answer": "Üretici tablosunu ve veterinerin kaydettiği ölçüleri birlikte göster. Uygunluğu uzmanla doğrulamadan yalnızca kayışın daha uzun olduğu seçeneğe yönelme.",
+ "check1": "Kullanım amacını veterinerimle görüştüm.",
+ "check2": "İç ölçüleri tablodan karşılaştırdım.",
+ "check3": "Deneme koşullarını öğrendim."
+}

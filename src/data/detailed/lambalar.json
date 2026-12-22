@@ -1,0 +1,14 @@
+{
+ "focus": "Abajur altında ışığın düştüğü yer",
+ "trial": "Lambaları incelerken ışık kaynağının masa yüzeyinden ne kadar yukarıda kaldığına bak. Kendi masanın derinliğini ve otururken göz hizanı not al. Teşhirde benzer bir yükseklikte oturup bir kitap aç. Sayfayı okurken ampulün doğrudan görüş alanına girip girmediğini kontrol et.",
+ "scenario": "Yatak başında bir taraf okurken diğer taraf dinleniyorsa başlığı yönlendirilebilen ve düğmesine yataktan ulaşılabilen bir seçenek işini kolaylaştırabilir. Salonun karanlık bir köşesini aydınlatmak içinse gölgeliğin yanlardan ve yukarıdan ne kadar ışık geçirdiğini açık halde incele.",
+ "mistake": "Ürün fotoğrafındaki sıcak ışığı gövdenin değişmez bir özelliği sanma. Ampul değiştirilebiliyorsa tanıtım çekiminde kullanılan ampulün özelliklerini ve kutuya dahil olup olmadığını sor. Entegre aydınlatmada hangi ışık ayarlarının gerçekten seçilebildiğini dene.",
+ "cost": "Ampul ve yedek gölgelik",
+ "value": "Üreticinin bu duy ve başlık için önerdiği ampulü toplam fiyata ekle. Gölgelik özel ölçüdeyse yedeğinin ayrı satılıp satılmadığını öğren. Entegre modelde aydınlatma modülü için sunulan servis seçeneklerini karşılaştır.",
+ "seller": "Kablodaki anahtar tabandan ne kadar uzakta ve başlık çevrildiğinde lambanın kapladığı en geniş alan nedir?",
+ "question": "Renkli başlık kitap sayfasının görünüşünü değiştirir mi?",
+ "answer": "İç yüzeyin rengini ve ışığın hangi açıklıktan çıktığını incele. Aynı beyaz sayfayı adayların altında tutarak kâğıdın tonunda ve kenarlardaki gölgelerde gördüğün farkı değerlendir.",
+ "check1": "Otururken ışık kaynağını kontrol ettim.",
+ "check2": "Anahtar konumunu masamla karşılaştırdım.",
+ "check3": "Uygun ampulün fiyatını ekledim."
+}

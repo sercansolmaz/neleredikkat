@@ -1,0 +1,14 @@
+{
+ "focus": "Yanlış cevaptan kişisel tekrar dersine geçiş",
+ "trial": "Dil öğrenme uygulaması için deneme hesabında iyi bildiğin bir konuyla zorlandığın bir konuyu sırayla aç. Bir soruda sözcük sırasını değiştirip geri bildirimi oku. Ertesi gün uygulamaya döndüğünde aynı konuyla farklı bir cümlede karşılaşıp karşılaşmadığını incele. Hata geçmişinden ilgili konuya ulaşmayı dene.",
+ "scenario": "Yolculukta kısa sürelerle çalışıyorsan dinleme etkinliğini indirip kulaklığınla bağlantı olmadan aç. Yazılı anlatımını geliştirmek istiyorsan verilen kelimeleri seçmeden kendi cümleni yazabildiğin bir bölüm ara. Düzeltilen ifadenin gerekçesinin anlayabildiğin dilde açıklanması işine yarayabilir.",
+ "mistake": "Günlük puanı veya kesintisiz kullanım serisini tek ilerleme ölçüsü yapma. Hafta başında çevirmekte zorlandığın kısa bir paragrafı kaydet. Birkaç dersten sonra ipucu olmadan yeniden yazıp hangi ifadeleri bağımsız kurabildiğine bak.",
+ "cost": "Sınırlı alıştırma ve aile üyeliği",
+ "value": "Ücretsiz bölümde sesli yanıt, hata tekrarı veya yazma düzeltmesi için hangi hakların bulunduğunu kaydet. Ücretli sürümde de günlük sınır olup olmadığını sor. Birden fazla kişi kullanacaksa bağımsız ilerleme kaydı veren paketi değerlendir.",
+ "seller": "Öğrendiğim dilde kendi yazdığım cümlelere açıklamalı geri bildirim hangi abonelikte veriliyor?",
+ "question": "Seviye testi kolay gelirse ne yapabilirim?",
+ "answer": "Daha ileri bir ünitenin örnek dersini açıp dinleme ve yazma görevlerini incele. Bildiğin konuları atlamanın mümkün olup olmadığını ve sonradan geri dönebilme seçeneğini kontrol et.",
+ "check1": "Hata açıklamasını okudum.",
+ "check2": "Çevrimdışı dersi açtım.",
+ "check3": "Aynı paragrafı tekrar yazdım."
+}

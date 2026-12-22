@@ -3,8 +3,7 @@
 import React, { useState } from 'react';
 import { Send, Mail, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
-const FORM_ENDPOINT = 'https://forms.neleredikkat.com/';
-const SUPPORT_EMAIL = 'info@neleredikkat.com';
+import { SUPPORT_EMAIL, sendContact } from './contact';
 
 const TOPICS = [
   { id: 'oneri', label: 'Öneri', icon: '💡' },
@@ -17,10 +16,10 @@ const TOPICS = [
 
 type Status = 'idle' | 'sending' | 'ok' | 'error';
 
-export default function ContactForm() {
+export default function ContactForm({initial="oneri"}:{initial?:string}) {
   const [status, setStatus] = useState<Status>('idle');
   const [errorMsg, setErrorMsg] = useState('');
-  const [topic, setTopic] = useState<string>('oneri');
+  const [topic, setTopic] = useState<string>(initial);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -36,30 +35,14 @@ export default function ContactForm() {
       message: String(fd.get('message') || ''),
       website: String(fd.get('website') || '') // honeypot
     };
-    try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) {
-        setStatus('ok');
-        form.reset();
-        setTopic('oneri');
-      } else {
-        setStatus('error');
-        setErrorMsg(
-          data.error === 'rate'
-            ? 'Kısa sürede çok fazla deneme yapıldı. Lütfen bir saat sonra tekrar deneyebilirsin.'
-            : data.error === 'validation'
-              ? 'Bazı alanlar eksik ya da hatalı görünüyor. Mesajın en az 10 karakter olmalı.'
-              : 'Mesajın gönderilemedi. Lütfen tekrar dene; olmazsa doğrudan e-posta gönderebilirsin.'
-        );
-      }
-    } catch {
+    const error = await sendContact(payload);
+    if (error) {
       setStatus('error');
-      setErrorMsg('Bağlantı hatası. Lütfen tekrar dene ya da doğrudan e-posta gönder.');
+      setErrorMsg(error);
+    } else {
+      setStatus('ok');
+      form.reset();
+      setTopic(initial);
     }
   }
 
@@ -210,6 +193,7 @@ export default function ContactForm() {
           {errorMsg}
         </p>
       )}
+    <p className="text-xs">Hassas bilgi paylaşma. <a className="underline" href="/gizlilik/">Gizlilik ve kişisel veriler</a></p>
     </form>
   );
 }

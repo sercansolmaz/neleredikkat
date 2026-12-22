@@ -1,0 +1,14 @@
+{
+ "focus": "Mevsimlik işler ve ziyaret başına teslim listesi",
+ "trial": "Bahçe bakım hizmeti için keşiften önce alanı çim, çalı, ağaç ve saksı bölümlerine ayır. Her bölümde düzenli beklediğin işleri ve tek seferlik düzeltmeleri not et. Firmadan ilk ziyaret ve sonraki aylara ait örnek iş çizelgesi al. Ekip lideriyle bir ziyaretin sonunda hangi işlerin tamamlanacağını konuş.",
+ "scenario": "Yılın bir kısmında boş kalan bir yazlıkta tarihli çalışma raporu ve beklenmeyen bir ihtiyaç çıktığında sana nasıl ulaşılacağı önemli olabilir. Sürekli kullanılan ortak bahçede çalışma saatleri, ekipmanların geçiş yolu ve atıkların toplanacağı yer için yönetimle birlikte plan yap.",
+ "mistake": "Aylık bakım ifadesinden her mevsimde aynı sayıda ziyaret yapılacağını çıkarma. Yoğun büyüme dönemlerinde ve kışın takvimin nasıl değiştiğini sor. Hava koşulları nedeniyle ertelenen ziyaretin hangi zaman aralığında telafi edileceğini yazdır.",
+ "cost": "Yeşil atık ve yeni bitki bedeli",
+ "value": "Budama ve biçme sonrası çıkan malzemenin taşınmasını, dışarıdan getirilen toprağı ve yeni bitkileri ayrı fiyatlandır. Düzenli bakım sırasında tespit edilen ek işler için teklif ve onay yöntemini baştan belirle.",
+ "seller": "İlk düzenleme sonrasında düzenli ücrete hangi alanlar dahil olacak ve ekip her gelişinde yaptığı işleri nasıl raporlayacak?",
+ "question": "Teklifler farklı ziyaret sıklıkları içeriyorsa nasıl kıyaslarım?",
+ "answer": "Aynı mevsim için ziyaret sayısını, ekip büyüklüğünü ve tamamlanacak işleri yan yana yaz. Aylık ücretin yanında hangi işlerin bir sonraki döneme bırakıldığını incele.",
+ "check1": "Bahçeyi bakım bölgelerine ayırdım.",
+ "check2": "Mevsimlik takvimi yazılı aldım.",
+ "check3": "Atık taşıma bedelini sordum."
+}

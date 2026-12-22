@@ -1,0 +1,14 @@
+{
+ "focus": "Uçların kapandığında temas ettiği yüzey",
+ "trial": "Bir cımbızı incelemek için açık ve kapalı halde uçlarını yandan ve karşıdan gösteren görüntüler iste. Kapandığında iki ucun yalnızca köşelerinin mi yoksa amaçlanan yüzeyin tamamının mı birbirine değdiğine bak. Mağazada temiz bir teşhir örneği varsa ince bir kağıt şeridini kenarından kavrayıp tutuşu değerlendirebilirsin.",
+ "scenario": "Hobi masasında küçük parçaları ayıran biri için görüş alanını kapatmayan ince bir uç kullanışlı olabilir. Geniş bir etiketi kağıttan kaldırmak isteyen biri ise parçayı tek noktadan bükmeden tutan daha geniş bir yüzeyi tercih edebilir. Aynı uç geometrisinin her iki iş için de uygun olduğunu düşünmeden kendi malzemene benzeyen bir örnekle kıyasla.",
+ "mistake": "Ürün fotoğrafını çok büyütülmüş gördüğünde uç tiplerini olduğundan geniş algılayabilirsin. Gövde boyu ve gerçek uç genişliği farklı ölçülerdir. Satıcıdan cetvel yanında çekilmiş bir görüntü iste.",
+ "cost": "Koruyucu uç kapağı ve saklama kabı",
+ "value": "Cımbızı çantanda farklı aletlerle taşımak istiyorsan kapağın sıkı durması ve kutunun içindeki bölmeler önem kazanır. Çok parçalı bir sette yalnız aynı biçimdeki uçların farklı renkleri varsa ihtiyacın olan tek parçayı ayrı almanın bedelini karşılaştır.",
+ "seller": "Uçların kapalı halini karşıdan gösteren bir fotoğraf ve kavrama bölümünün genişliğini paylaşabilir misiniz?",
+ "question": "Yay sertliğini çevrimiçi alışverişte anlayabilir miyim?",
+ "answer": "Bir fotoğraf uygulaman gereken parmak basıncını göstermez. Gövdenin farklı açılardan göründüğü kısa bir video iste. Hassas ve uzun süreli bir işte kullanacaksan iade ve deneme koşullarını öğrenerek mümkünse benzer bir modeli elinde karşılaştır.",
+ "check1": "Uçların kapalı halini iki açıdan gördüm.",
+ "check2": "Gerçek uç genişliğini tutacağım parçayla karşılaştırdım.",
+ "check3": "Taşıma kutusunun uçları ayrı tuttuğunu kontrol ettim."
+}

@@ -1,0 +1,14 @@
+{
+ "focus": "Terminale bırakma noktası ve dönüşte araç teslimi",
+ "trial": "Havalimanı otoparkı rezervasyonunda uçuş saatlerini doğrudan park başlangıcı ve bitişi olarak girme. Aracını teslim edeceğin saati ve dönüşte bagajını aldıktan sonra otoparka ulaşabileceğin zamanı ayrı hesapla. Ücret ekranında bu iki zamanı kullanarak son günün hangi tarifeye girdiğini kontrol et.",
+ "scenario": "Sabaha karşı kalkacak bir uçuşta servis aracının ilk hareketini ve gece girişinin nereden yapıldığını öğren. Çocuklarla veya büyük valizlerle seyahat edeceksen servisin bagaj kapasitesini, terminalde bıraktığı kapıyı ve oradan kontuara kadar yürünecek mesafeyi karşılaştır.",
+ "mistake": "Haritadaki kısa mesafeyi kapıdan kapıya transfer süresi sanma. Servis önce başka otoparklara uğrayabilir. Dönüşte araç çağırmak için telefon açman mı gerektiğini yoksa sabit durakta tarifeli servis mi bekleyeceğini netleştir.",
+ "cost": "Gecikme ve fazladan gün ücreti",
+ "value": "Uçağın birkaç saat geciktiği ikinci bir ödeme örneği oluştur. Ek saatin nasıl yuvarlandığını ve gece tarifesinin hangi anda değiştiğini sor. Servis için yolcu başına bedel alınıyorsa tüm grubun gidiş dönüşünü hesaba kat.",
+ "seller": "Rezervasyonumda anahtar bende mi kalacak ve geç dönersem aracımı hangi noktadan hangi belgeyle alacağım?",
+ "question": "Kapalı alan rezervasyonu nasıl teyit edilir?",
+ "answer": "Onay belgesinde ayrılan alan tipini ara. Açık alan, üstü örtülü park yeri ve kapalı bina seçeneklerinin hangi isimle geçtiğini öğren. Alan dolarsa işletmenin sunacağı alternatifi sor.",
+ "check1": "Park süresine transferi ekledim.",
+ "check2": "Dönüş durağını haritada buldum.",
+ "check3": "Gecikmeli çıkış ücretini hesapladım."
+}

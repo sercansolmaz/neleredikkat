@@ -1,0 +1,14 @@
+{
+ "focus": "Kapı tipine göre servis keşfi ve teklif kapsamı",
+ "trial": "Garaj kapısı açıcılar için teklif almadan önce kapının iç taraftan genel görünümünü ve varsa üretici etiketini kaydet. Kapı tipini, mevcut mekanizmanın modelini ve günlük yaklaşık açılma sayısını kurulum firmasına ilet. Keşifte kapı ölçülerinin, ağırlığının ve mekanik durumunun uzman tarafından değerlendirilmesini iste.",
+ "scenario": "Tek araçlık bir garajda tavan boyunca geçen tesisatın ve aydınlatma elemanlarının yerini keşif görevlisine göster. Ortak kullanılan bir otoparkta ise gün içinde girişlerin yoğunlaştığı saatleri yöneticiden öğren. Firmanın önerdiği cihazın kullanım yoğunluğu için sunduğu belgeyi ve servis planını incele.",
+ "mistake": "Aynı genişlikte iki kapı için aynı paketi seçmek yanıltıcı olabilir. Hareket biçimini ve montaja ayrılabilen alanı teklifin üzerine yazdır. Mevcut sistemden hangi parçaların kalacağını ve yenilerinin uyumundan kimin sorumlu olacağını baştan netleştir.",
+ "cost": "Montaj, teslim kontrolü ve bakım",
+ "value": "Teklifte motor, ray veya ilgili bağlantı takımı, kumanda adedi ve devreye alma hizmetini ayrı gör. Eski sistemin sökümüyle teslim sonrası servis ziyaretlerini fiyatlandır. Ortak kullanımdaki ek kumandaların maliyetini öğren.",
+ "seller": "Keşif sonrası önerdiğiniz tam model kodunu, kurulum kapsamını ve teslimde vereceğiniz kontrol belgesini paylaşabilir misiniz?",
+ "question": "Aynı serideki iki paket arasında neye bakabilirim?",
+ "answer": "Kutudaki donanım listesini ve montaj firmasının dahil ettiği işçiliği yan yana getir. Servis bölgesi, randevu süresi ve yedek parça teminini de karşılaştır.",
+ "check1": "Kapının model etiketini kaydettim.",
+ "check2": "Kullanım yoğunluğunu firmaya ilettim.",
+ "check3": "Kurulum teklifini kalemlere ayırdım."
+}

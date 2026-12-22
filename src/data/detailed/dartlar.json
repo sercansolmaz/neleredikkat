@@ -1,0 +1,14 @@
+{
+ "focus": "Salon üyeliği ve oyun setinin kapsamı",
+ "trial": "Dartlar başlığı altında listelenen bir salon oyunu paketini incelerken önce tam olarak ne satıldığını belirle. Fotoğraftaki pano, kabin, skor ekranı ve taşıma kutusunun hangilerinin teslim listesinde bulunduğunu satıcıdan iste. İlanın bir aksesuar setine ait olup olmadığını ürün kodundan doğrula.",
+ "scenario": "Arkadaş grubuyla bir oyun salonuna gideceksen rezervasyon süresinin ne kadarının kayıt ve grup oluşturma işlemlerine ayrıldığını sor. Evde dijital skor takibi istiyorsan ekranın aynı turda kaç oyuncunun adını gösterebildiğini ve misafirlerin hesap açmak zorunda olup olmadığını tanıtımda incele.",
+ "mistake": "Ambalajda çok sayıda oyun yazdığı için hepsini farklı etkinlikler sanma. Menüdeki ana oyunlarla aynı oyunun ayar seçeneklerini ayır. Türkçe menü senin için önemliyse satın alacağın sürümün ekran görüntüsünü iste.",
+ "cost": "Uygulama üyeliği ve ekran",
+ "value": "Telefon veya tablet gerektiren bir sette kendi cihazının desteklendiğini doğrula. Misafirlerle yerel skor takibi için ücretli hesap gerekip gerekmediğini öğren. Düzenli üyelik giderini yılda planladığın oyun akşamlarına böl.",
+ "seller": "Skor geçmişi ve oyuncu profilleri için hangi özellikler kutu fiyatına dahil, hangileri ek üyelik istiyor?",
+ "question": "İnternet bağlantısı olmadan grup skorları görülebilir mi?",
+ "answer": "Tanıtımda çevrimdışı menüyü açtır. Aynı odadaki oyuncuların puan tablosuyla çevrim içi sıralamanın ayrı çalışıp çalışmadığını ve oturum kapanınca kayıtların kalıp kalmadığını sor.",
+ "check1": "Kutu listesini görselle karşılaştırdım.",
+ "check2": "Misafir hesabı koşullarını öğrendim.",
+ "check3": "Yerel skor ekranını gördüm."
+}

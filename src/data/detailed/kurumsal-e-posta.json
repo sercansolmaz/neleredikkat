@@ -1,0 +1,14 @@
+{
+ "focus": "Ortak gelen kutusu ve gerçek kullanıcı sayısı",
+ "trial": "Kurumsal e-posta teklifi istemeden önce çalışanların adlarını yazmadan görevlerine göre bir hesap listesi çıkar. Herkesin kendi adresini, birden fazla kişinin yanıtladığı destek adresini ve yalnızca iletme amacıyla kullanılan takma adresleri ayır. Sağlayıcıdan hangilerinin ek lisans gerektirdiğini listede göstermesini iste.",
+ "scenario": "Tek başına çalışıyorsan farklı hizmet adlarına gelen mesajları aynı ekranda görmek yeterli olabilir. Bir destek ekibinde ise gelen mesaja kimin cevap verdiğini, gönderilen yanıtın ekip arkadaşlarına görünüp görünmediğini ve bir konuşmayı kime devrettiğini izleyebilmek önem kazanır.",
+ "mistake": "Toplam depolama tutarını kişi başına tanımlı kota sanma. Büyük ek alan bir ekip üyesinin ihtiyaç duyduğu alanı diğer hesaplardan devralıp alamadığını sor. Arşivin, silinen iletilerin ve paylaşılan dosyaların hangi kotadan düşüldüğünü netleştir.",
+ "cost": "Posta taşıma ve arşiv lisansı",
+ "value": "Taşınacak eski hesaplar için ileti, takvim ve kişilerin ayrı ayrı teklif kapsamına girdiğini doğrula. Ayrılan bir çalışanın yazışmalarını saklamak gerektiğinde lisans bedelinin nasıl değiştiğini sor. Deneme döneminden sonraki yenileme ücretini hesapla.",
+ "seller": "İki deneme hesabıyla ortak adrese gelen bir mesajı yanıtlarken diğer kullanıcının ekranında hangi bilgileri görebiliriz?",
+ "question": "Sağlayıcı değiştirirken klasör düzenini nasıl sınayabilirim?",
+ "answer": "Örnek bir hesapta iç içe klasörler oluşturup birkaç temsili iletiyi ekleriyle taşıt. Ardından tarih sırasını, klasör adlarını ve gönderilmiş mesajların doğru yere geldiğini kontrol et.",
+ "check1": "Adresleri işlevlerine göre ayırdım.",
+ "check2": "Ortak kutuda cevapları izledim.",
+ "check3": "Örnek arşivin aktarımını kontrol ettim."
+}

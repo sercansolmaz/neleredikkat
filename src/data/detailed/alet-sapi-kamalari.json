@@ -1,0 +1,14 @@
+{
+ "focus": "Sap yuvası ve üreticinin yedek parça tanımı",
+ "trial": "Alet sapı kamaları için araştırmaya bahçe veya marangozluk aletinin gövdesindeki marka ve model işaretlerini kaydetmekle başla. Üreticinin yedek parça çiziminde sapla birlikte sunulan parçaları bul. Ustadan mevcut sapın durumunu incelemesini ve uyumlu parça kodunu belirlemesini iste. Satıcıya bu kodla birlikte üretim serisini bildir.",
+ "scenario": "Elindeki yeni sap takımını tamamlıyorsan ambalajda kamanın zaten bulunup bulunmadığını kontrol et. Atölye için farklı boylarda yedek sipariş ediyorsan her modeli ayrı gruba yerleştir. Ustanın verdiği parça listesini paket içindeki boy dağılımıyla karşılaştır. Adetlerin çiftler üzerinden mi tekil parçalar üzerinden mi yazıldığını öğren.",
+ "mistake": "Benzer en ve uzunlukta görünen bir parçayı yalnızca fotoğrafa göre seçme. Kesit şekli, malzeme ve üreticinin hangi sap serisiyle birlikte sunduğu önemli olabilir. Bağlantıda sorun varsa aleti kullanmadan önce durumunu ve gerekli işlemi yetkin bir ustaya değerlendir.",
+ "cost": "Takım içeriği ve atölye hizmeti",
+ "value": "Kamanın tekil fiyatını sapla birlikte satılan uyumlu takımın bedeliyle karşılaştır. Atölyenin parça temini, işçilik ve teslim kontrolü için istediği tutarları öğren. Kullanılmayacak boyları çoklu paketin maliyet hesabında ayır.",
+ "seller": "Bu parçanın üreticinin hangi sap kodlarıyla eşleştirildiğini ve kutudaki ölçü dağılımını paylaşabilir misiniz?",
+ "question": "Yedek parça çiziminde ayrı bir kod görünmüyorsa ne yapmalıyım?",
+ "answer": "Üreticinin servisine model etiketini göster. Kamanın yalnızca sap takımının içinde sunulup sunulmadığını ve ilgili setin tam kodunu sor.",
+ "check1": "Sap serisini doğrulattım.",
+ "check2": "Parça çizimini ustaya gösterdim.",
+ "check3": "Takımdaki adetleri kontrol ettim."
+}
