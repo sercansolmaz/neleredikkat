@@ -2,7 +2,7 @@ import written from '@/data/written.json';
 const summaries:Record<string,string>=written;
 import FieldGuide,{guides} from '@/components/FieldGuide';
 import {notFound} from 'next/navigation';
-import {POSTS,postUrl} from '@/data/posts';
+import {POSTS} from '@/data/posts';
 import {quick,quickBySlug} from '@/lib/catalog';
 type Props={params:Promise<{slug:string}>};
 const reading:[RegExp,string][]=[

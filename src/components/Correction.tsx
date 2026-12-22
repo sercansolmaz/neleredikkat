@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import Link from 'next/link';
 import { MessageSquare, ChevronDown, Send, CheckCircle2 } from 'lucide-react';
 import { SUPPORT_EMAIL, sendContact } from './contact';
 
@@ -64,7 +65,7 @@ export default function Correction({title,url}:{title:string;url:string}) {
       </div>
       {error && <p role="alert" className="text-red-700 dark:text-red-300">{error}</p>}
       <p>Dilersen <a href={mail} className="font-semibold underline text-emerald-800 dark:text-emerald-300">{SUPPORT_EMAIL}</a> adresine de yazabilirsin.</p>
-    <p className="text-xs">Hassas bilgi paylaşma. <a className="underline" href="/gizlilik/">Gizlilik ve kişisel veriler</a></p>
+    <p className="text-xs">Hassas bilgi paylaşma. <Link className="underline" href="/gizlilik/">Gizlilik ve kişisel veriler</Link></p>
     </form>}
   </details>;
 }

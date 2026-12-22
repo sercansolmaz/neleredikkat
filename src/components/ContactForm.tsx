@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { Send, Mail, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
 import { SUPPORT_EMAIL, sendContact } from './contact';
@@ -193,7 +194,7 @@ export default function ContactForm({initial="oneri"}:{initial?:string}) {
           {errorMsg}
         </p>
       )}
-    <p className="text-xs">Hassas bilgi paylaşma. <a className="underline" href="/gizlilik/">Gizlilik ve kişisel veriler</a></p>
+    <p className="text-xs">Hassas bilgi paylaşma. <Link className="underline" href="/gizlilik/">Gizlilik ve kişisel veriler</Link></p>
     </form>
   );
 }

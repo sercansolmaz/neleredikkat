@@ -92,8 +92,13 @@ async function adminToken(env) {
 
 const NOINDEX = { 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' };
 
+// Giriş sonrası hedef forma ve Location başlığına yazılır: yalnız düz /admin/ yolları kabul edilir.
+function safeAdminPath(next) {
+  return /^\/admin\/(?:[a-z0-9-]+\/)*$/.test(next || '') ? next : '/admin/missing-searches/';
+}
+
 function loginPage(hasError, next) {
-  const safeNext = (next && next.startsWith('/admin')) ? next : '/admin/missing-searches/';
+  const safeNext = safeAdminPath(next);
   const html = `<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -225,7 +230,7 @@ const worker = {
     if (url.pathname === '/admin/login' && request.method === 'POST') {
       const form = await request.formData();
       const password = String(form.get('password') || '');
-      const next = String(form.get('next') || '/admin/missing-searches/');
+      const next = safeAdminPath(String(form.get('next') || ''));
       const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
 
       // Brute-force koruması: 5 deneme / 15 dk
@@ -247,7 +252,7 @@ const worker = {
       return new Response(null, {
         status: 302,
         headers: {
-          'Location': next.startsWith('/admin') ? next : '/admin/missing-searches/',
+          'Location': next,
           'Set-Cookie': `nd_admin=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=604800`,
           ...NOINDEX
         }
